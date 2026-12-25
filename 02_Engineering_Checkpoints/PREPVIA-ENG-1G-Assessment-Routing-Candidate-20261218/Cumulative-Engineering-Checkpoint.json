@@ -1,0 +1,34 @@
+{
+  "milestone": "ENG-RESUME-PREFLIGHT.1G",
+  "status": "1F_ISOLATED_CANDIDATE_ACCEPTED_1G_CANDIDATE_PREPARED_RUNTIME_PENDING",
+  "room_version": 15,
+  "full_baseline": {
+    "total": 1084,
+    "passed": 1039,
+    "failed": 45
+  },
+  "original_targeted_pass": 19,
+  "original_initialization_errors_removed": 2,
+  "original_open": 24,
+  "new_open": 1,
+  "1F": {
+    "red_assertion_failures": 3,
+    "green_pass": 4,
+    "biology_concepts_before": 214,
+    "biology_concepts_after": 149,
+    "jee_attempt_marks_before": 72,
+    "jee_attempt_marks_after": 0,
+    "source_changes": []
+  },
+  "1G": {
+    "candidate_source_files": 1,
+    "new_routing_tests": 2,
+    "read_only_recovery_probe": 1,
+    "expected_green_tests": 7,
+    "activation_authorized": false
+  },
+  "academic_new_approved": 0,
+  "academic_new_published": 0,
+  "active_source_modified": false,
+  "next": "Run isolated route red/green and recovery planning probe. Reconcile exact results, preserve pending academic gates."
+}

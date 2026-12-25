@@ -1,0 +1,1 @@
+Verified 3D6 accepted handover ZIP, nested kit ZIP, receipt, 168 prior artifact hashes, 74 prior deltas, all 463 tracked candidate hashes. Earlier accepted 363 raw native IDs and fixture/baseline integrity. No production changes.

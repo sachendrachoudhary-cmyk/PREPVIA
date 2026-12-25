@@ -1,0 +1,21 @@
+# PREPVIA — ENG-RESUME-PREFLIGHT.1M | Provenance contract reconciliation
+
+## 1L accepted evidence
+Receipt PREPVIA-ENG-1L-PhysicsScope-20261218-221021-c820bf39.json: intended red assertion failed; conditional candidate applied; all 121 targeted tests pass, seven original failures restored, no missing or duplicate test IDs, no changed active source or prior candidate. Last **full** suite remains 1079/1103 (1H). Combining subsequent targeted evidence gives 40/45 original failing IDs now passing, two original initialization-error IDs removed, three original failing and one newly exposed failing ID unresolved. Do not report a new full-suite total until rerun.
+
+## 1M — test-only candidate
+- Phase4G legacy test asserted raw PYQ mappings were verified facts. Snapshot V1 seals question/answer content, not provenance. The replacement asserts a valid snapshot, exact selected-question identity, actual mapped-question coverage, absent PYQ metadata in the frozen player and first/repeated review, explicit honest source-verification message, existing concept/chapter association and preserved snapshot and raw records.
+- Academic audit: preserve the 76 revision-card assertion. Earlier synthetic Room diagnostics found 32 raw Physics PYQ rows representing 16 distinct question IDs. Seed code creates new UUID and time defaults on repeated calls. Assert 16 canonical logical seed records, exact raw counts and row uniqueness, compare EVERY substantive field except generated row ID and generated human-verification timestamp, exact mapped-question set, two rows per question, no conflicting substantive claims and question/concept referential consistency. Any unexpected discrepancy remains a failing test. This is not approval of the source claims.
+- Neither test changes runtime source, data, or identifiers; in-memory test assessments only. Two files patched in a new isolated copy; Windows retest pending.
+
+## Release blockers explicitly retained
+1. Verify actual PYQ papers and answer keys, reviewer identity and evidence. Default verification status/name in legacy mapping model is not proof. Review possible raw legacy (non-frozen) assessment provenance leakage and generic NCERT citation fallbacks separately; no claim that all UI paths have been fixed.
+2. Duplicate seed mappings remain untouched. Plan idempotent insertion and safe non-destructive historical reconciliation only after a reviewed data/recovery plan; never silently merge contradictory source claims.
+3. Two academic assessment integration failures are held rather than relaxed; see 31-definition disposition (18 capacity-only, 11 chapter-scope, 1 personalized, 1 PYQ provenance). No activation. New independent academic approvals/publications: zero.
+4. Full fresh regression, source promotion approval, physical-device DEV verification and release checks remain pending.
+
+## Execute
+Extract the archive into D:\PREPVIA\02_Engineering_Checkpoints\PREPVIA-ENG-1M-Provenance-Contract-20261218. Open PowerShell in that folder. Open COPY-INTO-POWERSHELL-1M-PROVENANCE.txt in Notepad, copy all, paste into PowerShell. It verifies artifact SHA-256 and 398 tracked preimages plus 5 probes, creates a fresh candidate from the accepted 1L clone, applies exactly two test-file patches and runs the two test classes offline. Expected 31 existing IDs (29 previously pass; 2 failures). Keep local logs; check and upload ONLY PREPVIA-ENG-1M-Provenance-*.json. No scripts policy change, no administrator requirement, APK, mobile, real database, signing, activation or publication.
+
+## Continuity
+The accepted 1L baseline is D:\PREPVIA\02_Engineering_Checkpoints\ENG-RESUME-1L-20261218-221021-c820bf39\Candidate. Preserve it and previous clones/ZIPs/receipts. Cumulative-Engineering-Checkpoint.json records all engineering stages from 1F onward; 1H full baseline and 1L receipt are authoritative evidence for current counts. If both 1M tests pass without regressions, next milestone is a fresh full offline regression retaining the two academic holds and separately tracking source-authenticity/legacy exposure; if not, inspect sanitized failure frames without weakening assertions. Academic corrections from scholar reports remain a separate controlled workstream in D:\PREPVIA\04_Scholar_Review\Review Outcomes. Room v15 retained; active source untouched.

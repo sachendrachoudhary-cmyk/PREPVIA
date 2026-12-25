@@ -1,0 +1,49 @@
+﻿OriginalNumber,Class,Test,Status,OriginalMessage
+1,com.example.Phase2AcceptanceTest,test_case_F_low_human_audit_despite_high_ai,Targeted PASS,java.lang.AssertionError: expected:<68.0> but was:<0.0>
+2,com.example.Phase2AcceptanceTest,test_05_ai_human_dual_scoring_formula,Targeted PASS,java.lang.AssertionError: expected:<90.0> but was:<0.0>
+3,com.example.Phase2AcceptanceTest,test_13_content_trust_score_formula,Targeted PASS,java.lang.AssertionError: expected:<80.0> but was:<0.0>
+4,com.example.Phase2AcceptanceTest,test_01_source_evidence_integrity,Targeted PASS,java.lang.AssertionError: Evidence must be verified with high confidence
+5,com.example.Phase2AcceptanceTest,test_07_pyq_verification_rules,Targeted PASS,java.lang.AssertionError: PYQ with verified evidence must pass
+6,com.example.Phase2AcceptanceTest,test_case_A_correct_claim,Targeted PASS,org.junit.ComparisonFailure: expected:<[SUPPORTED]> but was:<[REQUIRES_HUMAN_REVIEW]>
+7,com.example.Phase2AcceptanceTest,test_case_E_correct_pyq,Targeted PASS,java.lang.AssertionError: Verified PYQ with source evidence must be approved
+8,com.example.Phase2AcceptanceTest,test_11_hallucination_detection_against_evidence,Targeted PASS,org.junit.ComparisonFailure: expected:<[SUPPORTED]> but was:<[REQUIRES_HUMAN_REVIEW]>
+9,com.example.Phase2AcceptanceTest,test_06_quality_confidence_tiers,Targeted PASS,org.junit.ComparisonFailure: expected:<[HIGH QUALITY CONFIDENCE]> but was:<[INDEPENDENT VERIFICATION NOT ESTABLISHED]>
+10,com.example.Phase3D1AssessmentValidationTest,test10_OnlyPublishedQuestionsAreEligibleForStudentAssessments,Targeted PASS,java.lang.AssertionError: Only one of the four inserted records should increase the available count expected:<2> but was:<1>
+11,com.example.Phase4AChemistryContentAuditTest,initializationError,Initialization error no longer present; class executes,"org.junit.runners.model.InvalidTestClassError: Invalid test class 'com.example.Phase4AChemistryContentAuditTest':
+  1. Method setUp() should be void"
+12,com.example.Phase4GMixedAssessmentPlayerValidationTest,test56_to_59_pyqAndNcertProvenanceIntegrity,OPEN,java.lang.AssertionError: PYQ mapping must be preserved for verified PYQ question
+13,com.example.Phase5APhysicsArchitectureValidationTest,test30_unifiedLearningPriorityServiceCompatibility,OPEN,java.lang.AssertionError: Must return 21 structural placeholder chapters expected:<21> but was:<25>
+14,com.example.Phase5APhysicsArchitectureValidationTest,test44_to_48_scopeBoundariesAndOfflineReliability,OPEN,java.lang.AssertionError: No Physics questions should be seeded into active production question bank in Phase 5A
+15,com.example.Phase5BPhysicsFinalScopeAuditTest,test30_to_33_engine_integrations_verified,Targeted PASS,android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: assessment_definitions.id (code 1555 SQLITE_CONSTRAINT_PRIMARYKEY)
+16,com.example.Phase5EPhysicsLearningIntelligenceValidationTest,test17_to_20_unifiedLearningPriorityServiceIntegration,OPEN,java.lang.AssertionError: expected:<21> but was:<25>
+17,com.example.Phase5GFullNEET720AssessmentIntegrationValidationTest,test13_neet540Preservation_and_jeeInactiveAudit,OPEN,java.lang.AssertionError: JEE assessments must remain strictly inactive
+18,com.example.Phase5IFinalIntegrationValidationTest,test05_timerAndRestoration,Targeted PASS,android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: assessment_sessions.id (code 1555 SQLITE_CONSTRAINT_PRIMARYKEY)
+19,com.example.Phase5IFinalIntegrationValidationTest,test15_unifiedLearningPriority,OPEN,java.lang.AssertionError: expected:<42> but was:<73>
+20,com.example.Phase5JPhysicsClass12ContentValidationTest,test27_neet540_preservation,OPEN,java.lang.AssertionError: Chemistry question count strictly preserved at 61 expected:<61> but was:<125>
+21,com.example.Phase5JPhysicsClass12ContentValidationTest,test30_final_inventory_reconciliation,OPEN,java.lang.AssertionError: Total Curriculum Chapters: 69 expected:<69> but was:<107>
+22,com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest,test02_crossSubjectSubjectIsolation,OPEN,java.lang.AssertionError: Phys accuracy must be 100% expected:<100.0> but was:<0.0>
+23,com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest,test10_priorityFairnessAndAntiBias,OPEN,java.lang.AssertionError: Subject must be PHYSICS when Physics has extreme weakness expected:<PHYSICS> but was:<BIOLOGY>
+24,com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest,test14_partialDataStudentHandling,OPEN,java.lang.AssertionError: Physics must have data sufficient
+25,com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest,test15_crossSubjectStudentHandling,OPEN,java.lang.AssertionError: Physics data must be sufficient
+26,com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest,test20_neet540ContinuityAndPreservation,OPEN,java.lang.AssertionError: 540 projected marks must be 0 since neither Bio nor Chem was attempted expected:<0> but was:<72>
+27,com.example.Phase5LStudentCommandCenterValidationTest,test11_strikeActionSundayFullMockDispatch,OPEN,java.lang.AssertionError
+28,com.example.Phase5LStudentCommandCenterValidationTest,test14_subjectSummaryChemistryIsolation,OPEN,java.lang.AssertionError: Chemistry projected marks should increase
+29,com.example.Phase5LStudentCommandCenterValidationTest,test15_subjectSummaryPhysicsIsolation,OPEN,java.lang.AssertionError: Physics projected marks should increase
+30,com.example.Phase5LStudentCommandCenterValidationTest,test20_asymmetricPerformanceWeakSubjectFocus,OPEN,java.lang.AssertionError
+31,com.example.Phase5MStudentCommandCenterIntelligenceHardeningValidationTest,test05_missionPayloadCorrectness,OPEN,java.lang.AssertionError
+32,com.example.Phase5MStudentCommandCenterIntelligenceHardeningValidationTest,test15_subjectIsolationNoContamination,OPEN,java.lang.AssertionError: Biology projected marks must remain 0 expected:<0> but was:<232>
+33,com.example.Phase5MStudentCommandCenterIntelligenceHardeningValidationTest,test17_partialDataHonesty,OPEN,java.lang.AssertionError
+34,com.example.Phase5MStudentCommandCenterIntelligenceHardeningValidationTest,test26_sundayExamCompatibility,OPEN,java.lang.AssertionError
+35,com.example.Phase6A5ProductionAISecurityValidationTest,test14_existingAssessmentEngineUntouched,OPEN,java.lang.AssertionError: Biology assessments must be present
+36,com.example.Phase6BComprehensiveReleaseValidationTest,test12_aiTeacherCrossSubjectRouting,OPEN,java.lang.AssertionError: Response should reference electrochemistry or Nernst
+37,com.example.Phase6CInfrastructureValidationTest,test07_appDatabaseVersionAndIntegrity,Targeted PASS,java.lang.AssertionError: AppDatabase must declare version = 10
+38,com.example.PhysicsAssessmentRepairPhase2Test,cleanVersion9CopyMigratesRepairsOnceAndPreservesProtectedRows,Targeted PASS,org.junit.ComparisonFailure: expected:<1[0]> but was:<1[5]>
+39,com.example.PrepviaAcademicCorrectionAuditTest,test05_NeetPhysicsFormulasAndRevisionRecordsResolve,OPEN,java.lang.AssertionError: expected:<16> but was:<32>
+40,com.example.PrepviaAceAssessmentSnapshotTest,actualV14MigrationAndReopen,Targeted PASS,java.lang.IllegalArgumentException: Required value was null.
+41,com.example.PrepviaAceGovernanceTest,actualV11MigrationAndReopen,Targeted PASS,java.lang.IllegalArgumentException: Required value was null.
+42,com.example.PrepviaAcePublicationTest,actualV12MigrationAndReopen,Targeted PASS,java.lang.IllegalArgumentException: Required value was null.
+43,com.example.PrepviaAceSyllabusTest,actualV13MigrationAndReopen,Targeted PASS,java.lang.IllegalArgumentException: Required value was null.
+44,com.example.PrepviaAceVersionIntegrationTest,actualV10MigrationAndRegistryReopen,Targeted PASS,java.lang.IllegalArgumentException: Required value was null.
+45,com.example.PrepviaPublishedContentDaoRegressionTest,initializationError,Initialization error no longer present; class executes,"org.junit.runners.model.InvalidTestClassError: Invalid test class 'com.example.PrepviaPublishedContentDaoRegressionTest':
+  1. Method setUp() should be void"
+NEW,com.example.Phase4AChemistryContentAuditTest,test09_chemistry_assessment_core_integration_audit,OPEN,"Expected 18 Chemistry assessments, actual 0"

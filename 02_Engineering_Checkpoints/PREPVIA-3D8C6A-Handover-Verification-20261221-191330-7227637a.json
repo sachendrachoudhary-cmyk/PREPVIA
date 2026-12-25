@@ -1,0 +1,19 @@
+﻿{
+    "Status":  "ACCEPTED_HANDOVER_VERIFIED",
+    "AcceptedCheckpoint":  "ENG-JEE-SUNDAY.3D.8C.6A",
+    "NextCheckpoint":  "ENG-JEE-SUNDAY.3D.8C.6B",
+    "NextChat":  "PREPVIA - Part 18",
+    "PreviousAuthorities":  32,
+    "VerifiedZIPEntries":  34,
+    "NestedR1Verified":  true,
+    "SourceIntegrityPass":  true,
+    "AcademicCorpus":  251,
+    "ComprehensivePassed":  1600,
+    "ComprehensiveExpected":  1602,
+    "ComprehensiveAccepted":  false,
+    "Activated":  0,
+    "ProductionPromotion":  false,
+    "ZIP":  "D:\\PREPVIA\\02_Engineering_Checkpoints\\PREPVIA-ENG-JEE-SUNDAY-3D8C6A-Accepted-Handover-20261221-191330-7227637a.zip",
+    "SHA256":  "57E1261E3B01430A875994126DF76963D4375102C5B7CD0506FDCDB2E293B2D1",
+    "VerifiedAt":  "2026-12-21T19:13:32.3646329+05:30"
+}

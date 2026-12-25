@@ -1,0 +1,103 @@
+& {
+$ErrorActionPreference = 'Stop'
+$Kit = (Get-Location).Path
+$Project = Join-Path $env:USERPROFILE 'Downloads\PREPVIA-Sunday-Dev-20261208-175609'
+$OutputRoot = 'D:\PREPVIA\02_Engineering_Checkpoints'
+$Project = (Resolve-Path -LiteralPath $Project).Path
+$OutputRoot = (Resolve-Path -LiteralPath $OutputRoot).Path
+$jbr = 'C:\Program Files\Android\Android Studio\jbr'
+$sdk = Join-Path $env:LOCALAPPDATA 'Android\Sdk'
+$cache = Join-Path $env:LOCALAPPDATA 'PREPVIA-C8-Restore-8d464dc4d86f\gradle-home'
+foreach ($p in @($jbr,$sdk,$cache)) { if (!(Test-Path -LiteralPath $p -PathType Container)) { throw "Required tool directory missing: $p" } }
+function Hash([string]$p) { (Get-FileHash -LiteralPath $p -Algorithm SHA256).Hash }
+function Relative([string]$p) {
+  if ($p -notmatch '^[A-Za-z0-9._/-]+$' -or $p -match '(^|/)\.\.(/|$)' -or $p.StartsWith('/')) { throw "Unsafe path: $p" }
+  return $p.Replace('/','\')
+}
+$inventory = @(Import-Csv -LiteralPath (Join-Path $Kit 'Artifact-Inventory-SHA256.csv'))
+foreach ($r in $inventory) {
+  if ((Hash (Join-Path $Kit (Relative $r.Path))) -ne $r.SHA256) { throw "Kit hash mismatch: $($r.Path)" }
+}
+$source = @(Import-Csv -LiteralPath (Join-Path $Kit 'Source-Preimage.csv'))
+$patch = @(Import-Csv -LiteralPath (Join-Path $Kit 'Patch-Manifest.csv'))
+if ($source.Count -ne 398 -or $patch.Count -ne 4) { throw 'Unexpected manifest sizes.' }
+foreach ($r in $source) {
+  $p = Join-Path $Project (Relative $r.Path)
+  if ((Hash $p) -ne $r.SHA256) { throw "Active source differs from verified preflight: $($r.Path). Stop and report." }
+}
+foreach ($r in $patch) {
+  if ($r.Path -notlike 'app/src/test/java/com/example/*.kt') { throw 'Patch is not test source.' }
+  if ((Hash (Join-Path $Project (Relative $r.Path))) -ne $r.Before -or (Hash (Join-Path (Join-Path $Kit 'patch') (Relative $r.Path))) -ne $r.After) { throw "Patch pre/post hash mismatch: $($r.Path)" }
+}
+$stamp = (Get-Date -Format 'yyyyMMdd-HHmmss') + '-' + ([guid]::NewGuid().ToString('N').Substring(0,8))
+$work = Join-Path $OutputRoot "ENG-RESUME-1D-$stamp"
+$stage = Join-Path $OutputRoot 'ENG-RESUME-1B-20261218-140359-a6aa848c\Isolated-Project'
+if (!(Test-Path -LiteralPath $stage -PathType Container)) { throw 'Verified isolated 1B/1C project missing.' }
+$probe = Join-Path $stage 'app\src\test\java\com\example\PrepviaHistoricalFixtureSafetyTest.kt'
+if ((Hash $probe) -ne 'A13C4767119B29943F3F989AB0B7CFAA2AB7867B5F6D8118434BD15AFA746FA4') { throw '1C safety probe mismatch' }
+$expected = @{}
+$patchByPath = @{}
+foreach ($r in $patch) { $patchByPath[$r.Path] = $r }
+foreach ($r in $source) {
+  $expected[$r.Path] = $r.CloneSHA256
+  $actual = Hash (Join-Path $stage (Relative $r.Path))
+  if ($patchByPath.ContainsKey($r.Path)) {
+    if ($actual -ne $r.CloneSHA256 -and $actual -ne $patchByPath[$r.Path].After) { throw "Unexpected isolated preimage: $($r.Path)" }
+    $expected[$r.Path] = $patchByPath[$r.Path].After
+  } elseif ($actual -ne $r.CloneSHA256) { throw "Unexpected isolated preimage: $($r.Path)" }
+}
+New-Item -ItemType Directory -Path $work -ErrorAction Stop | Out-Null
+foreach ($r in $patch) {
+  $rel = Relative $r.Path
+  Copy-Item -LiteralPath (Join-Path (Join-Path $Kit 'patch') $rel) -Destination (Join-Path $stage $rel) -Force
+  if ((Hash (Join-Path $stage $rel)) -ne $r.After) { throw "Patch application mismatch: $rel" }
+}
+foreach ($r in $source) {
+  if ((Hash (Join-Path $stage (Relative $r.Path))) -ne $expected[$r.Path]) { throw "Clone validation failed: $($r.Path)" }
+}
+# Retest all methods in the four affected classes (not just failing methods).
+$names = @('JAVA_HOME','ANDROID_HOME','ANDROID_SDK_ROOT','GRADLE_USER_HOME','KEYSTORE_PATH','STORE_PASSWORD','KEY_ALIAS','KEY_PASSWORD','ACE_V10_FIXTURE','ACE_V11_FIXTURE','ACE_V12_FIXTURE','ACE_V13_FIXTURE','ACE_V14_FIXTURE')
+$old = @{}; foreach($n in $names) { $old[$n] = [Environment]::GetEnvironmentVariable($n,'Process') }
+$env:JAVA_HOME=$jbr; $env:ANDROID_HOME=$sdk; $env:ANDROID_SDK_ROOT=$sdk; $env:GRADLE_USER_HOME=$cache
+foreach ($n in ($names | Select-Object -Skip 4)) { [Environment]::SetEnvironmentVariable($n,$null,'Process') }
+$gradleArgs = @(':app:testDebugUnitTest','--offline','--rerun-tasks','--console=plain','--no-configuration-cache')
+foreach ($r in $patch) { $gradleArgs += @('--tests',"$($r.Class).*") }
+$started = [DateTime]::UtcNow
+$exit = $null
+Push-Location $stage
+try {
+  $ErrorActionPreference = 'Continue'
+  & .\gradlew.bat @gradleArgs 2>&1 | Tee-Object -FilePath (Join-Path $work 'Gradle-Local-Only.log')
+  $exit = $LASTEXITCODE
+} finally {
+  Pop-Location
+  $ErrorActionPreference = 'Stop'
+  foreach ($n in $names) { [Environment]::SetEnvironmentVariable($n,$old[$n],'Process') }
+}
+$cases = @()
+$testDir = Join-Path $stage 'app\build\test-results\testDebugUnitTest'
+if (Test-Path -LiteralPath $testDir) {
+  foreach ($f in Get-ChildItem -LiteralPath $testDir -Filter 'TEST-*.xml' -File | Where-Object {$_.LastWriteTimeUtc -ge $started}) {
+    [xml]$xml = Get-Content -LiteralPath $f.FullName -Raw
+    foreach ($tc in $xml.SelectNodes('//testcase')) {
+      $bad = $tc.SelectSingleNode('failure')
+      if (!$bad) { $bad = $tc.SelectSingleNode('error') }
+      $state = if ($bad) {'FAIL'} elseif ($tc.SelectSingleNode('skipped')) {'SKIP'} else {'PASS'}
+      $message = if ($bad) { [string]$bad.GetAttribute('message') } else { '' }
+      $frames = if ($bad) { @( ([string]$bad.InnerText -split '\r?\n') | Where-Object { $_ -match '^\s*at com\.example\.' } | Select-Object -First 6) -join ' | ' } else { '' }
+      $cases += [pscustomobject]@{Class=[string]$tc.classname;Test=[string]$tc.name;Outcome=$state;Message=$message;ProjectFrames=$frames}
+    }
+  }
+}
+$changed = @(); $cloneChanged = @()
+foreach($r in $source) {
+  if ((Hash (Join-Path $Project (Relative $r.Path))) -ne $r.SHA256) { $changed += $r.Path }
+  if ((Hash (Join-Path $stage (Relative $r.Path))) -ne $expected[$r.Path]) { $cloneChanged += $r.Path }
+}
+if ((Hash $probe) -ne 'A13C4767119B29943F3F989AB0B7CFAA2AB7867B5F6D8118434BD15AFA746FA4') { $cloneChanged += 'PrepviaHistoricalFixtureSafetyTest.kt' }
+$report = [ordered]@{Checkpoint='ENG-RESUME-PREFLIGHT.1D';GradleExit=$exit;Total=$cases.Count;Passed=@($cases|Where-Object Outcome -eq 'PASS').Count;Failed=@($cases|Where-Object Outcome -eq 'FAIL').Count;Skipped=@($cases|Where-Object Outcome -eq 'SKIP').Count;OriginalSourceChanged=$changed;CloneSourceUnexpectedChanges=$cloneChanged;PatchFiles=$patch;TestCases=$cases;Notes='Targeted isolated retest only. Only selected local regression tests, including portable in-memory/synthetic repair tests. No historical database used, no APK, no publication. Review JSON for private information before upload.'}
+$receipt = Join-Path $work "PREPVIA-ENG-1D-Retest-$stamp.json"
+$report | ConvertTo-Json -Depth 8 | Set-Content -LiteralPath $receipt -Encoding UTF8
+[pscustomobject]@{GradleExit=$exit;Total=$report.Total;Passed=$report.Passed;Failed=$report.Failed;Skipped=$report.Skipped;OriginalChanged=$changed.Count;CloneUnexpectedChanges=$cloneChanged.Count;Result=$receipt} | Format-List
+Write-Host 'Review JSON and upload only the receipt. Keep clone, DB files, credentials and full log LOCAL.' -ForegroundColor Green
+}

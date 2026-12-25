@@ -1,0 +1,37 @@
+﻿{
+    "Checkpoint":  "ENG-JEE-SUNDAY.3D.8C.1",
+    "Status":  "CONFIGURATION_DIAGNOSTIC_PASS",
+    "PriorRegressionSHA256":  "EEF1C7E9DB2F0F81FA4F1074DD756A9FCD805EE1F8C24FE8F961DE8536C187EF",
+    "DiagnosticConfiguration":  "HISTORICAL_DEVELOPMENT_ONLY_URL",
+    "Expected":  2,
+    "Passed":  2,
+    "Failed":  0,
+    "Skipped":  0,
+    "GradleExit":  0,
+    "ExactIDs":  true,
+    "IntegrityPass":  true,
+    "SourceChanges":  [
+
+                      ],
+    "FixtureChanges":  [
+
+                       ],
+    "Cases":  [
+                  {
+                      "Class":  "com.example.Phase7AAuthenticationSecurityValidationTest",
+                      "Test":  "test08_aiTeacherGateway_remainsSoleAiBoundary_geminiKeyServerSide",
+                      "Outcome":  "PASS"
+                  },
+                  {
+                      "Class":  "com.example.Phase7BEntitlementAccessControlValidationTest",
+                      "Test":  "test15_aiGatewayBoundaryRemainsIntact",
+                      "Outcome":  "PASS"
+                  }
+              ],
+    "ComprehensiveRegressionAccepted":  false,
+    "HistoricalHolds":  2,
+    "ProductionPromotion":  false,
+    "APKBuilt":  false,
+    "DeviceWrites":  false,
+    "CandidatePath":  "D:\\PREPVIA\\02_Engineering_Checkpoints\\ENG-JEE-SUNDAY-3D8C1-20261221-180436-e51bcb54\\Candidate"
+}

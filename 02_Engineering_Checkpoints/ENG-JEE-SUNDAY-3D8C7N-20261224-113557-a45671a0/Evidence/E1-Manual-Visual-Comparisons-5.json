@@ -1,0 +1,122 @@
+[
+  {
+    "LogicalQuestionID": "q_ak_higher_1",
+    "EvidenceID": "HISTORICAL_ORIGINAL:q_ak_higher_1",
+    "FingerprintSHA256": "b23fee28e4d15720630ff31716cb6aa6e26c388dd3f1299eb0234ad0c6ab6c22",
+    "RecordedYear": "2020",
+    "RecordedReference": "NEET-UG 2020 Official Paper",
+    "BookletFile": "2022021555.pdf",
+    "BookletSHA256": "5B6D11DFAA2918E6E638DA7A178CBC41A26573967E76C6D1F0E352D533F715F4",
+    "BookletYear": 2020,
+    "Code": "E1",
+    "Language": "English",
+    "PDFPage": 2,
+    "QuestionNumber": 9,
+    "EmbeddedImageSHA256": [
+      "61EBC287C0CB09C0C746A3272509C20AE282514E5A910ADBEEE64C0319ED74AD",
+      "61EBC287C0CB09C0C746A3272509C20AE282514E5A910ADBEEE64C0319ED74AD"
+    ],
+    "Finding": "RELATED_NOT_EXACT",
+    "VisualFinding": "Related trait: adult radial and larval bilateral symmetry in Asterias is one element of a multi-match task. Stored item asks for phylum from a combination of characteristics; task and choices differ.",
+    "ManualDeskComparison": true,
+    "SemanticComparisonIndependentlyReperformed": false,
+    "ExactPYQAuthenticated": false,
+    "KeyTransferAuthorized": false
+  },
+  {
+    "LogicalQuestionID": "q_biotech_re_1",
+    "EvidenceID": "HISTORICAL_ORIGINAL:q_biotech_re_1",
+    "FingerprintSHA256": "35a5aefa9b3e84cc8d4370f147cd0ba8556e000b94843b898ecfa3b22b564e9e",
+    "RecordedYear": "2023",
+    "RecordedReference": "",
+    "BookletFile": "2022021555.pdf",
+    "BookletSHA256": "5B6D11DFAA2918E6E638DA7A178CBC41A26573967E76C6D1F0E352D533F715F4",
+    "BookletYear": 2020,
+    "Code": "E1",
+    "Language": "English",
+    "PDFPage": 3,
+    "QuestionNumber": 21,
+    "EmbeddedImageSHA256": [
+      "85DA1AFD5BA4A998BD96951E81078904D7212B856768B5AEE3BF544A370819B7",
+      "85DA1AFD5BA4A998BD96951E81078904D7212B856768B5AEE3BF544A370819B7"
+    ],
+    "Finding": "CROSS_YEAR_RELATED_NOT_EXACT",
+    "VisualFinding": "The 2020 booklet tests the specific EcoRI palindromic recognition sequence. Related restriction-enzyme learning objective only; not an authenticated version of the recorded 2023 question.",
+    "ManualDeskComparison": true,
+    "SemanticComparisonIndependentlyReperformed": false,
+    "ExactPYQAuthenticated": false,
+    "KeyTransferAuthorized": false
+  },
+  {
+    "LogicalQuestionID": "q_biomol_5",
+    "EvidenceID": "HISTORICAL_ORIGINAL:q_biomol_5",
+    "FingerprintSHA256": "c5398c050ae3270b8716bec0f8190de818e14668e5aabf7882b6389dcdc8c026",
+    "RecordedYear": "2022",
+    "RecordedReference": "NEET-UG 2022 Official Paper",
+    "BookletFile": "2022021555.pdf",
+    "BookletSHA256": "5B6D11DFAA2918E6E638DA7A178CBC41A26573967E76C6D1F0E352D533F715F4",
+    "BookletYear": 2020,
+    "Code": "E1",
+    "Language": "English",
+    "PDFPage": 5,
+    "QuestionNumber": 30,
+    "EmbeddedImageSHA256": [
+      "96388AF3F0CE66A117E47E7687852FADB3B7C57228DF1449C36E857864FA428E",
+      "96388AF3F0CE66A117E47E7687852FADB3B7C57228DF1449C36E857864FA428E"
+    ],
+    "Finding": "CROSS_YEAR_RELATED_NOT_EXACT",
+    "VisualFinding": "The 2020 multi-match item includes malonate as an inhibitor; the stored 2022 item addresses the competitive inhibition mechanism. Different task and choices.",
+    "ManualDeskComparison": true,
+    "SemanticComparisonIndependentlyReperformed": false,
+    "ExactPYQAuthenticated": false,
+    "KeyTransferAuthorized": false
+  },
+  {
+    "LogicalQuestionID": "q_chem_dis_1",
+    "EvidenceID": "HISTORICAL_ORIGINAL:q_chem_dis_1",
+    "FingerprintSHA256": "6567824e86f3373adb3c586b0b367006c68a1878fda2f7edf40f5a42946af1aa",
+    "RecordedYear": "2021",
+    "RecordedReference": "NEET-UG 2021 Official Paper",
+    "BookletFile": "2022021555.pdf",
+    "BookletSHA256": "5B6D11DFAA2918E6E638DA7A178CBC41A26573967E76C6D1F0E352D533F715F4",
+    "BookletYear": 2020,
+    "Code": "E1",
+    "Language": "English",
+    "PDFPage": 10,
+    "QuestionNumber": 80,
+    "EmbeddedImageSHA256": [
+      "32D83D585821826E042F992B67B609AEDDFA1F27AE5BCCB02CF205AD5DE1AF8E",
+      "32D83D585821826E042F992B67B609AEDDFA1F27AE5BCCB02CF205AD5DE1AF8E"
+    ],
+    "Finding": "CROSS_YEAR_RELATED_NOT_EXACT",
+    "VisualFinding": "The 2020 multi-match item includes adrenal gland and Addison disease. The stored 2021 item tests the disease through a symptom and hormone relationship; different task and choices.",
+    "ManualDeskComparison": true,
+    "SemanticComparisonIndependentlyReperformed": false,
+    "ExactPYQAuthenticated": false,
+    "KeyTransferAuthorized": false
+  },
+  {
+    "LogicalQuestionID": "q_chem_ec_02",
+    "EvidenceID": "HISTORICAL_ORIGINAL:q_chem_ec_02",
+    "FingerprintSHA256": "a30a206e92765bcc9ddc91e8bb536e22c36977b142bedc2ac83cf8580eb9975a",
+    "RecordedYear": "2020",
+    "RecordedReference": "NEET-UG 2020 Phase 1 Q81 (Kohlrausch Law Calculation of Weak Acid)",
+    "BookletFile": "2022021555.pdf",
+    "BookletSHA256": "5B6D11DFAA2918E6E638DA7A178CBC41A26573967E76C6D1F0E352D533F715F4",
+    "BookletYear": 2020,
+    "Code": "E1",
+    "Language": "English",
+    "PDFPage": 10,
+    "QuestionNumber": 81,
+    "EmbeddedImageSHA256": [
+      "32D83D585821826E042F992B67B609AEDDFA1F27AE5BCCB02CF205AD5DE1AF8E",
+      "32D83D585821826E042F992B67B609AEDDFA1F27AE5BCCB02CF205AD5DE1AF8E"
+    ],
+    "Finding": "UNBOUND_SAME_NUMBER_VARIANT_MISMATCH",
+    "VisualFinding": "The checked English E1 number 81 concerns glucocorticoids and insulin statements, rather than the stored Kohlrausch-law calculation. Recorded claim has no booklet code. This is only a sampled variant mismatch, not a contradiction of every variant.",
+    "ManualDeskComparison": true,
+    "SemanticComparisonIndependentlyReperformed": false,
+    "ExactPYQAuthenticated": false,
+    "KeyTransferAuthorized": false
+  }
+]

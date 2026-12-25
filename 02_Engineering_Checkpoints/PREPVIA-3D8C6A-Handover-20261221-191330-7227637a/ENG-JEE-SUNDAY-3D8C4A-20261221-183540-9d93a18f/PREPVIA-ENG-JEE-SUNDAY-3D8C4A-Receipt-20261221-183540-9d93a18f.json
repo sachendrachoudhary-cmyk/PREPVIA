@@ -1,0 +1,13 @@
+﻿{
+    "Checkpoint":  "ENG-JEE-SUNDAY.3D.8C.4A",
+    "Status":  "CHAPTER_MAPPING_SOURCE_EVIDENCE_VERIFIED",
+    "BiologyMappings":  10,
+    "ChemistryStatesOfMatterExcludedByCurrentRoute":  true,
+    "MappingCSV_SHA256":  "E64E06E592892AEBB6523C38722C04A7793169E799C7E09C96DE4F98ED5A9B48",
+    "RuntimeEligibilityVerified":  false,
+    "AcademicApproval":  false,
+    "Activated":  0,
+    "SourceModified":  false,
+    "GradleExecuted":  false,
+    "ProductionPromotion":  false
+}

@@ -1,0 +1,74 @@
+﻿{
+    "Checkpoint":  "ENG-RESUME-PREFLIGHT.1C",
+    "OwnerConfirmedSyntheticOnly":  true,
+    "OriginalHistoricalManifestAvailable":  false,
+    "GateAccepted":  true,
+    "Gate":  {
+                 "GradleExit":  0,
+                 "Total":  1,
+                 "Passed":  1,
+                 "Failed":  0,
+                 "Cases":  [
+                               {
+                                   "Class":  "com.example.PrepviaHistoricalFixtureSafetyTest",
+                                   "Test":  "historicalFixturesHaveSyntheticMarkersAndNoUnexpectedLearnerIdentifiers",
+                                   "Outcome":  "PASS",
+                                   "ExceptionType":  "",
+                                   "ProjectFrames":  ""
+                               }
+                           ]
+             },
+    "Migration":  {
+                      "GradleExit":  0,
+                      "Total":  5,
+                      "Passed":  5,
+                      "Failed":  0,
+                      "Cases":  [
+                                    {
+                                        "Class":  "com.example.PrepviaAceAssessmentSnapshotTest",
+                                        "Test":  "actualV14MigrationAndReopen",
+                                        "Outcome":  "PASS",
+                                        "ExceptionType":  "",
+                                        "ProjectFrames":  ""
+                                    },
+                                    {
+                                        "Class":  "com.example.PrepviaAceGovernanceTest",
+                                        "Test":  "actualV11MigrationAndReopen",
+                                        "Outcome":  "PASS",
+                                        "ExceptionType":  "",
+                                        "ProjectFrames":  ""
+                                    },
+                                    {
+                                        "Class":  "com.example.PrepviaAcePublicationTest",
+                                        "Test":  "actualV12MigrationAndReopen",
+                                        "Outcome":  "PASS",
+                                        "ExceptionType":  "",
+                                        "ProjectFrames":  ""
+                                    },
+                                    {
+                                        "Class":  "com.example.PrepviaAceSyllabusTest",
+                                        "Test":  "actualV13MigrationAndReopen",
+                                        "Outcome":  "PASS",
+                                        "ExceptionType":  "",
+                                        "ProjectFrames":  ""
+                                    },
+                                    {
+                                        "Class":  "com.example.PrepviaAceVersionIntegrationTest",
+                                        "Test":  "actualV10MigrationAndRegistryReopen",
+                                        "Outcome":  "PASS",
+                                        "ExceptionType":  "",
+                                        "ProjectFrames":  ""
+                                    }
+                                ]
+                  },
+    "OriginalSourceChanged":  [
+
+                              ],
+    "CloneUnexpectedChanges":  [
+
+                               ],
+    "FixtureChanged":  [
+
+                       ],
+    "Notes":  "Only receipt may be uploaded. Historical fixtures retained locally; migration methods copy to local disposable files after safety check. No production edits or APK."
+}

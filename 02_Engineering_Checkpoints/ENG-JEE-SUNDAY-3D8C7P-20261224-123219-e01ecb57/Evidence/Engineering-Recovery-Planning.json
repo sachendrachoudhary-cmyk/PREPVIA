@@ -1,0 +1,1016 @@
+{
+  "LegacyMappingReview9": [
+    {
+      "AssessmentID": "asmt_anatomy_core",
+      "HistoricalSeedChapterID": "ch_anatomy_flowering_plants",
+      "ProposedCanonicalChapterID": "chap_anatomy",
+      "OriginalScopeCount": 5,
+      "DirectDrafts": 10,
+      "Requested": 15,
+      "SourcePath": "app/src/main/java/com/example/data/seed/AssessmentSeedData.kt",
+      "SourceSHA256": "AECCBB2D2463C269CD66C814859EE615F366D5E52B8B7457C6BA3F91E91F2198",
+      "Disposition": "HOLD_MAPPING_APPROVAL_AND_RUNTIME_PROBE",
+      "MappingChanged": false,
+      "EligibilityAuthorized": false,
+      "Action": "Verify canonical chapter against approved curriculum and concept relations; plan read-only/isolated selector probe with old and proposed IDs, exact requested counts, eligible distinct lineages, no JEE leakage, no mutation of sealed/production sources.",
+      "DecisionRequired": "Separate mapping approval and candidate integration authorization after documented probe.",
+      "ProbeExecuted": false,
+      "CapacityCredit": 0,
+      "CanonicalChapterSourcePath": "app/src/main/java/com/example/data/seed/CurriculumData.kt",
+      "CanonicalChapterSourceSHA256": "65696F2EAD9A367703D0F43BA18BBC204E93CE2B38BD1C05360CA9D1C7699919",
+      "CanonicalChapterLine": 47,
+      "CanonicalChapterDeclaration": "ChapterEntity(\"chap_anatomy\", subjectId, \"Anatomy of Flowering Plants\", \"Class XI\"),",
+      "ProvisionalScopeFinding": "Canonical chapter exists in tracked curriculum; historical seed expression unchanged; no runtime probe performed or mapping decision authorized."
+    },
+    {
+      "AssessmentID": "asmt_biomolecules_core",
+      "HistoricalSeedChapterID": "ch_biomolecules",
+      "ProposedCanonicalChapterID": "chap_biomolecules",
+      "OriginalScopeCount": 5,
+      "DirectDrafts": 10,
+      "Requested": 15,
+      "SourcePath": "app/src/main/java/com/example/data/seed/AssessmentSeedData.kt",
+      "SourceSHA256": "AECCBB2D2463C269CD66C814859EE615F366D5E52B8B7457C6BA3F91E91F2198",
+      "Disposition": "HOLD_MAPPING_APPROVAL_AND_RUNTIME_PROBE",
+      "MappingChanged": false,
+      "EligibilityAuthorized": false,
+      "Action": "Verify canonical chapter against approved curriculum and concept relations; plan read-only/isolated selector probe with old and proposed IDs, exact requested counts, eligible distinct lineages, no JEE leakage, no mutation of sealed/production sources.",
+      "DecisionRequired": "Separate mapping approval and candidate integration authorization after documented probe.",
+      "ProbeExecuted": false,
+      "CapacityCredit": 0,
+      "CanonicalChapterSourcePath": "app/src/main/java/com/example/data/seed/CurriculumData.kt",
+      "CanonicalChapterSourceSHA256": "65696F2EAD9A367703D0F43BA18BBC204E93CE2B38BD1C05360CA9D1C7699919",
+      "CanonicalChapterLine": 52,
+      "CanonicalChapterDeclaration": "ChapterEntity(\"chap_biomolecules\", subjectId, \"Biomolecules\", \"Class XI\"),",
+      "ProvisionalScopeFinding": "Canonical chapter exists in tracked curriculum; historical seed expression unchanged; no runtime probe performed or mapping decision authorized."
+    },
+    {
+      "AssessmentID": "asmt_breathing_core",
+      "HistoricalSeedChapterID": "ch_breathing_exchange",
+      "ProposedCanonicalChapterID": "chap_breathing",
+      "OriginalScopeCount": 5,
+      "DirectDrafts": 10,
+      "Requested": 15,
+      "SourcePath": "app/src/main/java/com/example/data/seed/AssessmentSeedData.kt",
+      "SourceSHA256": "AECCBB2D2463C269CD66C814859EE615F366D5E52B8B7457C6BA3F91E91F2198",
+      "Disposition": "HOLD_MAPPING_APPROVAL_AND_RUNTIME_PROBE",
+      "MappingChanged": false,
+      "EligibilityAuthorized": false,
+      "Action": "Verify canonical chapter against approved curriculum and concept relations; plan read-only/isolated selector probe with old and proposed IDs, exact requested counts, eligible distinct lineages, no JEE leakage, no mutation of sealed/production sources.",
+      "DecisionRequired": "Separate mapping approval and candidate integration authorization after documented probe.",
+      "ProbeExecuted": false,
+      "CapacityCredit": 0,
+      "CanonicalChapterSourcePath": "app/src/main/java/com/example/data/seed/CurriculumData.kt",
+      "CanonicalChapterSourceSHA256": "65696F2EAD9A367703D0F43BA18BBC204E93CE2B38BD1C05360CA9D1C7699919",
+      "CanonicalChapterLine": 61,
+      "CanonicalChapterDeclaration": "ChapterEntity(\"chap_breathing\", subjectId, \"Breathing and Exchange of Gases\", \"Class XI\"),",
+      "ProvisionalScopeFinding": "Canonical chapter exists in tracked curriculum; historical seed expression unchanged; no runtime probe performed or mapping decision authorized."
+    },
+    {
+      "AssessmentID": "asmt_cell_cycle_core",
+      "HistoricalSeedChapterID": "ch_cell_cycle",
+      "ProposedCanonicalChapterID": "chap_cell_cycle",
+      "OriginalScopeCount": 5,
+      "DirectDrafts": 10,
+      "Requested": 15,
+      "SourcePath": "app/src/main/java/com/example/data/seed/AssessmentSeedData.kt",
+      "SourceSHA256": "AECCBB2D2463C269CD66C814859EE615F366D5E52B8B7457C6BA3F91E91F2198",
+      "Disposition": "HOLD_MAPPING_APPROVAL_AND_RUNTIME_PROBE",
+      "MappingChanged": false,
+      "EligibilityAuthorized": false,
+      "Action": "Verify canonical chapter against approved curriculum and concept relations; plan read-only/isolated selector probe with old and proposed IDs, exact requested counts, eligible distinct lineages, no JEE leakage, no mutation of sealed/production sources.",
+      "DecisionRequired": "Separate mapping approval and candidate integration authorization after documented probe.",
+      "ProbeExecuted": false,
+      "CapacityCredit": 0,
+      "CanonicalChapterSourcePath": "app/src/main/java/com/example/data/seed/CurriculumData.kt",
+      "CanonicalChapterSourceSHA256": "65696F2EAD9A367703D0F43BA18BBC204E93CE2B38BD1C05360CA9D1C7699919",
+      "CanonicalChapterLine": 53,
+      "CanonicalChapterDeclaration": "ChapterEntity(\"chap_cell_cycle\", subjectId, \"Cell Cycle and Cell Division\", \"Class XI\"),",
+      "ProvisionalScopeFinding": "Canonical chapter exists in tracked curriculum; historical seed expression unchanged; no runtime probe performed or mapping decision authorized."
+    },
+    {
+      "AssessmentID": "asmt_excretion_core",
+      "HistoricalSeedChapterID": "ch_excretory_products",
+      "ProposedCanonicalChapterID": "chap_excretion",
+      "OriginalScopeCount": 5,
+      "DirectDrafts": 10,
+      "Requested": 15,
+      "SourcePath": "app/src/main/java/com/example/data/seed/AssessmentSeedData.kt",
+      "SourceSHA256": "AECCBB2D2463C269CD66C814859EE615F366D5E52B8B7457C6BA3F91E91F2198",
+      "Disposition": "HOLD_MAPPING_APPROVAL_AND_RUNTIME_PROBE",
+      "MappingChanged": false,
+      "EligibilityAuthorized": false,
+      "Action": "Verify canonical chapter against approved curriculum and concept relations; plan read-only/isolated selector probe with old and proposed IDs, exact requested counts, eligible distinct lineages, no JEE leakage, no mutation of sealed/production sources.",
+      "DecisionRequired": "Separate mapping approval and candidate integration authorization after documented probe.",
+      "ProbeExecuted": false,
+      "CapacityCredit": 0,
+      "CanonicalChapterSourcePath": "app/src/main/java/com/example/data/seed/CurriculumData.kt",
+      "CanonicalChapterSourceSHA256": "65696F2EAD9A367703D0F43BA18BBC204E93CE2B38BD1C05360CA9D1C7699919",
+      "CanonicalChapterLine": 63,
+      "CanonicalChapterDeclaration": "ChapterEntity(\"chap_excretion\", subjectId, \"Excretory Products and Elimination\", \"Class XI\"),",
+      "ProvisionalScopeFinding": "Canonical chapter exists in tracked curriculum; historical seed expression unchanged; no runtime probe performed or mapping decision authorized."
+    },
+    {
+      "AssessmentID": "asmt_human_health_core",
+      "HistoricalSeedChapterID": "ch_human_health_disease",
+      "ProposedCanonicalChapterID": "chap_human_health",
+      "OriginalScopeCount": 9,
+      "DirectDrafts": 6,
+      "Requested": 15,
+      "SourcePath": "app/src/main/java/com/example/data/seed/AssessmentSeedData.kt",
+      "SourceSHA256": "AECCBB2D2463C269CD66C814859EE615F366D5E52B8B7457C6BA3F91E91F2198",
+      "Disposition": "HOLD_MAPPING_APPROVAL_AND_RUNTIME_PROBE",
+      "MappingChanged": false,
+      "EligibilityAuthorized": false,
+      "Action": "Verify canonical chapter against approved curriculum and concept relations; plan read-only/isolated selector probe with old and proposed IDs, exact requested counts, eligible distinct lineages, no JEE leakage, no mutation of sealed/production sources.",
+      "DecisionRequired": "Separate mapping approval and candidate integration authorization after documented probe.",
+      "ProbeExecuted": false,
+      "CapacityCredit": 0,
+      "CanonicalChapterSourcePath": "app/src/main/java/com/example/data/seed/CurriculumData.kt",
+      "CanonicalChapterSourceSHA256": "65696F2EAD9A367703D0F43BA18BBC204E93CE2B38BD1C05360CA9D1C7699919",
+      "CanonicalChapterLine": 79,
+      "CanonicalChapterDeclaration": "ChapterEntity(\"chap_human_health\", subjectId, \"Human Health and Disease\", \"Class XII\"),",
+      "ProvisionalScopeFinding": "Canonical chapter exists in tracked curriculum; historical seed expression unchanged; no runtime probe performed or mapping decision authorized."
+    },
+    {
+      "AssessmentID": "asmt_microbes_core",
+      "HistoricalSeedChapterID": "ch_microbes_human_welfare",
+      "ProposedCanonicalChapterID": "chap_microbes",
+      "OriginalScopeCount": 5,
+      "DirectDrafts": 10,
+      "Requested": 15,
+      "SourcePath": "app/src/main/java/com/example/data/seed/AssessmentSeedData.kt",
+      "SourceSHA256": "AECCBB2D2463C269CD66C814859EE615F366D5E52B8B7457C6BA3F91E91F2198",
+      "Disposition": "HOLD_MAPPING_APPROVAL_AND_RUNTIME_PROBE",
+      "MappingChanged": false,
+      "EligibilityAuthorized": false,
+      "Action": "Verify canonical chapter against approved curriculum and concept relations; plan read-only/isolated selector probe with old and proposed IDs, exact requested counts, eligible distinct lineages, no JEE leakage, no mutation of sealed/production sources.",
+      "DecisionRequired": "Separate mapping approval and candidate integration authorization after documented probe.",
+      "ProbeExecuted": false,
+      "CapacityCredit": 0,
+      "CanonicalChapterSourcePath": "app/src/main/java/com/example/data/seed/CurriculumData.kt",
+      "CanonicalChapterSourceSHA256": "65696F2EAD9A367703D0F43BA18BBC204E93CE2B38BD1C05360CA9D1C7699919",
+      "CanonicalChapterLine": 80,
+      "CanonicalChapterDeclaration": "ChapterEntity(\"chap_microbes\", subjectId, \"Microbes in Human Welfare\", \"Class XII\"),",
+      "ProvisionalScopeFinding": "Canonical chapter exists in tracked curriculum; historical seed expression unchanged; no runtime probe performed or mapping decision authorized."
+    },
+    {
+      "AssessmentID": "asmt_plant_kingdom_core",
+      "HistoricalSeedChapterID": "ch_plant_kingdom",
+      "ProposedCanonicalChapterID": "chap_plant_king",
+      "OriginalScopeCount": 5,
+      "DirectDrafts": 10,
+      "Requested": 15,
+      "SourcePath": "app/src/main/java/com/example/data/seed/AssessmentSeedData.kt",
+      "SourceSHA256": "AECCBB2D2463C269CD66C814859EE615F366D5E52B8B7457C6BA3F91E91F2198",
+      "Disposition": "HOLD_MAPPING_APPROVAL_AND_RUNTIME_PROBE",
+      "MappingChanged": false,
+      "EligibilityAuthorized": false,
+      "Action": "Verify canonical chapter against approved curriculum and concept relations; plan read-only/isolated selector probe with old and proposed IDs, exact requested counts, eligible distinct lineages, no JEE leakage, no mutation of sealed/production sources.",
+      "DecisionRequired": "Separate mapping approval and candidate integration authorization after documented probe.",
+      "ProbeExecuted": false,
+      "CapacityCredit": 0,
+      "CanonicalChapterSourcePath": "app/src/main/java/com/example/data/seed/CurriculumData.kt",
+      "CanonicalChapterSourceSHA256": "65696F2EAD9A367703D0F43BA18BBC204E93CE2B38BD1C05360CA9D1C7699919",
+      "CanonicalChapterLine": 42,
+      "CanonicalChapterDeclaration": "ChapterEntity(\"chap_plant_king\", subjectId, \"Plant Kingdom\", \"Class XI\"),",
+      "ProvisionalScopeFinding": "Canonical chapter exists in tracked curriculum; historical seed expression unchanged; no runtime probe performed or mapping decision authorized."
+    },
+    {
+      "AssessmentID": "asmt_reproductive_health_core",
+      "HistoricalSeedChapterID": "ch_reproductive_health",
+      "ProposedCanonicalChapterID": "chap_repro_health",
+      "OriginalScopeCount": 5,
+      "DirectDrafts": 10,
+      "Requested": 15,
+      "SourcePath": "app/src/main/java/com/example/data/seed/AssessmentSeedData.kt",
+      "SourceSHA256": "AECCBB2D2463C269CD66C814859EE615F366D5E52B8B7457C6BA3F91E91F2198",
+      "Disposition": "HOLD_MAPPING_APPROVAL_AND_RUNTIME_PROBE",
+      "MappingChanged": false,
+      "EligibilityAuthorized": false,
+      "Action": "Verify canonical chapter against approved curriculum and concept relations; plan read-only/isolated selector probe with old and proposed IDs, exact requested counts, eligible distinct lineages, no JEE leakage, no mutation of sealed/production sources.",
+      "DecisionRequired": "Separate mapping approval and candidate integration authorization after documented probe.",
+      "ProbeExecuted": false,
+      "CapacityCredit": 0,
+      "CanonicalChapterSourcePath": "app/src/main/java/com/example/data/seed/CurriculumData.kt",
+      "CanonicalChapterSourceSHA256": "65696F2EAD9A367703D0F43BA18BBC204E93CE2B38BD1C05360CA9D1C7699919",
+      "CanonicalChapterLine": 71,
+      "CanonicalChapterDeclaration": "ChapterEntity(\"chap_repro_health\", subjectId, \"Reproductive Health\", \"Class XII\"),",
+      "ProvisionalScopeFinding": "Canonical chapter exists in tracked curriculum; historical seed expression unchanged; no runtime probe performed or mapping decision authorized."
+    }
+  ],
+  "SpecialModeRecovery4": [
+    {
+      "AssessmentID": "asmt_adaptive_mastery_recovery",
+      "Disposition": "HOLD_PERSONALIZED_MODE",
+      "Finding": "NONE",
+      "Action": "Define mastery/recovery selector evidence and learner-specific test fixture; no generic pool treated as personalized approval.",
+      "Decision": "PENDING_NOT_GRANTED",
+      "Activated": false
+    },
+    {
+      "AssessmentID": "asmt_neet_biology_grand_simulation",
+      "Disposition": "HOLD_FULL_SYLLABUS_COVERAGE",
+      "Finding": "30_OF_32_CHAPTERS_NEURAL_AND_BIODIVERSITY_EMPTY",
+      "Action": "Resolve 2 exact missing chapter IDs and verify full grand blueprint, no inferred approval from 195 historical members.",
+      "Decision": "PENDING_NOT_GRANTED",
+      "Activated": false
+    },
+    {
+      "AssessmentID": "asmt_pyq_special_sprint",
+      "Disposition": "HOLD_PYQ_PROVENANCE",
+      "Finding": "NONE",
+      "Action": "Require authenticated exact PYQ and distinct rights disposition before any PYQ-only selection.",
+      "Decision": "PENDING_NOT_GRANTED",
+      "Activated": false
+    },
+    {
+      "AssessmentID": "test_chem_states_of_matter_mastery",
+      "Disposition": "HOLD_ROUTE",
+      "Finding": "EXCLUDED_BY_CURRENT_CANDIDATE_NEET_ROUTE",
+      "Action": "Maintain route exclusion; verify official scope and route contract; separate authorization required, no computed shortage for excluded route.",
+      "Decision": "PENDING_NOT_GRANTED",
+      "Activated": false
+    }
+  ],
+  "GrandCoverageScope2": [
+    {
+      "AssessmentID": "asmt_neet_biology_grand_simulation",
+      "MissingCanonicalChapterID": "chap_neural",
+      "ProvisionalOfficialUnit": "BIO-U5",
+      "NmcPDFPage": 15,
+      "NtaPDFPage": 16,
+      "NmcPDFSHA256": "39DBF78828116EBFE5CF7D1063B28DB6B72148156D5364BA7A7381AFEED4D750",
+      "Official2026TopicExplicit": true,
+      "CurrentHistoricalAllocationCount": 0,
+      "TrackedMainSourceExactIDReferences": [
+        {
+          "Path": "app/src/main/java/com/example/data/seed/CurriculumData.kt",
+          "Line": 65,
+          "Text": "ChapterEntity(\"chap_neural\", subjectId, \"Neural Control and Coordination\", \"Class XI\"),",
+          "FileSHA256": "65696F2EAD9A367703D0F43BA18BBC204E93CE2B38BD1C05360CA9D1C7699919"
+        }
+      ],
+      "RelatedHistoricalLineageCandidates": [
+        {
+          "LogicalQuestionID": "q_nerve_1",
+          "CurrentChapterID": "chap_human_phys",
+          "CurrentConceptID": "c_action_potential",
+          "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_nerve_1",
+          "FingerprintSHA256": "89473bcafcd3bb4d86e3e5bac67af98834cec83339227e2caf4164b0a2908ed7",
+          "AlternateEvidenceID": null,
+          "AssessmentIDs": [
+            "asmt_adaptive_mastery_recovery",
+            "asmt_neet_biology_grand_simulation",
+            "asmt_pyq_special_sprint"
+          ]
+        },
+        {
+          "LogicalQuestionID": "q_nerve_2",
+          "CurrentChapterID": "chap_human_phys",
+          "CurrentConceptID": "c_action_potential",
+          "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_nerve_2",
+          "FingerprintSHA256": "0bb29091e8b1f93435e4abbf2cc212ee3a79bca10d0b26c89a1528c2911c8888",
+          "AlternateEvidenceID": "CORRECTION_DRAFT:q_nerve_2",
+          "AssessmentIDs": [
+            "asmt_adaptive_mastery_recovery",
+            "asmt_neet_biology_grand_simulation",
+            "asmt_pyq_special_sprint"
+          ]
+        },
+        {
+          "LogicalQuestionID": "q_nerve_3",
+          "CurrentChapterID": "chap_human_phys",
+          "CurrentConceptID": "c_action_potential",
+          "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_nerve_3",
+          "FingerprintSHA256": "7052b2844810a359fa0e3270e5395169dec9067380f0904cddb42d4f25f13821",
+          "AlternateEvidenceID": null,
+          "AssessmentIDs": [
+            "asmt_adaptive_mastery_recovery",
+            "asmt_neet_biology_grand_simulation",
+            "asmt_pyq_special_sprint"
+          ]
+        }
+      ],
+      "Interpretation": "Existing action-potential questions in chap_human_phys are related scope candidates only; same-concept cluster and approved distinct objectives still need review. No automatic remap or grant.",
+      "FurtherAction": "Separately authorize mapping/eligible-bank probe; verify full assessment blueprint and distinct approved items. Determine true unique reserve only after rights and academic dispositions.",
+      "ReserveApproved": false,
+      "ProposedReserveCount": null,
+      "NewDraftsAuthored": 0,
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    },
+    {
+      "AssessmentID": "asmt_neet_biology_grand_simulation",
+      "MissingCanonicalChapterID": "chap_biodiversity",
+      "ProvisionalOfficialUnit": "BIO-U10",
+      "NmcPDFPage": 17,
+      "NtaPDFPage": 18,
+      "NmcPDFSHA256": "39DBF78828116EBFE5CF7D1063B28DB6B72148156D5364BA7A7381AFEED4D750",
+      "Official2026TopicExplicit": true,
+      "CurrentHistoricalAllocationCount": 0,
+      "TrackedMainSourceExactIDReferences": [
+        {
+          "Path": "app/src/main/java/com/example/data/seed/CurriculumData.kt",
+          "Line": 89,
+          "Text": "ChapterEntity(\"chap_biodiversity\", subjectId, \"Biodiversity and Conservation\", \"Class XII\")",
+          "FileSHA256": "65696F2EAD9A367703D0F43BA18BBC204E93CE2B38BD1C05360CA9D1C7699919"
+        }
+      ],
+      "RelatedHistoricalLineageCandidates": [
+        {
+          "LogicalQuestionID": "q_lw_sys_1",
+          "CurrentChapterID": "chap_living_world",
+          "CurrentConceptID": "c_biodiversity_systematics",
+          "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_lw_sys_1",
+          "FingerprintSHA256": "2c2b47a27291b7f071f095e745591e75e1c54a581ea887b4eb3ecabec27128d3",
+          "AlternateEvidenceID": null,
+          "AssessmentIDs": [
+            "asmt_adaptive_mastery_recovery",
+            "asmt_neet_biology_grand_simulation",
+            "asmt_pyq_special_sprint"
+          ]
+        }
+      ],
+      "Interpretation": "Systematics item uses biodiversity-related concept name but tests systematics, not conservation. Do not infer coverage from name. Full eligible-bank and scope probe still required.",
+      "FurtherAction": "Separately authorize mapping/eligible-bank probe; verify full assessment blueprint and distinct approved items. Determine true unique reserve only after rights and academic dispositions.",
+      "ReserveApproved": false,
+      "ProposedReserveCount": null,
+      "NewDraftsAuthored": 0,
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    }
+  ],
+  "ConditionalResidualDefinitions16": [
+    {
+      "AssessmentID": "asmt_anatomy_core",
+      "Subject": "subj_bio",
+      "Requested": 15,
+      "ConservativeConditionalPool": 12,
+      "ConditionalResidualNotUnique": 3,
+      "HistoricalRiskLineages": [
+        "q_anat_pyq_1",
+        "q_anat_pyq_4",
+        "q_anat_pyq_5"
+      ],
+      "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 3,
+      "AdditionalUniqueDraftRequirementDetermined": false,
+      "NewCapacityCredit": 0
+    },
+    {
+      "AssessmentID": "asmt_biomolecules_core",
+      "Subject": "subj_bio",
+      "Requested": 15,
+      "ConservativeConditionalPool": 14,
+      "ConditionalResidualNotUnique": 1,
+      "HistoricalRiskLineages": [
+        "q_biomol_5"
+      ],
+      "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 1,
+      "AdditionalUniqueDraftRequirementDetermined": false,
+      "NewCapacityCredit": 0
+    },
+    {
+      "AssessmentID": "asmt_human_health_core",
+      "Subject": "subj_bio",
+      "Requested": 15,
+      "ConservativeConditionalPool": 14,
+      "ConditionalResidualNotUnique": 1,
+      "HistoricalRiskLineages": [
+        "q_hh_pyq_graft_rejection_neet2019"
+      ],
+      "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 1,
+      "AdditionalUniqueDraftRequirementDetermined": false,
+      "NewCapacityCredit": 0
+    },
+    {
+      "AssessmentID": "asmt_microbes_core",
+      "Subject": "subj_bio",
+      "Requested": 15,
+      "ConservativeConditionalPool": 14,
+      "ConditionalResidualNotUnique": 1,
+      "HistoricalRiskLineages": [
+        "q_micro_pyq_1"
+      ],
+      "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 1,
+      "AdditionalUniqueDraftRequirementDetermined": false,
+      "NewCapacityCredit": 0
+    },
+    {
+      "AssessmentID": "asmt_plant_kingdom_core",
+      "Subject": "subj_bio",
+      "Requested": 15,
+      "ConservativeConditionalPool": 14,
+      "ConditionalResidualNotUnique": 1,
+      "HistoricalRiskLineages": [
+        "q_plant_king_5"
+      ],
+      "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 1,
+      "AdditionalUniqueDraftRequirementDetermined": false,
+      "NewCapacityCredit": 0
+    },
+    {
+      "AssessmentID": "test_chem_atomic_structure_mastery",
+      "Subject": "subj_chem",
+      "Requested": 4,
+      "ConservativeConditionalPool": 2,
+      "ConditionalResidualNotUnique": 2,
+      "HistoricalRiskLineages": [
+        "q_chem_atom_2",
+        "q_chem_atom_4"
+      ],
+      "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 2,
+      "AdditionalUniqueDraftRequirementDetermined": false,
+      "NewCapacityCredit": 0
+    },
+    {
+      "AssessmentID": "test_chem_basic_concepts_mastery",
+      "Subject": "subj_chem",
+      "Requested": 5,
+      "ConservativeConditionalPool": 3,
+      "ConditionalResidualNotUnique": 2,
+      "HistoricalRiskLineages": [
+        "q_chem_conc_1",
+        "q_chem_emp_1"
+      ],
+      "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 2,
+      "AdditionalUniqueDraftRequirementDetermined": false,
+      "NewCapacityCredit": 0
+    },
+    {
+      "AssessmentID": "test_chem_batch1_grand_assessment",
+      "Subject": "subj_chem",
+      "Requested": 20,
+      "ConservativeConditionalPool": 15,
+      "ConditionalResidualNotUnique": 5,
+      "HistoricalRiskLineages": [
+        "q_chem_atom_2",
+        "q_chem_atom_4",
+        "q_chem_bond_4",
+        "q_chem_conc_1",
+        "q_chem_emp_1"
+      ],
+      "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 5,
+      "AdditionalUniqueDraftRequirementDetermined": false,
+      "NewCapacityCredit": 0
+    },
+    {
+      "AssessmentID": "test_chem_batch2_grand_assessment",
+      "Subject": "subj_chem",
+      "Requested": 25,
+      "ConservativeConditionalPool": 19,
+      "ConditionalResidualNotUnique": 6,
+      "HistoricalRiskLineages": [
+        "q_chem_goc_1",
+        "q_chem_goc_5",
+        "q_chem_hydro_4",
+        "q_chem_hydro_5",
+        "q_chem_redox_2",
+        "q_chem_redox_3"
+      ],
+      "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 6,
+      "AdditionalUniqueDraftRequirementDetermined": false,
+      "NewCapacityCredit": 0
+    },
+    {
+      "AssessmentID": "test_chem_chemical_bonding_mastery",
+      "Subject": "subj_chem",
+      "Requested": 4,
+      "ConservativeConditionalPool": 3,
+      "ConditionalResidualNotUnique": 1,
+      "HistoricalRiskLineages": [
+        "q_chem_bond_4"
+      ],
+      "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 1,
+      "AdditionalUniqueDraftRequirementDetermined": false,
+      "NewCapacityCredit": 0
+    },
+    {
+      "AssessmentID": "test_chem_class12_batch1_grand_diagnostic",
+      "Subject": "subj_chem",
+      "Requested": 16,
+      "ConservativeConditionalPool": 14,
+      "ConditionalResidualNotUnique": 2,
+      "HistoricalRiskLineages": [
+        "q_chem_ec_03",
+        "q_chem_sol_02"
+      ],
+      "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 2,
+      "AdditionalUniqueDraftRequirementDetermined": false,
+      "NewCapacityCredit": 0
+    },
+    {
+      "AssessmentID": "test_chem_electrochem_mastery",
+      "Subject": "subj_chem",
+      "Requested": 3,
+      "ConservativeConditionalPool": 2,
+      "ConditionalResidualNotUnique": 1,
+      "HistoricalRiskLineages": [
+        "q_chem_ec_03"
+      ],
+      "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 1,
+      "AdditionalUniqueDraftRequirementDetermined": false,
+      "NewCapacityCredit": 0
+    },
+    {
+      "AssessmentID": "test_chem_goc_mastery",
+      "Subject": "subj_chem",
+      "Requested": 5,
+      "ConservativeConditionalPool": 3,
+      "ConditionalResidualNotUnique": 2,
+      "HistoricalRiskLineages": [
+        "q_chem_goc_1",
+        "q_chem_goc_5"
+      ],
+      "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 2,
+      "AdditionalUniqueDraftRequirementDetermined": false,
+      "NewCapacityCredit": 0
+    },
+    {
+      "AssessmentID": "test_chem_hydrocarbons_mastery",
+      "Subject": "subj_chem",
+      "Requested": 5,
+      "ConservativeConditionalPool": 3,
+      "ConditionalResidualNotUnique": 2,
+      "HistoricalRiskLineages": [
+        "q_chem_hydro_4",
+        "q_chem_hydro_5"
+      ],
+      "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 2,
+      "AdditionalUniqueDraftRequirementDetermined": false,
+      "NewCapacityCredit": 0
+    },
+    {
+      "AssessmentID": "test_chem_redox_reactions_mastery",
+      "Subject": "subj_chem",
+      "Requested": 5,
+      "ConservativeConditionalPool": 3,
+      "ConditionalResidualNotUnique": 2,
+      "HistoricalRiskLineages": [
+        "q_chem_redox_2",
+        "q_chem_redox_3"
+      ],
+      "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 2,
+      "AdditionalUniqueDraftRequirementDetermined": false,
+      "NewCapacityCredit": 0
+    },
+    {
+      "AssessmentID": "test_chem_solutions_mastery",
+      "Subject": "subj_chem",
+      "Requested": 4,
+      "ConservativeConditionalPool": 3,
+      "ConditionalResidualNotUnique": 1,
+      "HistoricalRiskLineages": [
+        "q_chem_sol_02"
+      ],
+      "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 1,
+      "AdditionalUniqueDraftRequirementDetermined": false,
+      "NewCapacityCredit": 0
+    }
+  ],
+  "ConditionalResidualExistingLineages20": [
+    {
+      "LogicalQuestionID": "q_anat_pyq_1",
+      "AffectedResidualAssessmentIDs": [
+        "asmt_anatomy_core"
+      ],
+      "ConditionalDefinitionMemberships": 1,
+      "ExceptionIDs": [
+        "EX-001"
+      ],
+      "ReviewPointer": "CORRECTION_DRAFT:q_anat_pyq_1",
+      "OriginalFingerprint": "e67e9f8e1c92cf1a28271ae6c15b39ae66eff9ef9c573bbcaa9d9d219e99ee3c",
+      "AlternateFingerprint": "470e4fcbd461ebf4fc16bcd5b92487474d7344998e100eaabf83e7206a4d6727",
+      "Interpretation": "One existing historical lineage with one or more risk memberships in conservative scenario; not additional authoring requirement or restoration authorization.",
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    },
+    {
+      "LogicalQuestionID": "q_anat_pyq_4",
+      "AffectedResidualAssessmentIDs": [
+        "asmt_anatomy_core"
+      ],
+      "ConditionalDefinitionMemberships": 1,
+      "ExceptionIDs": [
+        "EX-002",
+        "EX-003",
+        "EX-043"
+      ],
+      "ReviewPointer": "CORRECTION_DRAFT:q_anat_pyq_4",
+      "OriginalFingerprint": "3a6d906cda159957bfdca72879f4e7d54cb3c43ba1527f1518e5a4b8926738bc",
+      "AlternateFingerprint": "103ce32d5191f6ae44389bf34a4c39ff7ee229dc27f809332c66a7856d35ac84",
+      "Interpretation": "One existing historical lineage with one or more risk memberships in conservative scenario; not additional authoring requirement or restoration authorization.",
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    },
+    {
+      "LogicalQuestionID": "q_anat_pyq_5",
+      "AffectedResidualAssessmentIDs": [
+        "asmt_anatomy_core"
+      ],
+      "ConditionalDefinitionMemberships": 1,
+      "ExceptionIDs": [
+        "EX-004",
+        "EX-005"
+      ],
+      "ReviewPointer": "CORRECTION_DRAFT:q_anat_pyq_5",
+      "OriginalFingerprint": "c844428e1426b19028ef7cd38ed7d3ffb3ab19dde4596c3cc3c3501827fe316f",
+      "AlternateFingerprint": "ba8bb8b013f55f63c7e2fe2908057a97900659b6e7a3ee01bf707d7c0f971646",
+      "Interpretation": "One existing historical lineage with one or more risk memberships in conservative scenario; not additional authoring requirement or restoration authorization.",
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    },
+    {
+      "LogicalQuestionID": "q_biomol_5",
+      "AffectedResidualAssessmentIDs": [
+        "asmt_biomolecules_core"
+      ],
+      "ConditionalDefinitionMemberships": 1,
+      "ExceptionIDs": [
+        "EX-013"
+      ],
+      "ReviewPointer": "CORRECTION_DRAFT:q_biomol_5",
+      "OriginalFingerprint": "c5398c050ae3270b8716bec0f8190de818e14668e5aabf7882b6389dcdc8c026",
+      "AlternateFingerprint": "be9ce4bfd4e06d5439e89ebc6b123c6e55145e05a442f7f36e896499ad161d2f",
+      "Interpretation": "One existing historical lineage with one or more risk memberships in conservative scenario; not additional authoring requirement or restoration authorization.",
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    },
+    {
+      "LogicalQuestionID": "q_chem_atom_2",
+      "AffectedResidualAssessmentIDs": [
+        "test_chem_atomic_structure_mastery",
+        "test_chem_batch1_grand_assessment"
+      ],
+      "ConditionalDefinitionMemberships": 2,
+      "ExceptionIDs": [
+        "EX-017"
+      ],
+      "ReviewPointer": "CORRECTION_DRAFT:q_chem_atom_2",
+      "OriginalFingerprint": "1e3f6593b9ff8a26d071e01e1f27a2b8037887a9d6312c10e2d2cb5733e01861",
+      "AlternateFingerprint": "9b9ff7e243f7fbee046747c8ed252d3c8a00e53df5aa18ce1cb01c795bd83ac3",
+      "Interpretation": "One existing historical lineage with one or more risk memberships in conservative scenario; not additional authoring requirement or restoration authorization.",
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    },
+    {
+      "LogicalQuestionID": "q_chem_atom_4",
+      "AffectedResidualAssessmentIDs": [
+        "test_chem_atomic_structure_mastery",
+        "test_chem_batch1_grand_assessment"
+      ],
+      "ConditionalDefinitionMemberships": 2,
+      "ExceptionIDs": [
+        "EX-018"
+      ],
+      "ReviewPointer": "HISTORICAL_ORIGINAL:q_chem_atom_4",
+      "OriginalFingerprint": "e54c3744e3ef9c589d6bbbb7916b9fbe57d01844b63e6df720451375f6f074bd",
+      "AlternateFingerprint": null,
+      "Interpretation": "One existing historical lineage with one or more risk memberships in conservative scenario; not additional authoring requirement or restoration authorization.",
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    },
+    {
+      "LogicalQuestionID": "q_chem_bond_4",
+      "AffectedResidualAssessmentIDs": [
+        "test_chem_batch1_grand_assessment",
+        "test_chem_chemical_bonding_mastery"
+      ],
+      "ConditionalDefinitionMemberships": 2,
+      "ExceptionIDs": [
+        "EX-019"
+      ],
+      "ReviewPointer": "CORRECTION_DRAFT:q_chem_bond_4",
+      "OriginalFingerprint": "851642b5d3381d992871e8e9eabb1a129b0d263a34e95c2a846e30ac1b8a18c6",
+      "AlternateFingerprint": "1ef0095e7533ddb1fe9bf9f7655c8c9f2588a49aeffb079fbc81829ffcd0c61f",
+      "Interpretation": "One existing historical lineage with one or more risk memberships in conservative scenario; not additional authoring requirement or restoration authorization.",
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    },
+    {
+      "LogicalQuestionID": "q_chem_conc_1",
+      "AffectedResidualAssessmentIDs": [
+        "test_chem_basic_concepts_mastery",
+        "test_chem_batch1_grand_assessment"
+      ],
+      "ConditionalDefinitionMemberships": 2,
+      "ExceptionIDs": [
+        "EX-020"
+      ],
+      "ReviewPointer": "HISTORICAL_ORIGINAL:q_chem_conc_1",
+      "OriginalFingerprint": "239cd6cdb5ad9edc26de31c175566dc9bcbf98adb83991f4f75505048e376a99",
+      "AlternateFingerprint": null,
+      "Interpretation": "One existing historical lineage with one or more risk memberships in conservative scenario; not additional authoring requirement or restoration authorization.",
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    },
+    {
+      "LogicalQuestionID": "q_chem_ec_03",
+      "AffectedResidualAssessmentIDs": [
+        "test_chem_class12_batch1_grand_diagnostic",
+        "test_chem_electrochem_mastery"
+      ],
+      "ConditionalDefinitionMemberships": 2,
+      "ExceptionIDs": [
+        "EX-021"
+      ],
+      "ReviewPointer": "CORRECTION_DRAFT:q_chem_ec_03",
+      "OriginalFingerprint": "05d9c27caa6f0f3eaa0cbf19cbfa5b86e93263fd6da39e3faa36afed9938c875",
+      "AlternateFingerprint": "e1400b07bbf7c229710f5a5f2c54e340745d6b7318cea1240b5001d6ad8d3bf7",
+      "Interpretation": "One existing historical lineage with one or more risk memberships in conservative scenario; not additional authoring requirement or restoration authorization.",
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    },
+    {
+      "LogicalQuestionID": "q_chem_emp_1",
+      "AffectedResidualAssessmentIDs": [
+        "test_chem_basic_concepts_mastery",
+        "test_chem_batch1_grand_assessment"
+      ],
+      "ConditionalDefinitionMemberships": 2,
+      "ExceptionIDs": [
+        "EX-022"
+      ],
+      "ReviewPointer": "HISTORICAL_ORIGINAL:q_chem_emp_1",
+      "OriginalFingerprint": "a7190b1841bd31faa062c94383c15a4424601b97800d4acb8bbf592eb82b2c52",
+      "AlternateFingerprint": null,
+      "Interpretation": "One existing historical lineage with one or more risk memberships in conservative scenario; not additional authoring requirement or restoration authorization.",
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    },
+    {
+      "LogicalQuestionID": "q_chem_goc_1",
+      "AffectedResidualAssessmentIDs": [
+        "test_chem_batch2_grand_assessment",
+        "test_chem_goc_mastery"
+      ],
+      "ConditionalDefinitionMemberships": 2,
+      "ExceptionIDs": [
+        "EX-023"
+      ],
+      "ReviewPointer": "CORRECTION_DRAFT:q_chem_goc_1",
+      "OriginalFingerprint": "8245ff148a4a5c313a20ac9981cb73bfc623ccddba4fc52ee230afd1489ebd61",
+      "AlternateFingerprint": "ef1e83ea3383109e0ee76dacd5dd0cc69049cf8f86ae2f7c0ca64a8ad08ab830",
+      "Interpretation": "One existing historical lineage with one or more risk memberships in conservative scenario; not additional authoring requirement or restoration authorization.",
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    },
+    {
+      "LogicalQuestionID": "q_chem_goc_5",
+      "AffectedResidualAssessmentIDs": [
+        "test_chem_batch2_grand_assessment",
+        "test_chem_goc_mastery"
+      ],
+      "ConditionalDefinitionMemberships": 2,
+      "ExceptionIDs": [
+        "EX-024"
+      ],
+      "ReviewPointer": "CORRECTION_DRAFT:q_chem_goc_5",
+      "OriginalFingerprint": "e5c4d3ed17214ece229ae52be599333540addb5c0bf67cd7f5273616d37978d9",
+      "AlternateFingerprint": "ebf5b30323615ecaa69a527b1665815747c73af182488d898feb69677a48b6b2",
+      "Interpretation": "One existing historical lineage with one or more risk memberships in conservative scenario; not additional authoring requirement or restoration authorization.",
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    },
+    {
+      "LogicalQuestionID": "q_chem_hydro_4",
+      "AffectedResidualAssessmentIDs": [
+        "test_chem_batch2_grand_assessment",
+        "test_chem_hydrocarbons_mastery"
+      ],
+      "ConditionalDefinitionMemberships": 2,
+      "ExceptionIDs": [
+        "EX-025"
+      ],
+      "ReviewPointer": "CORRECTION_DRAFT:q_chem_hydro_4",
+      "OriginalFingerprint": "c5074ef1ab9b515d11c2de7a67edf474f44a3eb805d42c7da2bdb43939e5c2cc",
+      "AlternateFingerprint": "1e80d9fb4614ddbc9e4d653161ce7d03c3b9c5920f2879b9438badb61805f7aa",
+      "Interpretation": "One existing historical lineage with one or more risk memberships in conservative scenario; not additional authoring requirement or restoration authorization.",
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    },
+    {
+      "LogicalQuestionID": "q_chem_hydro_5",
+      "AffectedResidualAssessmentIDs": [
+        "test_chem_batch2_grand_assessment",
+        "test_chem_hydrocarbons_mastery"
+      ],
+      "ConditionalDefinitionMemberships": 2,
+      "ExceptionIDs": [
+        "EX-026"
+      ],
+      "ReviewPointer": "CORRECTION_DRAFT:q_chem_hydro_5",
+      "OriginalFingerprint": "5632dc989b53bfb830e1e9458a3dda52b51a21a79de02bf48d36a6c4cdc28d97",
+      "AlternateFingerprint": "cc27cbf8b47c0c639a870805af4fd65a069dde900139286bef044fbe97a665e9",
+      "Interpretation": "One existing historical lineage with one or more risk memberships in conservative scenario; not additional authoring requirement or restoration authorization.",
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    },
+    {
+      "LogicalQuestionID": "q_chem_redox_2",
+      "AffectedResidualAssessmentIDs": [
+        "test_chem_batch2_grand_assessment",
+        "test_chem_redox_reactions_mastery"
+      ],
+      "ConditionalDefinitionMemberships": 2,
+      "ExceptionIDs": [
+        "EX-027"
+      ],
+      "ReviewPointer": "HISTORICAL_ORIGINAL:q_chem_redox_2",
+      "OriginalFingerprint": "54c0b5e03c5e522d2be6dc42aedf3dbee9c5b830b7675eddc55949b55ff6cef3",
+      "AlternateFingerprint": null,
+      "Interpretation": "One existing historical lineage with one or more risk memberships in conservative scenario; not additional authoring requirement or restoration authorization.",
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    },
+    {
+      "LogicalQuestionID": "q_chem_redox_3",
+      "AffectedResidualAssessmentIDs": [
+        "test_chem_batch2_grand_assessment",
+        "test_chem_redox_reactions_mastery"
+      ],
+      "ConditionalDefinitionMemberships": 2,
+      "ExceptionIDs": [
+        "EX-028"
+      ],
+      "ReviewPointer": "CORRECTION_DRAFT:q_chem_redox_3",
+      "OriginalFingerprint": "fd4b84537ef95382e6709fd87e77f605b455b93e5ca30efc339de5017ad5af75",
+      "AlternateFingerprint": "11537195d0a9eb1b34d30e4e9c535332139ea7d0126a85c9b1df3eb56b92433b",
+      "Interpretation": "One existing historical lineage with one or more risk memberships in conservative scenario; not additional authoring requirement or restoration authorization.",
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    },
+    {
+      "LogicalQuestionID": "q_chem_sol_02",
+      "AffectedResidualAssessmentIDs": [
+        "test_chem_class12_batch1_grand_diagnostic",
+        "test_chem_solutions_mastery"
+      ],
+      "ConditionalDefinitionMemberships": 2,
+      "ExceptionIDs": [
+        "EX-029"
+      ],
+      "ReviewPointer": "CORRECTION_DRAFT:q_chem_sol_02",
+      "OriginalFingerprint": "5b265434be51196430a0531267c0403a7498f630eb9aea61e3de761fee0119a6",
+      "AlternateFingerprint": "aeb6a7e8cb9523d72926acd9971dd97e966d76b9cf32adddc1e9f03cb6235050",
+      "Interpretation": "One existing historical lineage with one or more risk memberships in conservative scenario; not additional authoring requirement or restoration authorization.",
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    },
+    {
+      "LogicalQuestionID": "q_hh_pyq_graft_rejection_neet2019",
+      "AffectedResidualAssessmentIDs": [
+        "asmt_human_health_core"
+      ],
+      "ConditionalDefinitionMemberships": 1,
+      "ExceptionIDs": [
+        "EX-032",
+        "EX-033"
+      ],
+      "ReviewPointer": "CORRECTION_DRAFT:q_hh_pyq_graft_rejection_neet2019",
+      "OriginalFingerprint": "66c65c5cac236cb02e7efd18e8e4af00fc93d24446078fd2eb5727268d99d73e",
+      "AlternateFingerprint": "dd8cdc9e2485375993aa07c31ed75ebb45521f3dbed98357ae30ada8a5184967",
+      "Interpretation": "One existing historical lineage with one or more risk memberships in conservative scenario; not additional authoring requirement or restoration authorization.",
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    },
+    {
+      "LogicalQuestionID": "q_micro_pyq_1",
+      "AffectedResidualAssessmentIDs": [
+        "asmt_microbes_core"
+      ],
+      "ConditionalDefinitionMemberships": 1,
+      "ExceptionIDs": [
+        "EX-035"
+      ],
+      "ReviewPointer": "CORRECTION_DRAFT:q_micro_pyq_1",
+      "OriginalFingerprint": "2e8b8cc983705721f932bc0377b95a508ef2a84aa4c1077000ac507d48f7162e",
+      "AlternateFingerprint": "13f327f4d3d299f1ed73b44caf67baf36c1cf23eb68c5c67db98c8707efaae62",
+      "Interpretation": "One existing historical lineage with one or more risk memberships in conservative scenario; not additional authoring requirement or restoration authorization.",
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    },
+    {
+      "LogicalQuestionID": "q_plant_king_5",
+      "AffectedResidualAssessmentIDs": [
+        "asmt_plant_kingdom_core"
+      ],
+      "ConditionalDefinitionMemberships": 1,
+      "ExceptionIDs": [
+        "EX-040"
+      ],
+      "ReviewPointer": "HISTORICAL_ORIGINAL:q_plant_king_5",
+      "OriginalFingerprint": "9c388c491e1fe9bee45080adfd812d62df18aef38111ec2d0bd2c1624aa74be1",
+      "AlternateFingerprint": null,
+      "Interpretation": "One existing historical lineage with one or more risk memberships in conservative scenario; not additional authoring requirement or restoration authorization.",
+      "CapacityCredit": 0,
+      "EligibilityAuthorized": false
+    }
+  ],
+  "HistoricalRegressionFailures2": [
+    {
+      "FailureID": "com.example.Phase4AChemistryContentAuditTest::test09_chemistry_assessment_core_integration_audit",
+      "HistoricalStatus": "FAIL_UNRESOLVED_NOT_WAIVED",
+      "HistoricalReceiptSHA256": "0891B3FE76FDD3E7F8197F75E293D0B8912A7B02A6418F7E0F11CC95BEC2FBF3",
+      "HistoricalCSV_SHA256": "87BA5A46C33291B5455FA650F1DE08F1946C08101AE7500969935EADA0CDB873",
+      "LocalHistoricalXMLPath": "ENG-JEE-SUNDAY-3D8C2-20261221-181157-796f0646/Candidate/app/build/test-results/testDebugUnitTest/TEST-com.example.Phase4AChemistryContentAuditTest.xml",
+      "LocalHistoricalXML_SHA256": "BD869EFA027812D03161DFB269FB931EB970ED0B8938BE8446BD14565D1977A7",
+      "XMLBindingLimit": "Pinned local readback, not a new accepted regressor receipt or fresh run",
+      "AssertionAtFailure": "Must contain 18 pre-configured Chemistry assessments (15 Chapter Tests + 3 Grand Subject Tests) expected:<18> but was:<0>",
+      "TestSourcePath": "app/src/test/java/com/example/Phase4AChemistryContentAuditTest.kt",
+      "TestSourceSHA256": "F4476E3F92BF782AEFE3FDA8B3EA80ACD39DC3F10F175F4D5CE708C30A1F3E58",
+      "AssertionLine": 380,
+      "AssertionSourceText": "assertEquals(\"Must contain 18 pre-configured Chemistry assessments (15 Chapter Tests + 3 Grand Subject Tests)\", 18, assessments.size)",
+      "RecoveryInvestigation": "Trace NEET Chemistry seed/publication filters, chapter route exclusion, DAO and fixture setup separately; compare all 18 static definitions to authorized eligible pool and published fixture state. Inspect exact links/counts/marks, exam and publication conditions. Do not publish held definitions to satisfy the count. States of Matter route hold requires explicit disposition.",
+      "ClosureEvidence": "Separate authorization; reproduce failure on clean disposable candidate, isolate root cause, approve contract-preserving delta, run unchanged named assertion and full suite with all expected IDs, zero unexpected failures/skips, retain mapping/rights/eligibility holds until separately cleared.",
+      "RootCauseConfirmed": false,
+      "FreshTestExecuted": false,
+      "Waived": false,
+      "Resolved": false
+    },
+    {
+      "FailureID": "com.example.Phase6A5ProductionAISecurityValidationTest::test14_existingAssessmentEngineUntouched",
+      "HistoricalStatus": "FAIL_UNRESOLVED_NOT_WAIVED",
+      "HistoricalReceiptSHA256": "0891B3FE76FDD3E7F8197F75E293D0B8912A7B02A6418F7E0F11CC95BEC2FBF3",
+      "HistoricalCSV_SHA256": "87BA5A46C33291B5455FA650F1DE08F1946C08101AE7500969935EADA0CDB873",
+      "LocalHistoricalXMLPath": "ENG-JEE-SUNDAY-3D8C2-20261221-181157-796f0646/Candidate/app/build/test-results/testDebugUnitTest/TEST-com.example.Phase6A5ProductionAISecurityValidationTest.xml",
+      "LocalHistoricalXML_SHA256": "B78E7555B7278FC5AE793DBB5FAAC6F082C1C93FC2B9D894AEFC6F8BF8F6F935",
+      "XMLBindingLimit": "Pinned local readback, not a new accepted regressor receipt or fresh run",
+      "AssertionAtFailure": "Biology assessments must be present",
+      "TestSourcePath": "app/src/test/java/com/example/Phase6A5ProductionAISecurityValidationTest.kt",
+      "TestSourceSHA256": "34C53847DA998E5FB8A85DA27C24630A4ADC93C556BB2FEC1441D534589736B9",
+      "AssertionLine": 440,
+      "AssertionSourceText": "assertTrue(\"Biology assessments must be present\", biologyExams.isNotEmpty())",
+      "RecoveryInvestigation": "Trace Biology subject ID, mapping, seed and publication filter versus DAO readiness contract. Compare pristine and isolated authorized fixture; verify real eligible Biology definitions and NEET-only isolation. Do not create artificial live published rows or weaken the assertion.",
+      "ClosureEvidence": "Separate authorization; reproduce failure on clean disposable candidate, isolate root cause, approve contract-preserving delta, run unchanged named assertion and full suite with all expected IDs, zero unexpected failures/skips, retain mapping/rights/eligibility holds until separately cleared.",
+      "RootCauseConfirmed": false,
+      "FreshTestExecuted": false,
+      "Waived": false,
+      "Resolved": false
+    }
+  ],
+  "OfficialSyllabusAuthority": {
+    "SourceReview": {
+      "RetrievalDateIST": "2026-12-23",
+      "PrimaryAuthority": "NMC UGMEB public notice dated 22 December 2025, file U-14023/19/NEET (UG Exam)/UGMEB, updated NEET UG 2026 syllabus for 2026-27 academic session; NMC notice index published 23 December 2025.",
+      "NmcURL": "https://nmc.org.in/whats-new/download/920",
+      "NmcIndexURL": "https://nmc.org.in/whats-new?page=1&search=neet",
+      "NtaLandingURL": "https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/",
+      "NtaMirrorURL": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf",
+      "NtaHomeURL": "https://neet.nta.nic.in/",
+      "NmcLatestURL": "https://nmc.org.in/whats-new?page=1",
+      "Searches": [
+        "site:nmc.org.in NEET UG 2027 syllabus December 2026 official NMC UGMEB",
+        "site:neet.nta.nic.in syllabus NEET UG 2027 2026 official December",
+        "site:nmc.org.in NEET 2027 syllabus",
+        "site:neet.nta.nic.in 2027 syllabus NEET"
+      ],
+      "Result": "Official 2026 notice and NTA mirror verified; no applicable official 2027 syllabus located in checked official search results and latest notices. NMC site query endpoint with search=NEET 2027 was inaccessible; absence is not proof of nonpublication. No blanket claim that the 2027 syllabus equals 2026.",
+      "SourceByteAcquisition": "Both official URLs supplied to owner; owner confirmed downloaded both. Read exact downloaded files and matched their text to official web PDF; files archived unchanged. NMC URL/browser download also observed. No cryptographic publisher-signature validation performed.",
+      "ProvisionalBasis": "NEET UG 2026 remains provisional for 2027 pending an applicable official 2027 notice and separate scope change approval.",
+      "SourceRightsNote": "Public official syllabus PDFs retained as private evidence only; no rights clearance of questions or permission to republish exam content inferred."
+    },
+    "NmcPDF": {
+      "RelativePath": "Sources/NMC-NEET-UG-2026-Official-Notice.pdf",
+      "Bytes": 548542,
+      "SHA256": "39DBF78828116EBFE5CF7D1063B28DB6B72148156D5364BA7A7381AFEED4D750",
+      "Pages": 17,
+      "NoticeDate": "2025-12-22",
+      "Authority": "NMC UGMEB primary NEET UG 2026"
+    },
+    "NtaPDF": {
+      "RelativePath": "Sources/NTA-NEET-UG-2026-Official-Mirror.pdf",
+      "Bytes": 873171,
+      "SHA256": "8B16375B6143A29743D3392915BBED0F886D3764F2F2D17932FAA0B852A3A089",
+      "Pages": 18,
+      "NoticeDate": "2026-01-08",
+      "CoverReview": "Visual review of scanned first page: NTA states it conducts NEET 2026 using NMC finalized syllabus; no extraction text on cover. Cover not part of paired syllabus pages.",
+      "Authority": "NTA official corroborating notice and annexure"
+    },
+    "AuthorityVerification": "OFFICIAL_2026_PDF_BYTES_PINNED_AND_SYLLABUS_PAGES_MATCH",
+    "Official2027LocatedInCheckedSources": false,
+    "Official2027PublicationAbsenceProven": false,
+    "BasisFor2027": "NEET UG 2026 PROVISIONAL ONLY",
+    "PublisherDigitalSignatureValidated": false,
+    "SyllabusPagesMatched": 15,
+    "PairedPagesNormalizedIdentical": 16,
+    "NmcNoticeAnnexureMarkerDifference": true,
+    "NtaExtraCoverPage": true,
+    "Normalization": "Unicode NFKC, casefold, remove whitespace; exact normalized text comparison. Raw files are different; no cryptographic signature or visual page identity assertion."
+  },
+  "IsolationRequirements": {
+    "JeeSundaySubjects": [
+      "PHYSICS",
+      "CHEMISTRY",
+      "MATHEMATICS"
+    ],
+    "JeeSundayContractSHA256": "81B9ADDA663A63E44CDEC222FA4F5A88E5A29661E35F57B63D5C21AFFFA8EE4F",
+    "FreshE2EIsolationExecuted": false,
+    "NoBiologyInJeeSunday": true,
+    "NoNewAssessmentActivation": true,
+    "NoHistoricalAssertionWaiver": true
+  },
+  "ExecutionAuthorized": false,
+  "ProbesExecuted": false,
+  "FreshRegressionExecuted": false
+}

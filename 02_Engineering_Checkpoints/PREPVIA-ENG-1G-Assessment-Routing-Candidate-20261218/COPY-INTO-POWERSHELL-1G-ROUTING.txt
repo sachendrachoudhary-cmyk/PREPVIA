@@ -1,0 +1,137 @@
+& {
+$ErrorActionPreference = 'Stop'
+$Kit = (Get-Location).Path
+$Root = 'D:\PREPVIA\02_Engineering_Checkpoints'
+$Project = Join-Path $env:USERPROFILE 'Downloads\PREPVIA-Sunday-Dev-20261208-175609'
+$Baseline = Join-Path $Root 'ENG-RESUME-1F-20261218-202822-80844a97\Candidate'
+$jbr = 'C:\Program Files\Android\Android Studio\jbr'
+$sdk = Join-Path $env:LOCALAPPDATA 'Android\Sdk'
+$cache = Join-Path $env:LOCALAPPDATA 'PREPVIA-C8-Restore-8d464dc4d86f\gradle-home'
+function Hash([string]$p) { (Get-FileHash -LiteralPath $p -Algorithm SHA256).Hash }
+function Rel([string]$p) {
+    if ($p -notmatch '^[A-Za-z0-9._/-]+$' -or $p -match '(^|/)\.\.(/|$)' -or $p.StartsWith('/')) { throw 'Unsafe manifest path' }
+    $p.Replace('/','\')
+}
+foreach ($p in @($Root,$Project,$Baseline,$jbr,$sdk,$cache)) {
+    if (!(Test-Path -LiteralPath $p -PathType Container)) { throw "Required directory missing: $p" }
+}
+foreach ($r in Import-Csv -LiteralPath (Join-Path $Kit 'Artifact-Inventory-SHA256.csv')) {
+    if ((Hash (Join-Path $Kit (Rel $r.Path))) -ne $r.SHA256) { throw "Kit hash mismatch: $($r.Path)" }
+}
+
+$src=@(Import-Csv -LiteralPath (Join-Path $Kit 'Source-Preimage.csv'))
+$patch=@(Import-Csv -LiteralPath (Join-Path $Kit 'Candidate-Manifest.csv'))
+if ($src.Count -ne 398 -or $patch.Count -ne 1 -or $patch[0].Path -ne 'app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt') { throw 'Unexpected manifest' }
+foreach ($r in $src) {
+    if ((Hash (Join-Path $Project (Rel $r.Path))) -ne $r.SHA256 -or (Hash (Join-Path $Baseline (Rel $r.Path))) -ne $r.CloneSHA256) { throw "Source preimage mismatch: $($r.Path)" }
+}
+$extras=@(
+    [pscustomobject]@{Path='app/src/test/java/com/example/PrepviaHistoricalFixtureSafetyTest.kt';SHA256='A13C4767119B29943F3F989AB0B7CFAA2AB7867B5F6D8118434BD15AFA746FA4'},
+    [pscustomobject]@{Path='app/src/test/java/com/example/PrepviaEngineeringScopeProbeTest.kt';SHA256='B06C64F1E9816F7C828FFD9E53161EC61113A636B8A5DC00EC2CF006FE084C4D'},
+    [pscustomobject]@{Path='app/src/test/java/com/example/PrepviaNeetBiologyIsolationRegressionTest.kt';SHA256='CD23D4A76DE5424F453075FAA4EECBCF8B02AF582F601F183D8FA4A132A3E23A'}
+)
+foreach($r in $extras) { if ((Hash (Join-Path $Baseline (Rel $r.Path))) -ne $r.SHA256) {throw 'Prior probe mismatch'} }
+$regRel='app/src/test/java/com/example/PrepviaAssessmentExamRoutingRegressionTest.kt'
+$regSrc=Join-Path $Kit 'probe\PrepviaAssessmentExamRoutingRegressionTest.kt'
+if ((Hash $regSrc) -ne 'A30DA8C4A58A4A9A2DAC038A6C439460FBD120A404B219F8C7548D6EC77D7233') {throw 'Regression probe mismatch'}
+$patchSource=Join-Path (Join-Path $Kit 'candidate') (Rel $patch[0].Path)
+if ((Hash $patchSource) -ne $patch[0].After -or (Hash (Join-Path $Baseline (Rel $patch[0].Path))) -ne $patch[0].Before) {throw 'Candidate hash mismatch'}
+$stamp=(Get-Date -Format 'yyyyMMdd-HHmmss')+'-'+([guid]::NewGuid().ToString('N').Substring(0,8))
+$work=Join-Path $Root "ENG-RESUME-1G-$stamp"
+$Clone=Join-Path $work 'Candidate'
+New-Item -ItemType Directory -Path $Clone | Out-Null
+foreach($r in $src) {
+    $dest=Join-Path $Clone (Rel $r.Path)
+    New-Item -ItemType Directory -Path (Split-Path -Parent $dest) -Force | Out-Null
+    Copy-Item -LiteralPath (Join-Path $Baseline (Rel $r.Path)) -Destination $dest
+    if ((Hash $dest) -ne $r.CloneSHA256) {throw 'Isolated copy mismatch'}
+}
+foreach($r in $extras) {
+    $dest=Join-Path $Clone (Rel $r.Path)
+    Copy-Item -LiteralPath (Join-Path $Baseline (Rel $r.Path)) -Destination $dest
+    if ((Hash $dest) -ne $r.SHA256) {throw 'Isolated probe mismatch'}
+}
+$template=Join-Path $Baseline '.env.example'
+if (Test-Path -LiteralPath $template -PathType Leaf) {
+    Copy-Item -LiteralPath $template -Destination (Join-Path $Clone '.env.example')
+    if ((Hash $template) -ne (Hash (Join-Path $Clone '.env.example'))) {throw 'Template copy mismatch'}
+}
+Copy-Item -LiteralPath $regSrc -Destination (Join-Path $Clone (Rel $regRel))
+if ((Hash (Join-Path $Clone (Rel $regRel))) -ne 'A30DA8C4A58A4A9A2DAC038A6C439460FBD120A404B219F8C7548D6EC77D7233') {throw 'Regression copy mismatch'}
+$planRel='app/src/test/java/com/example/PrepviaMissingAssessmentRecoveryPlanProbeTest.kt'
+$planSrc=Join-Path $Kit 'probe\PrepviaMissingAssessmentRecoveryPlanProbeTest.kt'
+if ((Hash $planSrc) -ne 'C60915D246624C8B560EF73415CDA10B1FE7B5FCDF1CBCC19DB82434E367752F') {throw 'Recovery plan probe mismatch'}
+Copy-Item -LiteralPath $planSrc -Destination (Join-Path $Clone (Rel $planRel))
+if ((Hash (Join-Path $Clone (Rel $planRel))) -ne 'C60915D246624C8B560EF73415CDA10B1FE7B5FCDF1CBCC19DB82434E367752F') {throw 'Recovery plan probe copy mismatch'}
+
+$names = @('JAVA_HOME','ANDROID_HOME','ANDROID_SDK_ROOT','GRADLE_USER_HOME','KEYSTORE_PATH','STORE_PASSWORD','KEY_ALIAS','KEY_PASSWORD','ACE_V10_FIXTURE','ACE_V11_FIXTURE','ACE_V12_FIXTURE','ACE_V13_FIXTURE','ACE_V14_FIXTURE')
+$old = @{}; foreach ($n in $names) { $old[$n] = [Environment]::GetEnvironmentVariable($n,'Process') }
+$env:JAVA_HOME=$jbr; $env:ANDROID_HOME=$sdk; $env:ANDROID_SDK_ROOT=$sdk; $env:GRADLE_USER_HOME=$cache
+foreach ($n in ($names | Select-Object -Skip 4)) { [Environment]::SetEnvironmentVariable($n,$null,'Process') }
+function Run-Selected([string]$label,[string[]]$filters) {
+    $argsList = @(':app:testDebugUnitTest','--offline','--rerun-tasks','--console=plain','--no-configuration-cache')
+    foreach($t in $filters) { $argsList += @('--tests',$t) }
+    $started = [DateTime]::UtcNow
+    $ErrorActionPreference = 'Continue'
+    & .\gradlew.bat @argsList 2>&1 | Tee-Object -FilePath (Join-Path $work "$label-Local-Only.log") | Out-Host
+    $exitCode = $LASTEXITCODE
+    $ErrorActionPreference = 'Stop'
+    $cases = @(); $observations=@()
+    $testDir = Join-Path $Clone 'app\build\test-results\testDebugUnitTest'
+    if (Test-Path -LiteralPath $testDir) {
+        foreach ($f in Get-ChildItem -LiteralPath $testDir -Filter 'TEST-*.xml' -File | Where-Object {$_.LastWriteTimeUtc -ge $started}) {
+            [xml]$x = Get-Content -LiteralPath $f.FullName -Raw
+            foreach ($node in $x.SelectNodes('//system-out')) {
+                foreach ($line in ([string]$node.InnerText -split '\r?\n')) { if ($line.StartsWith('PREPVIA_SCOPE|')) {$observations += $line} }
+            }
+            foreach ($tc in $x.SelectNodes('//testcase')) {
+                $bad = $tc.SelectSingleNode('failure')
+                if (!$bad) { $bad = $tc.SelectSingleNode('error') }
+                $state = if ($bad) {'FAIL'} elseif ($tc.SelectSingleNode('skipped')) {'SKIP'} else {'PASS'}
+                # Avoid copying arbitrary failure messages or database contents out of the local log.
+                $frames = if ($bad) { @(([string]$bad.InnerText -split '\r?\n') | Where-Object {$_ -match '^\s*at com\.example\.'} | Select-Object -First 4) -join ' | ' } else {''}
+                $cases += [pscustomobject]@{Class=[string]$tc.classname;Test=[string]$tc.name;Outcome=$state;ExceptionType=if($bad){[string]$bad.GetAttribute('type')}else{''};ProjectFrames=$frames;Message=if($bad){[string]$bad.GetAttribute('message')}else{''}}
+            }
+        }
+    }
+    [pscustomobject]@{GradleExit=$exitCode;Total=$cases.Count;Passed=@($cases|Where-Object Outcome -eq 'PASS').Count;Failed=@($cases|Where-Object Outcome -eq 'FAIL').Count;Cases=$cases;Observations=$observations}
+}
+
+$red=$null; $green=$null; $candidateApplied=$false
+$regClass='com.example.PrepviaAssessmentExamRoutingRegressionTest'
+$expectedTests=@('mainAdvancedAndNeetAreDisjoint','wrongSubjectAndUnpublishedDefinitionsStayHidden')
+Push-Location $Clone
+try {
+    $red=Run-Selected 'BeforeCandidate' @("$regClass.*")
+    $redIds=@($red.Cases | ForEach-Object {$_.Test})
+    $redOk=($red.GradleExit -ne 0 -and $red.Total -eq 2 -and $red.Failed -eq 2 -and @($red.Cases|Where-Object {$_.Class -ne $regClass -or $_.ExceptionType -notmatch 'AssertionError|ComparisonFailure'}).Count -eq 0 -and @($expectedTests|Where-Object {$_ -notin $redIds}).Count -eq 0)
+    if ($redOk) {
+        $target=Join-Path $Clone (Rel $patch[0].Path)
+        if ((Hash $target) -ne $patch[0].Before) {throw 'Candidate preimage mismatch'}
+        Copy-Item -LiteralPath $patchSource -Destination $target -Force
+        if ((Hash $target) -ne $patch[0].After) {throw 'Candidate postimage mismatch'}
+        $candidateApplied=$true
+        $green=Run-Selected 'AfterCandidate' @("$regClass.*",'com.example.PrepviaEngineeringScopeProbeTest.freshSyntheticScopeAndReadinessObservation','com.example.PrepviaNeetBiologyIsolationRegressionTest.*','com.example.PrepviaMissingAssessmentRecoveryPlanProbeTest.planMissingLegacyDefinitionsWithoutActivation')
+    } else { Write-Host 'Expected red evidence not established. Candidate not applied.' -ForegroundColor Yellow }
+} finally {
+    Pop-Location
+    foreach($n in $names) { [Environment]::SetEnvironmentVariable($n,$old[$n],'Process') }
+}
+$originalChanged=@();$baselineChanged=@();$candidateUnexpected=@()
+foreach($r in $src) {
+    if ((Hash (Join-Path $Project (Rel $r.Path))) -ne $r.SHA256) {$originalChanged += $r.Path}
+    if ((Hash (Join-Path $Baseline (Rel $r.Path))) -ne $r.CloneSHA256) {$baselineChanged += $r.Path}
+    $expect=if($candidateApplied -and $r.Path -eq $patch[0].Path){$patch[0].After}else{$r.CloneSHA256}
+    if ((Hash (Join-Path $Clone (Rel $r.Path))) -ne $expect) {$candidateUnexpected += $r.Path}
+}
+foreach($r in $extras) {
+    if ((Hash (Join-Path $Baseline (Rel $r.Path))) -ne $r.SHA256) {$baselineChanged += $r.Path}
+    if ((Hash (Join-Path $Clone (Rel $r.Path))) -ne $r.SHA256) {$candidateUnexpected += $r.Path}
+}
+if ((Hash (Join-Path $Clone (Rel $regRel))) -ne 'A30DA8C4A58A4A9A2DAC038A6C439460FBD120A404B219F8C7548D6EC77D7233') {$candidateUnexpected += $regRel}
+if ((Hash (Join-Path $Clone (Rel $planRel))) -ne 'C60915D246624C8B560EF73415CDA10B1FE7B5FCDF1CBCC19DB82434E367752F') {$candidateUnexpected += $planRel}
+$receipt=Join-Path $work "PREPVIA-ENG-1G-Routing-$stamp.json"
+[ordered]@{Checkpoint='ENG-RESUME-PREFLIGHT.1G';Red=$red;CandidateAppliedInSeparateClone=$candidateApplied;Green=$green;OriginalChanged=$originalChanged;BaselineCloneChanged=$baselineChanged;CandidateUnexpectedChanges=$candidateUnexpected;CandidatePatch=$patch;Notes='Test-only separate candidate clone. Active source and accepted baseline clone retained. No APK/activation or live DB. Review receipt before uploading.'} | ConvertTo-Json -Depth 10 | Set-Content -LiteralPath $receipt -Encoding UTF8
+[pscustomobject]@{RedFailures=$red.Failed;CandidateApplied=$candidateApplied;GreenPassed=if($green){$green.Passed}else{0};OriginalChanged=$originalChanged.Count;BaselineChanged=$baselineChanged.Count;CandidateUnexpected=$candidateUnexpected.Count;Receipt=$receipt}|Format-List
+Write-Host 'Review and upload only receipt JSON. Keep logs and candidate local.' -ForegroundColor Green
+}

@@ -1,0 +1,2 @@
+com.example.data.repository.JeeSundayStagedReceiptJournalChecks separate writer-exit/reader: PASS (PROCESS_RESTART_READ_PASS)
+com.example.data.repository.JeeSundayCommittedActionOrchestratorChecks separate writer-exit/reader: PASS (ORCHESTRATION_PROCESS_RESTART_READ_PASS)

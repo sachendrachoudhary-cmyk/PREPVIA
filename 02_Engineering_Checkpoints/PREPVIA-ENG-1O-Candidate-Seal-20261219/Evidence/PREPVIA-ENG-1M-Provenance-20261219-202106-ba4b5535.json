@@ -1,0 +1,274 @@
+﻿{
+    "Checkpoint":  "ENG-RESUME-PREFLIGHT.1M",
+    "Retest":  {
+                   "GradleExit":  0,
+                   "Total":  31,
+                   "Passed":  31,
+                   "Failed":  0,
+                   "Cases":  [
+                                 {
+                                     "Class":  "com.example.Phase4GMixedAssessmentPlayerValidationTest",
+                                     "Test":  "test01_existingMixedAssessmentGenerationIsReused",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase4GMixedAssessmentPlayerValidationTest",
+                                     "Test":  "test02_biologyChemistryDistribution_approx67_33",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase4GMixedAssessmentPlayerValidationTest",
+                                     "Test":  "test03_to_07_noDuplicateEnginesExist",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase4GMixedAssessmentPlayerValidationTest",
+                                     "Test":  "test08_09_mixedAssessmentLaunchFlows",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase4GMixedAssessmentPlayerValidationTest",
+                                     "Test":  "test10_to_13_questionTierGeneration",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase4GMixedAssessmentPlayerValidationTest",
+                                     "Test":  "test14_to_17_questionProvenanceAndDeduplication",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase4GMixedAssessmentPlayerValidationTest",
+                                     "Test":  "test18_to_22_runnerInteractionAndPersistence",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase4GMixedAssessmentPlayerValidationTest",
+                                     "Test":  "test23_to_25_timerEngineAndAutoSubmit",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase4GMixedAssessmentPlayerValidationTest",
+                                     "Test":  "test26_to_29_submissionIdempotencyAndImmutability",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase4GMixedAssessmentPlayerValidationTest",
+                                     "Test":  "test30_to_36_neetScoringRulesAndSubjectBreakdown",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase4GMixedAssessmentPlayerValidationTest",
+                                     "Test":  "test37_to_43_breakdownAndDiagnostics",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase4GMixedAssessmentPlayerValidationTest",
+                                     "Test":  "test44_to_50_ecosystemIntegrationAndDashboardSync",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase4GMixedAssessmentPlayerValidationTest",
+                                     "Test":  "test51_to_55_historyAndQuestionReview",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase4GMixedAssessmentPlayerValidationTest",
+                                     "Test":  "test56_to_59_pyqAndNcertProvenanceIntegrity",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase4GMixedAssessmentPlayerValidationTest",
+                                     "Test":  "test60_to_64_offlineAndResilience",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase4GMixedAssessmentPlayerValidationTest",
+                                     "Test":  "test65_strictScopeAudit_zeroPhysicsIntroduced",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.PrepviaAcademicCorrectionAuditTest",
+                                     "Test":  "test01_NeetPhysicsSeededInRoomDatabase",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.PrepviaAcademicCorrectionAuditTest",
+                                     "Test":  "test02_NeetPhysicsChaptersGreaterThanZero",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.PrepviaAcademicCorrectionAuditTest",
+                                     "Test":  "test03_NeetPhysicsConceptsGreaterThanZero",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.PrepviaAcademicCorrectionAuditTest",
+                                     "Test":  "test04_NeetPhysicsQuestionsResolveCorrectly",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.PrepviaAcademicCorrectionAuditTest",
+                                     "Test":  "test05_NeetPhysicsFormulasAndRevisionRecordsResolve",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.PrepviaAcademicCorrectionAuditTest",
+                                     "Test":  "test06_NeetStatesOfMatterExcludedFromActiveCurriculum",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.PrepviaAcademicCorrectionAuditTest",
+                                     "Test":  "test07_JeeAdvancedStatesOfMatterPreserved",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.PrepviaAcademicCorrectionAuditTest",
+                                     "Test":  "test08_JeeMainStatesOfMatterNotActiveAsCurrentSyllabus",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.PrepviaAcademicCorrectionAuditTest",
+                                     "Test":  "test09_JeeMainPotentiometerExcludedFromQuestionRetrieval",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.PrepviaAcademicCorrectionAuditTest",
+                                     "Test":  "test10_PotentiometerRetainedOnlyInValidAdvancedScope",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.PrepviaAcademicCorrectionAuditTest",
+                                     "Test":  "test11_AdvancedOnlyChemistryScopeEnforced",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.PrepviaAcademicCorrectionAuditTest",
+                                     "Test":  "test12_ZeroNeetJeeCrossExamContamination",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.PrepviaAcademicCorrectionAuditTest",
+                                     "Test":  "test13_ZeroOrphanRecordsInActiveDatabase",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.PrepviaAcademicCorrectionAuditTest",
+                                     "Test":  "test14_SeedInitializationIsIdempotent",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.PrepviaAcademicCorrectionAuditTest",
+                                     "Test":  "test15_AiTeacherRespectsCorrectedScope",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 }
+                             ],
+                   "Skipped":  0
+               },
+    "Comparison":  {
+                       "PriorCount":  31,
+                       "ChangedOutcomes":  [
+                                               {
+                                                   "ID":  "com.example.Phase4GMixedAssessmentPlayerValidationTest|test56_to_59_pyqAndNcertProvenanceIntegrity",
+                                                   "Before":  "FAIL",
+                                                   "After":  "PASS"
+                                               },
+                                               {
+                                                   "ID":  "com.example.PrepviaAcademicCorrectionAuditTest|test05_NeetPhysicsFormulasAndRevisionRecordsResolve",
+                                                   "Before":  "FAIL",
+                                                   "After":  "PASS"
+                                               }
+                                           ],
+                       "MissingPrior":  [
+
+                                        ],
+                       "DuplicateCurrentIDs":  [
+
+                                               ]
+                   },
+    "OriginalChanged":  [
+
+                        ],
+    "BaselineCloneChanged":  [
+
+                             ],
+    "CandidateUnexpectedChanges":  [
+
+                                   ],
+    "CandidatePatch":  [
+                           {
+                               "Path":  "app/src/test/java/com/example/Phase4GMixedAssessmentPlayerValidationTest.kt",
+                               "Before":  "C1B232B0D9CC45843F671A0B900BC0941D2B58D13DFC0CEC64BB421FB501E186",
+                               "After":  "305CF8DED4E63531C0479DBD6BA15DE44283273777C6188CF9F36CC39B3D7F12",
+                               "Kind":  "TEST"
+                           },
+                           {
+                               "Path":  "app/src/test/java/com/example/PrepviaAcademicCorrectionAuditTest.kt",
+                               "Before":  "89402498F839DFA9B91F9E5F4D34B6DAF20DB38A7807979ADB7DDE1DF53CB80C",
+                               "After":  "81E9F70707F1B4B9B49359FAA51790DE980AE9829A52F69C0D531AB89D79A2B3",
+                               "Kind":  "TEST"
+                           }
+                       ],
+    "Notes":  "Two test-only contracts revised to validate frozen-paper provenance suppression and raw duplicate identity. 31 prior IDs expected. No independent academic approval, runtime patch, record cleanup, real database, APK, activation or production change."
+}

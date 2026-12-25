@@ -1,0 +1,46 @@
+﻿{
+    "Checkpoint":  "ENG-RESUME-PREFLIGHT.1K",
+    "Red":  {
+                "GradleExit":  1,
+                "Total":  1,
+                "Passed":  0,
+                "Failed":  1,
+                "Cases":  [
+                              {
+                                  "Class":  "com.example.Phase6BComprehensiveReleaseValidationTest",
+                                  "Test":  "test12b_chemiosmosisSessionRoutesToCanonicalHealthyNeetChemistry",
+                                  "Outcome":  "FAIL",
+                                  "ExceptionType":  "java.lang.IllegalArgumentException",
+                                  "ProjectFrames":  "\tat com.example.Phase6BComprehensiveReleaseValidationTest$test12b_chemiosmosisSessionRoutesToCanonicalHealthyNeetChemistry$1.invokeSuspend(Phase6BComprehensiveReleaseValidationTest.kt:542) | \tat com.example.Phase6BComprehensiveReleaseValidationTest.test12b_chemiosmosisSessionRoutesToCanonicalHealthyNeetChemistry(Phase6BComprehensiveReleaseValidationTest.kt:531)"
+                              }
+                          ],
+                "Skipped":  0
+            },
+    "RuntimeCandidateApplied":  false,
+    "Retest":  null,
+    "Comparison":  null,
+    "OriginalChanged":  [
+
+                        ],
+    "BaselineCloneChanged":  [
+
+                             ],
+    "CandidateUnexpectedChanges":  [
+
+                                   ],
+    "CandidatePatch":  [
+                           {
+                               "Path":  "app/src/test/java/com/example/Phase6BComprehensiveReleaseValidationTest.kt",
+                               "Before":  "661BB9EFD094F2A3B1284460C784753E10A5AD747532B55F179A6D673515C22A",
+                               "After":  "0727AAC22781F517F6EA26B791934C28AE7E656DD6001B7FF10C0FBF54F96AFC",
+                               "Kind":  "TEST"
+                           },
+                           {
+                               "Path":  "app/src/main/java/com/example/data/repository/AITeacherAgent.kt",
+                               "Before":  "8FDA89C08D18D5007282C1FDCC3C1912A7D59380379C7658E0B87FD5248D41C9",
+                               "After":  "05449143E937EC8B8C045CD7A2612DCB4D7FAA2BEB0D642CBA179461EF255113",
+                               "Kind":  "RUNTIME"
+                           }
+                       ],
+    "Notes":  "One new in-memory tutor regression and one conditional runtime patch. Expected 111 prior IDs plus new regression. Known missing Biology default assessment test remains intentionally held, not fixed. No historical/live database, APK, activation, publication or production change."
+}

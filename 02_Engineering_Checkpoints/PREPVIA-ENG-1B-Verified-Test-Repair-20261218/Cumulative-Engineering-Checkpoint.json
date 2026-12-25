@@ -1,0 +1,31 @@
+{
+  "milestone": "ENG-RESUME-PREFLIGHT.1B",
+  "status": "DIAGNOSTICS_RECONCILED_TEST_ONLY_PATCH_PREPARED_RUNTIME_PENDING",
+  "historical_selected_pass": 88,
+  "room_version": 15,
+  "baseline_records": 1084,
+  "baseline_pass": 1039,
+  "baseline_fail": 45,
+  "baseline_skip": 0,
+  "reconciled_failure_ids": 45,
+  "source_hashes_verified": 396,
+  "held_local_source_hashes": 2,
+  "fixture_environment_missing": 5,
+  "patch_test_files": 4,
+  "groups": {
+    "LEGACY_CONTRACT_REVIEW": 4,
+    "PROVENANCE_CONTRACT_REVIEW": 6,
+    "TEST_FIXTURE_REVIEW": 1,
+    "PATCH_READY": 4,
+    "HISTORICAL_SCOPE_REVIEW": 9,
+    "EXAM_ISOLATION_CANDIDATE": 10,
+    "SCHEDULING_MISSION_REVIEW": 3,
+    "TUTOR_REVIEW": 1,
+    "MIGRATION_CONTRACT_REVIEW": 2,
+    "FIXTURE_ENV_CONFIRMED": 5
+  },
+  "production_source_modified": false,
+  "newly_approved_mcqs": 0,
+  "newly_published_mcqs": 0,
+  "next": "Run isolated four-class retest; obtain synthetic fixture provenance metadata; reconcile remaining failures before ENG-RESUME.2"
+}

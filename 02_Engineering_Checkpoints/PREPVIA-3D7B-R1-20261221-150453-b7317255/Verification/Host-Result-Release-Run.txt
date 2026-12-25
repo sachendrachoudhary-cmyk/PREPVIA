@@ -1,0 +1,15 @@
+PASS advancedBothRequired
+PASS authSessionAndUidBound
+PASS beforeBoundaryDenied
+PASS canonicalProjectionDeterministic
+PASS combinedProjectionBindsBoth
+PASS defaultNoAuthority
+PASS exactBoundaryAllowsOnlyPreview
+PASS forgedSignatureDenied
+PASS invalidPrincipalDenied
+PASS projectionChangesForSameMarks
+PASS signedTimeAndExpiryDenied
+PASS unknownPinDenied
+PASS wrongProfileScopeDenied
+PASS wrongResultAndSlotDenied
+TOTAL 14/14 PASS

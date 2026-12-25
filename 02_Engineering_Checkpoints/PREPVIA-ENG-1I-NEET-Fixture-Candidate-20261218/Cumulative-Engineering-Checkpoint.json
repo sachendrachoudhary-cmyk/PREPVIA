@@ -1,0 +1,66 @@
+{
+  "milestone": "ENG-RESUME-PREFLIGHT.1I",
+  "status": "1H_FULL_REGRESSION_VERIFIED_1I_TEST_FIXTURE_CANDIDATE_PREPARED",
+  "room_version": 15,
+  "full_baseline": {
+    "total": 1084,
+    "passed": 1039,
+    "failed": 45
+  },
+  "original_targeted_pass": 20,
+  "original_initialization_errors_removed": 2,
+  "original_open": 23,
+  "new_open": 1,
+  "1F": {
+    "red_assertion_failures": 3,
+    "green_pass": 4,
+    "biology_concepts_before": 214,
+    "biology_concepts_after": 149,
+    "jee_attempt_marks_before": 72,
+    "jee_attempt_marks_after": 0,
+    "source_changes": []
+  },
+  "1G": {
+    "candidate_source_files": 1,
+    "new_routing_tests": 2,
+    "read_only_recovery_probe": 1,
+    "expected_green_tests": 7,
+    "activation_authorized": false,
+    "red_fail": 2,
+    "green_pass": 7,
+    "main_assessment_definitions": 10,
+    "advanced_assessment_definitions": 1,
+    "neet_assessment_definitions": 20,
+    "missing_definitions": 31,
+    "capacity_only": 18,
+    "outside_current_route": 11,
+    "personalized_hold": 1,
+    "pyq_provenance_hold": 1,
+    "source_changes": []
+  },
+  "academic_new_approved": 0,
+  "academic_new_published": 0,
+  "active_source_modified": false,
+  "next": "Retest all three NEET command-center/suite classes in fresh clone with corrected canonical test fixtures. Compare exact outcomes to 1H, retain all residual defects and independent academic gates.",
+  "1H": {
+    "total": 1103,
+    "pass": 1079,
+    "fail": 24,
+    "skip": 0,
+    "original_pass_restored": 20,
+    "original_initialization_error_ids_removed": 2,
+    "original_still_failed": 23,
+    "newly_exposed_failed": 1,
+    "previously_passing_now_failed": 0,
+    "new_ids_pass": 20,
+    "new_ids_fail": 1,
+    "fixture_gate_pass": 1,
+    "tracked_changes": []
+  },
+  "1I": {
+    "test_files": 3,
+    "assertions_preserved": true,
+    "runtime_source_changes": 0,
+    "status": "WINDOWS_RETEST_PENDING"
+  }
+}

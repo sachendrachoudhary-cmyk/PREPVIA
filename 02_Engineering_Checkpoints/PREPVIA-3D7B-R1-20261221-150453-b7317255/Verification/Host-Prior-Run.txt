@@ -1,0 +1,21 @@
+PASS advancedExhaustiveOptionMasks
+PASS advancedNumericScoring
+PASS advancedPaperIsolation
+PASS advancedPartialScoring
+PASS advancedVariableSections
+PASS advancedWindows
+PASS badMetadataRejected
+PASS duplicateIdRejected
+PASS duplicateRevisionRejected
+PASS examProfileAndIds
+PASS excessRejected
+PASS mainCalendar
+PASS mainChoiceScoring
+PASS mainExact75
+PASS mainNumericScoring
+PASS mainRuleTamperRejected
+PASS mainWindow
+PASS mismatchedScopeRejected
+PASS mismatchedSectionRejected
+PASS shortageRejected
+TOTAL 20/20 PASS

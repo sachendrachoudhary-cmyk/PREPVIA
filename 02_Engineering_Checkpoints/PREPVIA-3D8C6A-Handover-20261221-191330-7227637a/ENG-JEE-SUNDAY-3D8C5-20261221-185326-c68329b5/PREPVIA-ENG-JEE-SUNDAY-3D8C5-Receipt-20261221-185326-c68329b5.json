@@ -1,0 +1,24 @@
+﻿{
+    "Checkpoint":  "ENG-JEE-SUNDAY.3D.8C.5",
+    "Status":  "REFINED_RECOVERY_INVENTORY_VERIFIED",
+    "Definitions":  31,
+    "TechnicalCapacityOnly":  17,
+    "OtherHeldDefinitions":  14,
+    "OriginalQuestionCandidateRows":  883,
+    "ScopeAdjustedCandidateRows":  771,
+    "UniqueQuestionReviewQueue":  251,
+    "MinimumAdditionalQuestionCapacity":  91,
+    "BiologyGrandUncoveredChapters":  [
+                                          "chap_neural",
+                                          "chap_biodiversity"
+                                      ],
+    "NewAcademicApprovals":  0,
+    "Activated":  0,
+    "RecoveryRegisterSHA256":  "4E03B15F26DA5D26FA6B0BB56C10DD5848561F7A68DFCA904C724D4ABE738FF1",
+    "QuestionReviewQueueSHA256":  "7A65D96A9914491A08AE389AAC3FFDB075B0EEC9F0C2A8EB11D5BC68D96283FD",
+    "ScopeAdjustedCandidatesSHA256":  "4F2A12276F3BBD79A3B04725832A124CD316D187148EA760E36532CC0046A816",
+    "SourceModified":  false,
+    "GradleExecuted":  false,
+    "ComprehensiveRegressionAccepted":  false,
+    "ProductionPromotion":  false
+}

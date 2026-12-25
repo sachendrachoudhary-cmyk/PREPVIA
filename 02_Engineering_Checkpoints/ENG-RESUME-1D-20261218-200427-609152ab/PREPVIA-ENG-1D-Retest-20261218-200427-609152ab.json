@@ -1,0 +1,421 @@
+﻿{
+    "Checkpoint":  "ENG-RESUME-PREFLIGHT.1D",
+    "GradleExit":  0,
+    "Total":  54,
+    "Passed":  54,
+    "Failed":  0,
+    "Skipped":  0,
+    "OriginalSourceChanged":  [
+
+                              ],
+    "CloneSourceUnexpectedChanges":  [
+
+                                     ],
+    "PatchFiles":  [
+                       {
+                           "Path":  "app/src/test/java/com/example/Phase6CInfrastructureValidationTest.kt",
+                           "Before":  "9F1500E20AB039A9EC59966FFDAAE97A4EDAB118C15296C7A9B2A80289EB4B79",
+                           "After":  "7E28A4E945379F413ADAC7EBDC05A3C24896F39712E0B5FB5CBD8EE2E59D820B",
+                           "Class":  "com.example.Phase6CInfrastructureValidationTest"
+                       },
+                       {
+                           "Path":  "app/src/test/java/com/example/PhysicsAssessmentRepairPhase2Test.kt",
+                           "Before":  "2A80355DE3F84AADEF18A97CC16437BC4A704CCBF3A577E128F2B81FDF0E4CA7",
+                           "After":  "936DD681F611571E342B669249A31AF4A32C772B7A53D4A1FA32968466B1E194",
+                           "Class":  "com.example.PhysicsAssessmentRepairPhase2Test"
+                       },
+                       {
+                           "Path":  "app/src/test/java/com/example/Phase3D1AssessmentValidationTest.kt",
+                           "Before":  "DB460E84A42DB9D594B5855C23CD3E81F5C90A00DEE43EE25C1B24689F8F82FF",
+                           "After":  "9699025958B8154C6D74D5C9ACCD45987B352BB74816F055CD8111885A11BAF3",
+                           "Class":  "com.example.Phase3D1AssessmentValidationTest"
+                       },
+                       {
+                           "Path":  "app/src/test/java/com/example/Phase2AcceptanceTest.kt",
+                           "Before":  "5A5422664E1CDCC64D8B1CC65A805EEC985283674A373C02853D6C8A2AD6177B",
+                           "After":  "F061C97E331DBA2AB6DBAB51207A987254401DB751EC4B1F355CBDBD0270D05C",
+                           "Class":  "com.example.Phase2AcceptanceTest"
+                       }
+                   ],
+    "TestCases":  [
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_case_F_low_human_audit_despite_high_ai",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_05_ai_human_dual_scoring_formula",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_08_student_feedback_logging",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_12_content_health_classification",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_17_content_drift_and_sampling_rules",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_19_privacy_safeguards_no_pii",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_case_C_contradicted_claim",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_case_H_abnormal_mcq_answer_distribution",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_09_question_anomaly_signals",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_15_audit_trail_logging",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_16_audit_queue_prioritization",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_case_D_incorrect_pyq",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_14_content_versioning_and_snapshots",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_04_human_audit_8_dimensions",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_13_content_trust_score_formula",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_03_priority_classification_and_high_risk_detection",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_case_G_high_student_confusion",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_10_confusion_index_calculation",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_01_source_evidence_integrity",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_07_pyq_verification_rules",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_case_B_unsupported_claim",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_case_A_correct_claim",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_case_E_correct_pyq",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_02_claim_level_grounding",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_18_offline_feedback_queue",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_case_J_source_change",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_11_hallucination_detection_against_evidence",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_case_I_content_version_correction",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_06_quality_confidence_tiers",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase2AcceptanceTest",
+                          "Test":  "test_20_regression_against_all_34_concepts",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase3D1AssessmentValidationTest",
+                          "Test":  "test1_AssessmentCreationAndCatalog",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase3D1AssessmentValidationTest",
+                          "Test":  "test8_AdaptiveMasteryAndMistakeBookIntegration",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase3D1AssessmentValidationTest",
+                          "Test":  "test9_SundayExamModelCompatibility",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase3D1AssessmentValidationTest",
+                          "Test":  "test5_TimerPersistenceAndAutoSubmission",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase3D1AssessmentValidationTest",
+                          "Test":  "test7_DoubleSubmissionIdempotency",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase3D1AssessmentValidationTest",
+                          "Test":  "test3_QuestionSelectionStrategies",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase3D1AssessmentValidationTest",
+                          "Test":  "test10_OnlyPublishedQuestionsAreEligibleForStudentAssessments",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase3D1AssessmentValidationTest",
+                          "Test":  "test4_NEETScoringMathAndNegativeMarking",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase3D1AssessmentValidationTest",
+                          "Test":  "test2_SubjectAgnosticArchitecture",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase3D1AssessmentValidationTest",
+                          "Test":  "test6_AnswerPersistenceAndImmutabilityAfterSubmit",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase6CInfrastructureValidationTest",
+                          "Test":  "test01_networkSecurityConfigEnforcesNoCleartextTraffic",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase6CInfrastructureValidationTest",
+                          "Test":  "test08_rootProjectNameAndMetadataConsistency",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase6CInfrastructureValidationTest",
+                          "Test":  "test06_dataExtractionAndBackupRulesConfigured",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase6CInfrastructureValidationTest",
+                          "Test":  "test10_gatewayLoggingIsSanitizedAndFreeOfPromptPayloads",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase6CInfrastructureValidationTest",
+                          "Test":  "test03_productionGatewayDegradesSafelyWithoutThrowing",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase6CInfrastructureValidationTest",
+                          "Test":  "test09_productionSigningVariablesConfiguredWithoutHardcodedPasswords",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase6CInfrastructureValidationTest",
+                          "Test":  "test07_appDatabaseVersionAndIntegrity",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase6CInfrastructureValidationTest",
+                          "Test":  "test04_noApiKeysOrSecretsInSourceOrResourceFiles",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase6CInfrastructureValidationTest",
+                          "Test":  "test11_launcherFallbacksAreLosslessWebpAndAdaptiveReferencesRemainPresent",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase6CInfrastructureValidationTest",
+                          "Test":  "test02_gatewayEnvironmentsDefinedWithHttpsTargets",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.Phase6CInfrastructureValidationTest",
+                          "Test":  "test05_manifestEnforcesMinimalPermissionsAndSecurityConfig",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.PhysicsAssessmentRepairPhase2Test",
+                          "Test":  "duplicateVersion9CopyRejectsMigrationWithoutChangingRowsOrVersion",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.PhysicsAssessmentRepairPhase2Test",
+                          "Test":  "cleanVersion9CopyMigratesRepairsOnceAndPreservesProtectedRows",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      },
+                      {
+                          "Class":  "com.example.PhysicsAssessmentRepairPhase2Test",
+                          "Test":  "insufficientPublishedQuestionsDoNotCreatePartialAssessmentLinks",
+                          "Outcome":  "PASS",
+                          "Message":  "",
+                          "ProjectFrames":  ""
+                      }
+                  ],
+    "Notes":  "Targeted isolated retest only. Only selected local regression tests, including portable in-memory/synthetic repair tests. No historical database used, no APK, no publication. Review JSON for private information before upload."
+}

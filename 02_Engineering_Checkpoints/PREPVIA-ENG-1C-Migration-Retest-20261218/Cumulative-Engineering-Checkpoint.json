@@ -1,0 +1,29 @@
+{
+  "milestone": "ENG-RESUME-PREFLIGHT.1C",
+  "status": "FOUR_TEST_REPAIRS_TARGETED_VERIFIED_FULL_SUITE_PENDING",
+  "full_baseline": {
+    "total": 1084,
+    "passed": 1039,
+    "failed": 45
+  },
+  "targeted_retest": {
+    "total": 50,
+    "passed": 48,
+    "failed": 2,
+    "gradle_exit": 1,
+    "original_changed": [],
+    "clone_unexpected_changes": []
+  },
+  "prior_failures_addressed": 4,
+  "newly_discovered_test_cases": 13,
+  "newly_discovered_failure": 1,
+  "outstanding_on_retest": [
+    "Phase4AChemistryContentAuditTest.test09_chemistry_assessment_core_integration_audit",
+    "Phase5IFinalIntegrationValidationTest.test15_unifiedLearningPriority"
+  ],
+  "historical_fixture_candidates": 5,
+  "historical_fixture_hash_matches": 0,
+  "room_version": 15,
+  "production_source_modified": false,
+  "next": "Verify synthetic provenance and rerun unchanged migration cases; investigate startup seeding and exposure scope without changing production or academic status."
+}

@@ -1,0 +1,1 @@
+Separate writer JVM exited; separately launched reader JVM validated signed snapshot/history: PASS

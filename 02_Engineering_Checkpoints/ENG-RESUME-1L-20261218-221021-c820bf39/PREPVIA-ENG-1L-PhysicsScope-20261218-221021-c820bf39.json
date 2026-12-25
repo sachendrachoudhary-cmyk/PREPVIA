@@ -1,0 +1,970 @@
+﻿{
+    "Checkpoint":  "ENG-RESUME-PREFLIGHT.1L",
+    "Red":  {
+                "GradleExit":  1,
+                "Total":  1,
+                "Passed":  0,
+                "Failed":  1,
+                "Cases":  [
+                              {
+                                  "Class":  "com.example.Phase5APhysicsArchitectureValidationTest",
+                                  "Test":  "test30_unifiedLearningPriorityServiceCompatibility",
+                                  "Outcome":  "FAIL",
+                                  "ExceptionType":  "java.lang.AssertionError",
+                                  "ProjectFrames":  "\tat com.example.Phase5APhysicsArchitectureValidationTest$test30_unifiedLearningPriorityServiceCompatibility$1.invokeSuspend(Phase5APhysicsArchitectureValidationTest.kt:481) | \tat com.example.Phase5APhysicsArchitectureValidationTest.test30_unifiedLearningPriorityServiceCompatibility(Phase5APhysicsArchitectureValidationTest.kt:476)"
+                              }
+                          ],
+                "Skipped":  0
+            },
+    "RuntimeCandidateApplied":  true,
+    "Retest":  {
+                   "GradleExit":  0,
+                   "Total":  121,
+                   "Passed":  121,
+                   "Failed":  0,
+                   "Cases":  [
+                                 {
+                                     "Class":  "com.example.Phase5APhysicsArchitectureValidationTest",
+                                     "Test":  "test01_to_03_subjectIdentities",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5APhysicsArchitectureValidationTest",
+                                     "Test":  "test04_to_07_idConventionsAndUniqueness",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5APhysicsArchitectureValidationTest",
+                                     "Test":  "test08_to_10_curriculumHierarchyAndNoOrphans",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5APhysicsArchitectureValidationTest",
+                                     "Test":  "test11_physicsDependencyArchitectureCompatible",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5APhysicsArchitectureValidationTest",
+                                     "Test":  "test12_to_15_formulaUnitDimensionArchitecture",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5APhysicsArchitectureValidationTest",
+                                     "Test":  "test16_to_19_numericalProblemMetadataAndAnswerContracts",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5APhysicsArchitectureValidationTest",
+                                     "Test":  "test20_structuredSolutionStepModel",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5APhysicsArchitectureValidationTest",
+                                     "Test":  "test21_to_22_visualAndGraphSpecifications",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5APhysicsArchitectureValidationTest",
+                                     "Test":  "test23_to_25_assessmentCompatibilityAndNeetScoring",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5APhysicsArchitectureValidationTest",
+                                     "Test":  "test26_to_27_mistakeBookAndDiagnosisCompatibility",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5APhysicsArchitectureValidationTest",
+                                     "Test":  "test28_to_29_spacedRevisionAndProgressCompatibility",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5APhysicsArchitectureValidationTest",
+                                     "Test":  "test30_unifiedLearningPriorityServiceCompatibility",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5APhysicsArchitectureValidationTest",
+                                     "Test":  "test31_to_34_architectureReuse",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5APhysicsArchitectureValidationTest",
+                                     "Test":  "test35_to_39_noDuplicateEngines",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5APhysicsArchitectureValidationTest",
+                                     "Test":  "test40_to_43_preservationOfBioChem540AndPhase4G",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5APhysicsArchitectureValidationTest",
+                                     "Test":  "test44_to_48_scopeBoundariesAndOfflineReliability",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5EPhysicsLearningIntelligenceValidationTest",
+                                     "Test":  "test15_to_16_productionNeet540Unchanged",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5EPhysicsLearningIntelligenceValidationTest",
+                                     "Test":  "test09_to_11_physicsMistakePatterns",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5EPhysicsLearningIntelligenceValidationTest",
+                                     "Test":  "test05_to_08_physicsProgressWithLearningDataAndMistakes",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5EPhysicsLearningIntelligenceValidationTest",
+                                     "Test":  "test17_to_20_unifiedLearningPriorityServiceIntegration",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5EPhysicsLearningIntelligenceValidationTest",
+                                     "Test":  "test24_to_25_unifiedRevisionScheduleWithPhysics",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5EPhysicsLearningIntelligenceValidationTest",
+                                     "Test":  "test12_to_14_architecturalNeet720Readiness",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5EPhysicsLearningIntelligenceValidationTest",
+                                     "Test":  "test21_to_23_prerequisiteFallbackAndNextAction",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5EPhysicsLearningIntelligenceValidationTest",
+                                     "Test":  "test01_to_04_physicsProgressZeroDataSafeDefaults",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5GFullNEET720AssessmentIntegrationValidationTest",
+                                     "Test":  "test01_full720Availability_exactInventoryAndSafety",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5GFullNEET720AssessmentIntegrationValidationTest",
+                                     "Test":  "test02_fallbackSafety_proportionalDiagnosticGeneration",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5GFullNEET720AssessmentIntegrationValidationTest",
+                                     "Test":  "test03_scoringMatrix_authoritativeNeetRules",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5GFullNEET720AssessmentIntegrationValidationTest",
+                                     "Test":  "test04_subjectIsolation_canonicalPrefixesAndNoContamination",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5GFullNEET720AssessmentIntegrationValidationTest",
+                                     "Test":  "test05_questionUniqueness_and_physicsSafety",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5GFullNEET720AssessmentIntegrationValidationTest",
+                                     "Test":  "test06_numericalPhysics_scoringAndEvaluatorRegression",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5GFullNEET720AssessmentIntegrationValidationTest",
+                                     "Test":  "test07_sessionLifecycle_statePersistenceAndNavigation",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5GFullNEET720AssessmentIntegrationValidationTest",
+                                     "Test":  "test08_timerEngine_expiresAtAndAutoSubmit",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5GFullNEET720AssessmentIntegrationValidationTest",
+                                     "Test":  "test09_doubleSubmissionGuards_concurrencyAndIdempotency",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5GFullNEET720AssessmentIntegrationValidationTest",
+                                     "Test":  "test10_resultBreakdown_crossSubjectAndScoreSumFidelity",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5GFullNEET720AssessmentIntegrationValidationTest",
+                                     "Test":  "test11_learningIntelligence_ecosystemIntegrationAndNoDuplicateEngines",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5GFullNEET720AssessmentIntegrationValidationTest",
+                                     "Test":  "test12_dashboardSynchronization_readinessUpdatesWithoutRestart",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5GFullNEET720AssessmentIntegrationValidationTest",
+                                     "Test":  "test13_neet540Preservation_and_jeeInactiveAudit",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                                     "Test":  "test01_full720AssessmentCreation",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                                     "Test":  "test02_actual90_45_45_distribution",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                                     "Test":  "test03_questionUniquenessAndProvenance",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                                     "Test":  "test04_playerStatePersistence",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                                     "Test":  "test05_timerAndRestoration",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                                     "Test":  "test06_manualSubmission",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                                     "Test":  "test07_autoSubmission",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                                     "Test":  "test08_idempotencyAndConcurrency",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                                     "Test":  "test09_scoringValidation",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                                     "Test":  "test10_subjectWiseResultValidation",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                                     "Test":  "test11_resultReview",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                                     "Test":  "test12_mistakeBookPropagation",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                                     "Test":  "test13_progressIntelligence",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                                     "Test":  "test14_spacedRevision",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                                     "Test":  "test15_unifiedLearningPriority",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                                     "Test":  "test16_nextBestAction",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                                     "Test":  "test17_720DashboardSynchronization",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                                     "Test":  "test18_540Preservation",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                                     "Test":  "test19_offlineValidation",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                                     "Test":  "test20_databaseIntegrity",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                                     "Test":  "test21_uiAccessibilityValidation",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test01_batch3_chapter_presence",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test02_chapter_identity_and_level_label",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test03_concept_identity_and_prefixes",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test04_question_inventory",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test05_unique_question_ids",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test06_active_inactive_filtering",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test07_structural_question_exclusion",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test08_formula_integrity_and_grounding",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test09_dimensional_integrity",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test10_numerical_answer_correctness",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test11_unit_handling",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test12_option_distractor_separation",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test13_mcq_answer_uniqueness",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test14_explanations_substantial",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test15_source_evidence_provenance",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test16_content_claims_supported",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test17_revision_cards_present",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test18_dependency_dag_integrity",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test19_assessment_integration",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test20_physics_only_assessment_execution",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test21_mistake_diagnosis_integration",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test22_progress_intelligence_computation",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test23_spaced_revision_integration",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test24_unified_learning_priority_ranking",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test25_neet720_assessment_creation",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test26_neet720_distribution_validation",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test27_neet540_preservation",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test28_offline_persistence_and_idempotency",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test29_regression_safety_batches_1_and_2",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                                     "Test":  "test30_final_inventory_reconciliation",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test01_unifiedStudentLearningStateValidation",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test02_crossSubjectSubjectIsolation",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test03_conceptMasteryLifecycle",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test04_chapterMasteryProgression",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test05_mistakeIntelligenceEngine",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test06_repeatedMistakeEscalation",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test07_prerequisiteWeaknessPropagation",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test08_spacedRevisionScheduling",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test09_unifiedLearningPriorityRanking",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test10_priorityFairnessAndAntiBias",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test11_nextBestActionDeterminism",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test12_dailyLearningPlanGeneration",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test13_zeroDataStudentHandling",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test14_partialDataStudentHandling",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test15_crossSubjectStudentHandling",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test16_full720AssessmentFeedbackLoop",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test17_scoreVsLearningReadinessDistinction",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test18_confidenceCalibrationSafety",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test19_unifiedDashboardConsistency",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test20_neet540ContinuityAndPreservation",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test21_twoCycleAdaptiveFeedbackLoop",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test22_mistakeRecoveryLifecycle",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test23_reactivePropagation",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test24_offlineFirstOperation",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test25_databaseIntegrityAndForeignKeys",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test26_performanceAndScaleVerification",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test27_numericalAndCategoricalAccuracy",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                                     "Test":  "test28_regressionSafetyAcrossAllPhases",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.PrepviaAssessmentExamRoutingRegressionTest",
+                                     "Test":  "mainAdvancedAndNeetAreDisjoint",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.PrepviaAssessmentExamRoutingRegressionTest",
+                                     "Test":  "wrongSubjectAndUnpublishedDefinitionsStayHidden",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.PrepviaNeetBiologyIsolationRegressionTest",
+                                     "Test":  "jeeOnlyActivityCannotRaiseNeetBiologyReadiness",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.PrepviaNeetBiologyIsolationRegressionTest",
+                                     "Test":  "canonicalBiologyCurriculumExcludesOtherSubjects",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 },
+                                 {
+                                     "Class":  "com.example.PrepviaNeetBiologyIsolationRegressionTest",
+                                     "Test":  "biologyResultRequiresExactSubjectAndNeetExam",
+                                     "Outcome":  "PASS",
+                                     "ExceptionType":  "",
+                                     "ProjectFrames":  ""
+                                 }
+                             ],
+                   "Skipped":  0
+               },
+    "Comparison":  {
+                       "PriorCount":  121,
+                       "ChangedOutcomes":  [
+                                               {
+                                                   "ID":  "com.example.Phase5APhysicsArchitectureValidationTest|test30_unifiedLearningPriorityServiceCompatibility",
+                                                   "Before":  "FAIL",
+                                                   "After":  "PASS"
+                                               },
+                                               {
+                                                   "ID":  "com.example.Phase5APhysicsArchitectureValidationTest|test44_to_48_scopeBoundariesAndOfflineReliability",
+                                                   "Before":  "FAIL",
+                                                   "After":  "PASS"
+                                               },
+                                               {
+                                                   "ID":  "com.example.Phase5EPhysicsLearningIntelligenceValidationTest|test17_to_20_unifiedLearningPriorityServiceIntegration",
+                                                   "Before":  "FAIL",
+                                                   "After":  "PASS"
+                                               },
+                                               {
+                                                   "ID":  "com.example.Phase5GFullNEET720AssessmentIntegrationValidationTest|test13_neet540Preservation_and_jeeInactiveAudit",
+                                                   "Before":  "FAIL",
+                                                   "After":  "PASS"
+                                               },
+                                               {
+                                                   "ID":  "com.example.Phase5IFinalIntegrationValidationTest|test15_unifiedLearningPriority",
+                                                   "Before":  "FAIL",
+                                                   "After":  "PASS"
+                                               },
+                                               {
+                                                   "ID":  "com.example.Phase5JPhysicsClass12ContentValidationTest|test27_neet540_preservation",
+                                                   "Before":  "FAIL",
+                                                   "After":  "PASS"
+                                               },
+                                               {
+                                                   "ID":  "com.example.Phase5JPhysicsClass12ContentValidationTest|test30_final_inventory_reconciliation",
+                                                   "Before":  "FAIL",
+                                                   "After":  "PASS"
+                                               }
+                                           ],
+                       "MissingPrior":  [
+
+                                        ],
+                       "DuplicateCurrentIDs":  [
+
+                                               ]
+                   },
+    "OriginalChanged":  [
+
+                        ],
+    "BaselineCloneChanged":  [
+
+                             ],
+    "CandidateUnexpectedChanges":  [
+
+                                   ],
+    "CandidatePatch":  [
+                           {
+                               "Path":  "app/src/test/java/com/example/Phase5APhysicsArchitectureValidationTest.kt",
+                               "Before":  "703194D1DF587806EC6468BB35956A422BB9CB44CC67A7217AEB42CEEE2F3496",
+                               "After":  "CE62D2316AE9C8241E8103A0E9944A2012DB045919931D50948573CA5FBBB474",
+                               "Kind":  "TEST"
+                           },
+                           {
+                               "Path":  "app/src/test/java/com/example/Phase5EPhysicsLearningIntelligenceValidationTest.kt",
+                               "Before":  "9F10E720645A37C277F96293CC2E9DCE83BE8C74C0C507ED5E3BE6D1A5A343FC",
+                               "After":  "820684FEDFD7639F55DD9B9F7236C02A9323B6FC1393086299ACA5CCED6EE49C",
+                               "Kind":  "TEST"
+                           },
+                           {
+                               "Path":  "app/src/test/java/com/example/Phase5GFullNEET720AssessmentIntegrationValidationTest.kt",
+                               "Before":  "C4BD6AC1A6AA11627FCFE725597CBCA76D9F2B3B040D0B89A48148E13037EBD5",
+                               "After":  "BB762CB54A12F7D561B1EA4563CFF839CD391042E618ACCDE7BB3E27019DED3C",
+                               "Kind":  "TEST"
+                           },
+                           {
+                               "Path":  "app/src/test/java/com/example/Phase5IFinalIntegrationValidationTest.kt",
+                               "Before":  "47A2F137BD1305586C7335F57253F129CED439D6D8611119326A5265B1858D0B",
+                               "After":  "5E985538AED3F95D26874D55679D15E5E0935F9C331356263A36501972BFE7F7",
+                               "Kind":  "TEST"
+                           },
+                           {
+                               "Path":  "app/src/test/java/com/example/Phase5JPhysicsClass12ContentValidationTest.kt",
+                               "Before":  "387B760610B00385E95317A728A134353B5B7F0FAF9B9D5129062112CFDCD063",
+                               "After":  "C386C80A46850C33340BBF0BA76D8D8DEA23A22A024BF37AB1D5FE1F1EF008DC",
+                               "Kind":  "TEST"
+                           },
+                           {
+                               "Path":  "app/src/main/java/com/example/data/repository/UnifiedLearningPriorityService.kt",
+                               "Before":  "58EDDA5C8CF4E31FBA4031A78184960413C4A9D45628D79C80BA152637F192CF",
+                               "After":  "B9DE1D755592C3160A48D9500A63D75CCD4721E0933761407A64D261AE423B47",
+                               "Kind":  "RUNTIME"
+                           }
+                       ],
+    "Notes":  "Five historical test files reconciled to canonical current scope; one conditional runtime patch. Expected 121 prior IDs. No new test IDs. No historical/live database, APK, activation, publication or production change."
+}

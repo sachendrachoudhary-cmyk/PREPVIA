@@ -1,0 +1,18 @@
+{
+  "NEET2015-2018": "No newly recovered official CBSE booklet/key. Unconfirmed origin held.",
+  "NEET2019-2023": "Prior key authorities reused for code/number evidence only; no new booklet. E1 sample only, no exhaustive variant search.",
+  "NEET2022": "Key page date not stated; no session assumption.",
+  "JEE2021-2023": "Four official key files, five session bindings. No recorded question IDs; item identity or key transfer unavailable. Two 2022 keys explicitly provisional final.",
+  "All": "No historical attribution change; no exact, rights, label, teacher, academic, eligibility or release approval.",
+  "P3ClaimYearCounts": {
+    "2015": 1,
+    "2016": 3,
+    "2017": 1,
+    "2018": 4,
+    "2019": 10,
+    "2020": 13,
+    "2021": 23,
+    "2022": 9,
+    "2023": 8
+  }
+}

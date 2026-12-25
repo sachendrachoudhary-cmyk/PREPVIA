@@ -1,0 +1,50 @@
+[
+  {
+    "File": "Notice_20210307224455.pdf",
+    "SHA256": "4ED84D2840A53330A63262D187EF9F2BC45F483E815274C83D202979C9DB06BE",
+    "Bytes": 126563,
+    "Exam": "JEE Main",
+    "Year": 2021,
+    "PDFPages": 78,
+    "KeyStatus": "FINAL",
+    "OfficialURL": "https://nta.ac.in/Download/Notice/Notice_20210307224455.pdf",
+    "Acquisition": "OWNER_DOWNLOADED_ORIGINAL_FILENAME",
+    "PublisherDigitalSignatureValidated": false
+  },
+  {
+    "File": "2022070665.pdf",
+    "SHA256": "5DCC37033205CC69714D08514A9BC7C819CD80700A07C67E3709EABB704C41A4",
+    "Bytes": 60644,
+    "Exam": "JEE Main",
+    "Year": 2022,
+    "PDFPages": 13,
+    "KeyStatus": "PROVISIONAL_FINAL",
+    "OfficialURL": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2022/07/2022070665.pdf",
+    "Acquisition": "OWNER_DOWNLOADED_ORIGINAL_FILENAME",
+    "PublisherDigitalSignatureValidated": false
+  },
+  {
+    "File": "2022080776.pdf",
+    "SHA256": "A6FC2F3D8FBD1BB5A4BBE6C3D20683D1CDDF082A46EC33FC156E7EC1E88FAB32",
+    "Bytes": 57183,
+    "Exam": "JEE Main",
+    "Year": 2022,
+    "PDFPages": 11,
+    "KeyStatus": "PROVISIONAL_FINAL",
+    "OfficialURL": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2022/08/2022080776.pdf",
+    "Acquisition": "OWNER_DOWNLOADED_ORIGINAL_FILENAME",
+    "PublisherDigitalSignatureValidated": false
+  },
+  {
+    "File": "2023020697.pdf",
+    "SHA256": "54D7A2AF9EFC68B3AF26DCE84FC5185B552D922BB5CB1345A2E1B913C261AF0D",
+    "Bytes": 277512,
+    "Exam": "JEE Main",
+    "Year": 2023,
+    "PDFPages": 12,
+    "KeyStatus": "FINAL",
+    "OfficialURL": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2023/02/2023020697.pdf",
+    "Acquisition": "OWNER_DOWNLOADED_ORIGINAL_FILENAME",
+    "PublisherDigitalSignatureValidated": false
+  }
+]

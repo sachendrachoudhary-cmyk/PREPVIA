@@ -1,0 +1,30 @@
+{
+  "milestone": "ENG-RESUME-PREFLIGHT.1D",
+  "status": "1C_ACCEPTED_1D_TEST_CONTRACT_REPAIR_PREPARED_NOT_EXECUTED",
+  "room_version": 15,
+  "fresh_full_baseline": {
+    "total": 1084,
+    "passed": 1039,
+    "failed": 45
+  },
+  "targeted_1B": {
+    "total": 50,
+    "pass": 48,
+    "fail": 2,
+    "four_prior_failures_addressed": 4
+  },
+  "migration_1C": {
+    "gate_pass": 1,
+    "migration_pass": 5,
+    "migration_fail": 0,
+    "original_manifest_absent": true,
+    "fixture_changed": [],
+    "source_changed": []
+  },
+  "candidate_1D_test_files": 4,
+  "candidate_1D_previous_failed_cases": 12,
+  "production_unchanged": true,
+  "new_academic_approved": 0,
+  "new_academic_published": 0,
+  "next": "Execute isolated four-class retest; inspect remaining true failures; full regression pending."
+}

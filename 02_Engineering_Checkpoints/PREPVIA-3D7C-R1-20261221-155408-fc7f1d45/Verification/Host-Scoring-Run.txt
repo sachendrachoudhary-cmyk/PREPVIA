@@ -1,0 +1,22 @@
+PASS digestChangesWithAnswerAndTime
+PASS advancedPairRejectsWrongIdentity
+PASS mainAllBlank
+PASS mainAllCorrect
+PASS mainWrongNegative
+PASS numericZeroAndNegative
+PASS blankEvidenceDistinguished
+PASS advancedPartialAndPenalty
+PASS advancedNumericInclusiveAndNoPenalty
+PASS deterministicResponseOrder
+PASS immutableResults
+PASS duplicateRejected
+PASS unknownQuestionRejected
+PASS foreignResponseRejected
+PASS wrongLearnerOrHashRejected
+PASS openOrForgedStatusRejected
+PASS clockAndDeadlineRejected
+PASS autoSubmitAndBoundary
+PASS malformedTypedRowsRejected
+PASS advancedCombined
+PASS mainCannotCombine
+TOTAL 21/21 PASS

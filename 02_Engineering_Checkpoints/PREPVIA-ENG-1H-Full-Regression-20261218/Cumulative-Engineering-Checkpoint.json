@@ -1,0 +1,45 @@
+{
+  "milestone": "ENG-RESUME-PREFLIGHT.1H",
+  "status": "1G_ISOLATED_ACCEPTED_1H_FULL_REGRESSION_PREPARED_NOT_EXECUTED",
+  "room_version": 15,
+  "full_baseline": {
+    "total": 1084,
+    "passed": 1039,
+    "failed": 45
+  },
+  "original_targeted_pass": 19,
+  "original_initialization_errors_removed": 2,
+  "original_open": 24,
+  "new_open": 1,
+  "1F": {
+    "red_assertion_failures": 3,
+    "green_pass": 4,
+    "biology_concepts_before": 214,
+    "biology_concepts_after": 149,
+    "jee_attempt_marks_before": 72,
+    "jee_attempt_marks_after": 0,
+    "source_changes": []
+  },
+  "1G": {
+    "candidate_source_files": 1,
+    "new_routing_tests": 2,
+    "read_only_recovery_probe": 1,
+    "expected_green_tests": 7,
+    "activation_authorized": false,
+    "red_fail": 2,
+    "green_pass": 7,
+    "main_assessment_definitions": 10,
+    "advanced_assessment_definitions": 1,
+    "neet_assessment_definitions": 20,
+    "missing_definitions": 31,
+    "capacity_only": 18,
+    "outside_current_route": 11,
+    "personalized_hold": 1,
+    "pyq_provenance_hold": 1,
+    "source_changes": []
+  },
+  "academic_new_approved": 0,
+  "academic_new_published": 0,
+  "active_source_modified": false,
+  "next": "Run full isolated candidate regression with previously verified synthetic fixtures; reconcile exact historical IDs and unexplained newly failing/missing records. No activation or active source changes."
+}

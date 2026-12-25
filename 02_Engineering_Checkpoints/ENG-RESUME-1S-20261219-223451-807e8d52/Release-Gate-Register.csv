@@ -1,0 +1,10 @@
+Gate,Status,Evidence,Required
+ENG-FULL,1R1-VERIFIED-WITH-TWO-HOLDS,"1106/1108, exact expected outcomes, 0 skip, fixture safety pass",No repeated regression until meaningful change; two known held tests remain
+ENG-SEAL,PRIOR-1O-VERIFIED-NEW-1S-PENDING,1O 403-member seal; 1R1 exact consolidated delta 37 files,Seal latest 1R1 clone locally to preserve 403 paths
+ACAD-ASMT,BLOCKED,31 held definitions; 18 chemistry/13 biology; two failing IDs,"Reconcile exact chapter IDs, approved question inventory and exact allocations; no activation until approved"
+ACAD-PYQ,BLOCKED,Frozen contract passes; 32 raw physics mapping rows over 16 IDs,"Verify source paper, answer key, exact item and rights; review conflicting/duplicate claims without deletion"
+ENG-PROVENANCE,BOUNDED-1P-1R1-VERIFIED,Legacy assessment and broader source-status presentation safeguards pass full suite,"Independent item/source review, broader raw metadata consumers and DEV visual checks remain open"
+ACAD-SCHOLAR,WAITING-REVIEW-OUTPUTS,No new independent approval recorded in engineering ledger,"Intake expert evidence by exact item ID and revision hash; adjudicate, fix draft, re-review; no production import"
+ENG-PROMOTE,NOT-AUTHORIZED,Conditional regression only; 32 tracked deltas and 5 probes,Review accepted delta and restore plan; require explicit approval before active change
+DEV-RELEASE,PENDING,No new APK or device acceptance for current candidate,Controlled DEV build/signature and phone validation only after approval; no public distribution
+PUBLIC-RELEASE,BLOCKED,All above gates unresolved,Full release audit and owner authorization

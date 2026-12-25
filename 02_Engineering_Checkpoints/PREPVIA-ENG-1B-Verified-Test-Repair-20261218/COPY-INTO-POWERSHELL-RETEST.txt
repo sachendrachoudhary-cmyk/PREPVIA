@@ -1,0 +1,122 @@
+& {
+$ErrorActionPreference = 'Stop'
+$Kit = (Get-Location).Path
+$Project = Join-Path $env:USERPROFILE 'Downloads\PREPVIA-Sunday-Dev-20261208-175609'
+$OutputRoot = 'D:\PREPVIA\02_Engineering_Checkpoints'
+$Project = (Resolve-Path -LiteralPath $Project).Path
+$OutputRoot = (Resolve-Path -LiteralPath $OutputRoot).Path
+$jbr = 'C:\Program Files\Android\Android Studio\jbr'
+$sdk = Join-Path $env:LOCALAPPDATA 'Android\Sdk'
+$cache = Join-Path $env:LOCALAPPDATA 'PREPVIA-C8-Restore-8d464dc4d86f\gradle-home'
+foreach ($p in @($jbr,$sdk,$cache)) { if (!(Test-Path -LiteralPath $p -PathType Container)) { throw "Required tool directory missing: $p" } }
+function Hash([string]$p) { (Get-FileHash -LiteralPath $p -Algorithm SHA256).Hash }
+function Relative([string]$p) {
+  if ($p -notmatch '^[A-Za-z0-9._/-]+$' -or $p -match '(^|/)\.\.(/|$)' -or $p.StartsWith('/')) { throw "Unsafe path: $p" }
+  return $p.Replace('/','\')
+}
+$inventory = @(Import-Csv -LiteralPath (Join-Path $Kit 'Artifact-Inventory-SHA256.csv'))
+foreach ($r in $inventory) {
+  if ((Hash (Join-Path $Kit (Relative $r.Path))) -ne $r.SHA256) { throw "Kit hash mismatch: $($r.Path)" }
+}
+$source = @(Import-Csv -LiteralPath (Join-Path $Kit 'Source-Preimage.csv'))
+$patch = @(Import-Csv -LiteralPath (Join-Path $Kit 'Patch-Manifest.csv'))
+if ($source.Count -ne 398 -or $patch.Count -ne 4) { throw 'Unexpected manifest sizes.' }
+foreach ($r in $source) {
+  $p = Join-Path $Project (Relative $r.Path)
+  if ((Hash $p) -ne $r.SHA256) { throw "Active source differs from verified preflight: $($r.Path). Stop and report." }
+}
+foreach ($r in $patch) {
+  if ($r.Path -notlike 'app/src/test/java/com/example/*.kt') { throw 'Patch is not test source.' }
+  if ((Hash (Join-Path $Project (Relative $r.Path))) -ne $r.Before -or (Hash (Join-Path (Join-Path $Kit 'patch') (Relative $r.Path))) -ne $r.After) { throw "Patch pre/post hash mismatch: $($r.Path)" }
+}
+$stamp = (Get-Date -Format 'yyyyMMdd-HHmmss') + '-' + ([guid]::NewGuid().ToString('N').Substring(0,8))
+$work = Join-Path $OutputRoot "ENG-RESUME-1B-$stamp"
+$stage = Join-Path $work 'Isolated-Project'
+New-Item -ItemType Directory -Path $stage -ErrorAction Stop | Out-Null
+foreach ($r in $source) {
+  $rel = Relative $r.Path
+  $dest = Join-Path $stage $rel
+  New-Item -ItemType Directory -Path (Split-Path -Parent $dest) -Force | Out-Null
+  Copy-Item -LiteralPath (Join-Path $Project $rel) -Destination $dest
+  if ((Hash $dest) -ne $r.SHA256) { throw "Isolated copy hash mismatch: $rel" }
+}
+# The two held source files stay on this PC, in this local-only test clone.
+# Do not copy signing keys, Google configuration, live DB, .env or local.properties.
+$template = Join-Path $Project '.env.example'
+if (Test-Path -LiteralPath $template -PathType Leaf) {
+  Copy-Item -LiteralPath $template -Destination (Join-Path $stage '.env.example')
+  if ((Hash $template) -ne (Hash (Join-Path $stage '.env.example'))) { throw 'Template copy mismatch' }
+}
+foreach ($r in $patch) {
+  $rel = Relative $r.Path
+  Copy-Item -LiteralPath (Join-Path (Join-Path $Kit 'patch') $rel) -Destination (Join-Path $stage $rel) -Force
+  if ((Hash (Join-Path $stage $rel)) -ne $r.After) { throw "Patch application mismatch: $rel" }
+}
+# Detect original source changes, and confirm no production source edits in clone.
+$expected = @{}; foreach ($r in $source) { $expected[$r.Path] = $r.SHA256 }; foreach($r in $patch) { $expected[$r.Path] = $r.After }
+foreach ($r in $source) {
+  if ((Hash (Join-Path $stage (Relative $r.Path))) -ne $expected[$r.Path]) { throw "Clone validation failed: $($r.Path)" }
+}
+# Retest all methods in the four affected classes (not just failing methods).
+$names = @('JAVA_HOME','ANDROID_HOME','ANDROID_SDK_ROOT','GRADLE_USER_HOME','KEYSTORE_PATH','STORE_PASSWORD','KEY_ALIAS','KEY_PASSWORD','ACE_V10_FIXTURE','ACE_V11_FIXTURE','ACE_V12_FIXTURE','ACE_V13_FIXTURE','ACE_V14_FIXTURE')
+$old = @{}; foreach($n in $names) { $old[$n] = [Environment]::GetEnvironmentVariable($n,'Process') }
+$env:JAVA_HOME=$jbr; $env:ANDROID_HOME=$sdk; $env:ANDROID_SDK_ROOT=$sdk; $env:GRADLE_USER_HOME=$cache
+foreach ($n in ($names | Select-Object -Skip 4)) { [Environment]::SetEnvironmentVariable($n,$null,'Process') }
+$gradleArgs = @(':app:testDebugUnitTest','--offline','--rerun-tasks','--console=plain','--no-configuration-cache')
+foreach ($r in $patch) { $gradleArgs += @('--tests',"$($r.Class).*") }
+$started = [DateTime]::UtcNow
+$exit = $null
+Push-Location $stage
+try {
+  $ErrorActionPreference = 'Continue'
+  & .\gradlew.bat @gradleArgs 2>&1 | Tee-Object -FilePath (Join-Path $work 'Gradle-Local-Only.log')
+  $exit = $LASTEXITCODE
+} finally {
+  Pop-Location
+  $ErrorActionPreference = 'Stop'
+  foreach ($n in $names) { [Environment]::SetEnvironmentVariable($n,$old[$n],'Process') }
+}
+$cases = @()
+$testDir = Join-Path $stage 'app\build\test-results\testDebugUnitTest'
+if (Test-Path -LiteralPath $testDir) {
+  foreach ($f in Get-ChildItem -LiteralPath $testDir -Filter 'TEST-*.xml' -File | Where-Object {$_.LastWriteTimeUtc -ge $started}) {
+    [xml]$xml = Get-Content -LiteralPath $f.FullName -Raw
+    foreach ($tc in $xml.SelectNodes('//testcase')) {
+      $bad = $tc.SelectSingleNode('failure')
+      if (!$bad) { $bad = $tc.SelectSingleNode('error') }
+      $state = if ($bad) {'FAIL'} elseif ($tc.SelectSingleNode('skipped')) {'SKIP'} else {'PASS'}
+      $message = if ($bad) { [string]$bad.GetAttribute('message') } else { '' }
+      $frames = if ($bad) { @( ([string]$bad.InnerText -split '\r?\n') | Where-Object { $_ -match '^\s*at com\.example\.' } | Select-Object -First 6) -join ' | ' } else { '' }
+      $cases += [pscustomobject]@{Class=[string]$tc.classname;Test=[string]$tc.name;Outcome=$state;Message=$message;ProjectFrames=$frames}
+    }
+  }
+}
+# Candidate metadata ONLY. Do not copy, open through SQLite or run these migrations yet.
+$fixtureRoot = Join-Path $env:USERPROFILE 'Downloads\PREPVIA-Launch-Backups\ACE-Core10J-20261214-185524'
+$fixtures = @()
+if (Test-Path -LiteralPath $fixtureRoot -PathType Container) {
+  $manifestNames = @(Get-ChildItem -LiteralPath $fixtureRoot -File | Where-Object {$_.Extension -in @('.csv','.json','.md','.txt','.sha256')} | Select-Object -ExpandProperty Name)
+  foreach ($v in 10..14) {
+    $name = "Synthetic-V$v.db"; $p = Join-Path $fixtureRoot $name
+    if (Test-Path -LiteralPath $p -PathType Leaf) {
+      $item = Get-Item -LiteralPath $p; $sha = Hash $p
+      # Only report whether the name and computed hash occur on the same line in historical metadata.
+      $matches = @()
+      foreach ($m in $manifestNames) {
+        if (Select-String -LiteralPath (Join-Path $fixtureRoot $m) -SimpleMatch $name | Where-Object {$_.Line -match [regex]::Escape($sha)} | Select-Object -First 1) { $matches += $m }
+      }
+      $fixtures += [pscustomobject]@{Version=$v;Name=$name;Bytes=$item.Length;SHA256=$sha;ManifestMatches=$matches;WalPresent=(Test-Path -LiteralPath ($p+'-wal'));ShmPresent=(Test-Path -LiteralPath ($p+'-shm'))}
+    }
+  }
+} else { $manifestNames = @() }
+$changed = @(); $cloneChanged = @()
+foreach($r in $source) {
+  if ((Hash (Join-Path $Project (Relative $r.Path))) -ne $r.SHA256) { $changed += $r.Path }
+  if ((Hash (Join-Path $stage (Relative $r.Path))) -ne $expected[$r.Path]) { $cloneChanged += $r.Path }
+}
+$report = [ordered]@{Checkpoint='ENG-RESUME-PREFLIGHT.1B';GradleExit=$exit;Total=$cases.Count;Passed=@($cases|Where-Object Outcome -eq 'PASS').Count;Failed=@($cases|Where-Object Outcome -eq 'FAIL').Count;Skipped=@($cases|Where-Object Outcome -eq 'SKIP').Count;OriginalSourceChanged=$changed;CloneSourceUnexpectedChanges=$cloneChanged;PatchFiles=$patch;TestCases=$cases;FixtureFolder='ACE-Core10J-20261214-185524';FixtureManifestNames=$manifestNames;CandidateFixtures=$fixtures;Notes='Targeted isolated retest only. No migration tests, no APK, no publication, no database copied or exported. Review JSON for private information before upload.'}
+$receipt = Join-Path $work "PREPVIA-ENG-1B-Retest-$stamp.json"
+$report | ConvertTo-Json -Depth 8 | Set-Content -LiteralPath $receipt -Encoding UTF8
+[pscustomobject]@{GradleExit=$exit;Total=$report.Total;Passed=$report.Passed;Failed=$report.Failed;Skipped=$report.Skipped;OriginalChanged=$changed.Count;CloneUnexpectedChanges=$cloneChanged.Count;FixtureCandidates=$fixtures.Count;Result=$receipt} | Format-List
+Write-Host 'Review JSON and upload only the receipt. Keep clone, DB files, credentials and full log LOCAL.' -ForegroundColor Green
+}

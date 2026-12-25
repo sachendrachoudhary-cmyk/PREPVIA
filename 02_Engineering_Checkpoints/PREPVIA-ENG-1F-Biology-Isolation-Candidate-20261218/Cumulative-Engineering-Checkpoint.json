@@ -1,0 +1,33 @@
+{
+  "milestone": "ENG-RESUME-PREFLIGHT.1F",
+  "status": "1E_OBSERVATION_ACCEPTED_SEPARATE_CANDIDATE_PREPARED_RUNTIME_PENDING",
+  "room_version": 15,
+  "full_baseline": {
+    "total": 1084,
+    "passed": 1039,
+    "failed": 45
+  },
+  "targeted_original_pass": 19,
+  "initialization_errors_eliminated": 2,
+  "original_unresolved": 24,
+  "new_failure": 1,
+  "scope_observation_rows": 94,
+  "seeded_inventory": {
+    "chapters": 107,
+    "concepts": 353,
+    "raw_questions": 568,
+    "eligible": 565
+  },
+  "defects": {
+    "missing_legacy_defaults": 31,
+    "biology_concepts_observed": 214,
+    "biology_concepts_canonical": 149,
+    "jee_only_biology_projected_marks": 72
+  },
+  "candidate_source_files": 1,
+  "candidate_new_tests": 3,
+  "original_production_modified": false,
+  "new_approved_mcqs": 0,
+  "new_published_mcqs": 0,
+  "next": "Red-green isolated candidate retest; adjudicate remaining defects; full regression and active integration gated."
+}

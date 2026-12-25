@@ -1,0 +1,105 @@
+& {
+$ErrorActionPreference = 'Stop'
+$Kit = (Get-Location).Path
+$Root = 'D:\PREPVIA\02_Engineering_Checkpoints'
+$Project = Join-Path $env:USERPROFILE 'Downloads\PREPVIA-Sunday-Dev-20261208-175609'
+$Clone = Join-Path $Root 'ENG-RESUME-1B-20261218-140359-a6aa848c\Isolated-Project'
+$FixtureRoot = Join-Path $env:USERPROFILE 'Downloads\PREPVIA-Launch-Backups\ACE-Core10J-20261214-185524'
+$jbr = 'C:\Program Files\Android\Android Studio\jbr'
+$sdk = Join-Path $env:LOCALAPPDATA 'Android\Sdk'
+$cache = Join-Path $env:LOCALAPPDATA 'PREPVIA-C8-Restore-8d464dc4d86f\gradle-home'
+function Hash([string]$p) { (Get-FileHash -LiteralPath $p -Algorithm SHA256).Hash }
+function Rel([string]$p) {
+    if ($p -notmatch '^[A-Za-z0-9._/-]+$' -or $p -match '(^|/)\.\.(/|$)' -or $p.StartsWith('/')) { throw 'Unsafe manifest path' }
+    $p.Replace('/','\')
+}
+foreach ($p in @($Root,$Project,$Clone,$FixtureRoot,$jbr,$sdk,$cache)) {
+    if (!(Test-Path -LiteralPath $p -PathType Container)) { throw "Required directory missing: $p" }
+}
+foreach ($r in Import-Csv -LiteralPath (Join-Path $Kit 'Artifact-Inventory-SHA256.csv')) {
+    if ((Hash (Join-Path $Kit (Rel $r.Path))) -ne $r.SHA256) { throw "Kit hash mismatch: $($r.Path)" }
+}
+$src = @(Import-Csv -LiteralPath (Join-Path $Kit 'Source-Preimage.csv'))
+$fixtures = @(Import-Csv -LiteralPath (Join-Path $Kit 'Fixture-Candidates.csv'))
+if ($src.Count -ne 398 -or $fixtures.Count -ne 5) { throw 'Unexpected manifest count' }
+foreach ($r in $src) {
+    if ((Hash (Join-Path $Project (Rel $r.Path))) -ne $r.SHA256 -or (Hash (Join-Path $Clone (Rel $r.Path))) -ne $r.CloneSHA256) { throw "Source preimage mismatch: $($r.Path)" }
+}
+foreach($r in $fixtures) {
+    if ($r.Version -notin @('10','11','12','13','14') -or $r.Name -ne "Synthetic-V$($r.Version).db") { throw 'Invalid fixture metadata' }
+    $p = Join-Path $FixtureRoot $r.Name
+    if ((Get-Item -LiteralPath $p).Length -ne [long]$r.Bytes -or (Hash $p) -ne $r.SHA256 -or (Test-Path -LiteralPath ($p+'-wal')) -or (Test-Path -LiteralPath ($p+'-shm'))) { throw "Fixture mismatch or live sidecar: $($r.Name)" }
+}
+Write-Host 'Historical fixture ORIGINAL manifest not available. Use only if this is the known synthetic-only backup.' -ForegroundColor Yellow
+Write-Host $FixtureRoot
+if ((Read-Host 'Type SYNTHETIC ONLY to confirm this is not a live/student database') -cne 'SYNTHETIC ONLY') { Write-Host 'Stopped. No migration performed.'; return }
+$stamp = (Get-Date -Format 'yyyyMMdd-HHmmss') + '-' + ([guid]::NewGuid().ToString('N').Substring(0,8))
+$work = Join-Path $Root "ENG-RESUME-1C-$stamp"
+New-Item -ItemType Directory -Path $work | Out-Null
+$probeSrc = Join-Path $Kit 'probe\PrepviaHistoricalFixtureSafetyTest.kt'
+$probeDst = Join-Path $Clone 'app\src\test\java\com\example\PrepviaHistoricalFixtureSafetyTest.kt'
+if (Test-Path -LiteralPath $probeDst) {
+    if ((Hash $probeDst) -ne (Hash $probeSrc)) { throw 'Existing probe differs; stopped' }
+} else { Copy-Item -LiteralPath $probeSrc -Destination $probeDst }
+if ((Hash $probeDst) -ne (Hash $probeSrc)) { throw 'Probe hash mismatch' }
+$names = @('JAVA_HOME','ANDROID_HOME','ANDROID_SDK_ROOT','GRADLE_USER_HOME','KEYSTORE_PATH','STORE_PASSWORD','KEY_ALIAS','KEY_PASSWORD','ACE_V10_FIXTURE','ACE_V11_FIXTURE','ACE_V12_FIXTURE','ACE_V13_FIXTURE','ACE_V14_FIXTURE')
+$old = @{}; foreach ($n in $names) { $old[$n] = [Environment]::GetEnvironmentVariable($n,'Process') }
+$env:JAVA_HOME=$jbr; $env:ANDROID_HOME=$sdk; $env:ANDROID_SDK_ROOT=$sdk; $env:GRADLE_USER_HOME=$cache
+foreach ($n in ($names | Select-Object -Skip 4)) { [Environment]::SetEnvironmentVariable($n,$null,'Process') }
+foreach ($r in $fixtures) { [Environment]::SetEnvironmentVariable("ACE_V$($r.Version)_FIXTURE",(Join-Path $FixtureRoot $r.Name),'Process') }
+function Run-Selected([string]$label,[string[]]$filters) {
+    $argsList = @(':app:testDebugUnitTest','--offline','--rerun-tasks','--console=plain','--no-configuration-cache')
+    foreach($t in $filters) { $argsList += @('--tests',$t) }
+    $started = [DateTime]::UtcNow
+    $ErrorActionPreference = 'Continue'
+    & .\gradlew.bat @argsList 2>&1 | Tee-Object -FilePath (Join-Path $work "$label-Local-Only.log") | Out-Host
+    $exitCode = $LASTEXITCODE
+    $ErrorActionPreference = 'Stop'
+    $cases = @()
+    $testDir = Join-Path $Clone 'app\build\test-results\testDebugUnitTest'
+    if (Test-Path -LiteralPath $testDir) {
+        foreach ($f in Get-ChildItem -LiteralPath $testDir -Filter 'TEST-*.xml' -File | Where-Object {$_.LastWriteTimeUtc -ge $started}) {
+            [xml]$x = Get-Content -LiteralPath $f.FullName -Raw
+            foreach ($tc in $x.SelectNodes('//testcase')) {
+                $bad = $tc.SelectSingleNode('failure')
+                if (!$bad) { $bad = $tc.SelectSingleNode('error') }
+                $state = if ($bad) {'FAIL'} elseif ($tc.SelectSingleNode('skipped')) {'SKIP'} else {'PASS'}
+                # Avoid copying arbitrary failure messages or database contents out of the local log.
+                $frames = if ($bad) { @(([string]$bad.InnerText -split '\r?\n') | Where-Object {$_ -match '^\s*at com\.example\.'} | Select-Object -First 4) -join ' | ' } else {''}
+                $cases += [pscustomobject]@{Class=[string]$tc.classname;Test=[string]$tc.name;Outcome=$state;ExceptionType=if($bad){[string]$bad.GetAttribute('type')}else{''};ProjectFrames=$frames}
+            }
+        }
+    }
+    [pscustomobject]@{GradleExit=$exitCode;Total=$cases.Count;Passed=@($cases|Where-Object Outcome -eq 'PASS').Count;Failed=@($cases|Where-Object Outcome -eq 'FAIL').Count;Cases=$cases}
+}
+$gate=$null; $migration=$null; $gateAccepted=$false
+Push-Location $Clone
+try {
+    $gate = Run-Selected 'FixtureSafety' @('com.example.PrepviaHistoricalFixtureSafetyTest.historicalFixturesHaveSyntheticMarkersAndNoUnexpectedLearnerIdentifiers')
+    $gateAccepted = ($gate.GradleExit -eq 0 -and $gate.Total -eq 1 -and $gate.Passed -eq 1 -and $gate.Cases[0].Class -eq 'com.example.PrepviaHistoricalFixtureSafetyTest')
+    if ($gateAccepted) {
+        foreach($r in $fixtures) { $p=Join-Path $FixtureRoot $r.Name; if ((Hash $p) -ne $r.SHA256 -or (Test-Path ($p+'-wal')) -or (Test-Path ($p+'-shm'))) { throw 'Original fixture changed after safety gate.' } }
+        $migration = Run-Selected 'HistoricalMigrations' @(
+            'com.example.PrepviaAceVersionIntegrationTest.actualV10MigrationAndRegistryReopen',
+            'com.example.PrepviaAceGovernanceTest.actualV11MigrationAndReopen',
+            'com.example.PrepviaAcePublicationTest.actualV12MigrationAndReopen',
+            'com.example.PrepviaAceSyllabusTest.actualV13MigrationAndReopen',
+            'com.example.PrepviaAceAssessmentSnapshotTest.actualV14MigrationAndReopen'
+        )
+    } else { Write-Host 'Fixture gate failed or did not execute. No migration tests run.' -ForegroundColor Yellow }
+} finally {
+    Pop-Location
+    foreach ($n in $names) { [Environment]::SetEnvironmentVariable($n,$old[$n],'Process') }
+}
+$originalChanged=@(); $cloneChanged=@(); $fixtureChanged=@()
+foreach($r in $src) {
+    if ((Hash (Join-Path $Project (Rel $r.Path))) -ne $r.SHA256) { $originalChanged += $r.Path }
+    if ((Hash (Join-Path $Clone (Rel $r.Path))) -ne $r.CloneSHA256) { $cloneChanged += $r.Path }
+}
+foreach($r in $fixtures) { $p=Join-Path $FixtureRoot $r.Name; if ((Hash $p) -ne $r.SHA256 -or (Test-Path ($p+'-wal')) -or (Test-Path ($p+'-shm'))) { $fixtureChanged += $r.Name } }
+if ((Hash $probeDst) -ne (Hash $probeSrc)) { $cloneChanged += 'PrepviaHistoricalFixtureSafetyTest.kt' }
+$receipt = Join-Path $work "PREPVIA-ENG-1C-Migration-$stamp.json"
+[ordered]@{Checkpoint='ENG-RESUME-PREFLIGHT.1C';OwnerConfirmedSyntheticOnly=$true;OriginalHistoricalManifestAvailable=$false;GateAccepted=$gateAccepted;Gate=$gate;Migration=$migration;OriginalSourceChanged=$originalChanged;CloneUnexpectedChanges=$cloneChanged;FixtureChanged=$fixtureChanged;Notes='Only receipt may be uploaded. Historical fixtures retained locally; migration methods copy to local disposable files after safety check. No production edits or APK.'} | ConvertTo-Json -Depth 10 | Set-Content -LiteralPath $receipt -Encoding UTF8
+[pscustomobject]@{GateAccepted=$gateAccepted;MigrationTotal=if($migration){$migration.Total}else{0};MigrationPassed=if($migration){$migration.Passed}else{0};OriginalChanged=$originalChanged.Count;CloneUnexpectedChanges=$cloneChanged.Count;FixtureChanged=$fixtureChanged.Count;Receipt=$receipt} | Format-List
+Write-Host 'Review and upload only receipt JSON. No DB, clone, or raw logs.' -ForegroundColor Green
+}

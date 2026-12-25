@@ -1,0 +1,100 @@
+{
+  "milestone": "ENG-RESUME-PREFLIGHT.1K.1",
+  "status": "1K_RED_PRECONDITION_FAILED_RUNTIME_NOT_APPLIED_1K1_RETRY_PREPARED",
+  "room_version": 15,
+  "full_baseline": {
+    "total": 1084,
+    "passed": 1039,
+    "failed": 45
+  },
+  "original_targeted_pass": 32,
+  "original_initialization_errors_removed": 2,
+  "original_open": 11,
+  "new_open": 1,
+  "1F": {
+    "red_assertion_failures": 3,
+    "green_pass": 4,
+    "biology_concepts_before": 214,
+    "biology_concepts_after": 149,
+    "jee_attempt_marks_before": 72,
+    "jee_attempt_marks_after": 0,
+    "source_changes": []
+  },
+  "1G": {
+    "candidate_source_files": 1,
+    "new_routing_tests": 2,
+    "read_only_recovery_probe": 1,
+    "expected_green_tests": 7,
+    "activation_authorized": false,
+    "red_fail": 2,
+    "green_pass": 7,
+    "main_assessment_definitions": 10,
+    "advanced_assessment_definitions": 1,
+    "neet_assessment_definitions": 20,
+    "missing_definitions": 31,
+    "capacity_only": 18,
+    "outside_current_route": 11,
+    "personalized_hold": 1,
+    "pyq_provenance_hold": 1,
+    "source_changes": []
+  },
+  "academic_new_approved": 0,
+  "academic_new_published": 0,
+  "active_source_modified": false,
+  "next": "Reproduce with synthetic in-memory published marker and reconcile original draft-only refusal; apply runtime only if exact red assertion.",
+  "1H": {
+    "total": 1103,
+    "pass": 1079,
+    "fail": 24,
+    "skip": 0,
+    "original_pass_restored": 20,
+    "original_initialization_error_ids_removed": 2,
+    "original_still_failed": 23,
+    "newly_exposed_failed": 1,
+    "previously_passing_now_failed": 0,
+    "new_ids_pass": 20,
+    "new_ids_fail": 1,
+    "fixture_gate_pass": 1,
+    "tracked_changes": []
+  },
+  "1I": {
+    "test_files": 3,
+    "assertions_preserved": true,
+    "runtime_source_changes": 0,
+    "status": "VERIFIED",
+    "passed": 90,
+    "failed": 3,
+    "newly_repaired_original": 9,
+    "prior_passing_regressed": 0
+  },
+  "1J": {
+    "test_files": 3,
+    "runtime_files": 1,
+    "new_negative_regression": 1,
+    "status": "VERIFIED",
+    "academic_approval": false,
+    "red_failed": 1,
+    "green_pass": 116,
+    "green_failed": 0,
+    "original_repaired": 3,
+    "prior_passing_regressed": 0
+  },
+  "1K": {
+    "runtime_files": 1,
+    "test_files": 1,
+    "new_regression": 1,
+    "status": "BLOCKED_PRECONDITION",
+    "runtime_applied": false,
+    "red_failure_type": "IllegalArgumentException",
+    "red_failure_line": 542,
+    "reason": "NEET Nernst concept has no published note; source defaults to draft",
+    "tracked_source_changes": []
+  },
+  "1K1": {
+    "test_files": 1,
+    "runtime_files": 1,
+    "new_regression": 1,
+    "status": "WINDOWS_RED_GREEN_PENDING",
+    "baseline": "accepted 1J clone"
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "LogicalQuestionID": "q_chem_coord_02",
+    "EvidenceID": "HISTORICAL_ORIGINAL:q_chem_coord_02",
+    "FingerprintSHA256": "cc6e455785e8e469120ff143b70acad2b3bcb6034a33583c06ea323b69c5cf9a",
+    "RecordedYear": "2020",
+    "RecordedReference": "NEET-UG 2020 Phase 1 Q89 (Optical Isomerism in Octahedral Complexes)",
+    "Finding": "RECORDED_NUMBER_WITHOUT_BOOKLET_CODE",
+    "ExactPYQAuthenticated": false
+  },
+  {
+    "LogicalQuestionID": "q_chem_df_01",
+    "EvidenceID": "HISTORICAL_ORIGINAL:q_chem_df_01",
+    "FingerprintSHA256": "20ca024dff6e78ea48be15ea5f8cfcde1f05faac296abd969c89818744e37dcb",
+    "RecordedYear": "2020",
+    "RecordedReference": "NEET-UG 2020 Phase 1 Q86 (Spin-Only Magnetic Moment of 3d Ion)",
+    "Finding": "RECORDED_NUMBER_WITHOUT_BOOKLET_CODE",
+    "ExactPYQAuthenticated": false
+  },
+  {
+    "LogicalQuestionID": "q_chem_df_03",
+    "EvidenceID": "HISTORICAL_ORIGINAL:q_chem_df_03",
+    "FingerprintSHA256": "3fcf0b9336104814151be0521111cc29063841a9bd1dbed1c4ce2082e3e807e3",
+    "RecordedYear": "2022",
+    "RecordedReference": "NEET-UG 2022 Phase 1 Q64 (Zr-Hf Lanthanoid Contraction Pair)",
+    "Finding": "RECORDED_NUMBER_WITHOUT_BOOKLET_CODE",
+    "ExactPYQAuthenticated": false
+  },
+  {
+    "LogicalQuestionID": "q_chem_ec_02",
+    "EvidenceID": "HISTORICAL_ORIGINAL:q_chem_ec_02",
+    "FingerprintSHA256": "a30a206e92765bcc9ddc91e8bb536e22c36977b142bedc2ac83cf8580eb9975a",
+    "RecordedYear": "2020",
+    "RecordedReference": "NEET-UG 2020 Phase 1 Q81 (Kohlrausch Law Calculation of Weak Acid)",
+    "Finding": "RECORDED_NUMBER_WITHOUT_BOOKLET_CODE",
+    "ExactPYQAuthenticated": false
+  },
+  {
+    "LogicalQuestionID": "q_chem_hydro_1",
+    "EvidenceID": "HISTORICAL_ORIGINAL:q_chem_hydro_1",
+    "FingerprintSHA256": "fe47ed3caba7ab3d699cb8ce90b9d9d22b3170cad5a7a25baa737f0dcf886dc4",
+    "RecordedYear": "2016",
+    "RecordedReference": "NEET-UG 2016 Phase-I Question 64",
+    "Finding": "RECORDED_NUMBER_WITHOUT_BOOKLET_CODE",
+    "ExactPYQAuthenticated": false
+  },
+  {
+    "LogicalQuestionID": "q_chem_hydro_3",
+    "EvidenceID": "HISTORICAL_ORIGINAL:q_chem_hydro_3",
+    "FingerprintSHA256": "6a94817493c4c3be591a18a54a90f436038ec9026123f3d8014bcaca699c32e2",
+    "RecordedYear": "2018",
+    "RecordedReference": "NEET-UG 2018 Official Paper Question 88",
+    "Finding": "RECORDED_NUMBER_WITHOUT_BOOKLET_CODE",
+    "ExactPYQAuthenticated": false
+  },
+  {
+    "LogicalQuestionID": "q_chem_kin_01",
+    "EvidenceID": "HISTORICAL_ORIGINAL:q_chem_kin_01",
+    "FingerprintSHA256": "b5c24b0d260666a212d22af5318e81ff04e960846dc17349f930e88216871e4f",
+    "RecordedYear": "2022",
+    "RecordedReference": "NEET-UG 2022 Paper Phase 1 Q75 (First Order Time Required Calculation)",
+    "Finding": "RECORDED_NUMBER_WITHOUT_BOOKLET_CODE",
+    "ExactPYQAuthenticated": false
+  },
+  {
+    "LogicalQuestionID": "q_chem_redox_2",
+    "EvidenceID": "HISTORICAL_ORIGINAL:q_chem_redox_2",
+    "FingerprintSHA256": "54c0b5e03c5e522d2be6dc42aedf3dbee9c5b830b7675eddc55949b55ff6cef3",
+    "RecordedYear": "2018",
+    "RecordedReference": "NEET-UG 2018 Official Paper Question 74",
+    "Finding": "RECORDED_NUMBER_WITHOUT_BOOKLET_CODE",
+    "ExactPYQAuthenticated": false
+  }
+]

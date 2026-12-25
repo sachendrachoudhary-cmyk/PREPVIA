@@ -1,0 +1,5 @@
+# START HERE — PREPVIA 7M
+1. Verify ZIP SHA-256 against the value delivered outside this package, extract into a fresh directory, verify the manifest and verifier script SHA-256.
+2. Run pwsh -NoLogo -NoProfile -File Verify-3D8C7M.ps1 (with full literal script path). Python defaults to the trusted local Codex runtime; optionally supply -PythonExe. Verification reconstructs evidence read-only, including 7L and prior authorities, and writes only a unique scratch receipt. Check exit 0, status VERIFIED_ONLY_PENDING_CTO_ACCEPTANCE.
+3. Hash the printed exact verification receipt and verifier script against expected values before installation. Run the same script with -Install -VerificationReceipt <exact path>. No overwrite; creates a fresh directory under D:\PREPVIA\02_Engineering_Checkpoints. Check exit 0, status OWNER_CHECKPOINT_VERIFIED_PENDING_CTO_ACCEPTANCE.
+4. Submit the full output for CTO acceptance before further action. No academic release, rights clearance, label, capacity credit, eligibility or activation authority.

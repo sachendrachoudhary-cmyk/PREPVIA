@@ -1,0 +1,106 @@
+{
+  "Deferred": [
+    {
+      "ID": "R41",
+      "Observed": "Original Chemistry test09 unchanged; historical failure carried; no fresh native execution.",
+      "Outcome": "DEFERRED_NATIVE_NOT_EXECUTED",
+      "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+      "Required outcome": "Report actual raw outcome; does not pass just because catalog exists; no waiver.",
+      "Scenario": "Original Chemistry test09 exact unchanged ID",
+      "Stage": "Prior-test characterization"
+    },
+    {
+      "ID": "R42",
+      "Observed": "Original security test14 unchanged; historical failure carried; no fresh native execution.",
+      "Outcome": "DEFERRED_NATIVE_NOT_EXECUTED",
+      "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+      "Required outcome": "Report actual raw outcome; requires published Biology, no activation to satisfy.",
+      "Scenario": "Original security test14 exact unchanged ID",
+      "Stage": "Prior-test characterization"
+    },
+    {
+      "ID": "R43",
+      "Observed": "Legacy A-O test suite unchanged; incompatible C assertion remains a contract risk; not freshly executed.",
+      "Outcome": "DEFERRED_NATIVE_NOT_EXECUTED",
+      "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+      "Required outcome": "Report all; C expects old missing-row behavior; no silent edit; collision/history preservation mandatory.",
+      "Scenario": "Legacy AssessmentSeedingDataPreservationTest A B C D and E-O",
+      "Stage": "Prior-test characterization"
+    },
+    {
+      "ID": "R44",
+      "Observed": "Full original 1602 + new native/host/Android isolation tests explicitly deferred; no waiver or skip claim.",
+      "Outcome": "DEFERRED_NATIVE_NOT_EXECUTED",
+      "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+      "Required outcome": "Fresh full test ledger and no silent exclusions; every new failure triaged; 503/444 exact prior targeted/host coverage rechecked.",
+      "Scenario": "Original 1602 test IDs plus new tests",
+      "Stage": "Future regression"
+    }
+  ],
+  "FreshNativeExecuted": false,
+  "HistoricalExactFailureIDs": [
+    "com.example.Phase4AChemistryContentAuditTest::test09_chemistry_assessment_core_integration_audit",
+    "com.example.Phase6A5ProductionAISecurityValidationTest::test14_existingAssessmentEngineUntouched"
+  ],
+  "HistoricalFailuresResolved": 0,
+  "HistoricalFailuresWaived": 0,
+  "OriginalTestsModified": false,
+  "SourceAnchors": [
+    {
+      "AnchorID": "A34",
+      "DesignRelevance": "Historical failure",
+      "ExactLine": "fun test09_chemistry_assessment_core_integration_audit() = runBlocking {",
+      "Line": "375",
+      "Path": "app/src/test/java/com/example/Phase4AChemistryContentAuditTest.kt",
+      "SHA256": "F4476E3F92BF782AEFE3FDA8B3EA80ACD39DC3F10F175F4D5CE708C30A1F3E58"
+    },
+    {
+      "AnchorID": "A35",
+      "DesignRelevance": "Published-row assertion",
+      "ExactLine": "assertEquals(\"Must contain 18 pre-configured Chemistry assessments (15 Chapter Tests + 3 Grand Subject Tests)\", 18, assessments.size)",
+      "Line": "380",
+      "Path": "app/src/test/java/com/example/Phase4AChemistryContentAuditTest.kt",
+      "SHA256": "F4476E3F92BF782AEFE3FDA8B3EA80ACD39DC3F10F175F4D5CE708C30A1F3E58"
+    },
+    {
+      "AnchorID": "A36",
+      "DesignRelevance": "Historical failure",
+      "ExactLine": "fun test14_existingAssessmentEngineUntouched() = runBlocking {",
+      "Line": "435",
+      "Path": "app/src/test/java/com/example/Phase6A5ProductionAISecurityValidationTest.kt",
+      "SHA256": "34C53847DA998E5FB8A85DA27C24630A4ADC93C556BB2FEC1441D534589736B9"
+    },
+    {
+      "AnchorID": "A37",
+      "DesignRelevance": "Published-row assertion",
+      "ExactLine": "assertTrue(\"Biology assessments must be present\", biologyExams.isNotEmpty())",
+      "Line": "440",
+      "Path": "app/src/test/java/com/example/Phase6A5ProductionAISecurityValidationTest.kt",
+      "SHA256": "34C53847DA998E5FB8A85DA27C24630A4ADC93C556BB2FEC1441D534589736B9"
+    },
+    {
+      "AnchorID": "A38",
+      "DesignRelevance": "Legacy contract conflict",
+      "ExactLine": "fun C_missingDefaultDefinitionIsInsertedWithOnlySelectedLinks() = runBlocking {",
+      "Line": "55",
+      "Path": "app/src/test/java/com/example/AssessmentSeedingDataPreservationTest.kt",
+      "SHA256": "56690D52D97C669C5DED642DC5CBA3714B864403CDDC106D0506DFB555A4B27D"
+    },
+    {
+      "AnchorID": "A39",
+      "DesignRelevance": "Legacy selected-count expectation",
+      "ExactLine": "assertEquals(expectedQuestionIds.size, inserted.questionCount)",
+      "Line": "73",
+      "Path": "app/src/test/java/com/example/AssessmentSeedingDataPreservationTest.kt",
+      "SHA256": "56690D52D97C669C5DED642DC5CBA3714B864403CDDC106D0506DFB555A4B27D"
+    },
+    {
+      "AnchorID": "A40",
+      "DesignRelevance": "Prior history preservation",
+      "ExactLine": "fun A_unpublishedDefaultCollisionPreservesDefinitionLinksAndLearnerHistory() = runBlocking {",
+      "Line": "35",
+      "Path": "app/src/test/java/com/example/AssessmentSeedingDataPreservationTest.kt",
+      "SHA256": "56690D52D97C669C5DED642DC5CBA3714B864403CDDC106D0506DFB555A4B27D"
+    }
+  ]
+}

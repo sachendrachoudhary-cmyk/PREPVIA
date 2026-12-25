@@ -1,0 +1,190 @@
+{
+  "Checkpoint": "ENG-JEE-SUNDAY.3D.8C.7G",
+  "Status": "HOLD_NOT_AUTHORIZED",
+  "ScopeBasisPreservedFrom7F": "NEET UG 2026 official Biology U6, provisional for 2027. NMC official notice 22 Dec 2025, https://nmc.org.in/whats-new/download/920; no official 2027 update established in 23 Dec 2026 search. NCERT Class XII Reproductive Health (2026-27 reprint), https://ncert.nic.in/textbook/pdf/lebo103.pdf; elementary concepts only, no legal thresholds, diagnostic or treatment advice, ART clinical procedures or new scope decisions.",
+  "ScopeReverificationPerformed": false,
+  "RightsPendingEvidenceRecords": 508,
+  "RightsCleared": 0,
+  "IndependentTeacherApprovals": 0,
+  "AcademicReleaseApprovals": 0,
+  "AuthenticatedExactPYQ": 0,
+  "RecordedHistoricalClaimsOriginalLineages": 150,
+  "WithoutRecordedClaimsOriginalLineages": 101,
+  "NewOriginalDraftsNoClaim": 91,
+  "HistoricalExceptionRowsPreserved": 51,
+  "HistoricalSameConceptClustersPreserved": 31,
+  "LegacyMappingsHeld": [
+    {
+      "AssessmentID": "asmt_anatomy_core",
+      "HistoricalSeedChapterID": "ch_anatomy_flowering_plants",
+      "ProposedCanonicalChapterID": "chap_anatomy",
+      "OriginalScopeCount": 5,
+      "DirectDrafts": 10,
+      "Requested": 15,
+      "SourcePath": "app/src/main/java/com/example/data/seed/AssessmentSeedData.kt",
+      "SourceSHA256": "AECCBB2D2463C269CD66C814859EE615F366D5E52B8B7457C6BA3F91E91F2198",
+      "Disposition": "HOLD_MAPPING_APPROVAL_AND_RUNTIME_PROBE",
+      "MappingChanged": false,
+      "EligibilityAuthorized": false
+    },
+    {
+      "AssessmentID": "asmt_biomolecules_core",
+      "HistoricalSeedChapterID": "ch_biomolecules",
+      "ProposedCanonicalChapterID": "chap_biomolecules",
+      "OriginalScopeCount": 5,
+      "DirectDrafts": 10,
+      "Requested": 15,
+      "SourcePath": "app/src/main/java/com/example/data/seed/AssessmentSeedData.kt",
+      "SourceSHA256": "AECCBB2D2463C269CD66C814859EE615F366D5E52B8B7457C6BA3F91E91F2198",
+      "Disposition": "HOLD_MAPPING_APPROVAL_AND_RUNTIME_PROBE",
+      "MappingChanged": false,
+      "EligibilityAuthorized": false
+    },
+    {
+      "AssessmentID": "asmt_breathing_core",
+      "HistoricalSeedChapterID": "ch_breathing_exchange",
+      "ProposedCanonicalChapterID": "chap_breathing",
+      "OriginalScopeCount": 5,
+      "DirectDrafts": 10,
+      "Requested": 15,
+      "SourcePath": "app/src/main/java/com/example/data/seed/AssessmentSeedData.kt",
+      "SourceSHA256": "AECCBB2D2463C269CD66C814859EE615F366D5E52B8B7457C6BA3F91E91F2198",
+      "Disposition": "HOLD_MAPPING_APPROVAL_AND_RUNTIME_PROBE",
+      "MappingChanged": false,
+      "EligibilityAuthorized": false
+    },
+    {
+      "AssessmentID": "asmt_cell_cycle_core",
+      "HistoricalSeedChapterID": "ch_cell_cycle",
+      "ProposedCanonicalChapterID": "chap_cell_cycle",
+      "OriginalScopeCount": 5,
+      "DirectDrafts": 10,
+      "Requested": 15,
+      "SourcePath": "app/src/main/java/com/example/data/seed/AssessmentSeedData.kt",
+      "SourceSHA256": "AECCBB2D2463C269CD66C814859EE615F366D5E52B8B7457C6BA3F91E91F2198",
+      "Disposition": "HOLD_MAPPING_APPROVAL_AND_RUNTIME_PROBE",
+      "MappingChanged": false,
+      "EligibilityAuthorized": false
+    },
+    {
+      "AssessmentID": "asmt_excretion_core",
+      "HistoricalSeedChapterID": "ch_excretory_products",
+      "ProposedCanonicalChapterID": "chap_excretion",
+      "OriginalScopeCount": 5,
+      "DirectDrafts": 10,
+      "Requested": 15,
+      "SourcePath": "app/src/main/java/com/example/data/seed/AssessmentSeedData.kt",
+      "SourceSHA256": "AECCBB2D2463C269CD66C814859EE615F366D5E52B8B7457C6BA3F91E91F2198",
+      "Disposition": "HOLD_MAPPING_APPROVAL_AND_RUNTIME_PROBE",
+      "MappingChanged": false,
+      "EligibilityAuthorized": false
+    },
+    {
+      "AssessmentID": "asmt_human_health_core",
+      "HistoricalSeedChapterID": "ch_human_health_disease",
+      "ProposedCanonicalChapterID": "chap_human_health",
+      "OriginalScopeCount": 9,
+      "DirectDrafts": 6,
+      "Requested": 15,
+      "SourcePath": "app/src/main/java/com/example/data/seed/AssessmentSeedData.kt",
+      "SourceSHA256": "AECCBB2D2463C269CD66C814859EE615F366D5E52B8B7457C6BA3F91E91F2198",
+      "Disposition": "HOLD_MAPPING_APPROVAL_AND_RUNTIME_PROBE",
+      "MappingChanged": false,
+      "EligibilityAuthorized": false
+    },
+    {
+      "AssessmentID": "asmt_microbes_core",
+      "HistoricalSeedChapterID": "ch_microbes_human_welfare",
+      "ProposedCanonicalChapterID": "chap_microbes",
+      "OriginalScopeCount": 5,
+      "DirectDrafts": 10,
+      "Requested": 15,
+      "SourcePath": "app/src/main/java/com/example/data/seed/AssessmentSeedData.kt",
+      "SourceSHA256": "AECCBB2D2463C269CD66C814859EE615F366D5E52B8B7457C6BA3F91E91F2198",
+      "Disposition": "HOLD_MAPPING_APPROVAL_AND_RUNTIME_PROBE",
+      "MappingChanged": false,
+      "EligibilityAuthorized": false
+    },
+    {
+      "AssessmentID": "asmt_plant_kingdom_core",
+      "HistoricalSeedChapterID": "ch_plant_kingdom",
+      "ProposedCanonicalChapterID": "chap_plant_king",
+      "OriginalScopeCount": 5,
+      "DirectDrafts": 10,
+      "Requested": 15,
+      "SourcePath": "app/src/main/java/com/example/data/seed/AssessmentSeedData.kt",
+      "SourceSHA256": "AECCBB2D2463C269CD66C814859EE615F366D5E52B8B7457C6BA3F91E91F2198",
+      "Disposition": "HOLD_MAPPING_APPROVAL_AND_RUNTIME_PROBE",
+      "MappingChanged": false,
+      "EligibilityAuthorized": false
+    },
+    {
+      "AssessmentID": "asmt_reproductive_health_core",
+      "HistoricalSeedChapterID": "ch_reproductive_health",
+      "ProposedCanonicalChapterID": "chap_repro_health",
+      "OriginalScopeCount": 5,
+      "DirectDrafts": 10,
+      "Requested": 15,
+      "SourcePath": "app/src/main/java/com/example/data/seed/AssessmentSeedData.kt",
+      "SourceSHA256": "AECCBB2D2463C269CD66C814859EE615F366D5E52B8B7457C6BA3F91E91F2198",
+      "Disposition": "HOLD_MAPPING_APPROVAL_AND_RUNTIME_PROBE",
+      "MappingChanged": false,
+      "EligibilityAuthorized": false
+    }
+  ],
+  "GrandCoverageAdditionalPlanningReserveNotApproved": [
+    "chap_neural",
+    "chap_biodiversity"
+  ],
+  "GrandCoverageFinding": "30_OF_32_CHAPTERS_NEURAL_AND_BIODIVERSITY_EMPTY",
+  "SpecialModeHolds": [
+    {
+      "AssessmentID": "asmt_adaptive_mastery_recovery",
+      "Disposition": "HOLD_PERSONALIZED_MODE",
+      "Finding": "NONE"
+    },
+    {
+      "AssessmentID": "asmt_neet_biology_grand_simulation",
+      "Disposition": "HOLD_FULL_SYLLABUS_COVERAGE",
+      "Finding": "30_OF_32_CHAPTERS_NEURAL_AND_BIODIVERSITY_EMPTY"
+    },
+    {
+      "AssessmentID": "asmt_pyq_special_sprint",
+      "Disposition": "HOLD_PYQ_PROVENANCE",
+      "Finding": "NONE"
+    },
+    {
+      "AssessmentID": "test_chem_states_of_matter_mastery",
+      "Disposition": "HOLD_ROUTE",
+      "Finding": "EXCLUDED_BY_CURRENT_CANDIDATE_NEET_ROUTE"
+    }
+  ],
+  "BaselineDraftUnAuthored": 0,
+  "MinimumTechnicalShortfallStillOpen": 91,
+  "ConditionalConservativeDefinitionLevelResidualNotUnique": 33,
+  "ConditionalWarning": "33 is arithmetic from prior exception-held counts plus direct baseline drafts only, not a new unique capacity target, automatic waiver, content approval or authorization. Route-excluded assessment is not given a shortage. No cross-assessment pooling.",
+  "TargetedNativeAccepted": 503,
+  "HostAccepted": 444,
+  "ComprehensivePassed": 1600,
+  "ComprehensiveExpected": 1602,
+  "HistoricalFailureIDs": [
+    "com.example.Phase4AChemistryContentAuditTest::test09_chemistry_assessment_core_integration_audit",
+    "com.example.Phase6A5ProductionAISecurityValidationTest::test14_existingAssessmentEngineUntouched"
+  ],
+  "ComprehensiveRegressionAccepted": false,
+  "FreshRegressionExecuted": false,
+  "FreshJeeEndToEndIsolationExecuted": false,
+  "NewCapacityCredited": 0,
+  "RuntimeSourceModified": false,
+  "ProductionDatabaseModified": false,
+  "AssessmentCountChanged": false,
+  "EligibilityAuthorized": false,
+  "Activated": 0,
+  "ProductionPromotion": false,
+  "RequiredNextDecisions": [
+    "Independent content review and explicit rights/origin dispositions; verify provisional syllabus and historical claims",
+    "Separate authorized mapping/eligibility and assessment integration plan with no requested count reductions",
+    "Historical regression investigation and fresh comprehensive and JEE isolation validation",
+    "Separate explicit release approval; reserve authoring requires distinct authorization"
+  ]
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "AssessmentID": "asmt_neet_biology_grand_simulation",
+    "MissingChapterID": "chap_neural",
+    "CurrentHistoricalScopeMemberships": 0,
+    "ChapterCoverageFinding": "30_OF_32_CHAPTERS_NEURAL_AND_BIODIVERSITY_EMPTY",
+    "RequiredAction": "Audit approved curriculum scope and existing eligible bank for exact chapter/mapping first; quantify blueprint allocation only after mapping and eligibility reconciliation; if verified gap persists, request separately authorized original draft development.",
+    "AdditionalAuthoringCount": null,
+    "ReserveApproved": false,
+    "NewDraftsAuthored": 0,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "asmt_neet_biology_grand_simulation",
+    "MissingChapterID": "chap_biodiversity",
+    "CurrentHistoricalScopeMemberships": 0,
+    "ChapterCoverageFinding": "30_OF_32_CHAPTERS_NEURAL_AND_BIODIVERSITY_EMPTY",
+    "RequiredAction": "Audit approved curriculum scope and existing eligible bank for exact chapter/mapping first; quantify blueprint allocation only after mapping and eligibility reconciliation; if verified gap persists, request separately authorized original draft development.",
+    "AdditionalAuthoringCount": null,
+    "ReserveApproved": false,
+    "NewDraftsAuthored": 0,
+    "CapacityCredit": 0
+  }
+]

@@ -1,0 +1,208 @@
+===== SECTION 1: ASSESSMENT LINK REPAIR METHOD =====
+       /** Repairs missing assessment-question links without replacing existing links or learner data. */
+    private suspend fun ensureAssessmentQuestionLinks(
+        definitions: List<AssessmentDefinitionEntity>
+    ) {
+        for (definition in definitions) {
+            val existingDefinition =
+                db.assessmentDao().getAssessmentById(definition.id)
+
+            val effectiveDefinition = existingDefinition ?: definition
+
+            if (existingDefinition == null) {
+                db.assessmentDao().insertAssessment(definition)
+            }
+
+            // Preserve existing links and learner data.
+            val linksBeforeRepair =
+                db.assessmentDao().getQuestionsForAssessment(effectiveDefinition.id)
+            if (effectiveDefinition.id == "asmt_jee_math_algebra_diagnostic") {
+                android.util.Log.i(
+                    "PREPVIA_InitTrace",
+                    "Target assessment found; existingLinks=${linksBeforeRepair.size}, " +
+                        "storedQuestionCount=${effectiveDefinition.questionCount}, " +
+                        "chapter=${effectiveDefinition.chapterId}"
+                )
+            }
+            if (linksBeforeRepair.isNotEmpty()) {
+                continue
+            }
+
+            val selectionMode = runCatching {
+                AssessmentSelectionMode.valueOf(effectiveDefinition.selectionMode)
+            }.getOrDefault(AssessmentSelectionMode.CURRICULUM)
+
+            var selected = assessmentQuestionSelectionService.selectQuestions(
+                selectionMode = selectionMode,
+                subjectId = effectiveDefinition.subjectId,
+                chapterId = effectiveDefinition.chapterId,
+                conceptId = effectiveDefinition.conceptId,
+                targetCount = effectiveDefinition.questionCount
+            )
+            if (effectiveDefinition.id == "asmt_jee_math_algebra_diagnostic") {
+                android.util.Log.i(
+                    "PREPVIA_InitTrace",
+                    "Target selector result: count=${selected.size}, mode=$selectionMode"
+                )
+            }
+
+            // Fallback: select published questions from the assessment's chapter
+            // if the normal selector returns no questions.
+            if (
+                selected.isEmpty() &&
+                selectionMode == AssessmentSelectionMode.CURRICULUM &&
+                !effectiveDefinition.chapterId.isNullOrBlank()
+            ) {
+                val chapterConceptIds = db.conceptDao()
+                    .getAllConceptsSync()
+                    .filter { it.chapterId == effectiveDefinition.chapterId }
+                    .map { it.id }
+                    .toSet()
+
+                selected = db.questionDao()
+                    .getAllQuestionsSync()
+                    .filter { question ->
+                        question.conceptId in chapterConceptIds &&
+                            question.status.equals("published", ignoreCase = true) &&
+                            (
+                                effectiveDefinition.conceptId.isNullOrBlank() ||
+                                    question.conceptId == effectiveDefinition.conceptId
+                            )
+                    }
+                    .distinctBy { it.id }
+                    .take(effectiveDefinition.questionCount)
+            }
+
+            if (selected.isEmpty()) {
+                android.util.Log.w(
+                    "PREPVIA_AssessmentRepair",
+                    "No eligible questions found for assessment ${effectiveDefinition.id}, " +
+                        "chapter=${effectiveDefinition.chapterId}, " +
+                        "subject=${effectiveDefinition.subjectId}"
+                )
+                continue
+            }
+
+            val links = selected.mapIndexed { index, question ->
+                AssessmentQuestionEntity(
+                    assessmentId = effectiveDefinition.id,
+                    questionId = question.id,
+                    orderIndex = index + 1,
+                    marks = effectiveDefinition.marksPerQuestion,
+                    negativeMarks = effectiveDefinition.negativeMarks,
+                    conceptId = question.conceptId
+                )
+            }
+	
+
+            val count = links.size
+
+            // Update the parent definition before creating its child links.
+            // REPLACE can delete the existing parent row and cascade-delete child links.
+            db.assessmentDao().insertAssessment(
+                effectiveDefinition.copy(
+                    questionCount = count,
+                    maximumMarks = count * effectiveDefinition.marksPerQuestion
+                )
+            )
+
+            if (effectiveDefinition.id == "asmt_jee_math_algebra_diagnostic") {
+                android.util.Log.i(
+                    "PREPVIA_InitTrace",
+                    "Inserting target assessment links: count=${links.size}, " +
+                        "questionIds=${links.joinToString { it.questionId }}"
+                )
+            }
+
+            db.assessmentDao().insertAssessmentQuestions(links)
+
+            if (effectiveDefinition.id == "asmt_jee_math_algebra_diagnostic") {
+                val persistedCount =
+                    db.assessmentDao().getQuestionsForAssessment(effectiveDefinition.id).size
+                android.util.Log.i(
+                    "PREPVIA_InitTrace",
+                    "Target assessment links verified after insertion; persistedLinks=$persistedCount"
+                )
+            }
+        }
+    }
+
+    fun getProfile(learnerId: String = "default_learner"): Flow<LearnerProfileEntity?> =
+        db.learnerProfileDao().getProfile(learnerId)
+
+===== SECTION 2: ASSESSMENT INITIALIZATION AND SEEDING =====
+            db.aiRequestDao().insertRequest(
+                AiRequestEntity(
+                    taskType = "concept_generation",
+                    model = "gemini-3.1-pro-preview",
+                    tokensIn = 1420,
+                    tokensOut = 2100,
+                    costUsd = 0.012,
+                    conceptId = "c_photosynthesis_light",
+                    promptSnippet = "Structured Learning Package for Light Reactions"
+                )
+            )
+
+            // Activate NEET Physics Foundation (Batches 1, 2 and 3)
+            seedPhysicsBatch3OnDemand()
+        }
+
+        // Idempotency & existing DB migration check: Ensure NEET Physics is seeded even if DB already existed
+        val existingPhys = db.chapterDao().getAllChaptersSync().any { it.subjectId == "subj_phys" }
+        if (!existingPhys) {
+            seedPhysicsBatch3OnDemand()
+        }
+
+        // Seed Assessments if not present
+        val existingAssessments = db.assessmentDao().getAllPublishedAssessmentsSync()
+        if (existingAssessments.isEmpty()) {
+            for (def in AssessmentSeedData.getDefaultAssessments() +
+                com.example.data.seed.ChemistryBatch1SeedData.getDefaultAssessments() +
+                com.example.data.seed.ChemistryBatch2SeedData.getDefaultAssessments() +
+                com.example.data.seed.ChemistryBatch3SeedData.getDefaultAssessments()) {
+                val questions = assessmentQuestionSelectionService.selectQuestions(
+                    selectionMode = AssessmentSelectionMode.valueOf(def.selectionMode),
+                    subjectId = def.subjectId,
+                    chapterId = def.chapterId,
+                    conceptId = def.conceptId,
+                    targetCount = def.questionCount
+                )
+                val count = questions.size
+                val updatedDef = def.copy(
+                    questionCount = count,
+                    maximumMarks = count * def.marksPerQuestion
+                )
+                db.assessmentDao().insertAssessment(updatedDef)
+                val qEntities = questions.mapIndexed { idx, q ->
+                    AssessmentQuestionEntity(
+                        assessmentId = def.id,
+                        questionId = q.id,
+                        orderIndex = idx + 1,
+                        marks = def.marksPerQuestion,
+                        negativeMarks = def.negativeMarks,
+                        conceptId = q.conceptId
+                    )
+                }
+                db.assessmentDao().insertAssessmentQuestions(qEntities)
+            }
+        }
+
+        // Seed Sunday Common NEET Biology Exam if not present
+        val existingSundayExams = db.sundayExamDao().getAllExamsSync()
+        if (existingSundayExams.isEmpty()) {
+            sundayExamService.createSundayExam(
+                title = "SUNDAY COMMON NEET BIOLOGY TEST",
+                description = "Official weekly recurring competitive mock examination for NEET Biology aspirants.",
+                durationSeconds = SundayExamService.DEFAULT_DURATION_SECONDS,
+                questionCount = 50,
+                questionStrategy = "MIXED"
+            )
+        }
+
+        // Always ensure JEE Mathematics is seeded
+        val existingMath = db.conceptDao().getConceptById("c_math_sets_relations")
+        if (existingMath == null) {
+            seedMathematicsOnDemand()
+        }
+
+        // Repair missing options for existing JEE Mathematics questions only.

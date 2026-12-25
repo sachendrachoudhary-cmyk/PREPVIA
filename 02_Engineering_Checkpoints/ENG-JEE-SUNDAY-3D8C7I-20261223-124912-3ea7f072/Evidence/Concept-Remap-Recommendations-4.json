@@ -1,0 +1,201 @@
+[
+  {
+    "ExceptionID": "EX-005",
+    "HistoricalRow": {
+      "Type": "PROPOSED_CONCEPT_REMAP",
+      "QuestionID": "q_anat_pyq_5",
+      "RelatedQuestionID": "",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.1",
+      "Evidence": "c_secondary_growth_wood_periderm -> c_anatomy_stem_leaf_bulliform",
+      "Disposition": "HOLD_REMAP_APPROVAL",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "LogicalQuestionID": "q_anat_pyq_5",
+    "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_anat_pyq_5",
+    "OriginalFingerprintSHA256": "c844428e1426b19028ef7cd38ed7d3ffb3ab19dde4596c3cc3c3501827fe316f",
+    "OriginalChapterID": "chap_anatomy",
+    "OriginalConceptID": "c_secondary_growth_wood_periderm",
+    "AlternateEvidenceID": "CORRECTION_DRAFT:q_anat_pyq_5",
+    "AlternateFingerprintSHA256": "ba8bb8b013f55f63c7e2fe2908057a97900659b6e7a3ee01bf707d7c0f971646",
+    "AlternateChapterID": "chap_anatomy",
+    "AlternateConceptID": "c_anatomy_stem_leaf_bulliform",
+    "ProvisionalPrimaryUnit": "BIO-U2",
+    "ProvisionalSecondaryUnit": null,
+    "NmcPDFPages": [
+      14
+    ],
+    "NtaPDFPages": [
+      15
+    ],
+    "NmcPDFSHA256": "39DBF78828116EBFE5CF7D1063B28DB6B72148156D5364BA7A7381AFEED4D750",
+    "NtaPDFSHA256": "8B16375B6143A29743D3392915BBED0F886D3764F2F2D17932FAA0B852A3A089",
+    "OriginalScopeRecommendation": "NOT_EXPLICIT_STRICT_BOUNDARY",
+    "AlternateScopeRecommendation": "DIRECT_TOPIC_ALIGNMENT",
+    "ScopeActionProposed": "REMAP_REVIEW_REQUIRED",
+    "DeskReviewReason": "The replacement changes heartwood/secondary growth to stem vascular bundle anatomy. Proposed concept c_anatomy_stem_leaf_bulliform better tracks replacement, but exact concept taxonomy, objective and mapping still need approval.",
+    "AffectedAssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_anatomy_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PriorDispositionPreserved": true,
+    "ScopeDecisionAuthorized": false,
+    "TeacherApproved": false,
+    "RightsCleared": false,
+    "EligibilityAuthorized": false,
+    "MappingChanged": false,
+    "CapacityCredit": 0,
+    "ReleaseApproved": false
+  },
+  {
+    "ExceptionID": "EX-033",
+    "HistoricalRow": {
+      "Type": "PROPOSED_CONCEPT_REMAP",
+      "QuestionID": "q_hh_pyq_graft_rejection_neet2019",
+      "RelatedQuestionID": "",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.4",
+      "Evidence": "c_antibody_structure_types -> c_innate_acquired_immunity",
+      "Disposition": "HOLD_REMAP_APPROVAL",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "LogicalQuestionID": "q_hh_pyq_graft_rejection_neet2019",
+    "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_hh_pyq_graft_rejection_neet2019",
+    "OriginalFingerprintSHA256": "66c65c5cac236cb02e7efd18e8e4af00fc93d24446078fd2eb5727268d99d73e",
+    "OriginalChapterID": "chap_human_health",
+    "OriginalConceptID": "c_antibody_structure_types",
+    "AlternateEvidenceID": "CORRECTION_DRAFT:q_hh_pyq_graft_rejection_neet2019",
+    "AlternateFingerprintSHA256": "dd8cdc9e2485375993aa07c31ed75ebb45521f3dbed98357ae30ada8a5184967",
+    "AlternateChapterID": "chap_human_health",
+    "AlternateConceptID": "c_innate_acquired_immunity",
+    "ProvisionalPrimaryUnit": "BIO-U8",
+    "ProvisionalSecondaryUnit": null,
+    "NmcPDFPages": [
+      16
+    ],
+    "NtaPDFPages": [
+      17
+    ],
+    "NmcPDFSHA256": "39DBF78828116EBFE5CF7D1063B28DB6B72148156D5364BA7A7381AFEED4D750",
+    "NtaPDFSHA256": "8B16375B6143A29743D3392915BBED0F886D3764F2F2D17932FAA0B852A3A089",
+    "OriginalScopeRecommendation": "CONTEXTUAL",
+    "AlternateScopeRecommendation": "CONTEXTUAL",
+    "ScopeActionProposed": "REMAP_REVIEW_REQUIRED",
+    "DeskReviewReason": "Cell-mediated acquired immunity aligns better with proposed c_innate_acquired_immunity than antibody structure. The transplant scope concern remains; mapping approval is separate.",
+    "AffectedAssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_human_health_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PriorDispositionPreserved": true,
+    "ScopeDecisionAuthorized": false,
+    "TeacherApproved": false,
+    "RightsCleared": false,
+    "EligibilityAuthorized": false,
+    "MappingChanged": false,
+    "CapacityCredit": 0,
+    "ReleaseApproved": false
+  },
+  {
+    "ExceptionID": "EX-035",
+    "HistoricalRow": {
+      "Type": "PROPOSED_CONCEPT_REMAP",
+      "QuestionID": "q_micro_pyq_1",
+      "RelatedQuestionID": "",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.5",
+      "Evidence": "c_microbes_household_products -> c_microbes_industrial_bioactive",
+      "Disposition": "HOLD_REMAP_APPROVAL",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "LogicalQuestionID": "q_micro_pyq_1",
+    "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_micro_pyq_1",
+    "OriginalFingerprintSHA256": "2e8b8cc983705721f932bc0377b95a508ef2a84aa4c1077000ac507d48f7162e",
+    "OriginalChapterID": "chap_microbes",
+    "OriginalConceptID": "c_microbes_household_products",
+    "AlternateEvidenceID": "CORRECTION_DRAFT:q_micro_pyq_1",
+    "AlternateFingerprintSHA256": "13f327f4d3d299f1ed73b44caf67baf36c1cf23eb68c5c67db98c8707efaae62",
+    "AlternateChapterID": "chap_microbes",
+    "AlternateConceptID": "c_microbes_industrial_bioactive",
+    "ProvisionalPrimaryUnit": "BIO-U8",
+    "ProvisionalSecondaryUnit": null,
+    "NmcPDFPages": [
+      17
+    ],
+    "NtaPDFPages": [
+      18
+    ],
+    "NmcPDFSHA256": "39DBF78828116EBFE5CF7D1063B28DB6B72148156D5364BA7A7381AFEED4D750",
+    "NtaPDFSHA256": "8B16375B6143A29743D3392915BBED0F886D3764F2F2D17932FAA0B852A3A089",
+    "OriginalScopeRecommendation": "CONTEXTUAL",
+    "AlternateScopeRecommendation": "CONTEXTUAL",
+    "ScopeActionProposed": "REMAP_REVIEW_REQUIRED",
+    "DeskReviewReason": "Industrial microbial applications fit U8 more than household processing. Specific statin target enzyme is mechanistic detail; retain depth review and explicit origin/rights holds; proposed c_microbes_industrial_bioactive remains pending.",
+    "AffectedAssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_microbes_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PriorDispositionPreserved": true,
+    "ScopeDecisionAuthorized": false,
+    "TeacherApproved": false,
+    "RightsCleared": false,
+    "EligibilityAuthorized": false,
+    "MappingChanged": false,
+    "CapacityCredit": 0,
+    "ReleaseApproved": false
+  },
+  {
+    "ExceptionID": "EX-042",
+    "HistoricalRow": {
+      "Type": "PROPOSED_CONCEPT_REMAP",
+      "QuestionID": "q_trans_3",
+      "RelatedQuestionID": "",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.6",
+      "Evidence": "c_protein_synthesis -> c_transcription_prokaryote_eukaryote",
+      "Disposition": "HOLD_REMAP_APPROVAL",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "LogicalQuestionID": "q_trans_3",
+    "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_trans_3",
+    "OriginalFingerprintSHA256": "9307bee59e64e98ad1423053a245f994e6db947f99cae589f2a42f258c4ac857",
+    "OriginalChapterID": "chap_molecular",
+    "OriginalConceptID": "c_protein_synthesis",
+    "AlternateEvidenceID": "CORRECTION_DRAFT:q_trans_3",
+    "AlternateFingerprintSHA256": "7da1f6bdfc87102baab02579e02f7323903a8d674f7296f087d128c55da83151",
+    "AlternateChapterID": "chap_molecular",
+    "AlternateConceptID": "c_transcription_prokaryote_eukaryote",
+    "ProvisionalPrimaryUnit": "BIO-U7",
+    "ProvisionalSecondaryUnit": null,
+    "NmcPDFPages": [
+      16
+    ],
+    "NtaPDFPages": [
+      17
+    ],
+    "NmcPDFSHA256": "39DBF78828116EBFE5CF7D1063B28DB6B72148156D5364BA7A7381AFEED4D750",
+    "NtaPDFSHA256": "8B16375B6143A29743D3392915BBED0F886D3764F2F2D17932FAA0B852A3A089",
+    "OriginalScopeRecommendation": "CONTEXTUAL",
+    "AlternateScopeRecommendation": "CONTEXTUAL",
+    "ScopeActionProposed": "REMAP_REVIEW_REQUIRED",
+    "DeskReviewReason": "Transcription is explicitly listed; detailed eukaryotic cap linkage is processing context not named separately. Proposed transcription concept is more aligned than protein synthesis; review depth and exact concept mapping before approval.",
+    "AffectedAssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PriorDispositionPreserved": true,
+    "ScopeDecisionAuthorized": false,
+    "TeacherApproved": false,
+    "RightsCleared": false,
+    "EligibilityAuthorized": false,
+    "MappingChanged": false,
+    "CapacityCredit": 0,
+    "ReleaseApproved": false
+  }
+]

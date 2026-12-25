@@ -1,0 +1,16 @@
+﻿{
+    "OwnerDecision":  "OPTION_A",
+    "PreserveRequestedQuestionCounts":  true,
+    "AIItemLevelAcademicReview":  true,
+    "IndependentTeacherApproval":  false,
+    "MinimumTechnicalShortfall":  91,
+    "AdditionalBiologyCoverage":  [
+                                      "chap_neural",
+                                      "chap_biodiversity"
+                                  ],
+    "StatesOfMatterDisposition":  "HOLD_PENDING_APPLICABLE_SYLLABUS_CONFIRMATION",
+    "PersonalizedModeDisposition":  "HOLD_PENDING_MODE_VERIFICATION",
+    "PYQDisposition":  "HOLD_PENDING_PROVENANCE_AND_RIGHTS",
+    "AssessmentActivationAuthorized":  false,
+    "ProductionPromotionAuthorized":  false
+}

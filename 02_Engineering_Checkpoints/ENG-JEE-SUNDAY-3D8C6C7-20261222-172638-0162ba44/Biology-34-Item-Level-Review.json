@@ -1,0 +1,3338 @@
+[
+  {
+    "QuestionID": "q_plant_king_1",
+    "ChapterID": "chap_plant_king",
+    "ConceptID": "c_algae_classes_pigments",
+    "QuestionType": "mcq",
+    "SourceLocation": "PlantKingdomChapterData.kt:362",
+    "OriginalHistoricalReviewSHA256": "e133762fc8c698271f3a560e567011bb60db960531fa7d6c1274759456ff257b",
+    "OriginalRuntimeFingerprintSHA256": "a89fd34f7db6e5b82e51c572cf71dc55d7a3a0429da51c247bf36d9e94a4f4a0",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "Floridean starch has a structural composition and branching very similar to which of the following compounds?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Amylopectin and Glycogen",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Mannitol and Laminarin",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Cellulose and Algin",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Amylose and Chitin",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "According to NCERT Class XI Chapter 3: In Rhodophyceae (red algae), food is stored as Floridean starch which is structurally very similar to amylopectin and glycogen.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Red algae store floridean starch, a branched glucose polymer resembling the α-1,4/α-1,6 branching architecture of amylopectin and glycogen. A is uniquely correct.",
+    "DistractorAssessment": "B identifies brown-algal storage products; C includes structural wall polysaccharides; D pairs relatively linear amylose with chitin.",
+    "ExplanationFinding": "Accurate school-level structural comparison; resemblance is not chemical identity.",
+    "NEET2026UnitAndScope": "Unit 1: algae and salient features.",
+    "DifficultyAssessment": "Easy recall.",
+    "DuplicationAssessment": "Distinct storage-carbohydrate objective.",
+    "RevisionRationale": "Retain scientific content; attribution and rights not cleared.",
+    "ReferenceIDs": "SYL;PK",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2020"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2020 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "PlantKingdomChapterData.kt:497"
+      }
+    ],
+    "ProvenanceDisposition": "SECONDARY_CORROBORATION_UNVERIFIED",
+    "ProvenanceEvidence": "A related 2020 E1 secondary paper reproduces the floridean-starch comparison; exact source wording and official key not authenticated.",
+    "ProvenanceReference": "https://www.zigyan.com/free-resources/previous-year-paper/neet/2020/neet-2020-main-question-paper-101.pdf#page=10",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_plant_kingdom_core",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_plant_king_2",
+    "ChapterID": "chap_plant_king",
+    "ConceptID": "c_bryophytes_mosses_liverworts",
+    "QuestionType": "mcq",
+    "SourceLocation": "PlantKingdomChapterData.kt:381",
+    "OriginalHistoricalReviewSHA256": "9ca98764ea01a900da2e6a557f7c7172d9b66ed609fd47fd20f2ab3b36a213c5",
+    "OriginalRuntimeFingerprintSHA256": "634d60bc0fa04a9265efb52828485a80ee59865e6894bac2fe841e6a9e91a1d4",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "In Marchantia, gemmae are specialized reproductive structures with which of the following characteristics?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Green, multicellular, asexual buds produced in gemma cups",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Non-green, unicellular sexual spores formed inside capsule",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Diploid gametic structures produced in antheridia",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Filamentous protonema stages derived from archegonia",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "In liverworts like Marchantia, gemmae are green, multicellular, asexual buds that develop in small receptacles called gemma cups located on the thalli.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Gemmae are haploid vegetative multicellular propagules produced in cups on the Marchantia gametophyte. They detach and form new thalli. A.",
+    "DistractorAssessment": "B confuses gemmae with spores; C incorrectly calls antheridial structures diploid; D confuses moss protonemata and archegonia.",
+    "ExplanationFinding": "Correct and concise; gemmae reproduce asexually.",
+    "NEET2026UnitAndScope": "Unit 1: bryophyte salient features.",
+    "DifficultyAssessment": "Easy.",
+    "DuplicationAssessment": "Distinct liverwort reproduction objective.",
+    "RevisionRationale": "Retain; source claim unresolved.",
+    "ReferenceIDs": "SYL;PK",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2021"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2021 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "PlantKingdomChapterData.kt:505"
+      }
+    ],
+    "ProvenanceDisposition": "SECONDARY_CORROBORATION_UNVERIFIED",
+    "ProvenanceEvidence": "2021 M1 secondary question discusses gemmae characteristics; no exact official wording/key match authenticated.",
+    "ProvenanceReference": "https://www.zigyan.com/free-resources/previous-year-paper/neet/2021/neet-2021-question-paper-with-solutions-106.pdf#page=47",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_plant_kingdom_core",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_plant_king_3",
+    "ChapterID": "chap_plant_king",
+    "ConceptID": "c_pteridophytes_heterospory",
+    "QuestionType": "mcq",
+    "SourceLocation": "PlantKingdomChapterData.kt:400",
+    "OriginalHistoricalReviewSHA256": "97ba6f23d04f7c2a92c2bfb5244cac5fcf59fc3c8034da0d602c029d0589b015",
+    "OriginalRuntimeFingerprintSHA256": "a73c799610a0f1625ec68a5a6b7120577effc50b271e4ab9a3a2a9afa87eee6e",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "Which of the following pairs of pteridophytes are heterosporous and exhibit the evolutionary precursor to the seed habit?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Selaginella and Salvinia",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Dryopteris and Pteris",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Equisetum and Lycopodium",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Psilotum and Adiantum",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Selaginella and Salvinia are heterosporous pteridophytes producing microspores and megaspores. The female gametophyte is retained on the parent sporophyte for variable periods, representing a critical evolutionary precursor to the seed habit.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Selaginella and Salvinia produce microspores and megaspores. Megaspore-associated female gametophyte development and retention foreshadow seed habit, but do not constitute true seeds. A.",
+    "DistractorAssessment": "B, C and D pair ordinarily homosporous pteridophytes.",
+    "ExplanationFinding": "Explanation fits the textbook evolutionary comparison; retention varies among taxa.",
+    "NEET2026UnitAndScope": "Unit 1: pteridophyta salient features.",
+    "DifficultyAssessment": "Medium.",
+    "DuplicationAssessment": "Distinct heterospory example.",
+    "RevisionRationale": "Retain; do not infer a verified PYQ from a related question.",
+    "ReferenceIDs": "SYL;PK",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2019"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2019 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "PlantKingdomChapterData.kt:513"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "2019 P2 secondary copy tests seed habit; a 2023 F3 copy contains related heterospory material. Neither authenticates this exact 2019 item.",
+    "ProvenanceReference": "https://addeducation.in/wp-content/uploads/2022/04/NEET-2019-Answer-Key-Code-P2-Solutions.pdf#page=69",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_plant_kingdom_core",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_plant_king_4",
+    "ChapterID": "chap_plant_king",
+    "ConceptID": "c_gymnosperms_conifers_cycas",
+    "QuestionType": "mcq",
+    "SourceLocation": "PlantKingdomChapterData.kt:419",
+    "OriginalHistoricalReviewSHA256": "ac5baffcdee3d98a011f146a942a1f0fe523874a9c9fe2d055bc8a269b90ff9a",
+    "OriginalRuntimeFingerprintSHA256": "1ff4b15e63676c428e36ab0b932812bbf11cfa5290f483e93dc71a60eae9d3cd",
+    "ProposedFingerprintSHA256": "16800f32c313bcebaad200f504c7c2102e7e62942b6f93aff8715874ad454bce",
+    "OriginalPrompt": "In gymnosperms, the endosperm is:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Haploid (n) and forms before fertilization",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Triploid (3n) and forms after double fertilization",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Diploid (2n) and forms from the nucellus",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Polyploid and forms from synergids",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "In gymnosperms, the endosperm is the female gametophyte which develops BEFORE fertilization, and hence it is haploid (n). In contrast, angiosperm endosperm is triploid (3n) formed after double fertilization.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "In Pinus the haploid megaspore gives rise to the maternal female gametophyte before fertilization; this nourishes the embryo. A, not the product of triple fusion.",
+    "DistractorAssessment": "B describes typical angiosperm endosperm; C is nucellar tissue; D invokes synergids, absent from this gymnosperm reproductive structure.",
+    "ExplanationFinding": "Original equates gymnosperm nutritive tissue with true endosperm and universalizes 3n angiosperm endosperm. Qualify nomenclature and common case.",
+    "NEET2026UnitAndScope": "Unit 1: gymnosperm salient features.",
+    "DifficultyAssessment": "Medium.",
+    "DuplicationAssessment": "Distinct gametophyte ploidy objective.",
+    "RevisionRationale": "Clarify tissue origin without an unqualified endosperm synonym.",
+    "ReferenceIDs": "SYL;PK;SRP",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2021"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2021 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "PlantKingdomChapterData.kt:521"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "A coaching/practice PDF has a similar topic, not an authenticated 2021 official paper item.",
+    "ProvenanceReference": "https://www.selfstudys.com/uploads/pdf/UFSzSvYrwYQHwqRJXkdy.pdf#page=32",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_plant_kingdom_core",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_plant_king_4",
+      "OriginalQuestionID": "q_plant_king_4",
+      "ConceptID": "c_gymnosperms_conifers_cycas",
+      "OriginalConceptID": "c_gymnosperms_conifers_cycas",
+      "ChapterID": "chap_plant_king",
+      "QuestionType": "mcq",
+      "Prompt": "In Pinus, a nutritive tissue develops from the functional megaspore before fertilization. What is its identity and ploidy?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Diploid nucellus",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Haploid female gametophyte",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "Triploid primary endosperm",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Diploid embryo",
+          "Correct": false
+        }
+      ],
+      "Explanation": "The functional megaspore is haploid and divides to form the female gametophyte, which stores food for the developing embryo. It is not the usually triploid endosperm produced by triple fusion in many angiosperms.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "1ff4b15e63676c428e36ab0b932812bbf11cfa5290f483e93dc71a60eae9d3cd",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "16800f32c313bcebaad200f504c7c2102e7e62942b6f93aff8715874ad454bce"
+    }
+  },
+  {
+    "QuestionID": "q_plant_king_5",
+    "ChapterID": "chap_plant_king",
+    "ConceptID": "c_plant_life_cycles_alternation",
+    "QuestionType": "mcq",
+    "SourceLocation": "PlantKingdomChapterData.kt:438",
+    "OriginalHistoricalReviewSHA256": "b38fe3d83e8a794d1ad8c64020b2d624c50d57e0cf470dde1e4d57e93b190f64",
+    "OriginalRuntimeFingerprintSHA256": "9c388c491e1fe9bee45080adfd812d62df18aef38111ec2d0bd2c1624aa74be1",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "Which of the following algae correctly matches with its life cycle pattern?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Fucus — Diplontic; Ectocarpus — Haplodiplontic; Volvox — Haplontic",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Fucus — Haplontic; Ectocarpus — Diplontic; Volvox — Haplodiplontic",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Fucus — Haplodiplontic; Ectocarpus — Haplontic; Volvox — Diplontic",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "All algae strictly exhibit haplontic life cycles without exception",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "While most algae like Volvox and Spirogyra are haplontic, Fucus is a brown alga with a DIPLONTIC life cycle, and Ectocarpus, Polysiphonia, and Kelps have HAPLODIPLONTIC life cycles.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "In conventional textbook examples Fucus is diplontic, Ectocarpus haplodiplontic and Volvox haplontic. A.",
+    "DistractorAssessment": "B and C swap life-cycle types; D ignores diploid-dominant and alternating multicellular generations.",
+    "ExplanationFinding": "Examples support the key; avoid treating the introductory 'most algae' generalization as a universal taxonomy.",
+    "NEET2026UnitAndScope": "Unit 1: algae; SCOPE_BOUNDARY — named life-cycle patterns not expressly enumerated, confirm 2027 inclusion and assessment mapping before eligibility changes.",
+    "DifficultyAssessment": "Medium.",
+    "DuplicationAssessment": "Distinct life-cycle comparison.",
+    "RevisionRationale": "No scientific key change; scope hold and rights hold retained.",
+    "ReferenceIDs": "SYL;PK",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2020"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2020 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "PlantKingdomChapterData.kt:529"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "A 2020 practice PDF is not an official paper authentication.",
+    "ProvenanceReference": "https://www.selfstudys.com/uploads/pdf/tX2SeCtvctAMVv3gPkiy.pdf#page=10",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_plant_kingdom_core",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_enz_1",
+    "ChapterID": "chap_plant_phys",
+    "ConceptID": "c_enzyme_kinetics",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:633",
+    "OriginalHistoricalReviewSHA256": "fb1e8b94640c65dfb5401dbffa658dec77655af4566bdb6034222b6bd2454a9a",
+    "OriginalRuntimeFingerprintSHA256": "ba45426081a605fe0de48e7a925e7b7d629e960180070a8d45ed9288ca2ec7d1",
+    "ProposedFingerprintSHA256": "8d1d758b05fe18f64df25aeeb3bc1cb2afa19f4db6fca972270b5c738d18141d",
+    "OriginalPrompt": "How does a competitive inhibitor affect the kinetic parameters Km and Vmax of an enzyme?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Km increases, Vmax remains unchanged",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Km decreases, Vmax decreases",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Km remains unchanged, Vmax decreases",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Both Km and Vmax increase",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "A competitive inhibitor competes with substrate for the active site, increasing the apparent Km (lowering affinity) while leaving Vmax unchanged at saturating substrate.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "For ideal reversible competitive inhibition v=Vmax[S]/(αKm+[S]), α=1+[I]/Ki; apparent Km increases and limiting Vmax unchanged. A.",
+    "DistractorAssessment": "B and C imply reduced Vmax; D incorrectly increases limiting rate.",
+    "ExplanationFinding": "The measured apparent Km is higher, not necessarily the intrinsic substrate-binding dissociation constant.",
+    "NEET2026UnitAndScope": "Unit 3: enzymes, action; SCOPE_BOUNDARY — kinetic constants not expressly listed; stored in plant physiology rather than Unit 3. No scope remap authorized.",
+    "DifficultyAssessment": "Medium/Hard qualitative kinetics.",
+    "DuplicationAssessment": "q_biomol_5 tests competitive inhibition description; this item tests parameter change, not identical answer task.",
+    "RevisionRationale": "Bound ideal model and apparent parameters.",
+    "ReferenceIDs": "SYL;ENZ",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No historical PYQ attribution; no origin or licence established.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_enz_1",
+      "OriginalQuestionID": "q_enz_1",
+      "ConceptID": "c_enzyme_kinetics",
+      "OriginalConceptID": "c_enzyme_kinetics",
+      "ChapterID": "chap_plant_phys",
+      "QuestionType": "mcq",
+      "Prompt": "A simple Michaelis–Menten enzyme is tested with a reversible inhibitor that competes only with substrate for free enzyme. What change should be observed?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Apparent Km falls; Vmax falls",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Apparent Km is unchanged; Vmax falls",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Apparent Km rises; Vmax is unchanged",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "Apparent Km rises; Vmax rises",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Competition increases the substrate concentration needed to reach half of the limiting reaction rate. At sufficiently high substrate concentration substrate outcompetes the inhibitor, so the limiting Vmax is unchanged.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "ba45426081a605fe0de48e7a925e7b7d629e960180070a8d45ed9288ca2ec7d1",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "8d1d758b05fe18f64df25aeeb3bc1cb2afa19f4db6fca972270b5c738d18141d"
+    }
+  },
+  {
+    "QuestionID": "q_enz_2",
+    "ChapterID": "chap_plant_phys",
+    "ConceptID": "c_enzyme_kinetics",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:650",
+    "OriginalHistoricalReviewSHA256": "563a845423a7c8ddc42760e3dbbe5aa5e60025d21f6175b1f3318d1993458846",
+    "OriginalRuntimeFingerprintSHA256": "ce48e67f21260ebe21cf59d8dd318b30f5e249d514d9e10d73238dc6483767ae",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "Enzymes speed up biochemical reactions primarily by:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Lowering the activation energy barrier",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Increasing the free energy change delta-G",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Increasing the reaction temperature",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Changing the chemical equilibrium constant",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Enzymes act as biocatalysts by stabilizing transition states and lowering the activation energy barrier of the reaction.",
+    "OriginalDifficulty": "Easy",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Catalysts provide a lower-activation-energy pathway, often stabilizing the transition state; they do not change the reaction free-energy difference or equilibrium. A.",
+    "DistractorAssessment": "B and D confuse kinetics and thermodynamics; C is not the catalytic mechanism.",
+    "ExplanationFinding": "Accurate.",
+    "NEET2026UnitAndScope": "Unit 3 enzymes; stored chapter plant physiology, mapping review only.",
+    "DifficultyAssessment": "Easy; recall.",
+    "DuplicationAssessment": "Competitive inhibition items test different objectives; chemistry activation energy calculation is distinct.",
+    "RevisionRationale": "Retain; mapping review without scope change.",
+    "ReferenceIDs": "SYL;ENZ",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No recorded PYQ claim; rights unresolved.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_enz_3",
+    "ChapterID": "chap_plant_phys",
+    "ConceptID": "c_enzyme_kinetics",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:667",
+    "OriginalHistoricalReviewSHA256": "5ab0c30500b5dc9c88877b18f0e133264a5fd227d3a3455761702c4b38015999",
+    "OriginalRuntimeFingerprintSHA256": "5551df22cd09d6b886d73b9529deb3981ac01a08f16bd8355154f175e9cba7ce",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "Malonate acts as a competitive inhibitor against which Krebs cycle enzyme?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Succinate Dehydrogenase",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Citrate Synthase",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Isocitrate Dehydrogenase",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Fumarase",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Malonate is structurally similar to succinate and competitively inhibits Succinate Dehydrogenase in the Krebs cycle.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Malonate resembles succinate and competes for succinate dehydrogenase, the enzyme that oxidizes succinate to fumarate. A.",
+    "DistractorAssessment": "Citrate synthase, isocitrate dehydrogenase and fumarase are different TCA enzymes.",
+    "ExplanationFinding": "Correct exemplar of competitive inhibition.",
+    "NEET2026UnitAndScope": "Unit 3 enzyme action and Unit 4 respiration.",
+    "DifficultyAssessment": "Medium; specific example.",
+    "DuplicationAssessment": "Distinct from kinetic parameters and general inhibition description.",
+    "RevisionRationale": "Retain; rights unresolved.",
+    "ReferenceIDs": "SYL;ENZ;RESP",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No recorded PYQ claim; rights unresolved.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_photo_1",
+    "ChapterID": "chap_plant_phys",
+    "ConceptID": "c_photosynthesis_light",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:527",
+    "OriginalHistoricalReviewSHA256": "c02254a03ef95a49379a60eb0c96a740ed51024774a250c04198469bb0f2120d",
+    "OriginalRuntimeFingerprintSHA256": "0f988a256005828c899246b174af702427ff7f4765ec5671aa35e06e097300c6",
+    "ProposedFingerprintSHA256": "cf258fea4e70482ea6c6a736c1070480827e98e5f64129841ed8d7957e8df79d",
+    "OriginalPrompt": "Where does the photolysis of water specifically take place in the chloroplast?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Outer chloroplast membrane",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Inner (luminal) surface of the thylakoid membrane",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Chloroplast stroma matrix",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Intermembrane space of envelope",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Photolysis (splitting) of water is associated with the Oxygen Evolving Complex of Photosystem II, which is located on the inner luminal side of the thylakoid membrane.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "B",
+    "ProposedKey": "D",
+    "ReviewDisposition": "REPLACEMENT_DRAFT",
+    "IndependentSolution": "PSII water oxidation occurs at the oxygen-evolving complex on the lumen-facing thylakoid membrane; B correctly locates this.",
+    "DistractorAssessment": "A, C and D locate the reaction outside the lumen-facing PSII complex.",
+    "ExplanationFinding": "Scientifically sound but substantially repeats q_b1_zs_1.",
+    "NEET2026UnitAndScope": "Unit 4 photosynthesis: light reactions.",
+    "DifficultyAssessment": "Original easy location recall; replacement stoichiometric reasoning.",
+    "DuplicationAssessment": "Near-identical learning task and correct answer to q_b1_zs_1, distinct IDs/fingerprints are not sufficient.",
+    "RevisionRationale": "Replace only with original water-oxidation stoichiometry question; same concept, new draft ID; no capacity credit.",
+    "ReferenceIDs": "SYL;PHOTO",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No recorded PYQ claim. New draft authored for review, origin/rights still held.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_photo_1_replacement_draft_r1",
+      "OriginalQuestionID": "q_photo_1",
+      "ConceptID": "c_photosynthesis_light",
+      "OriginalConceptID": "c_photosynthesis_light",
+      "ChapterID": "chap_plant_phys",
+      "QuestionType": "mcq",
+      "Prompt": "At photosystem II, water supplies electrons to replace those lost by its reaction centre. For each molecule of O2 released, how many electrons are extracted from water?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "One",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Two",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Three",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Four",
+          "Correct": true
+        }
+      ],
+      "Explanation": "Oxidation of two water molecules yields O2, four protons and four electrons (2H2O → O2 + 4H+ + 4e−). The four electrons replace electrons lost during successive PSII charge separations.",
+      "Difficulty": "Medium",
+      "DraftKind": "REPLACEMENT_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "0f988a256005828c899246b174af702427ff7f4765ec5671aa35e06e097300c6",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "cf258fea4e70482ea6c6a736c1070480827e98e5f64129841ed8d7957e8df79d"
+    }
+  },
+  {
+    "QuestionID": "q_photo_2",
+    "ChapterID": "chap_plant_phys",
+    "ConceptID": "c_photosynthesis_light",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:544",
+    "OriginalHistoricalReviewSHA256": "4bdfb7e10f025d399b49d78c6d37d4ebd68c9b3e82c1b4f4e629333463aae467",
+    "OriginalRuntimeFingerprintSHA256": "701010df090ea2674664570b799f9553553a1edb5db6b9dcaa9a964186bd52f3",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "Which of the following is produced during cyclic photophosphorylation?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Both ATP and NADPH",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "ATP only",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "NADPH and Oxygen only",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Oxygen and Glucose",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "During cyclic electron transport around Photosystem I, only ATP is synthesized. Neither NADPH nor Oxygen is produced.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "B",
+    "ProposedKey": "B",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "In isolated cyclic electron flow around PSI, electrons return to the chain, creating a proton gradient that supports ATP synthesis; there is no net NADPH production or oxygen evolution from this cycle. B.",
+    "DistractorAssessment": "A and C include NADPH, C and D oxygen; D includes sugar not directly produced by light reactions.",
+    "ExplanationFinding": "Correct for the isolated pathway.",
+    "NEET2026UnitAndScope": "Unit 4: cyclic and noncyclic photophosphorylation.",
+    "DifficultyAssessment": "Easy.",
+    "DuplicationAssessment": "Distinct cyclic pathway product objective.",
+    "RevisionRationale": "Retain.",
+    "ReferenceIDs": "SYL;PHOTO",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No recorded claim; rights unresolved.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_photo_3",
+    "ChapterID": "chap_plant_phys",
+    "ConceptID": "c_photosynthesis_light",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:561",
+    "OriginalHistoricalReviewSHA256": "17bf892b02c32c28e028107909370a4843780a4bf3e5d57070f80a44004de28d",
+    "OriginalRuntimeFingerprintSHA256": "576c2a8f7ed2ef8a660d955d6c7309d2800d68ea38c2fe2ef5cf321f6796b7ac",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "The reaction center chlorophyll 'a' in Photosystem I has an absorption maximum at:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "680 nm",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "700 nm",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "400 nm",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "540 nm",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "The reaction center of Photosystem I (PSI) has an absorption peak at 700 nm, hence it is designated as P700.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "B",
+    "ProposedKey": "B",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "P700 is the PSI reaction-centre chlorophyll ensemble with characteristic absorption near 700 nm. B.",
+    "DistractorAssessment": "680 nm identifies PSII P680; 400 and 540 nm are not the characteristic PSI centre designation.",
+    "ExplanationFinding": "Correct within standard reaction-centre naming.",
+    "NEET2026UnitAndScope": "Unit 4 light reactions.",
+    "DifficultyAssessment": "Easy.",
+    "DuplicationAssessment": "q_b1_pigm_1 concerns pigment absorption; this tests named reaction centre.",
+    "RevisionRationale": "Retain.",
+    "ReferenceIDs": "SYL;PHOTO",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No recorded claim; rights unresolved.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_resp_1",
+    "ChapterID": "chap_plant_phys",
+    "ConceptID": "c_cellular_respiration",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:580",
+    "OriginalHistoricalReviewSHA256": "d30e5a89dac0495c61050961c82f44019f8af4e805d21b14ddf9fbd78090d968",
+    "OriginalRuntimeFingerprintSHA256": "9d60a4de558f6f3168027b8f08e2c98f50d13d1574611f40696d7db4de44fc99",
+    "ProposedFingerprintSHA256": "1405d9554acb3069e915a9f29e2f08d7c17757a5cc1a259eb36b22fa0cc8b277",
+    "OriginalPrompt": "What is the primary terminal electron acceptor in aerobic mitochondrial respiration?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "NAD+",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Cytochrome c",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Molecular Oxygen (O2)",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Pyruvate",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "In the electron transport chain, Molecular Oxygen (O2) acts as the final terminal electron acceptor, combining with protons to form H2O.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "C",
+    "ProposedKey": "A",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Oxygen is the terminal electron acceptor at complex IV in aerobic mitochondrial respiration; O2 + 4e− + 4H+ → 2H2O. C.",
+    "DistractorAssessment": "NAD+ and cytochrome c carry electrons upstream; pyruvate is a metabolic substrate.",
+    "ExplanationFinding": "Original explanation should explicitly include electrons as well as protons in oxygen reduction.",
+    "NEET2026UnitAndScope": "Unit 4: respiratory electron transport chain.",
+    "DifficultyAssessment": "Easy.",
+    "DuplicationAssessment": "Distinct terminal acceptor objective.",
+    "RevisionRationale": "Preserve conceptual key and correct reduction wording.",
+    "ReferenceIDs": "SYL;RESP",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No recorded claim; rights unresolved.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_resp_1",
+      "OriginalQuestionID": "q_resp_1",
+      "ConceptID": "c_cellular_respiration",
+      "OriginalConceptID": "c_cellular_respiration",
+      "ChapterID": "chap_plant_phys",
+      "QuestionType": "mcq",
+      "Prompt": "At the end of the aerobic mitochondrial electron transport chain, which substance accepts electrons and is reduced to water?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Molecular oxygen",
+          "Correct": true
+        },
+        {
+          "Label": "B",
+          "Text": "NAD+",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Cytochrome c",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Pyruvate",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Complex IV transfers electrons to oxygen. Oxygen combines with the accepted electrons and protons to form water; for one O2, four electrons and four protons yield two H2O.",
+      "Difficulty": "Easy",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "9d60a4de558f6f3168027b8f08e2c98f50d13d1574611f40696d7db4de44fc99",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "1405d9554acb3069e915a9f29e2f08d7c17757a5cc1a259eb36b22fa0cc8b277"
+    }
+  },
+  {
+    "QuestionID": "q_resp_2",
+    "ChapterID": "chap_plant_phys",
+    "ConceptID": "c_cellular_respiration",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:597",
+    "OriginalHistoricalReviewSHA256": "8a9bbd7c38d935ce7604a5573f0728ee2344df75711c7afc371d1404982f2219",
+    "OriginalRuntimeFingerprintSHA256": "3717def7e102f410974c44eca6a4cedc57ce0a958c6b81bfab9cb99382a86d2e",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "Where do the enzymes of the Krebs (TCA) cycle primarily reside in eukaryotic cells?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Cytosol",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Mitochondrial Matrix",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Intermembrane space",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Outer mitochondrial membrane",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "All enzymes of the Krebs cycle are located in the Mitochondrial Matrix, except Succinate Dehydrogenase which is bound to the inner mitochondrial membrane.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "B",
+    "ProposedKey": "B",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "In typical aerobic eukaryotes, soluble TCA enzymes reside primarily in the mitochondrial matrix; membrane-bound succinate dehydrogenase is the exception and faces the matrix. B.",
+    "DistractorAssessment": "A is glycolysis location; C and D do not house the bulk of TCA enzymes.",
+    "ExplanationFinding": "Accurate textbook exception.",
+    "NEET2026UnitAndScope": "Unit 4: respiration and TCA cycle.",
+    "DifficultyAssessment": "Easy.",
+    "DuplicationAssessment": "Distinct subcellular compartment objective.",
+    "RevisionRationale": "Retain.",
+    "ReferenceIDs": "SYL;RESP",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No attribution; rights held.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_resp_3",
+    "ChapterID": "chap_plant_phys",
+    "ConceptID": "c_cellular_respiration",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:614",
+    "OriginalHistoricalReviewSHA256": "7c25883b827eac4b52a2f98dc3fba306a90a7925d3be9369a064f5a018aed830",
+    "OriginalRuntimeFingerprintSHA256": "bbc6912086086bb65b72f3121f94fd03daf58f4cbde3d6add577bda877298b5f",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "What is the net ATP yield produced purely by substrate-level phosphorylation during Glycolysis of 1 glucose molecule?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "2 net ATP",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "4 net ATP",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "32 net ATP",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "0 ATP",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Glycolysis consumes 2 ATP in investment phase and produces 4 ATP in payoff phase, giving a net yield of 2 ATP per glucose molecule.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Two ATP invested, four ATP produced directly by substrate-level phosphorylation; 4−2=2 net ATP per glucose. A.",
+    "DistractorAssessment": "B is gross yield; C confuses overall aerobic respiration yield; D ignores net ATP.",
+    "ExplanationFinding": "Correct distinction between gross and net.",
+    "NEET2026UnitAndScope": "Unit 4: glycolysis.",
+    "DifficultyAssessment": "Easy arithmetic despite original high label; defer difficulty calibration.",
+    "DuplicationAssessment": "Distinct accounting objective.",
+    "RevisionRationale": "Retain content, note calibration.",
+    "ReferenceIDs": "SYL;RESP",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No attribution; rights held.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_repro_1",
+    "ChapterID": "chap_repro_health",
+    "ConceptID": "c_contraceptive_methods_devices",
+    "QuestionType": "mcq",
+    "SourceLocation": "ReproductiveHealthChapterData.kt:379",
+    "OriginalHistoricalReviewSHA256": "8c9fc457aa44f878044b0ae7cc92def0413805cf7b8525730f0f9d7b85b1be35",
+    "OriginalRuntimeFingerprintSHA256": "5bbdae37994ae07f14c4ed61380f23feb8903a4795189484ff665ee6b279fd79",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "What is the primary mechanism of action of copper-releasing Intrauterine Devices (such as CuT and Multiload 375)?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Release of Cu2+ ions which suppress sperm motility and fertilising capacity",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Inhibition of ovulation and follicular development in ovaries",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Permanent blockage of the fallopian tubes preventing gamete transport",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Making the cervical mucus completely impermeable to menstrual blood",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "According to NCERT Class XII Chapter 4: Copper ions (Cu2+) released by copper-bearing IUDs suppress sperm motility and the fertilising capacity of sperms.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Copper ions impair sperm survival/mobility and fertilizing capacity, reducing fertilization. A.",
+    "DistractorAssessment": "B describes hormonal suppression; C resembles surgical sterilization; D neither describes copper action nor a valid menstrual mechanism.",
+    "ExplanationFinding": "Mechanism accurate; no personal device recommendation.",
+    "NEET2026UnitAndScope": "Unit 6: reproductive health and contraception.",
+    "DifficultyAssessment": "Easy.",
+    "DuplicationAssessment": "Distinct copper mechanism.",
+    "RevisionRationale": "Retain, provenance held.",
+    "ReferenceIDs": "SYL;IUD",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2020"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2020 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "ReproductiveHealthChapterData.kt:514"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "Similar coaching material located, not an exact verified 2020 official item.",
+    "ProvenanceReference": "https://apie10yii5ah3.cdn.e2enetworks.net/uploads/Downloads/NSPSUP/ca26f5a0-3382-11ee-bdd2-55ee254b4717.pdf#page=23",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint",
+      "asmt_reproductive_health_core"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_repro_2",
+    "ChapterID": "chap_repro_health",
+    "ConceptID": "c_mtp_amniocentesis_legal",
+    "QuestionType": "mcq",
+    "SourceLocation": "ReproductiveHealthChapterData.kt:398",
+    "OriginalHistoricalReviewSHA256": "a01fc11795e589fa1a5d243c2eed6eb355fe62764caa203592c77e3715da5bf5",
+    "OriginalRuntimeFingerprintSHA256": "9e0d15eed6add21a21f410252ac4fc532f083a253ac80a6efe38c34facacae10",
+    "ProposedFingerprintSHA256": "da09d596ba252dbd2b1ec49e4a362101770894e2e9027d9394372b767bafe193",
+    "OriginalPrompt": "Under the Medical Termination of Pregnancy (Amendment) Act 2017 in India, what is the requirement for terminating a pregnancy of up to 12 weeks gestation?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Opinion of one Registered Medical Practitioner",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Opinion of at least two Registered Medical Practitioners",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Permission from the High Court and district magistrate",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Approval of a panel of four pediatric surgeons",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Under the MTP (Amendment) Act 2017, a pregnancy may be terminated within the first 12 weeks of gestation on the opinion of ONE Registered Medical Practitioner (RMP). For 12 to 24 weeks, the opinion of TWO RMPs is mandatory.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REPLACEMENT_DRAFT",
+    "IndependentSolution": "A happens to be consistent with the ordinary up-to-20-week branch of the amended statute subject to conditions, but the supposed 2017 amendment and 12-to-24 rule are not the current 2021 law. Section 3 sets one RMP opinion for up to 20 weeks and at least two for >20–24 in prescribed categories, subject to grounds, consent and exceptions. No personal legal or clinical advice.",
+    "DistractorAssessment": "B is not the ordinary <=12-week branch; C and D invent blanket approvals. All options inherit the erroneous legal framing.",
+    "ExplanationFinding": "Material statutory error. Act 8 of 2021 changed the framework; do not teach a 2017 amendment/12-week threshold as current law.",
+    "NEET2026UnitAndScope": "Unit 6: reproductive health, MTP; teach definition rather than individual statutory eligibility.",
+    "DifficultyAssessment": "Original recall of law is legally unsafe/inaccurate; revised easy conceptual.",
+    "DuplicationAssessment": "Distinct MTP definition objective.",
+    "RevisionRationale": "Replace the entire flawed legal-premise question, preserving concept and counts; law noted only as historical correction, no individual eligibility guidance.",
+    "ReferenceIDs": "SYL;MTP",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2021"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2021 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "ReproductiveHealthChapterData.kt:522"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "2021 practice compilation is not documentary authentication of this exact stem.",
+    "ProvenanceReference": "https://www.selfstudys.com/uploads/pdf/ghaWiNIhbdP1ARM5hz3K.pdf#page=18",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint",
+      "asmt_reproductive_health_core"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_repro_2_replacement_draft_r1",
+      "OriginalQuestionID": "q_repro_2",
+      "ConceptID": "c_mtp_amniocentesis_legal",
+      "OriginalConceptID": "c_mtp_amniocentesis_legal",
+      "ChapterID": "chap_repro_health",
+      "QuestionType": "mcq",
+      "Prompt": "Which statement correctly distinguishes medical termination of pregnancy (MTP) from contraception?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Both describe preventing ovulation before conception",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "MTP describes prevention of sperm entry into the reproductive tract",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "MTP refers to ending an established pregnancy; contraception aims to prevent pregnancy",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "MTP refers to transferring a fertilized embryo into the uterus",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Contraception aims to prevent pregnancy, whereas MTP refers to medical or surgical termination of an existing pregnancy. Actual care and eligibility are governed by applicable law and clinical assessment; this question tests terminology only.",
+      "Difficulty": "Easy",
+      "DraftKind": "REPLACEMENT_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "9e0d15eed6add21a21f410252ac4fc532f083a253ac80a6efe38c34facacae10",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "da09d596ba252dbd2b1ec49e4a362101770894e2e9027d9394372b767bafe193"
+    }
+  },
+  {
+    "QuestionID": "q_repro_3",
+    "ChapterID": "chap_repro_health",
+    "ConceptID": "c_sti_transmission_prevention",
+    "QuestionType": "mcq",
+    "SourceLocation": "ReproductiveHealthChapterData.kt:417",
+    "OriginalHistoricalReviewSHA256": "442581b4ab9831c6e69847f739fd47b22d6839415e10578bedde4567a4bdb837",
+    "OriginalRuntimeFingerprintSHA256": "c1d2a30197b3aa548c8e90a47a6882a86b79682005e538c70ffadaa0990f7f76",
+    "ProposedFingerprintSHA256": "ac3d981bc266ee7c6437f198265b6af41859aab2b7ab248a34c0ce30516e49b2",
+    "OriginalPrompt": "Which of the following sets of Sexually Transmitted Infections are completely INCURABLE?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Hepatitis-B, Genital Herpes, and HIV infection",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Syphilis, Gonorrhoea, and Trichomoniasis",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Chlamydiasis, Genital Warts, and Syphilis",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Trichomoniasis, Hepatitis-B, and Gonorrhoea",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "According to NCERT Class XII Chapter 4: Except for Hepatitis-B, Genital Herpes, and HIV infections, other STIs are completely curable if detected early and treated properly.",
+    "OriginalDifficulty": "Easy",
+    "OriginalKey": "A",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REPLACEMENT_DRAFT",
+    "IndependentSolution": "A is the intended classroom grouping but 'completely incurable' is an inaccurate absolute: most immunocompetent adults with acute HBV clear infection; chronic HBV differs. HSV and HIV cannot ordinarily be eradicated by routine therapy. HPV warts can be treated without guaranteed viral eradication; resistant gonorrhoea also complicates blanket claims.",
+    "DistractorAssessment": "B contains typically treatable infections; C contains viral HPV warts, making the original broad explanation misleading; D combines hepatitis B with treatable organisms.",
+    "ExplanationFinding": "Replace sweeping incurability/curability statements with precise virus-specific distinction, without offering treatment advice.",
+    "NEET2026UnitAndScope": "Unit 6 reproductive health, STIs; Unit 8 human health overlap.",
+    "DifficultyAssessment": "Medium; conceptual distinction.",
+    "DuplicationAssessment": "Distinct STI persistence rather than transmission route.",
+    "RevisionRationale": "Replace whole absolute question with a bounded educational question.",
+    "ReferenceIDs": "SYL;HBV;STI;HIV",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2019"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2019 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "ReproductiveHealthChapterData.kt:530"
+      }
+    ],
+    "ProvenanceDisposition": "SECONDARY_CORROBORATION_UNVERIFIED",
+    "ProvenanceEvidence": "2019 P1 secondary solution contains a related STI classification question; exact prompt/options/key not authenticated.",
+    "ProvenanceReference": "https://www.zigyan.com/free-resources/previous-year-paper/neet/2019/neet-2019-main-question-paper-with-solutions-98.pdf#page=55",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint",
+      "asmt_reproductive_health_core"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_repro_3_replacement_draft_r1",
+      "OriginalQuestionID": "q_repro_3",
+      "ConceptID": "c_sti_transmission_prevention",
+      "OriginalConceptID": "c_sti_transmission_prevention",
+      "ChapterID": "chap_repro_health",
+      "QuestionType": "mcq",
+      "Prompt": "Which pair comprises viral sexually transmissible infections for which routine treatment can control disease but does not ordinarily eliminate the underlying virus from the body?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Syphilis and chlamydia",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "HIV infection and genital herpes",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "Gonorrhoea and trichomoniasis",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Chlamydia and trichomoniasis",
+          "Correct": false
+        }
+      ],
+      "Explanation": "HIV and herpes simplex virus persist in the body; existing routine therapies can suppress infection or reduce symptoms but do not provide a routinely available eradication cure. The other pairs contain bacteria or protozoa rather than these persistent viruses.",
+      "Difficulty": "Medium",
+      "DraftKind": "REPLACEMENT_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "c1d2a30197b3aa548c8e90a47a6882a86b79682005e538c70ffadaa0990f7f76",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "ac3d981bc266ee7c6437f198265b6af41859aab2b7ab248a34c0ce30516e49b2"
+    }
+  },
+  {
+    "QuestionID": "q_repro_4",
+    "ChapterID": "chap_repro_health",
+    "ConceptID": "c_infertility_art_ivf_icsi",
+    "QuestionType": "mcq",
+    "SourceLocation": "ReproductiveHealthChapterData.kt:436",
+    "OriginalHistoricalReviewSHA256": "c6846580f23eea380034b96e99d24c49b717e08418718cbe75618ae34f05c6ea",
+    "OriginalRuntimeFingerprintSHA256": "a01f128b2cba0beb7e81b592f9fe68fc957856fe7f4e9ba07a40986642cc81c2",
+    "ProposedFingerprintSHA256": "ade02299abad76787fd1aee16fb3c4457b2265d8e5747911b1071ab5c6435e60",
+    "OriginalPrompt": "In the test-tube baby programme, transferring an embryo with MORE than 8 blastomeres into the female reproductive tract is called:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Intra Uterine Transfer (IUT)",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Zygote Intra Fallopian Transfer (ZIFT)",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Gamete Intra Fallopian Transfer (GIFT)",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Intra Cytoplasmic Sperm Injection (ICSI)",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "In IVF-ET: Transfer of a zygote or early embryo with up to 8 blastomeres into the fallopian tube is ZIFT (Zygote Intra Fallopian Transfer). Transfer of an embryo with MORE than 8 blastomeres into the Uterus is called IUT (Intra Uterine Transfer).",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "D",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "IUT means embryo transfer into the uterine cavity. The traditional classroom scheme associates transfer beyond eight blastomeres with IUT, but anatomical site defines the term and actual IVF transfers vary. A intended.",
+    "DistractorAssessment": "B transfers zygote/early embryo to tube; C transfers gametes to tube; D injects sperm into an oocyte, not transfer into reproductive tract.",
+    "ExplanationFinding": "Specify destination and avoid a mandatory clinical numerical cutoff.",
+    "NEET2026UnitAndScope": "Unit 6: infertility and assisted reproductive technology.",
+    "DifficultyAssessment": "Easy/medium.",
+    "DuplicationAssessment": "Distinct transfer-site terminology.",
+    "RevisionRationale": "Correct ambiguity of stem and explanation.",
+    "ReferenceIDs": "SYL;IVF",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2022"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2022 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "ReproductiveHealthChapterData.kt:538"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "Related embryo-transfer material appears in a 2020 E1 secondary paper, not exact 2022 item.",
+    "ProvenanceReference": "https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/sm_sa/Ans%26Solutions_NEET2020_%28Code-E1%29.pdf#page=2",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint",
+      "asmt_reproductive_health_core"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_repro_4",
+      "OriginalQuestionID": "q_repro_4",
+      "ConceptID": "c_infertility_art_ivf_icsi",
+      "OriginalConceptID": "c_infertility_art_ivf_icsi",
+      "ChapterID": "chap_repro_health",
+      "QuestionType": "mcq",
+      "Prompt": "An embryo produced by in-vitro fertilization is transferred into the uterine cavity. Which term identifies the site of this transfer?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "GIFT",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "ICSI",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "ZIFT",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Intrauterine transfer (IUT)",
+          "Correct": true
+        }
+      ],
+      "Explanation": "IUT denotes embryo transfer into the uterus. ZIFT refers to transfer to a fallopian tube, GIFT transfers gametes to a tube, and ICSI is fertilization by injecting a sperm into an oocyte. The site, not a universally mandatory blastomere cutoff, defines IUT.",
+      "Difficulty": "Easy",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "a01f128b2cba0beb7e81b592f9fe68fc957856fe7f4e9ba07a40986642cc81c2",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "ade02299abad76787fd1aee16fb3c4457b2265d8e5747911b1071ab5c6435e60"
+    }
+  },
+  {
+    "QuestionID": "q_repro_5",
+    "ChapterID": "chap_repro_health",
+    "ConceptID": "c_population_explosion_measures",
+    "QuestionType": "mcq",
+    "SourceLocation": "ReproductiveHealthChapterData.kt:455",
+    "OriginalHistoricalReviewSHA256": "073da48fc5a2011cce3b23e585e696e0113479465366e818473a857465f4c74d",
+    "OriginalRuntimeFingerprintSHA256": "035f31ed25af3ee650b2889ab16c5c8cded3ba9783739ed27d710143af138ca3",
+    "ProposedFingerprintSHA256": "00f3634688a9e2003eff9cff85e621d6ae1bdf2f79a4d83767db4d54186d846b",
+    "OriginalPrompt": "Which of the following factors is the primary cause of the population explosion observed in India after independence?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Rapid decline in death rate, MMR, and IMR",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Sudden manifold increase in natural human fecundity",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Complete eradication of all infectious viral diseases",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Reduction in statutory marriageable age of females",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "The rapid surge in population was primarily caused by a rapid decline in the overall death rate, maternal mortality rate (MMR), and infant mortality rate (IMR), alongside a large cohort entering reproductive age.",
+    "OriginalDifficulty": "Easy",
+    "OriginalKey": "A",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Population increases when births exceed deaths plus migration balance. Falling mortality and continued relatively high fertility/large reproductive-age cohorts explain rapid growth in demographic transition; A intended, but 'primary cause' is not quantified.",
+    "DistractorAssessment": "B assumes fecundity increased abruptly; C falsely asserts all viral disease eradicated; D does not establish the historical trend.",
+    "ExplanationFinding": "Replace broad historical causal claim with explicitly specified rates and no migration.",
+    "NEET2026UnitAndScope": "Unit 6: population and reproductive health.",
+    "DifficultyAssessment": "Medium; reasoning rather than memorization.",
+    "DuplicationAssessment": "Distinct demographic transition calculation.",
+    "RevisionRationale": "Use original hypothetical data and clear assumptions.",
+    "ReferenceIDs": "SYL;DEM",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2018"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2018 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "ReproductiveHealthChapterData.kt:546"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "2018 PP secondary paper contains natality material, not authentication of this specific historical causal claim.",
+    "ProvenanceReference": "https://www.vedantu.com/content-files-downloadable/5b0806bfe4b0f3da64ba0e71.pdf#page=25",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint",
+      "asmt_reproductive_health_core"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_repro_5",
+      "OriginalQuestionID": "q_repro_5",
+      "ConceptID": "c_population_explosion_measures",
+      "OriginalConceptID": "c_population_explosion_measures",
+      "ChapterID": "chap_repro_health",
+      "QuestionType": "mcq",
+      "Prompt": "A population has 30 births per 1,000 people each year. Its annual death rate falls from 20 to 10 per 1,000 while the birth rate is unchanged and net migration is zero. How does the annual natural growth rate change?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "It falls from 20 to 10 per 1,000",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "It rises from 10 to 20 per 1,000",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "It stays at 30 per 1,000",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "It becomes zero",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Natural increase is births minus deaths. Initially it is 30−20=10 per 1,000; afterward it is 30−10=20 per 1,000, assuming the stated rates and zero net migration. Declining mortality can accelerate growth while births remain high.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "035f31ed25af3ee650b2889ab16c5c8cded3ba9783739ed27d710143af138ca3",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "00f3634688a9e2003eff9cff85e621d6ae1bdf2f79a4d83767db4d54186d846b"
+    }
+  },
+  {
+    "QuestionID": "q_srp_apomixis_hybrid_significance",
+    "ChapterID": "chap_sexual_repro_plants",
+    "ConceptID": "c_apomixis_polyembryony",
+    "QuestionType": "mcq",
+    "SourceLocation": "BenchmarkChapterData.kt:519",
+    "OriginalHistoricalReviewSHA256": "ff53a0378b04265ecdfdf570a66e2d1b9fb4a94c97347126cdc85082a8ff0a65",
+    "OriginalRuntimeFingerprintSHA256": "094d86ab1b86e9abaea3e98a37461fedfc07d20f36b462d235ca90afe416abd7",
+    "ProposedFingerprintSHA256": "2f5e0c265f053866241343ff5e86669869a4faa4d1f70b4d72f39ecf6264a33a",
+    "OriginalPrompt": "Why is the introduction of apomictic genes considered revolutionary for hybrid seed industry?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "It converts triploid endosperm into edible embryo tissue",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "It prevents trait segregation in progeny, allowing farmers to reuse hybrid seeds",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "It forces cross-pollination in self-incompatible species",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "It eliminates the requirement of photosynthesis in seedlings",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Hybrid seeds show segregation of characters in the F2 generation, so farmers must purchase expensive hybrid seeds every year. If hybrids are made apomictic, there is no segregation of characters in the hybrid progeny, enabling farmers to keep using seeds year after year.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "B",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Under clonal apomixis an embryo forms without the usual meiotic/recombination and fertilization steps; maternal hybrid genotype can be retained. B intended.",
+    "DistractorAssessment": "A wrongly changes endosperm into embryo; C contradicts bypass of sexual reproduction; D seedlings still need energy and normally photosynthesis.",
+    "ExplanationFinding": "Original assumes all apomixis guarantees uniform viable reusable seed and combines biological and economic claims. Bound to clonal embryo scenario.",
+    "NEET2026UnitAndScope": "Unit 6: apomixis and significance of seeds.",
+    "DifficultyAssessment": "Medium.",
+    "DuplicationAssessment": "Distinct clonal hybrid trait preservation.",
+    "RevisionRationale": "Clarify assumptions; no guarantee of commercial seed performance.",
+    "ReferenceIDs": "SYL;SRP;APO",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No attribution; provenance/rights held.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_srp_apomixis_hybrid_significance",
+      "OriginalQuestionID": "q_srp_apomixis_hybrid_significance",
+      "ConceptID": "c_apomixis_polyembryony",
+      "OriginalConceptID": "c_apomixis_polyembryony",
+      "ChapterID": "chap_sexual_repro_plants",
+      "QuestionType": "mcq",
+      "Prompt": "A plant breeder develops a hybrid whose seeds form clonal embryos through obligate apomixis. Ignoring new mutations, what outcome is expected for the embryo genotype?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "It becomes triploid because every embryo is endosperm",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "It segregates 1:2:1 at every heterozygous locus",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "It retains the maternal hybrid genotype without ordinary sexual segregation",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "It can no longer grow into a photosynthetic plant",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Clonal apomixis produces embryos genetically matching the maternal hybrid without ordinary sexual segregation. This could help maintain hybrid genotypes in seed progeny, but does not guarantee uniform seed viability or agronomic performance.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "094d86ab1b86e9abaea3e98a37461fedfc07d20f36b462d235ca90afe416abd7",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "2f5e0c265f053866241343ff5e86669869a4faa4d1f70b4d72f39ecf6264a33a"
+    }
+  },
+  {
+    "QuestionID": "q_srp_aquatic_pollination_trap",
+    "ChapterID": "chap_sexual_repro_plants",
+    "ConceptID": "c_pollination_outbreeding",
+    "QuestionType": "mcq",
+    "SourceLocation": "BenchmarkChapterData.kt:435",
+    "OriginalHistoricalReviewSHA256": "5fc54afc37a2355a25436586257bd6057d2fc19b3995a463a088a95221712588",
+    "OriginalRuntimeFingerprintSHA256": "f58db711cbd3e92ae780ef5dbafe4d4467e1e42a8d061f39981629d5005f011a",
+    "ProposedFingerprintSHA256": "2318061fb9c7b0f2dbf60295547ffe0d676343dde114b80ef6ab9b22faa5839b",
+    "OriginalPrompt": "In aquatic plants such as Water hyacinth (Eichhornia) and Water lily (Nymphaea), pollination occurs through:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Water currents on the water surface (epihydrophily)",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Insects or wind, as flowers emerge above water level",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Submerged water currents (hypohydrophily)",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Direct self-pollination via cleistogamy",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "In a majority of aquatic plants, such as water hyacinth and water lily, the flowers emerge above the level of water and are pollinated by insects or wind as in most land plants, despite their aquatic habitat.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "B",
+    "ProposedKey": "A",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Aquatic habit does not determine pollen vector. Water hyacinth and many water lilies have emergent insect-visited flowers. B broadly aligns with textbook aquatic-plant exceptions, but inclusion of wind as agent for these specific examples is overly broad.",
+    "DistractorAssessment": "A and C require water as pollen vector; D specifies closed self-pollination, not the observed insect transfer.",
+    "ExplanationFinding": "Distinguish aquatic habitat from true hydrophily, with observed vector.",
+    "NEET2026UnitAndScope": "Unit 6: pollination, types and agents.",
+    "DifficultyAssessment": "Medium.",
+    "DuplicationAssessment": "Distinct aquatic-habitat/vector misconception.",
+    "RevisionRationale": "Replace vague example generalization with explicit observation.",
+    "ReferenceIDs": "SYL;SRP;AQUA",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No attribution; rights held.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_srp_aquatic_pollination_trap",
+      "OriginalQuestionID": "q_srp_aquatic_pollination_trap",
+      "ConceptID": "c_pollination_outbreeding",
+      "OriginalConceptID": "c_pollination_outbreeding",
+      "ChapterID": "chap_sexual_repro_plants",
+      "QuestionType": "mcq",
+      "Prompt": "In a pond, a botanist observes bees carrying pollen between emergent water-hyacinth flowers. What type of pollination is demonstrated?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Entomophily",
+          "Correct": true
+        },
+        {
+          "Label": "B",
+          "Text": "Epihydrophily",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Hypohydrophily",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Cleistogamy",
+          "Correct": false
+        }
+      ],
+      "Explanation": "The observed pollen vector is an insect, so the pollination is entomophilous. Merely growing in water does not make a plant hydrophilous; hydrophily specifically requires water to carry the pollen.",
+      "Difficulty": "Easy",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "f58db711cbd3e92ae780ef5dbafe4d4467e1e42a8d061f39981629d5005f011a",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "2318061fb9c7b0f2dbf60295547ffe0d676343dde114b80ef6ab9b22faa5839b"
+    }
+  },
+  {
+    "QuestionID": "q_srp_coconut_endosperm_nature",
+    "ChapterID": "chap_sexual_repro_plants",
+    "ConceptID": "c_post_fert_embryo_seed",
+    "QuestionType": "mcq",
+    "SourceLocation": "BenchmarkChapterData.kt:477",
+    "OriginalHistoricalReviewSHA256": "410a231c420ac2f96ba7ffec9e2d6fdfda49ec2346f03d23500b6324b8b07744",
+    "OriginalRuntimeFingerprintSHA256": "52397f6c17f48ca570c3a12b72254caa2a06204e860e566c61befcad33b95dc3",
+    "ProposedFingerprintSHA256": "9facbb5ece27e811f936c26fe4bbd17beaad3653687dd89f1bb70476f2b9ab8e",
+    "OriginalPrompt": "The tender coconut water from green coconut represents:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Fleshy mesocarp and degenerated integument",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Free-nuclear endosperm containing thousands of nuclei",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Cellular endosperm with thick pectin walls",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Persistent diploid perisperm fluid",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "The coconut water from tender coconut is free-nuclear endosperm (made up of thousands of free nuclei) and the surrounding white kernel is the cellular endosperm.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "B",
+    "ProposedKey": "D",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "During early coconut endosperm development, nuclei divide without immediately forming cell walls; peripheral cellularization subsequently forms solid kernel. B textbook intention.",
+    "DistractorAssessment": "A conflates fruit wall/integuments; C describes cellularization not the early liquid phase; D mistakes nucellus for endosperm.",
+    "ExplanationFinding": "Do not imply all commercial coconut water necessarily contains thousands of free nuclei at every stage.",
+    "NEET2026UnitAndScope": "Unit 6: post-fertilization endosperm development.",
+    "DifficultyAssessment": "Medium.",
+    "DuplicationAssessment": "Distinct nuclear versus cellular development objective.",
+    "RevisionRationale": "Specify early developmental stage.",
+    "ReferenceIDs": "SYL;SRP",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No attribution; rights held.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_srp_coconut_endosperm_nature",
+      "OriginalQuestionID": "q_srp_coconut_endosperm_nature",
+      "ConceptID": "c_post_fert_embryo_seed",
+      "OriginalConceptID": "c_post_fert_embryo_seed",
+      "ChapterID": "chap_sexual_repro_plants",
+      "QuestionType": "mcq",
+      "Prompt": "In an early developing coconut seed, repeated nuclear division in the endosperm precedes cell-wall formation. What type of development does this illustrate?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Cellular endosperm from the first division",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Formation of perisperm from integuments",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Degeneration of the zygote",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Free-nuclear endosperm development",
+          "Correct": true
+        }
+      ],
+      "Explanation": "In the nuclear type, the primary endosperm nucleus divides repeatedly before walls separate daughter nuclei. Coconut endosperm later cellularizes at the periphery, forming the solid kernel; the liquid phase varies with development.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "52397f6c17f48ca570c3a12b72254caa2a06204e860e566c61befcad33b95dc3",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "9facbb5ece27e811f936c26fe4bbd17beaad3653687dd89f1bb70476f2b9ab8e"
+    }
+  },
+  {
+    "QuestionID": "q_srp_embryo_sac_filiform",
+    "ChapterID": "chap_sexual_repro_plants",
+    "ConceptID": "c_megasporogenesis_embryosac",
+    "QuestionType": "mcq",
+    "SourceLocation": "BenchmarkChapterData.kt:393",
+    "OriginalHistoricalReviewSHA256": "ab26f4c2020e25741198eea11c0928c35a84337b8c8fe0dbfefd2e5edc6bbe60",
+    "OriginalRuntimeFingerprintSHA256": "cd68e7b0c6b94c0dd177c53f7ed6628c1904f34d5aa6a93f45f19e0f75819034",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "What is the function of the filiform apparatus in an angiospermic embryo sac?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Guide the entry of pollen tube into the synergid",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Recognize compatible pollen at the stigma surface",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Nourish the antipodal cells at chalazal pole",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Produce the secondary diploid nucleus in central cell",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "The filiform apparatus consists of special finger-like cellular thickenings located at the micropylar tip of synergids that play an essential role in guiding the pollen tube into the synergid.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Filiform apparatus is a specialized wall ingrowth at the micropylar end of synergids that participates in pollen-tube guidance and reception. A.",
+    "DistractorAssessment": "B is stigma recognition; C is not its role; D is polar nucleus fusion.",
+    "ExplanationFinding": "Correct school-level function.",
+    "NEET2026UnitAndScope": "Unit 6: female gametophyte and pollen–pistil interaction.",
+    "DifficultyAssessment": "Easy/medium.",
+    "DuplicationAssessment": "Distinct synergid structure task.",
+    "RevisionRationale": "Retain.",
+    "ReferenceIDs": "SYL;SRP",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No attribution; rights held.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_srp_pyq_cleistogamy_neet2020",
+    "ChapterID": "chap_sexual_repro_plants",
+    "ConceptID": "c_pollination_outbreeding",
+    "QuestionType": "pyq",
+    "SourceLocation": "BenchmarkChapterData.kt:414",
+    "OriginalHistoricalReviewSHA256": "76ea7a7142468dd67fbb5162c49829fc876fefc87ad121ae9183157ee03bebea",
+    "OriginalRuntimeFingerprintSHA256": "957177d6efe76f3470b619ddbc792fbbf4624f469c81f9de5ab242624b1b52e2",
+    "ProposedFingerprintSHA256": "1b62f04224af26519a93be5e927b3d4deb2baea64d19d8b821588583eeb915e6",
+    "OriginalPrompt": "[NEET 2020] Which of the following plants produce both chasmogamous and cleistogamous flowers?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Viola, Oxalis, and Commelina",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Vallisneria, Hydrilla, and Zostera",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Eichhornia and Nymphaea",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Papaya and Castor",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Some plants such as Viola (common pansy), Oxalis, and Commelina produce two types of flowers: chasmogamous flowers which are similar to flowers of other species with exposed anthers and stigma, and cleistogamous flowers which do not open at all.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Viola, Oxalis and Commelina include species producing chasmogamous and cleistogamous flowers. Closed flowers permit selfing; A intended.",
+    "DistractorAssessment": "B comprises aquatic examples; C emergent aquatic flowers; D includes unisexual flower examples.",
+    "ExplanationFinding": "Correct conventional exemplars but unverified explicit PYQ tag and overgeneralization to whole genera.",
+    "NEET2026UnitAndScope": "Unit 6: types of pollination and outbreeding devices.",
+    "DifficultyAssessment": "Medium.",
+    "DuplicationAssessment": "Distinct closed-flower selfing objective.",
+    "RevisionRationale": "Remove unverified year tag and ask an original observation-based item.",
+    "ReferenceIDs": "SYL;SRP",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2020"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2020 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "BenchmarkChapterData.kt:556"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "2021 coaching paper asks comparable material; no verified exact 2020 paper/key.",
+    "ProvenanceReference": "https://neetprep-test-series-2020.s3.ap-south-1.amazonaws.com/974776.pdf#page=3",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_srp_pyq_cleistogamy_neet2020",
+      "OriginalQuestionID": "q_srp_pyq_cleistogamy_neet2020",
+      "ConceptID": "c_pollination_outbreeding",
+      "OriginalConceptID": "c_pollination_outbreeding",
+      "ChapterID": "chap_sexual_repro_plants",
+      "QuestionType": "pyq",
+      "Prompt": "A plant produces some flowers that never open. Pollen released within each such flower reaches its own stigma, and seeds are formed without external pollinators. What is the best explanation?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Dichogamy enforces cross-pollination",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Cleistogamy enables assured self-pollination",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "Self-incompatibility prevents fertilization",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Hydrophily carries pollen between submerged flowers",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Cleistogamous flowers remain closed, and their anthers and stigma can permit self-pollination. The closed-flower condition avoids dependence on external pollen transport; it is not a mechanism enforcing outcrossing.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "957177d6efe76f3470b619ddbc792fbbf4624f469c81f9de5ab242624b1b52e2",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "1b62f04224af26519a93be5e927b3d4deb2baea64d19d8b821588583eeb915e6"
+    }
+  },
+  {
+    "QuestionID": "q_srp_pyq_double_fert_neet2019",
+    "ChapterID": "chap_sexual_repro_plants",
+    "ConceptID": "c_pollen_pistil_double_fert",
+    "QuestionType": "pyq",
+    "SourceLocation": "BenchmarkChapterData.kt:456",
+    "OriginalHistoricalReviewSHA256": "345da5664456b52e9d241aaa43de8de4960097f48e656c141d45422045aacfdc",
+    "OriginalRuntimeFingerprintSHA256": "f5f3e30db9d8b208faecda15255ec6ce1db75714ea261efaded4d2a59c93232c",
+    "ProposedFingerprintSHA256": "2d71950fb9f0fcafcd43e1e976ae25eba5a232f800ee84386d7fef272d01e2f3",
+    "OriginalPrompt": "[NEET 2019] What is the total number of nuclei involved in double fertilization in an angiosperm?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "3 nuclei",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "4 nuclei",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "5 nuclei",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "2 nuclei",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Double fertilization consists of Syngamy (1 male gamete nucleus + 1 egg nucleus = 2 nuclei) and Triple Fusion (1 male gamete nucleus + 2 polar nuclei = 3 nuclei). Therefore, a total of 2 + 3 = 5 nuclei are involved in the process of double fertilization.",
+    "OriginalDifficulty": "Easy",
+    "OriginalKey": "C",
+    "ProposedKey": "D",
+    "ReviewDisposition": "REPLACEMENT_DRAFT",
+    "IndependentSolution": "If the two polar nuclei remain separate, syngamy involves two nuclei and triple fusion three, yielding C (five). If polar nuclei fuse into a secondary nucleus before fertilization, only four physically separate nuclei participate. The question does not specify timing.",
+    "DistractorAssessment": "A counts triple fusion only; B is defensible when the secondary nucleus is pre-fused; D counts syngamy only. Original is not unambiguously single-keyed.",
+    "ExplanationFinding": "Replacement should test ploidy under stated diploid Polygonum-type assumptions.",
+    "NEET2026UnitAndScope": "Unit 6: double fertilization.",
+    "DifficultyAssessment": "Medium; ploidy reasoning.",
+    "DuplicationAssessment": "Distinct from filiform apparatus, pollen development and perisperm; count ambiguity cannot be fixed merely by changing key.",
+    "RevisionRationale": "Replace nucleus-count task with original ploidy reasoning; same canonical concept and new draft ID.",
+    "ReferenceIDs": "SYL;SRP",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2019"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2019 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "BenchmarkChapterData.kt:557"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "Secondary 2019 Q142 discusses the fate of sperm in double fertilization, not this precise total-nuclei assertion.",
+    "ProvenanceReference": "https://www.neetmaster.academy/neet-previous-year-papers/neet-2019/q/142-double-fertilization",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_srp_pyq_double_fert_neet2019_replacement_draft_r1",
+      "OriginalQuestionID": "q_srp_pyq_double_fert_neet2019",
+      "ConceptID": "c_pollen_pistil_double_fert",
+      "OriginalConceptID": "c_pollen_pistil_double_fert",
+      "ChapterID": "chap_sexual_repro_plants",
+      "QuestionType": "pyq",
+      "Prompt": "A diploid flowering plant has haploid egg and sperm nuclei. Before fertilization the two haploid polar nuclei have already fused. After normal double fertilization, what are the ploidies of the zygote and primary endosperm nucleus, respectively?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "n and 2n",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "2n and 2n",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "3n and 3n",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "2n and 3n",
+          "Correct": true
+        }
+      ],
+      "Explanation": "One haploid sperm fuses with the haploid egg to form a diploid zygote. The other haploid sperm fuses with the diploid secondary nucleus derived from the two haploid polar nuclei, forming a triploid primary endosperm nucleus.",
+      "Difficulty": "Medium",
+      "DraftKind": "REPLACEMENT_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "f5f3e30db9d8b208faecda15255ec6ce1db75714ea261efaded4d2a59c93232c",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "2d71950fb9f0fcafcd43e1e976ae25eba5a232f800ee84386d7fef272d01e2f3"
+    }
+  },
+  {
+    "QuestionID": "q_srp_pyq_perisperm_neet2021",
+    "ChapterID": "chap_sexual_repro_plants",
+    "ConceptID": "c_post_fert_embryo_seed",
+    "QuestionType": "pyq",
+    "SourceLocation": "BenchmarkChapterData.kt:498",
+    "OriginalHistoricalReviewSHA256": "57f63104e53ab735a727535a580f98f0bc6c780bc82b1f2d896e08f2e7ced2e8",
+    "OriginalRuntimeFingerprintSHA256": "39c21bd56ccb42c0f6284828252b014625544af38c61519213ad5c9acfbe9a31",
+    "ProposedFingerprintSHA256": "8b5df035ec206297a0645786b573f3d28751c24fe2fb9e7e5ceb434882530f65",
+    "OriginalPrompt": "[NEET 2021] Perisperm differs from endosperm in being:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "A diploid tissue formed from persistent nucellus",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "A triploid tissue formed after double fertilization",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "A haploid tissue derived from antipodal cells",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Having no reserve food materials",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Perisperm is the persistent remnant of the nucellus (which is diploid maternal tissue 2n) found in seeds like black pepper and beet, whereas endosperm in angiosperms is a triploid (3n) nutritive tissue formed after triple fusion.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Perisperm is persistent maternal nucellar tissue, usually diploid in a diploid sporophyte. A. Typical Polygonum-type endosperm is triploid after triple fusion, not universal.",
+    "DistractorAssessment": "B describes typical endosperm; C antipodal cells do not give rise to perisperm; D perisperm may store nutrients.",
+    "ExplanationFinding": "Correct tissue origin, overgeneralized endosperm ploidy. Explicit PYQ tag unverified.",
+    "NEET2026UnitAndScope": "Unit 6: seed formation/post-fertilization.",
+    "DifficultyAssessment": "Medium.",
+    "DuplicationAssessment": "Distinct maternal nucellar origin objective.",
+    "RevisionRationale": "Remove tag and use direct tissue evidence with diploid assumption.",
+    "ReferenceIDs": "SYL;SRP",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2021"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2021 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "BenchmarkChapterData.kt:558"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "2019 P1 Q128 secondary paper tests related material, not verified 2021 exact item.",
+    "ProvenanceReference": "https://www.zigyan.com/free-resources/previous-year-paper/neet/2019/neet-2019-main-question-paper-with-solutions-98.pdf#page=48",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_srp_pyq_perisperm_neet2021",
+      "OriginalQuestionID": "q_srp_pyq_perisperm_neet2021",
+      "ConceptID": "c_post_fert_embryo_seed",
+      "OriginalConceptID": "c_post_fert_embryo_seed",
+      "ChapterID": "chap_sexual_repro_plants",
+      "QuestionType": "pyq",
+      "Prompt": "Microscopy of a mature seed from a diploid plant shows a persistent layer of maternal nucellar cells storing food. What is this tissue?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Triploid endosperm",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Haploid female gametophyte",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Diploid perisperm",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "Diploid embryo",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Persistent nucellar tissue in a seed is called perisperm. Because it derives from the maternal diploid sporophyte, it is diploid in this example, unlike the typically triploid endosperm of a normal Polygonum-type embryo sac.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "39c21bd56ccb42c0f6284828252b014625544af38c61519213ad5c9acfbe9a31",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "8b5df035ec206297a0645786b573f3d28751c24fe2fb9e7e5ceb434882530f65"
+    }
+  },
+  {
+    "QuestionID": "q_srp_pyq_pollen_shedding_neet2023",
+    "ChapterID": "chap_sexual_repro_plants",
+    "ConceptID": "c_microsporogenesis_pollen",
+    "QuestionType": "pyq",
+    "SourceLocation": "BenchmarkChapterData.kt:372",
+    "OriginalHistoricalReviewSHA256": "a2f1ae2e3d1c83f571d7bd62a67c417496fd38f7965868dd94515d4f683bfe6d",
+    "OriginalRuntimeFingerprintSHA256": "51f9da82a056bb4fdbc1bbefd355941c88ecdcbdcf3d22efd405be883888b40f",
+    "ProposedFingerprintSHA256": "f6d0fe01fba8598e0609325c1764af5c419b29179814939c6728a405f096c0a0",
+    "OriginalPrompt": "[NEET 2023] In over 60% of angiosperms, pollen grains are shed at which stage of development?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "3-celled stage with two vegetative cells and one generative cell",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "2-celled stage with one vegetative cell and one generative cell",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "3-celled stage with three male gametes",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Single-celled uninucleate microspore stage",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "According to NCERT Class XII (Section 2.2.1), in over 60 percent of angiosperms, pollen grains are shed at the 2-celled stage (one large vegetative cell and one small generative cell). In the remaining species, the generative cell divides mitotically into two male gametes before pollen grains are shed (3-celled stage).",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "B",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "At the two-celled stage pollen consists of one vegetative and one generative cell; the latter divides mitotically into two sperm cells. B. NCERT's approximate percentage is a textbook generalization, not needed to identify cell stage.",
+    "DistractorAssessment": "A incorrectly identifies two vegetative cells; C includes three male gametes; D is the earlier uninucleate microspore.",
+    "ExplanationFinding": "Avoid unverifiable exam tag and universal numerical extrapolation; retain two-celled developmental mechanism.",
+    "NEET2026UnitAndScope": "Unit 6: development of male gametophyte.",
+    "DifficultyAssessment": "Easy/medium.",
+    "DuplicationAssessment": "Distinct pollen stage objective.",
+    "RevisionRationale": "Original microscopy scenario, removes percentage and PYQ tag.",
+    "ReferenceIDs": "SYL;SRP",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2023"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2023 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "BenchmarkChapterData.kt:555"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "2023 coaching answer compilation carries similar concept; does not establish an exact official 2023 question/key.",
+    "ProvenanceReference": "https://neetprep-test-series-2020.s3.ap-south-1.amazonaws.com/key_2544428_2023-12-16%2023%3A28%3A38%20%2B0000.pdf#page=15",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_srp_pyq_pollen_shedding_neet2023",
+      "OriginalQuestionID": "q_srp_pyq_pollen_shedding_neet2023",
+      "ConceptID": "c_microsporogenesis_pollen",
+      "OriginalConceptID": "c_microsporogenesis_pollen",
+      "ChapterID": "chap_sexual_repro_plants",
+      "QuestionType": "pyq",
+      "Prompt": "A pollen grain is shed with one large vegetative cell and one smaller generative cell. Which event normally produces the two male gametes?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Meiosis of the vegetative cell",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Mitosis of the generative cell",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "Fusion of two vegetative nuclei",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Meiosis of the pollen-tube nucleus",
+          "Correct": false
+        }
+      ],
+      "Explanation": "The two-celled pollen grain contains a vegetative cell and a generative cell. The generative cell divides mitotically to produce the two male gametes; timing varies among angiosperms.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "51f9da82a056bb4fdbc1bbefd355941c88ecdcbdcf3d22efd405be883888b40f",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "f6d0fe01fba8598e0609325c1764af5c419b29179814939c6728a405f096c0a0"
+    }
+  },
+  {
+    "QuestionID": "q_srp_sporopollenin_exine",
+    "ChapterID": "chap_sexual_repro_plants",
+    "ConceptID": "c_microsporogenesis_pollen",
+    "QuestionType": "mcq",
+    "SourceLocation": "BenchmarkChapterData.kt:351",
+    "OriginalHistoricalReviewSHA256": "16039212d401367c97756fff49a1c389ab20b1eb9a195ce4baede3cdb8c15e76",
+    "OriginalRuntimeFingerprintSHA256": "315bb59cef3da4a6484864e2fa2a68e16e2105d28a3d7198e653107ca2835ed4",
+    "ProposedFingerprintSHA256": "20fa5ad1b6e3324859558ee84c2d7b974ea365186ab8f4143aec407992311751",
+    "OriginalPrompt": "The exine of pollen grains is composed of sporopollenin, which exhibits prominent apertures called germ pores where:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Sporopollenin is thin and pectocellulosic",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Sporopollenin is completely absent",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Callose thickening is deposited by tapetum",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Intine is completely absent",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Germ pores are specific regions on the exine where sporopollenin is completely absent, allowing the pollen tube to emerge during germination.",
+    "OriginalDifficulty": "Easy",
+    "OriginalKey": "B",
+    "ProposedKey": "A",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Germinal apertures are regions where the sporopollenin-rich exine is reduced, discontinuous or absent. B matches common NCERT description, but the absolute absence is not universal across aperture types.",
+    "DistractorAssessment": "A conflates intine chemistry with exine; C incorrectly attributes callose at the aperture; D incorrectly removes intine.",
+    "ExplanationFinding": "Precise formulation distinguishes textbook germ pore from diverse pollen aperture architectures.",
+    "NEET2026UnitAndScope": "Unit 6: pollen structure.",
+    "DifficultyAssessment": "Medium.",
+    "DuplicationAssessment": "Distinct pollen wall/aperture objective.",
+    "RevisionRationale": "Qualify aperture and correct structural language.",
+    "ReferenceIDs": "SYL;SRP;APERT",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No recorded claim; rights held.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_srp_sporopollenin_exine",
+      "OriginalQuestionID": "q_srp_sporopollenin_exine",
+      "ConceptID": "c_microsporogenesis_pollen",
+      "OriginalConceptID": "c_microsporogenesis_pollen",
+      "ChapterID": "chap_sexual_repro_plants",
+      "QuestionType": "mcq",
+      "Prompt": "A pollen grain germinates through an aperture where its resistant outer exine is markedly reduced or absent. What is the functional significance of this region?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "It provides a site for pollen-tube emergence",
+          "Correct": true
+        },
+        {
+          "Label": "B",
+          "Text": "It prevents hydration of the pollen grain",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "It is the site of meiotic division of the microspore mother cell",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "It forms the egg cell of the embryo sac",
+          "Correct": false
+        }
+      ],
+      "Explanation": "A germinal aperture is a differentiated region of the pollen wall. Reduced or absent sporopollenin-rich exine allows germination and pollen-tube emergence through the aperture; intine contributes to the emerging tube wall.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "315bb59cef3da4a6484864e2fa2a68e16e2105d28a3d7198e653107ca2835ed4",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "20fa5ad1b6e3324859558ee84c2d7b974ea365186ab8f4143aec407992311751"
+    }
+  },
+  {
+    "QuestionID": "q_srp_tapetum_ploidy",
+    "ChapterID": "chap_sexual_repro_plants",
+    "ConceptID": "c_microsporogenesis_pollen",
+    "QuestionType": "mcq",
+    "SourceLocation": "BenchmarkChapterData.kt:330",
+    "OriginalHistoricalReviewSHA256": "421eed1052b09343555d43e5e2e9d4b05916067afe72d195a7fb65bdf41d0a02",
+    "OriginalRuntimeFingerprintSHA256": "12a63965a5d4b19ebf059b38442b4bbe42329dba1cbd16f0193e085e18102ef9",
+    "ProposedFingerprintSHA256": "c068ae68941fc201e5d428326737af2353eedc7451a0d665101ac7f6a253ff28",
+    "OriginalPrompt": "Which of the following statements is INCORRECT regarding the tapetal layer of anther wall?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "It constitutes the innermost wall layer of the microsporangium",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Cells of the tapetum possess dense cytoplasm and are generally multinucleate",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "It undergoes hygroscopic changes to help in anther dehiscence",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "It nourishes the developing microspore tetrads and pollen grains",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Tapetum is the innermost layer of anther wall with dense cytoplasm and is typically multinucleate or polyploid due to endomitosis. It nourishes developing pollen grains and secretes sporopollenin precursors. It does NOT undergo hygroscopic dehiscence; dehiscence is performed by the endothecium with its fibrous bands.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "C",
+    "ProposedKey": "D",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "C is the intended incorrect statement: endothecial wall thickenings and stomium are involved in anther opening; tapetum supports pollen development. Tapetal nuclear number and ploidy vary.",
+    "DistractorAssessment": "A and D are true. B is a conventional generalization, but multinucleation and polyploidy are not equivalent and not uniform.",
+    "ExplanationFinding": "Avoid negative stem and categorical multinucleation; distinguish functions of tapetum and mechanical tissues.",
+    "NEET2026UnitAndScope": "Unit 6: microsporogenesis and anther structure.",
+    "DifficultyAssessment": "Medium.",
+    "DuplicationAssessment": "Distinct nutritive role vs dehiscence.",
+    "RevisionRationale": "Use positive paired-function stem.",
+    "ReferenceIDs": "SYL;SRP",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No recorded claim; rights held.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_srp_tapetum_ploidy",
+      "OriginalQuestionID": "q_srp_tapetum_ploidy",
+      "ConceptID": "c_microsporogenesis_pollen",
+      "OriginalConceptID": "c_microsporogenesis_pollen",
+      "ChapterID": "chap_sexual_repro_plants",
+      "QuestionType": "mcq",
+      "Prompt": "Which pairing of anther wall layer and principal function is correct?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Tapetum — mechanical opening through hygroscopic fibrous bands",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Endothecium — production of the embryo sac",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Epidermis — formation of male gametes by meiosis",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Tapetum — nourishment and support of developing microspores",
+          "Correct": true
+        }
+      ],
+      "Explanation": "The tapetum is the innermost wall layer of the microsporangium and supports developing microspores, including providing materials for pollen-wall formation. Endothecial thickenings and the stomium contribute to dehiscence.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "12a63965a5d4b19ebf059b38442b4bbe42329dba1cbd16f0193e085e18102ef9",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "c068ae68941fc201e5d428326737af2353eedc7451a0d665101ac7f6a253ff28"
+    }
+  },
+  {
+    "QuestionID": "q_so_cock_1",
+    "ChapterID": "chap_struct_org_animals",
+    "ConceptID": "c_cockroach_morphology_anatomy",
+    "QuestionType": "mcq",
+    "SourceLocation": "StructuralOrganisationChapterData.kt:324",
+    "OriginalHistoricalReviewSHA256": "7e00f0296028ff5f1aa4377c0bfa096cd490e3c8ad69da577fa6913533a17ceb",
+    "OriginalRuntimeFingerprintSHA256": "4cb610b104c8b2a02a8c16af33067c3df7583eac85ac5d365ba53abefb15f492",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "In Periplaneta americana (cockroach), which of the following features is present ONLY in male cockroaches?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Anal styles on the 9th sternite",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Anal cerci on the 10th segment",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Tegmina arising from the mesothorax",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Compound eyes with 2000 ommatidia",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "A pair of short, unjointed Anal Styles is present on the 9th abdominal sternite in MALES ONLY. In contrast, jointed Anal Cerci on the 10th segment are present in both males and females.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Male Periplaneta americana bears a pair of anal styles on the ninth abdominal sternite; A. Cerci occur on the tenth segment in both sexes.",
+    "DistractorAssessment": "B, C and D are shared structures, not male-exclusive diagnostic characters.",
+    "ExplanationFinding": "Correct morphology. Do not infer every cockroach species has the same diagnostic anatomy.",
+    "NEET2026UnitAndScope": "Unit 2: animal morphology/anatomy; SCOPE_BOUNDARY — 2026 wording insect (Frog) is ambiguous; historical 2024 FAQ clarified insect and frog, not proof of 2027 cockroach eligibility.",
+    "DifficultyAssessment": "Easy.",
+    "DuplicationAssessment": "Distinct sexual dimorphism objective.",
+    "RevisionRationale": "Retain scientific content; scope/rights holds.",
+    "ReferenceIDs": "SYL;FAQ;STRUCT",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2018"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2018 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "StructuralOrganisationChapterData.kt:425"
+      }
+    ],
+    "ProvenanceDisposition": "SECONDARY_CORROBORATION_UNVERIFIED",
+    "ProvenanceEvidence": "2018 QQ secondary copy has related male caudal/anal styles question, exact item/key not authenticated.",
+    "ProvenanceReference": "https://www.zigyan.com/free-resources/previous-year-paper/neet/2018/neet-2018-question-paper-91.pdf#page=12",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_so_conn_1",
+    "ChapterID": "chap_struct_org_animals",
+    "ConceptID": "c_connective_tissues_types",
+    "QuestionType": "mcq",
+    "SourceLocation": "StructuralOrganisationChapterData.kt:286",
+    "OriginalHistoricalReviewSHA256": "b39f675a2b578c2ed270bf21fea6b610988791cf6de18c0c4d9daade76ce2cbd",
+    "OriginalRuntimeFingerprintSHA256": "eb3c6c721425125ad4caf64d5a37e7583e53234e408f85b7314e3792e0009bd6",
+    "ProposedFingerprintSHA256": "1f61afc5ca8f506e80099e97f162055feff5b45711779a287aa74288cf44b386",
+    "OriginalPrompt": "Tendons and Ligaments are examples of:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Dense regular connective tissue",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Dense irregular connective tissue",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Loose areolar connective tissue",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Specialised fluid connective tissue",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Tendons (attach skeletal muscle to bone) and Ligaments (attach bone to bone) are dense regular connective tissues where collagen fibres are present in rows between parallel bundles of fibres.",
+    "OriginalDifficulty": "Easy",
+    "OriginalKey": "A",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Representative collagen-rich tendons and ligaments have predominantly aligned collagen bundles with fibroblasts between them, suited to directional tensile loading; A intended.",
+    "DistractorAssessment": "B fibers oriented in multiple directions; C loose connective arrangement; D fluid extracellular matrix not matching.",
+    "ExplanationFinding": "Original incorrectly assigns rows between fiber bundles to collagen rather than fibroblasts. Some ligaments differ in fiber composition and arrangement.",
+    "NEET2026UnitAndScope": "Unit 2: animal tissues.",
+    "DifficultyAssessment": "Easy/medium.",
+    "DuplicationAssessment": "Distinct connective histology objective.",
+    "RevisionRationale": "Specify typical collagen-rich example and correct fibroblast placement.",
+    "ReferenceIDs": "SYL;STRUCT;HIST",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2019"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2019 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "StructuralOrganisationChapterData.kt:409"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "2023 E1 Q168 secondary tissue item is related but not exact 2019 evidence.",
+    "ProvenanceReference": "https://www.zigyan.com/free-resources/previous-year-paper/neet/2023/neet-2023-main-question-paper-with-solutions-110.pdf#page=70",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_so_conn_1",
+      "OriginalQuestionID": "q_so_conn_1",
+      "ConceptID": "c_connective_tissues_types",
+      "OriginalConceptID": "c_connective_tissues_types",
+      "ChapterID": "chap_struct_org_animals",
+      "QuestionType": "mcq",
+      "Prompt": "A histological section of a typical tendon shows closely packed, parallel collagen bundles with elongated fibroblasts interspersed between them. Which tissue is represented?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Dense irregular connective tissue",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Dense regular connective tissue",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "Loose areolar connective tissue",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Fluid connective tissue",
+          "Correct": false
+        }
+      ],
+      "Explanation": "In a typical tendon the collagen bundles are aligned with the predominant direction of tensile load. Fibroblasts lie between the bundles and maintain the extracellular matrix. This organization is dense regular connective tissue.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "eb3c6c721425125ad4caf64d5a37e7583e53234e408f85b7314e3792e0009bd6",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "1f61afc5ca8f506e80099e97f162055feff5b45711779a287aa74288cf44b386"
+    }
+  },
+  {
+    "QuestionID": "q_so_frog_1",
+    "ChapterID": "chap_struct_org_animals",
+    "ConceptID": "c_frog_earthworm_comparative",
+    "QuestionType": "mcq",
+    "SourceLocation": "StructuralOrganisationChapterData.kt:343",
+    "OriginalHistoricalReviewSHA256": "02ef41635d9be3dbeac9ce8282137867f13f69b2c0c28cd008384ac1b5b5c360",
+    "OriginalRuntimeFingerprintSHA256": "c40c14465d7b6ef9a54b58616dbb0e089ee0b5eb88fced3144172798a7cd9db5",
+    "ProposedFingerprintSHA256": "74ef7432c577fddae0a4667be1b5020e2a0fd7d268f85ce6085c54ed66f7f648",
+    "OriginalPrompt": "In male frogs (Rana tigrina), Bidder's canal is located inside the:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Kidney",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Testis",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Cloaca",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Sinus venosus",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "In male frogs, 10-12 vasa efferentia arising from the testes enter the Kidney and open into Bidder's canal, which communicates with the urinogenital duct to convey sperm to the cloaca.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "In the standard male frog anatomy diagram, vasa efferentia pass from testes into kidneys and open into Bidder's canal, communicating with the urinogenital duct; A.",
+    "DistractorAssessment": "B is source of sperm, C downstream exit chamber, D cardiovascular structure.",
+    "ExplanationFinding": "Use standard school frog anatomy while clarifying historical name Rana tigrina (now Hoplobatrachus tigerinus).",
+    "NEET2026UnitAndScope": "Unit 2: frog anatomy/reproductive system.",
+    "DifficultyAssessment": "Medium.",
+    "DuplicationAssessment": "Distinct reproductive duct location.",
+    "RevisionRationale": "Clarify nomenclature and diagram context.",
+    "ReferenceIDs": "SYL;STRUCT;FROG",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2017"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2017 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "StructuralOrganisationChapterData.kt:433"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "2017 Q Q22 secondary paper tests frog sperm pathway, not this exact item.",
+    "ProvenanceReference": "https://www.zigyan.com/free-resources/previous-year-paper/neet/2017/neet-2017-question-paper-89.pdf#page=5",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_so_frog_1",
+      "OriginalQuestionID": "q_so_frog_1",
+      "ConceptID": "c_frog_earthworm_comparative",
+      "OriginalConceptID": "c_frog_earthworm_comparative",
+      "ChapterID": "chap_struct_org_animals",
+      "QuestionType": "mcq",
+      "Prompt": "In the standard school anatomy model of the male Indian bullfrog (Hoplobatrachus tigerinus, historically Rana tigrina), vasa efferentia enter which organ containing Bidder's canal?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Testis",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Cloaca",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Kidney",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "Sinus venosus",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Vasa efferentia from each testis enter the associated kidney and communicate with Bidder's canal, which leads to the urinogenital duct. Sperm ultimately passes into the cloaca.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "c40c14465d7b6ef9a54b58616dbb0e089ee0b5eb88fced3144172798a7cd9db5",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "74ef7432c577fddae0a4667be1b5020e2a0fd7d268f85ce6085c54ed66f7f648"
+    }
+  },
+  {
+    "QuestionID": "q_so_junc_1",
+    "ChapterID": "chap_struct_org_animals",
+    "ConceptID": "c_epithelial_tissues_junctions",
+    "QuestionType": "mcq",
+    "SourceLocation": "StructuralOrganisationChapterData.kt:267",
+    "OriginalHistoricalReviewSHA256": "450d3dc53b1d7ac8bbc2ba14df8a2479e99edefc602f60fcfa2e0d064477f546",
+    "OriginalRuntimeFingerprintSHA256": "a4d683aae1d97377835b1f4776c79053e2d187449c64cc131a1aeac843cc17e3",
+    "ProposedFingerprintSHA256": "60472925d8d0913647c173ed477ea8f38f73b27bb46c66509ae75c357875ee00",
+    "OriginalPrompt": "Which type of cell junction facilitates intercellular communication by connecting the cytoplasm of adjoining cells for rapid transfer of ions, small molecules, and sometimes macromolecules?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Gap junctions",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Tight junctions",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Adhering junctions",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Desmosomes only",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Gap junctions facilitate communication between adjacent cells by connecting their cytoplasm, allowing rapid transfer of ions, small molecules, and macromolecules. Tight junctions prevent leakage, and adhering junctions perform cementing.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "D",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Gap-junction channels connect adjacent cells and permit direct passage of ions and selected small molecules subject to channel selectivity. A.",
+    "DistractorAssessment": "Tight junctions restrict paracellular passage; adherens junctions and desmosomes provide mechanical adhesion rather than direct diffusion channels.",
+    "ExplanationFinding": "Unqualified macromolecule transfer is misleading; conventional channels restrict size, charge and shape.",
+    "NEET2026UnitAndScope": "Unit 2: animal tissues, epithelial junctions.",
+    "DifficultyAssessment": "Medium.",
+    "DuplicationAssessment": "Distinct direct intercellular channel objective.",
+    "RevisionRationale": "Specify ions/small solutes and correct distinction among junctions.",
+    "ReferenceIDs": "SYL;STRUCT;GAP",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2020"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2020 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "StructuralOrganisationChapterData.kt:401"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "2021 M1 secondary Q194/195 discusses tissue junctions, not exact 2020 item.",
+    "ProvenanceReference": "https://www.zigyan.com/free-resources/previous-year-paper/neet/2021/neet-2021-question-paper-with-solutions-106.pdf#page=76",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_so_junc_1",
+      "OriginalQuestionID": "q_so_junc_1",
+      "ConceptID": "c_epithelial_tissues_junctions",
+      "OriginalConceptID": "c_epithelial_tissues_junctions",
+      "ChapterID": "chap_struct_org_animals",
+      "QuestionType": "mcq",
+      "Prompt": "Two adjacent epithelial cells transfer ions and selected small solutes directly through channels joining their cytoplasms. Which junction provides this route?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Desmosome",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Tight junction",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Adherens junction",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Gap junction",
+          "Correct": true
+        }
+      ],
+      "Explanation": "Gap junctions form intercellular channels that permit electrically and chemically coupled cells to exchange ions and selected small molecules. Tight junctions seal the paracellular space; adherens junctions and desmosomes mainly provide mechanical adhesion.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "a4d683aae1d97377835b1f4776c79053e2d187449c64cc131a1aeac843cc17e3",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "60472925d8d0913647c173ed477ea8f38f73b27bb46c66509ae75c357875ee00"
+    }
+  },
+  {
+    "QuestionID": "q_so_musc_1",
+    "ChapterID": "chap_struct_org_animals",
+    "ConceptID": "c_muscular_neural_tissues",
+    "QuestionType": "mcq",
+    "SourceLocation": "StructuralOrganisationChapterData.kt:305",
+    "OriginalHistoricalReviewSHA256": "6efb88eb79ee6133939a8c88bee7c88a1a642a4ba9f59ae95a905ac3517265fe",
+    "OriginalRuntimeFingerprintSHA256": "8e0d95bcb630bffd6f35b4622408d794dc729a84f8bd857ebb8d8bd665184c6a",
+    "ProposedFingerprintSHA256": "fcd1501d40d07419038d70366e287dab64a80b06a234f6893d990d5bd2b41c1b",
+    "OriginalPrompt": "Intercalated discs are the diagnostic communication junctions characteristic of:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Cardiac muscle fibres",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Skeletal voluntary muscle fibres",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Smooth involuntary visceral muscle fibres",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Unmyelinated peripheral nerve axons",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Intercalated discs are specialized communication cell junctions unique to Cardiac muscle tissue. They synchronize action potential conduction so that heart cells contract as a coordinated single unit.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Cardiac myocytes are joined at intercalated discs, containing gap junctions for electrical coupling and adherens/desmosomal junctions for mechanical linkage. A.",
+    "DistractorAssessment": "Other options describe tissues without characteristic cardiac intercalated discs.",
+    "ExplanationFinding": "Intercalated discs are composite structures, not exclusively communication channels. Coordinated contraction depends on electrical coupling plus mechanical linkage.",
+    "NEET2026UnitAndScope": "Unit 2 animal tissues and cardiac muscle.",
+    "DifficultyAssessment": "Medium.",
+    "DuplicationAssessment": "Distinct cardiac tissue identification, not a repeat of gap-junction channel function alone.",
+    "RevisionRationale": "Correct composite structure explanation and contextualize functional roles.",
+    "ReferenceIDs": "SYL;STRUCT;HIST;GAP",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2016"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2016 Phase I Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "StructuralOrganisationChapterData.kt:417"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "Coaching content labels related cardiac-muscle material 2016; no exact Phase I official question/key authentication.",
+    "ProvenanceReference": "https://www.neetprep.com/questions/6197-Zoology/7986-Structural-Organisation-Animals?courseId=8109&subtopicId=600-Cardiac-Muscle-Smooth-Muscle&testId=1158057-Recommended-MCQs-Questions",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_so_musc_1",
+      "OriginalQuestionID": "q_so_musc_1",
+      "ConceptID": "c_muscular_neural_tissues",
+      "OriginalConceptID": "c_muscular_neural_tissues",
+      "ChapterID": "chap_struct_org_animals",
+      "QuestionType": "mcq",
+      "Prompt": "A tissue section contains branched striated cells connected end-to-end by intercalated discs with mechanical adhesion and electrical coupling structures. Which tissue is shown?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Smooth muscle",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Cardiac muscle",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "Skeletal muscle",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Peripheral nervous tissue",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Cardiac muscle cells are branched and striated, and their intercalated discs combine mechanical junctions with gap junctions. Together these help transmit force and coordinate electrical activity between cells.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "8e0d95bcb630bffd6f35b4622408d794dc729a84f8bd857ebb8d8bd665184c6a",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "fcd1501d40d07419038d70366e287dab64a80b06a234f6893d990d5bd2b41c1b"
+    }
+  }
+]

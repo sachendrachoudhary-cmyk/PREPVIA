@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ER6RecoveryEligibilityContractTest" tests="21" skipped="0" failures="0" errors="0" timestamp="2026-12-24T10:13:17.068Z" hostname="NB90178" time="6.522">
+  <properties/>
+  <testcase name="excluded_chemistry_route_stays_held" classname="com.example.ER6RecoveryEligibilityContractTest" time="2.595"/>
+  <testcase name="synthetic_exact_plan_is_pure" classname="com.example.ER6RecoveryEligibilityContractTest" time="2.917"/>
+  <testcase name="all_real_records_stay_held" classname="com.example.ER6RecoveryEligibilityContractTest" time="0.047"/>
+  <testcase name="pyq_requires_bound_primary_and_rights" classname="com.example.ER6RecoveryEligibilityContractTest" time="0.031"/>
+  <testcase name="partial_gate_or_receipt_cannot_release" classname="com.example.ER6RecoveryEligibilityContractTest" time="0.04"/>
+  <testcase name="one_version_per_lineage" classname="com.example.ER6RecoveryEligibilityContractTest" time="0.041"/>
+  <testcase name="stale_revoked_reused_authority_rejected" classname="com.example.ER6RecoveryEligibilityContractTest" time="0.035"/>
+  <testcase name="adaptive_rejects_other_learner" classname="com.example.ER6RecoveryEligibilityContractTest" time="0.034"/>
+  <testcase name="grand_batch_exact_membership" classname="com.example.ER6RecoveryEligibilityContractTest" time="0.052"/>
+  <testcase name="grand_requires_all_chapters" classname="com.example.ER6RecoveryEligibilityContractTest" time="0.045"/>
+  <testcase name="legacy_aliases_remain_held" classname="com.example.ER6RecoveryEligibilityContractTest" time="0.038"/>
+  <testcase name="mixed_mode_has_no_generic_fallback" classname="com.example.ER6RecoveryEligibilityContractTest" time="0.03"/>
+  <testcase name="canonical_identity_not_substring" classname="com.example.ER6RecoveryEligibilityContractTest" time="0.033"/>
+  <testcase name="every_approval_required" classname="com.example.ER6RecoveryEligibilityContractTest" time="0.037"/>
+  <testcase name="baseline_deficits_preserve_counts" classname="com.example.ER6RecoveryEligibilityContractTest" time="0.032"/>
+  <testcase name="technical_capacity_does_not_grant_approval" classname="com.example.ER6RecoveryEligibilityContractTest" time="0.027"/>
+  <testcase name="adaptive_requires_learner_evidence" classname="com.example.ER6RecoveryEligibilityContractTest" time="0.032"/>
+  <testcase name="fingerprint_mismatch_rejects_decision" classname="com.example.ER6RecoveryEligibilityContractTest" time="0.039"/>
+  <testcase name="batch_two_drafts_do_not_credit_capacity" classname="com.example.ER6RecoveryEligibilityContractTest" time="0.027"/>
+  <testcase name="invalid_mcq_rejected_before_commit" classname="com.example.ER6RecoveryEligibilityContractTest" time="0.031"/>
+  <testcase name="pyq_wrong_exam_or_nonexact_rejected" classname="com.example.ER6RecoveryEligibilityContractTest" time="0.028"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

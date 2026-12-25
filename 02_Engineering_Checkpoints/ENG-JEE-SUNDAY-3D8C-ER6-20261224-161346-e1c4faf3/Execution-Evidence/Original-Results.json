@@ -1,0 +1,193 @@
+{
+  "GradleExit": 1,
+  "ExpectedIDs": [
+    "com.example.Phase4AChemistryContentAuditTest::test09_chemistry_assessment_core_integration_audit",
+    "com.example.Phase6A5ProductionAISecurityValidationTest::test14_existingAssessmentEngineUntouched",
+    "com.example.AssessmentSeedingDataPreservationTest::A_unpublishedDefaultCollisionPreservesDefinitionLinksAndLearnerHistory",
+    "com.example.AssessmentSeedingDataPreservationTest::B_publishedAssessmentAndHistoryRemainUnchanged",
+    "com.example.AssessmentSeedingDataPreservationTest::C_missingDefaultDefinitionIsInsertedWithOnlySelectedLinks",
+    "com.example.AssessmentSeedingDataPreservationTest::D_repeatedStartupFallbackDoesNotChangeAnyAssessmentRows",
+    "com.example.AssessmentSeedingDataPreservationTest::E_mathJeeAndPhysicsSeedingPreservesExistingDefinitionsAndLearnerHistory",
+    "com.example.AssessmentSeedingDataPreservationTest::F_generatedAssessmentIdCollisionFailsWithoutChangingExistingRows",
+    "com.example.AssessmentSeedingDataPreservationTest::G_generatedAssessmentCreatesDefinitionAndLinksTogether",
+    "com.example.AssessmentSeedingDataPreservationTest::H_concurrentGeneratedAssessmentCollisionCreatesOnlyOneDefinitionAndLinkSet",
+    "com.example.AssessmentSeedingDataPreservationTest::I_sessionIdCollisionFailsAndPreservesExistingSessionAttemptsAndResult",
+    "com.example.AssessmentSeedingDataPreservationTest::J_successfulSessionCreationCanStoreItsAttemptsAndResult",
+    "com.example.AssessmentSeedingDataPreservationTest::K_concurrentSessionIdInsertHasOneWinnerAndCannotReplaceHistory",
+    "com.example.AssessmentSeedingDataPreservationTest::L_mathQuestionIdCollisionPreservesQuestionAndDependentAssessmentLink",
+    "com.example.AssessmentSeedingDataPreservationTest::M_mathOptionIdCollisionPreservesExistingOptionContent",
+    "com.example.AssessmentSeedingDataPreservationTest::N_missingMathQuestionAndOptionsAreInserted",
+    "com.example.AssessmentSeedingDataPreservationTest::O_repeatedMathAndJeeSeedingLeavesQuestionsOptionsAndDefinitionsIdentical",
+    "com.example.PrepviaAssessmentExamRoutingRegressionTest::mainAdvancedAndNeetAreDisjoint",
+    "com.example.PrepviaAssessmentExamRoutingRegressionTest::wrongSubjectAndUnpublishedDefinitionsStayHidden",
+    "com.example.PrepviaNeetBiologyIsolationRegressionTest::canonicalBiologyCurriculumExcludesOtherSubjects",
+    "com.example.PrepviaNeetBiologyIsolationRegressionTest::jeeOnlyActivityCannotRaiseNeetBiologyReadiness",
+    "com.example.PrepviaNeetBiologyIsolationRegressionTest::biologyResultRequiresExactSubjectAndNeetExam"
+  ],
+  "ObservedIDs": [
+    "com.example.AssessmentSeedingDataPreservationTest::A_unpublishedDefaultCollisionPreservesDefinitionLinksAndLearnerHistory",
+    "com.example.AssessmentSeedingDataPreservationTest::B_publishedAssessmentAndHistoryRemainUnchanged",
+    "com.example.AssessmentSeedingDataPreservationTest::C_missingDefaultDefinitionIsInsertedWithOnlySelectedLinks",
+    "com.example.AssessmentSeedingDataPreservationTest::D_repeatedStartupFallbackDoesNotChangeAnyAssessmentRows",
+    "com.example.AssessmentSeedingDataPreservationTest::E_mathJeeAndPhysicsSeedingPreservesExistingDefinitionsAndLearnerHistory",
+    "com.example.AssessmentSeedingDataPreservationTest::F_generatedAssessmentIdCollisionFailsWithoutChangingExistingRows",
+    "com.example.AssessmentSeedingDataPreservationTest::G_generatedAssessmentCreatesDefinitionAndLinksTogether",
+    "com.example.AssessmentSeedingDataPreservationTest::H_concurrentGeneratedAssessmentCollisionCreatesOnlyOneDefinitionAndLinkSet",
+    "com.example.AssessmentSeedingDataPreservationTest::I_sessionIdCollisionFailsAndPreservesExistingSessionAttemptsAndResult",
+    "com.example.AssessmentSeedingDataPreservationTest::J_successfulSessionCreationCanStoreItsAttemptsAndResult",
+    "com.example.AssessmentSeedingDataPreservationTest::K_concurrentSessionIdInsertHasOneWinnerAndCannotReplaceHistory",
+    "com.example.AssessmentSeedingDataPreservationTest::L_mathQuestionIdCollisionPreservesQuestionAndDependentAssessmentLink",
+    "com.example.AssessmentSeedingDataPreservationTest::M_mathOptionIdCollisionPreservesExistingOptionContent",
+    "com.example.AssessmentSeedingDataPreservationTest::N_missingMathQuestionAndOptionsAreInserted",
+    "com.example.AssessmentSeedingDataPreservationTest::O_repeatedMathAndJeeSeedingLeavesQuestionsOptionsAndDefinitionsIdentical",
+    "com.example.Phase4AChemistryContentAuditTest::test09_chemistry_assessment_core_integration_audit",
+    "com.example.Phase6A5ProductionAISecurityValidationTest::test14_existingAssessmentEngineUntouched",
+    "com.example.PrepviaAssessmentExamRoutingRegressionTest::mainAdvancedAndNeetAreDisjoint",
+    "com.example.PrepviaAssessmentExamRoutingRegressionTest::wrongSubjectAndUnpublishedDefinitionsStayHidden",
+    "com.example.PrepviaNeetBiologyIsolationRegressionTest::biologyResultRequiresExactSubjectAndNeetExam",
+    "com.example.PrepviaNeetBiologyIsolationRegressionTest::canonicalBiologyCurriculumExcludesOtherSubjects",
+    "com.example.PrepviaNeetBiologyIsolationRegressionTest::jeeOnlyActivityCannotRaiseNeetBiologyReadiness"
+  ],
+  "MissingIDs": [],
+  "UnexpectedIDs": [],
+  "Cases": {
+    "com.example.AssessmentSeedingDataPreservationTest::I_sessionIdCollisionFailsAndPreservesExistingSessionAttemptsAndResult": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "4C3F48BBD00619A46E6A7200A0A74EFED0438029A2CBEC6ADD424D7AFADD6CC8"
+    },
+    "com.example.AssessmentSeedingDataPreservationTest::G_generatedAssessmentCreatesDefinitionAndLinksTogether": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "4C3F48BBD00619A46E6A7200A0A74EFED0438029A2CBEC6ADD424D7AFADD6CC8"
+    },
+    "com.example.AssessmentSeedingDataPreservationTest::D_repeatedStartupFallbackDoesNotChangeAnyAssessmentRows": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "4C3F48BBD00619A46E6A7200A0A74EFED0438029A2CBEC6ADD424D7AFADD6CC8"
+    },
+    "com.example.AssessmentSeedingDataPreservationTest::M_mathOptionIdCollisionPreservesExistingOptionContent": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "4C3F48BBD00619A46E6A7200A0A74EFED0438029A2CBEC6ADD424D7AFADD6CC8"
+    },
+    "com.example.AssessmentSeedingDataPreservationTest::L_mathQuestionIdCollisionPreservesQuestionAndDependentAssessmentLink": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "4C3F48BBD00619A46E6A7200A0A74EFED0438029A2CBEC6ADD424D7AFADD6CC8"
+    },
+    "com.example.AssessmentSeedingDataPreservationTest::K_concurrentSessionIdInsertHasOneWinnerAndCannotReplaceHistory": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "4C3F48BBD00619A46E6A7200A0A74EFED0438029A2CBEC6ADD424D7AFADD6CC8"
+    },
+    "com.example.AssessmentSeedingDataPreservationTest::O_repeatedMathAndJeeSeedingLeavesQuestionsOptionsAndDefinitionsIdentical": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "4C3F48BBD00619A46E6A7200A0A74EFED0438029A2CBEC6ADD424D7AFADD6CC8"
+    },
+    "com.example.AssessmentSeedingDataPreservationTest::B_publishedAssessmentAndHistoryRemainUnchanged": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "4C3F48BBD00619A46E6A7200A0A74EFED0438029A2CBEC6ADD424D7AFADD6CC8"
+    },
+    "com.example.AssessmentSeedingDataPreservationTest::F_generatedAssessmentIdCollisionFailsWithoutChangingExistingRows": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "4C3F48BBD00619A46E6A7200A0A74EFED0438029A2CBEC6ADD424D7AFADD6CC8"
+    },
+    "com.example.AssessmentSeedingDataPreservationTest::C_missingDefaultDefinitionIsInsertedWithOnlySelectedLinks": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "4C3F48BBD00619A46E6A7200A0A74EFED0438029A2CBEC6ADD424D7AFADD6CC8"
+    },
+    "com.example.AssessmentSeedingDataPreservationTest::N_missingMathQuestionAndOptionsAreInserted": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "4C3F48BBD00619A46E6A7200A0A74EFED0438029A2CBEC6ADD424D7AFADD6CC8"
+    },
+    "com.example.AssessmentSeedingDataPreservationTest::J_successfulSessionCreationCanStoreItsAttemptsAndResult": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "4C3F48BBD00619A46E6A7200A0A74EFED0438029A2CBEC6ADD424D7AFADD6CC8"
+    },
+    "com.example.AssessmentSeedingDataPreservationTest::A_unpublishedDefaultCollisionPreservesDefinitionLinksAndLearnerHistory": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "4C3F48BBD00619A46E6A7200A0A74EFED0438029A2CBEC6ADD424D7AFADD6CC8"
+    },
+    "com.example.AssessmentSeedingDataPreservationTest::H_concurrentGeneratedAssessmentCollisionCreatesOnlyOneDefinitionAndLinkSet": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "4C3F48BBD00619A46E6A7200A0A74EFED0438029A2CBEC6ADD424D7AFADD6CC8"
+    },
+    "com.example.AssessmentSeedingDataPreservationTest::E_mathJeeAndPhysicsSeedingPreservesExistingDefinitionsAndLearnerHistory": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "4C3F48BBD00619A46E6A7200A0A74EFED0438029A2CBEC6ADD424D7AFADD6CC8"
+    },
+    "com.example.Phase4AChemistryContentAuditTest::test09_chemistry_assessment_core_integration_audit": {
+      "Outcome": "EXPECTED_HISTORICAL_FAILURE",
+      "Message": "java.lang.AssertionError: Must contain 18 pre-configured Chemistry assessments (15 Chapter Tests + 3 Grand Subject Tests) expected:<18> but was:<0>",
+      "FailureType": "java.lang.AssertionError",
+      "XMLSHA256": "5C636B619AD8B7050B539CF9DF9F9F0599AFA88F138ED61AD716C1EE16B8304D"
+    },
+    "com.example.Phase6A5ProductionAISecurityValidationTest::test14_existingAssessmentEngineUntouched": {
+      "Outcome": "EXPECTED_HISTORICAL_FAILURE",
+      "Message": "java.lang.AssertionError: Biology assessments must be present",
+      "FailureType": "java.lang.AssertionError",
+      "XMLSHA256": "B4844B6E1D08830D9412AAA92AB40D0AF2CFB1DCD5DD8B0196D861FF363911FF"
+    },
+    "com.example.PrepviaAssessmentExamRoutingRegressionTest::mainAdvancedAndNeetAreDisjoint": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "93DD1DE3B44D35D113298BB0C9668F10BDF9107BFC8B9A6D191A4CBD3B9FB05D"
+    },
+    "com.example.PrepviaAssessmentExamRoutingRegressionTest::wrongSubjectAndUnpublishedDefinitionsStayHidden": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "93DD1DE3B44D35D113298BB0C9668F10BDF9107BFC8B9A6D191A4CBD3B9FB05D"
+    },
+    "com.example.PrepviaNeetBiologyIsolationRegressionTest::jeeOnlyActivityCannotRaiseNeetBiologyReadiness": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "EB5B943C17C81E04D659E0B433448A2B487073BDBCBE13031993AAEE890CC1C3"
+    },
+    "com.example.PrepviaNeetBiologyIsolationRegressionTest::canonicalBiologyCurriculumExcludesOtherSubjects": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "EB5B943C17C81E04D659E0B433448A2B487073BDBCBE13031993AAEE890CC1C3"
+    },
+    "com.example.PrepviaNeetBiologyIsolationRegressionTest::biologyResultRequiresExactSubjectAndNeetExam": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "EB5B943C17C81E04D659E0B433448A2B487073BDBCBE13031993AAEE890CC1C3"
+    }
+  },
+  "Expected": 22,
+  "Executed": 22,
+  "Passed": 20,
+  "ExpectedHistoricalFailures": 2,
+  "Errors": [],
+  "ExactOutcomeAccepted": true
+}

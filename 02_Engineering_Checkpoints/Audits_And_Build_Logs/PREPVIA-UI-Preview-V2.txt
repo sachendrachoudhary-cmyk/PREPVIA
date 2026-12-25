@@ -1,0 +1,692 @@
+﻿& {
+    $ErrorActionPreference = 'Stop'
+    $repo = Join-Path $env:LOCALAPPDATA 'PREPVIA-D-Git-Staging-20261126-152659-690cf723'
+    $commit = '4feec3b523f4e40390ec9688956b07b13b5fd089'
+    $tree = & git.exe -C $repo rev-parse "$commit^{tree}"
+    if ($LASTEXITCODE -ne 0 -or $tree -cne '8097d53252b3501ad5423246d5e797c937822026') {
+        throw 'Verified PREPVIA baseline could not be located.'
+    }
+
+    $sdk = Join-Path $env:LOCALAPPDATA 'Android\Sdk'
+    $java = 'C:\Program Files\Android\Android Studio\jbr'
+    $gradleHome = Join-Path $env:LOCALAPPDATA 'PREPVIA-C8-Restore-8d464dc4d86f\gradle-home'
+    $adb = Join-Path $sdk 'platform-tools\adb.exe'
+    $aapt2 = Join-Path $sdk 'build-tools\36.0.0\aapt2.exe'
+    $gradle = @(
+        foreach ($homePath in @($gradleHome, (Join-Path $env:USERPROFILE '.gradle'))) {
+            $wrapperCache = Join-Path $homePath 'wrapper\dists\gradle-9.3.1-bin'
+            if (Test-Path -LiteralPath $wrapperCache) {
+                Get-ChildItem -LiteralPath $wrapperCache -Directory | ForEach-Object {
+                    $launcher = Join-Path $_.FullName 'gradle-9.3.1\bin\gradle.bat'
+                    if (Test-Path -LiteralPath $launcher -PathType Leaf) { $launcher }
+                }
+            }
+        }
+    ) | Select-Object -First 1
+    if (-not $gradle -or -not (Test-Path -LiteralPath $gradleHome -PathType Container) -or
+        -not (Test-Path -LiteralPath (Join-Path $java 'bin\java.exe') -PathType Leaf) -or
+        -not (Test-Path -LiteralPath $adb -PathType Leaf) -or
+        -not (Test-Path -LiteralPath $aapt2 -PathType Leaf)) {
+        throw 'One of the existing offline Gradle, Java or Android SDK tools could not be found.'
+    }
+
+    $devices = @(& $adb devices | Where-Object { $_ -match '^\S+\s+device\s*$' })
+    if ($LASTEXITCODE -ne 0 -or $devices.Count -ne 1) {
+        throw 'Connect and unlock exactly one USB debugging phone, then retry.'
+    }
+    $serial = ($devices[0] -split '\s+')[0]
+    $preview = Join-Path $env:LOCALAPPDATA ('PREPVIA-UI-Preview-V2-' + [Guid]::NewGuid().ToString('N').Substring(0, 8))
+    & git.exe -C $repo worktree add --detach $preview $commit
+    if ($LASTEXITCODE -ne 0) { throw 'Could not create the isolated preview copy.' }
+    Write-Host "PREVIEW WORKTREE: $preview"
+
+    function Write-PreviewFile([string]$RelativePath, [string]$Content) {
+        $path = Join-Path $preview $RelativePath
+        if (Test-Path -LiteralPath $path) { throw "Unexpected existing preview input: $RelativePath" }
+        [IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($path)) | Out-Null
+        [IO.File]::WriteAllText($path, $Content + [Environment]::NewLine, [Text.UTF8Encoding]::new($false))
+    }
+
+    $debugManifest = @'
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <application android:label="PREPVIA UI Preview" tools:replace="android:label">
+        <activity android:name="com.example.MainActivity" tools:node="remove" />
+        <activity android:name="com.example.ui.prototype.PrepviaPrototypeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
+'@
+    Write-PreviewFile 'app\src\debug\AndroidManifest.xml' $debugManifest
+    Write-PreviewFile 'app\src\debug\java\com\example\ui\prototype\PrepviaPrototypeActivity.kt' @'
+package com.example.ui.prototype
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.enableEdgeToEdge
+import androidx.activity.compose.BackHandler
+import androidx.activity.compose.setContent
+import androidx.compose.foundation.*
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.ArrowBack
+import androidx.compose.material.icons.filled.ChevronRight
+import androidx.compose.material.icons.filled.EditNote
+import androidx.compose.material.icons.filled.Home
+import androidx.compose.material.icons.filled.Insights
+import androidx.compose.material.icons.filled.MenuBook
+import androidx.compose.material.icons.filled.Person
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.input.PasswordVisualTransformation
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+
+private val Ink = Color(0xFF0F1B3D)
+private val Gold = Color(0xFFF5A524)
+private val Paper = Color(0xFFF7F6F2)
+private val Border = Color(0xFFE6E3DA)
+private val Muted = Color(0xFF515A6D)
+private val SoftGold = Color(0xFFFFECD0)
+private val Green = Color(0xFF126347)
+private val SoftGreen = Color(0xFFE7F5ED)
+private val Red = Color(0xFFA02835)
+private val SoftRed = Color(0xFFFCEBEC)
+private val White = Color.White
+private val CardShape = RoundedCornerShape(16.dp)
+private val ControlShape = RoundedCornerShape(12.dp)
+private val Tabs = listOf("Home", "Learn", "Practice", "Progress")
+
+private data class Subject(
+    val name: String, val initial: String, val color: Color, val tint: Color,
+    val chapter: String, val topic: String, val note: String, val takeaway: String, val mastery: Int
+)
+
+private val Biology = Subject("Biology", "B", Color(0xFF1A8A5F), SoftGreen, "Cell: The Unit of Life",
+    "Cell organelles", "Eukaryotic cells divide their work among specialised structures called organelles. Ribosomes assemble proteins, while mitochondria produce most of the ATP used in aerobic respiration.",
+    "Ribosomes are the site of protein synthesis.", 72)
+private val Physics = Subject("Physics", "P", Color(0xFF2F6FED), Color(0xFFEAF0FF), "Laws of Motion",
+    "Newton’s second law", "An object accelerates in the direction of the net force acting upon it. For a constant mass, doubling the net force doubles the acceleration.",
+    "For constant mass, net force equals mass multiplied by acceleration.", 61)
+private val Chemistry = Subject("Chemistry", "C", Color(0xFF7A4FD6), Color(0xFFF1EAFF), "Atomic Structure",
+    "Atomic number", "The atomic number is the number of protons in an atomic nucleus. Isotopes of the same element have the same atomic number and different numbers of neutrons.",
+    "The number of protons determines the element.", 54)
+private val Maths = Subject("Mathematics", "M", Color(0xFF2F8A9E), Color(0xFFE7F5F7), "Applications of Derivatives",
+    "Increasing functions", "A positive derivative throughout an interval means that the function is increasing on that interval.",
+    "Use the sign of the derivative to study whether a function increases or decreases.", 65)
+
+private data class Question(val prompt: String, val options: List<String>, val correct: Int, val explanation: String)
+private fun questions(subject: Subject): List<Question> = when (subject) {
+    Biology -> listOf(
+        Question("Which structure directly carries out protein synthesis?", listOf("Lysosome", "Ribosome", "Golgi apparatus", "Mitochondrion"), 1, Biology.takeaway),
+        Question("Which organelle produces most ATP during aerobic respiration in a eukaryotic cell?", listOf("Mitochondrion", "Nucleus", "Ribosome", "Golgi apparatus"), 0, "Mitochondria produce most ATP through oxidative phosphorylation.")
+    )
+    Physics -> listOf(
+        Question("A net force of 12 N acts on a 3 kg object. What is its acceleration?", listOf("2 m/s²", "3 m/s²", "4 m/s²", "36 m/s²"), 2, "Acceleration equals net force divided by mass, so 12 ÷ 3 = 4 m/s²."),
+        Question("What happens to acceleration if the net force doubles and mass stays constant?", listOf("It halves", "It stays the same", "It quadruples", "It doubles"), 3, Physics.takeaway)
+    )
+    Chemistry -> listOf(
+        Question("Which particle count defines an element’s atomic number?", listOf("Neutrons", "Protons", "Protons and neutrons", "Electrons and neutrons"), 1, Chemistry.takeaway),
+        Question("Which count differs between two isotopes of the same element?", listOf("Protons", "Atomic number", "Neutrons", "Nuclear charge in units of e"), 2, "Isotopes have the same number of protons and different numbers of neutrons.")
+    )
+    else -> listOf(
+        Question("If f′(x) > 0 throughout an interval, how does f behave there?", listOf("Increasing", "Decreasing", "Constant", "Always negative"), 0, Maths.takeaway),
+        Question("What is the derivative of f(x) = 3x²?", listOf("3x", "6", "6x", "x²"), 2, "The power rule gives 3 × 2x = 6x.")
+    )
+}
+
+class PrepviaPrototypeActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContent {
+            MaterialTheme(
+                colorScheme = lightColorScheme(
+                    primary = Ink, onPrimary = White, secondary = Gold, onSecondary = Ink,
+                    secondaryContainer = SoftGold, onSecondaryContainer = Ink,
+                    background = Paper, onBackground = Ink, surface = White, onSurface = Ink,
+                    onSurfaceVariant = Muted, outline = Muted, outlineVariant = Border
+                ),
+                typography = Typography(
+                    bodyLarge = androidx.compose.ui.text.TextStyle(fontFamily = FontFamily.SansSerif, fontSize = 16.sp, lineHeight = 24.sp),
+                    bodyMedium = androidx.compose.ui.text.TextStyle(fontFamily = FontFamily.SansSerif, fontSize = 14.sp, lineHeight = 21.sp)
+                )
+            ) {
+                Box(Modifier.fillMaxSize().background(Paper).safeDrawingPadding()) {
+                    PrepviaPreview()
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun PrepviaPreview() {
+    var exam by rememberSaveable { mutableStateOf("NEET") }
+    val subjects = listOf(if (exam == "NEET") Biology else Maths, Physics, Chemistry)
+    var subjectName by rememberSaveable { mutableStateOf("Biology") }
+    val subject = subjects.firstOrNull { it.name == subjectName } ?: subjects.first()
+    var tab by rememberSaveable { mutableStateOf("Home") }
+    var history by rememberSaveable { mutableStateOf(arrayListOf<String>()) }
+    val page = history.lastOrNull() ?: tab
+    var practiceIndex by rememberSaveable { mutableIntStateOf(0) }
+    var marks by rememberSaveable { mutableStateOf(arrayListOf<Int>()) }
+    var selected by rememberSaveable { mutableIntStateOf(-1) }
+    var lastSubjectName by rememberSaveable { mutableStateOf("") }
+    var lastResult by rememberSaveable { mutableStateOf(arrayListOf<Int>()) }
+    var currentMode by rememberSaveable { mutableStateOf("Chapter practice") }
+    val questionSet = questions(subject)
+    val navigate: (String) -> Unit = { destination -> history = ArrayList(history + destination) }
+    val back: () -> Unit = { history = ArrayList(history.dropLast(1)) }
+    val home: () -> Unit = { history = arrayListOf(); tab = "Home" }
+    val start: (String) -> Unit = { mode ->
+        currentMode = mode
+        practiceIndex = 0
+        marks = arrayListOf()
+        selected = -1
+        navigate("Question")
+    }
+
+    BackHandler(history.isNotEmpty(), onBack = back)
+    Surface(color = Paper, modifier = Modifier.fillMaxSize()) {
+        Scaffold(
+            containerColor = Paper,
+            contentWindowInsets = WindowInsets(0, 0, 0, 0),
+            topBar = {
+                Row(
+                    Modifier.fillMaxWidth().background(White).padding(horizontal = 12.dp, vertical = 5.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    if (history.isNotEmpty()) {
+                        IconButton(onClick = back) { Icon(Icons.Filled.ArrowBack, "Back", tint = Ink) }
+                    } else {
+                        Box(Modifier.padding(start = 8.dp, end = 10.dp).size(34.dp).clip(ControlShape).background(Ink), contentAlignment = Alignment.Center) {
+                            Text("P", color = Gold, fontWeight = FontWeight.Bold)
+                        }
+                    }
+                    Text(if (history.isEmpty()) "PREPVIA" else page, Modifier.weight(1f), color = Ink, fontWeight = FontWeight.Bold, fontSize = 18.sp)
+                    if (page in Tabs) {
+                        IconButton(onClick = { navigate("Search") }) { Icon(Icons.Filled.Search, "Search", tint = Ink) }
+                        IconButton(onClick = { navigate("Profile") }) { Icon(Icons.Filled.Person, "Profile", tint = Ink) }
+                    }
+                }
+            },
+            bottomBar = {
+                if (page == "Question") {
+                    val mock = currentMode == "Mock test"
+                    val checked = marks.size > practiceIndex
+                    val finalQuestion = practiceIndex == questionSet.lastIndex
+                    Surface(color = White) {
+                        Box(Modifier.fillMaxWidth().padding(horizontal = 20.dp, vertical = 10.dp), contentAlignment = Alignment.Center) {
+                            Box(Modifier.widthIn(max = 560.dp)) {
+                                Primary(
+                                    when {
+                                        (checked || mock) && finalQuestion -> "View results"
+                                        checked || mock -> "Next question"
+                                        else -> "Check answer"
+                                    },
+                                    enabled = checked || selected >= 0
+                                ) {
+                                    if (!checked) marks = ArrayList(marks + selected)
+                                    if (checked || mock) {
+                                        if (finalQuestion) {
+                                            lastResult = ArrayList(marks)
+                                            lastSubjectName = subject.name
+                                            history = ArrayList(history.dropLast(1) + "Results")
+                                        } else {
+                                            practiceIndex++
+                                            selected = -1
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                } else if (history.isEmpty()) {
+                    NavigationBar(containerColor = White, tonalElevation = 0.dp, windowInsets = WindowInsets(0, 0, 0, 0)) {
+                        val icons = listOf(Icons.Filled.Home, Icons.Filled.MenuBook, Icons.Filled.EditNote, Icons.Filled.Insights)
+                        Tabs.forEachIndexed { index, label ->
+                            NavigationBarItem(
+                                selected = tab == label,
+                                onClick = { tab = label },
+                                icon = { Icon(icons[index], contentDescription = null) },
+                                label = { Text(label) },
+                                colors = NavigationBarItemDefaults.colors(indicatorColor = SoftGold, selectedIconColor = Ink, selectedTextColor = Ink, unselectedIconColor = Muted, unselectedTextColor = Muted)
+                            )
+                        }
+                    }
+                }
+            }
+        ) { insets ->
+            key(page, if (page == "Question") practiceIndex else 0) {
+                Column(
+                    Modifier.fillMaxSize().padding(insets).imePadding().verticalScroll(rememberScrollState()),
+                    horizontalAlignment = Alignment.CenterHorizontally
+                ) {
+                    Column(
+                        Modifier.widthIn(max = 600.dp).fillMaxWidth().padding(horizontal = 20.dp, vertical = 20.dp),
+                        verticalArrangement = Arrangement.spacedBy(14.dp)
+                    ) {
+                        when (page) {
+                            "Home" -> {
+                                Label("YOUR STUDY PLAN", Muted)
+                                Heading("Ready to study?")
+                                ExamPicker(exam) { exam = it }
+                                Column(
+                                    Modifier.fillMaxWidth().clip(CardShape)
+                                        .background(Brush.linearGradient(listOf(Ink, Color(0xFF253A6D))))
+                                        .padding(20.dp),
+                                    verticalArrangement = Arrangement.spacedBy(9.dp)
+                                ) {
+                                    Label("CONTINUE LEARNING", Gold)
+                                    Heading(subject.chapter, White)
+                                    Text(subject.topic, color = Color(0xFFE2E8F8))
+                                    Primary("Resume lesson") { navigate("Topic") }
+                                }
+                                Section("Your subjects")
+                                subjects.forEach { item ->
+                                    StudyRow(item.initial, item.name, item.chapter, item.tint) {
+                                        subjectName = item.name
+                                        tab = "Learn"
+                                    }
+                                }
+                                StudyRow("R", "Spaced revision", "Review today’s topic", SoftGold) { navigate("Revision") }
+                                StudyRow("W", "Weekly Challenge", "Sunday · 11:00 AM IST", SoftGold) { navigate("Weekly Challenge") }
+                            }
+                            "Learn" -> {
+                                Heading("Explore your syllabus")
+                                ExamPicker(exam) { exam = it }
+                                subjects.forEach { item ->
+                                    StudyRow(item.initial, item.name, item.chapter, item.tint) {
+                                        subjectName = item.name
+                                        navigate("Chapter")
+                                    }
+                                }
+                                Section(subject.name + " chapters")
+                                StudyRow(subject.initial, subject.chapter, subject.topic, subject.tint) { navigate("Chapter") }
+                            }
+                            "Chapter" -> {
+                                Label(subject.name.uppercase(), Muted)
+                                Heading(subject.chapter)
+                                Section("Topics")
+                                StudyRow(subject.initial, subject.topic, "Notes · Key points · Questions", subject.tint) { navigate("Topic") }
+                            }
+                            "Topic" -> {
+                                Label(subject.chapter, Muted)
+                                Heading(subject.topic)
+                                TopicReader(subject, onPractice = { start("Chapter practice") }, onAsk = { navigate("AI Teacher") })
+                            }
+                            "Practice" -> {
+                                Heading("Choose how to practise")
+                                Section("Subject")
+                                SubjectPicker(subjects, subject) { subjectName = it.name }
+                                StudyRow("Q", "Chapter practice", subject.chapter, subject.tint) { start("Chapter practice") }
+                                StudyRow("M", "Mock test", "Try the sample assessment", SoftGold) { navigate("Mock test") }
+                                StudyRow("P", "Previous year questions", "Browse the subject’s question layout", Physics.tint) { navigate("Question library") }
+                                StudyRow("A", "Adaptive practice", "Practise the selected topic", Chemistry.tint) { start("Adaptive practice") }
+                                StudyRow("R", "Mistake Book", "Review answers from your last practice", SoftRed) { navigate("Mistake Book") }
+                            }
+                            "Mock test" -> {
+                                Heading("Sample assessment")
+                                InfoCard("Before you start", "Two questions in " + subject.name + ". Each correct answer is worth one point.")
+                                Primary("Start assessment") { start("Mock test") }
+                            }
+                            "Question library" -> {
+                                Heading(subject.name + " question library")
+                                InfoCard("Previous year questions", "Verified past papers will appear when the library is connected.")
+                                Primary("Try chapter practice") { start("Chapter practice") }
+                            }
+                            "Question" -> {
+                                val question = questionSet[practiceIndex]
+                                val mock = currentMode == "Mock test"
+                                val checked = marks.size > practiceIndex
+                                val highlighted = if (checked) marks[practiceIndex] else selected
+                                Label(currentMode.uppercase() + "  ·  " + subject.name.uppercase(), Muted)
+                                Heading("Question ${practiceIndex + 1} of ${questionSet.size}")
+                                Meter((practiceIndex + 1) * 100 / questionSet.size, subject.color)
+                                Section(question.prompt)
+                                question.options.forEachIndexed { index, option ->
+                                    val correct = checked && index == question.correct
+                                    val wrong = checked && index == highlighted && !correct
+                                    val fill = when {
+                                        correct -> SoftGreen
+                                        wrong -> SoftRed
+                                        index == highlighted -> SoftGold
+                                        else -> White
+                                    }
+                                    val outline = when {
+                                        correct -> Green
+                                        wrong -> Red
+                                        index == highlighted -> Gold
+                                        else -> Border
+                                    }
+                                    OutlinedButton(
+                                        onClick = { selected = index },
+                                        enabled = !checked,
+                                        modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp).semantics {
+                                            stateDescription = when {
+                                                correct -> "Correct answer"
+                                                wrong -> "Incorrect, your answer"
+                                                index == highlighted -> "Selected"
+                                                else -> "Unselected"
+                                            }
+                                        },
+                                        shape = ControlShape,
+                                        border = BorderStroke(1.dp, outline),
+                                        colors = ButtonDefaults.outlinedButtonColors(
+                                            containerColor = fill, contentColor = Ink, disabledContainerColor = fill, disabledContentColor = Ink
+                                        )
+                                    ) {
+                                        Text(('A' + index).toString(), fontWeight = FontWeight.Bold)
+                                        Text(option + when { correct -> " · Correct"; wrong -> " · Your answer"; else -> "" }, Modifier.weight(1f).padding(start = 12.dp))
+                                    }
+                                }
+                                if (checked && !mock) {
+                                    InfoCard(if (highlighted == question.correct) "Correct" else "Here’s the explanation", question.explanation)
+                                }
+                            }
+                            "Results", "Mistake Book" -> {
+                                val resultSubject = subjects.firstOrNull { it.name == lastSubjectName }
+                                if (resultSubject == null || lastResult.isEmpty()) {
+                                    Heading("No answers to review yet")
+                                    Primary("Start chapter practice") { start("Chapter practice") }
+                                } else {
+                                    val scored = questions(resultSubject)
+                                    val correct = lastResult.indices.count { lastResult[it] == scored[it].correct }
+                                    if (page == "Results") {
+                                        Heading("Practice complete")
+                                        InfoCard("$correct / ${scored.size} correct", resultSubject.name + " · " + resultSubject.chapter)
+                                        Meter(correct * 100 / scored.size, resultSubject.color)
+                                    } else {
+                                        Heading("Review your mistakes")
+                                        if (correct == scored.size) InfoCard("All answers correct", "Try another topic to keep practising.")
+                                    }
+                                    scored.forEachIndexed { index, question ->
+                                        val right = lastResult[index] == question.correct
+                                        if (page == "Results" || !right) {
+                                            InfoCard(if (right) "Correct · " + question.prompt else "Review · " + question.prompt, question.explanation)
+                                        }
+                                    }
+                                    Primary("Practise again") {
+                                        subjectName = resultSubject.name
+                                        history = ArrayList(history.dropLast(1))
+                                        start("Chapter practice")
+                                    }
+                                }
+                            }
+                            "Progress" -> {
+                                Heading("Your progress")
+                                Label("SAMPLE STUDY RECORD", Muted)
+                                subjects.forEach { item ->
+                                    Panel {
+                                        Text(item.name, fontWeight = FontWeight.SemiBold)
+                                        Meter(item.mastery, item.color)
+                                        Text("${item.mastery}% topic mastery", color = Muted)
+                                    }
+                                }
+                                StudyRow("M", "Mistake Book", "Review recent answers", SoftRed) { navigate("Mistake Book") }
+                                StudyRow("R", "Spaced revision", "Review today’s topic", SoftGold) { navigate("Revision") }
+                            }
+                            "Revision" -> {
+                                Heading("Spaced revision")
+                                InfoCard("Due today · " + subject.topic, subject.takeaway)
+                                Primary("Review with questions") { start("Spaced revision") }
+                            }
+                            "Weekly Challenge" -> {
+                                Heading("Weekly " + exam + " Challenge")
+                                InfoCard("Sunday · 11:00 AM IST", "The preview includes a short challenge with two questions.")
+                                Primary("Try sample challenge") { start("Weekly Challenge") }
+                            }
+                            "Search" -> SearchSubjects(subjects) { item -> subjectName = item.name; navigate("Topic") }
+                            "AI Teacher" -> Teacher(subject) { start("Chapter practice") }
+                            "Profile" -> {
+                                Heading("Your study profile")
+                                Label("DEMO LEARNER", Muted)
+                                ExamPicker(exam) { exam = it }
+                                StudyRow("L", "Sign in", "Email, mobile or Google", SoftGold) { navigate("Login") }
+                                StudyRow("R", "Create account", "Set up your exam profile", Physics.tint) { navigate("Register") }
+                            }
+                            "Login", "Register", "Reset password" -> AccountPreview(
+                                page, exam, onExam = { exam = it }, onNavigate = navigate, onHome = home
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun Heading(text: String, color: Color = Ink) {
+    Text(text, color = color, fontSize = 30.sp, lineHeight = 35.sp, fontFamily = FontFamily.Serif, fontWeight = FontWeight.SemiBold)
+}
+
+@Composable
+private fun Label(text: String, color: Color) {
+    Text(text, color = color, fontSize = 12.sp, lineHeight = 16.sp, fontWeight = FontWeight.Bold, letterSpacing = 0.6.sp)
+}
+
+@Composable
+private fun Section(text: String) {
+    Text(text, fontSize = 18.sp, lineHeight = 25.sp, fontWeight = FontWeight.Bold, color = Ink)
+}
+
+@Composable
+private fun Primary(text: String, enabled: Boolean = true, onClick: () -> Unit) {
+    Button(onClick = onClick, enabled = enabled, shape = ControlShape,
+        modifier = Modifier.fillMaxWidth().heightIn(min = 50.dp),
+        colors = ButtonDefaults.buttonColors(containerColor = Gold, contentColor = Ink, disabledContainerColor = Border, disabledContentColor = Muted)) {
+        Text(text, fontWeight = FontWeight.Bold)
+    }
+}
+
+@Composable
+private fun Panel(content: @Composable ColumnScope.() -> Unit) {
+    Card(Modifier.fillMaxWidth(), shape = CardShape, border = BorderStroke(1.dp, Border),
+        colors = CardDefaults.cardColors(containerColor = White, contentColor = Ink)) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(7.dp), content = content)
+    }
+}
+
+@Composable
+private fun InfoCard(title: String, detail: String) {
+    Panel {
+        Text(title, fontWeight = FontWeight.Bold)
+        Text(detail, color = Muted)
+    }
+}
+
+@Composable
+private fun StudyRow(mark: String, title: String, detail: String, tint: Color, onClick: () -> Unit) {
+    Card(onClick = onClick, modifier = Modifier.fillMaxWidth(), shape = CardShape,
+        border = BorderStroke(1.dp, Border), colors = CardDefaults.cardColors(containerColor = White, contentColor = Ink)) {
+        Row(Modifier.fillMaxWidth().padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
+            Box(Modifier.size(42.dp).clip(ControlShape).background(tint), contentAlignment = Alignment.Center) {
+                Text(mark, fontWeight = FontWeight.Bold, color = Ink)
+            }
+            Column(Modifier.weight(1f).padding(horizontal = 12.dp)) {
+                Text(title, fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                Text(detail, color = Muted)
+            }
+            Icon(Icons.Filled.ChevronRight, contentDescription = null, tint = Muted)
+        }
+    }
+}
+
+@Composable
+private fun Meter(value: Int, tint: Color) {
+    LinearProgressIndicator(progress = { value / 100f }, modifier = Modifier.fillMaxWidth().height(8.dp).clip(CircleShape),
+        color = tint, trackColor = Border)
+}
+
+@Composable
+private fun ExamPicker(exam: String, select: (String) -> Unit) {
+    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        listOf("NEET", "JEE").forEach { name ->
+            FilterChip(selected = exam == name, onClick = { select(name) }, label = { Text(name) })
+        }
+    }
+}
+
+@Composable
+private fun SubjectPicker(subjects: List<Subject>, subject: Subject, select: (Subject) -> Unit) {
+    Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        subjects.forEach { item -> FilterChip(selected = item == subject, onClick = { select(item) }, label = { Text(item.name) }) }
+    }
+}
+
+@Composable
+private fun TopicReader(subject: Subject, onPractice: () -> Unit, onAsk: () -> Unit) {
+    var section by rememberSaveable { mutableStateOf("Notes") }
+    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        listOf("Notes", "Key points").forEach { name ->
+            FilterChip(selected = section == name, onClick = { section = name }, label = { Text(name) })
+        }
+    }
+    InfoCard(if (section == "Notes") subject.topic else "Remember this", if (section == "Notes") subject.note else subject.takeaway)
+    Primary("Practise this topic", onClick = onPractice)
+    OutlinedButton(onClick = onAsk, modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp), shape = ControlShape) {
+        Text("Ask AI Teacher")
+    }
+}
+
+@Composable
+private fun SearchSubjects(subjects: List<Subject>, onOpen: (Subject) -> Unit) {
+    var query by rememberSaveable { mutableStateOf("") }
+    Heading("Find your next topic")
+    Field(query, { query = it }, "Search topics or chapters")
+    val filtered = subjects.filter { subject ->
+        listOf(subject.name, subject.chapter, subject.topic).any { it.contains(query.trim(), ignoreCase = true) }
+    }
+    Section(if (query.isBlank()) "Browse topics" else "Search results")
+    filtered.forEach { item -> StudyRow(item.initial, item.topic, item.chapter, item.tint) { onOpen(item) } }
+    if (filtered.isEmpty()) InfoCard("No matching topics", "Try a subject or a shorter search term.")
+}
+
+@Composable
+private fun Teacher(subject: Subject, onQuiz: () -> Unit) {
+    var message by remember { mutableStateOf("") }
+    var showSample by rememberSaveable { mutableStateOf(false) }
+    Heading("Ask about this topic")
+    InfoCard(subject.topic, subject.chapter)
+    Label("DEMO RESPONSES", Muted)
+    OutlinedButton(onClick = { showSample = true }, shape = ControlShape) { Text("Explain simply") }
+    Field(message, { message = it }, "Your question")
+    Primary("Show sample explanation", enabled = message.isNotBlank()) {
+        showSample = true
+        message = ""
+    }
+    if (showSample) InfoCard("Sample explanation", subject.note)
+    OutlinedButton(onClick = onQuiz, shape = ControlShape) { Text("Quiz me on this topic") }
+}
+
+@Composable
+private fun Field(value: String, change: (String) -> Unit, label: String, keyboard: KeyboardType = KeyboardType.Text) {
+    OutlinedTextField(value, change, modifier = Modifier.fillMaxWidth(), label = { Text(label) }, singleLine = true,
+        shape = ControlShape, keyboardOptions = KeyboardOptions(keyboardType = keyboard))
+}
+
+@Composable
+private fun AccountPreview(
+    page: String, exam: String, onExam: (String) -> Unit, onNavigate: (String) -> Unit, onHome: () -> Unit
+) {
+    val registration = page == "Register"
+    val reset = page == "Reset password"
+    var showCoupon by rememberSaveable { mutableStateOf(false) }
+    var name by remember { mutableStateOf("") }
+    var email by remember { mutableStateOf("") }
+    var mobile by remember { mutableStateOf("") }
+    var password by remember { mutableStateOf("") }
+    var coupon by remember { mutableStateOf("") }
+    var message by rememberSaveable { mutableStateOf("") }
+
+    Heading(when { reset -> "Reset your password"; registration -> "Create your account"; else -> "Welcome back" })
+    Text("Demo account flow · use sample details", color = Muted)
+    if (registration) Field(name, { name = it }, "Full name")
+    Field(email, { email = it }, if (page == "Login") "Email or mobile" else "Email address",
+        if (page == "Login") KeyboardType.Text else KeyboardType.Email)
+    if (registration) Field(mobile, { mobile = it }, "Mobile number", KeyboardType.Phone)
+    if (!reset) {
+        OutlinedTextField(password, { password = it }, modifier = Modifier.fillMaxWidth(), label = { Text("Password") },
+            singleLine = true, shape = ControlShape, visualTransformation = PasswordVisualTransformation(),
+            keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password))
+    }
+    if (registration) {
+        Section("I’m preparing for")
+        ExamPicker(exam, onExam)
+        TextButton(onClick = { showCoupon = !showCoupon }) { Text(if (showCoupon) "Hide coupon field" else "Have a coupon code?") }
+        if (showCoupon) Field(coupon, { coupon = it }, "Coupon code (optional)")
+    }
+    val ready = email.isNotBlank() && (reset || password.isNotBlank()) && (!registration || (name.isNotBlank() && mobile.isNotBlank()))
+    Primary(when { reset -> "Preview reset"; registration -> "Create demo account"; else -> "Sign in to demo" }, enabled = ready) {
+        if (reset) {
+            message = "In the live app, reset instructions are sent to the account email."
+        } else {
+            onHome()
+        }
+    }
+    if (message.isNotEmpty()) Text(message, color = Muted)
+    if (!reset) {
+        OutlinedButton(onClick = { message = "In the live app, this opens Google’s account chooser." },
+            modifier = Modifier.fillMaxWidth().heightIn(min = 48.dp), shape = ControlShape) { Text("Continue with Google") }
+    }
+    if (page == "Login") TextButton(onClick = { onNavigate("Reset password") }) { Text("Forgot password?") }
+    TextButton(onClick = { onNavigate(if (registration || reset) "Login" else "Register") }) {
+        Text(if (registration || reset) "Back to sign in" else "Create an account")
+    }
+}
+'@
+
+    $appGradle = Join-Path $preview 'app\build.gradle.kts'
+    $nl = [Environment]::NewLine
+    [IO.File]::AppendAllText($appGradle, ($nl + 'android.buildTypes.getByName("debug").applicationIdSuffix = ".uipreview"' + $nl), [Text.UTF8Encoding]::new($false))
+    Write-PreviewFile 'local.properties' ('sdk.dir=' + $sdk.Replace('\', '/'))
+
+    $priorJava = $env:JAVA_HOME
+    $priorGradle = $env:GRADLE_USER_HOME
+    try {
+        $env:JAVA_HOME = $java
+        $env:GRADLE_USER_HOME = $gradleHome
+        & $gradle -p $preview --offline --no-daemon ':app:assembleDebug'
+        if ($LASTEXITCODE -ne 0) { throw 'Preview build failed. No APK was installed.' }
+    } finally {
+        $env:JAVA_HOME = $priorJava
+        $env:GRADLE_USER_HOME = $priorGradle
+    }
+
+    $apk = Join-Path $preview 'app\build\outputs\apk\debug\app-debug.apk'
+    $previewId = 'com.aistudio.neetteachingengine.kpvztx.uipreview'
+    $badging = & $aapt2 dump badging $apk
+    if ($LASTEXITCODE -ne 0 -or -not ($badging -match "^package: name='$([Regex]::Escape($previewId))'")) {
+        throw 'APK application ID check failed. No APK was installed.'
+    }
+    & $adb -s $serial install -r $apk
+    if ($LASTEXITCODE -ne 0) { throw 'Could not install the UI preview.' }
+    $launch = & $adb -s $serial shell am start -W -n "$previewId/com.example.ui.prototype.PrepviaPrototypeActivity"
+    $launch
+    if ($LASTEXITCODE -ne 0 -or -not ($launch -match '^Status: ok\s*$')) {
+        throw 'Could not verify the UI preview activity opened.'
+    }
+    Write-Host 'PREPVIA UI PREVIEW V2 OPENED'
+}

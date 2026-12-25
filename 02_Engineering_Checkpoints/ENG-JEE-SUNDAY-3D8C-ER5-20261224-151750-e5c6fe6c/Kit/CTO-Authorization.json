@@ -1,0 +1,12 @@
+{
+  "AcceptedCheckpoint":"ENG-JEE-SUNDAY.3D.8C.ER4",
+  "AcceptedReceiptSHA256":"795763C3FA38850262C13A104B287545E81CBD1A4A056E1A26E04BC2953CFEFE",
+  "AcceptedManifestSHA256":"70689EE2391B21519D7F8DB4BDEB561963C45A77E5595E32A8E987D459442B62",
+  "AuthorizedCheckpoint":"ENG-JEE-SUNDAY.3D.8C.ER5",
+  "Scope":"Native candidate-only integration design and controlled test preparation, Option A. No implementation or test execution in ER5.",
+  "NoPermanentRuntimeImplementation":true,
+  "NoAssessmentActivation":true,
+  "NoHistoricalRegressionWaiver":true,
+  "NoProductionPromotion":true,
+  "Final7QAcceptance":false
+}

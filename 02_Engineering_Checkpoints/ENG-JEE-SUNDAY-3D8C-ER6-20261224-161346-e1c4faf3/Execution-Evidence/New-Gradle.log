@@ -1,0 +1,167 @@
+
+Welcome to Gradle 9.3.1!
+
+Here are the highlights of this release:
+ - Test reporting improvements
+ - Error and warning improvements
+ - Build authoring improvements
+
+For more details see https://docs.gradle.org/9.3.1/release-notes.html
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:generateDebugBuildConfig
+> Task :app:generateDebugResValues
+> Task :app:generateDebugResources
+
+> Task :app:processDebugGoogleServices
+File google-services.json is missing.
+The Google Services Plugin cannot function without it.
+Searched locations: C:\Users\S.Choudhary\AppData\Local\Temp\PREPVIA-ER6-Run-w2w4_f_u\New\app\src\debug\google-services.json, C:\Users\S.Choudhary\AppData\Local\Temp\PREPVIA-ER6-Run-w2w4_f_u\New\app\src\debug\google-services.json, C:\Users\S.Choudhary\AppData\Local\Temp\PREPVIA-ER6-Run-w2w4_f_u\New\app\src\google-services.json, C:\Users\S.Choudhary\AppData\Local\Temp\PREPVIA-ER6-Run-w2w4_f_u\New\app\src\debug\google-services.json, C:\Users\S.Choudhary\AppData\Local\Temp\PREPVIA-ER6-Run-w2w4_f_u\New\app\src\Debug\google-services.json, C:\Users\S.Choudhary\AppData\Local\Temp\PREPVIA-ER6-Run-w2w4_f_u\New\app\google-services.json
+
+> Task :app:packageDebugResources
+> Task :app:processDebugNavigationResources
+> Task :app:parseDebugLocalResources
+> Task :app:javaPreCompileDebug
+> Task :app:generateDebugRFile
+> Task :app:mapDebugSourceSetPaths
+> Task :app:checkDebugAarMetadata
+> Task :app:compileDebugNavigationResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:mergeDebugResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:javaPreCompileDebugUnitTest
+> Task :app:mergeDebugAssets
+> Task :app:processDebugUnitTestManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:kspDebugKotlin
+> Task :app:processDebugResources
+> Task :app:packageDebugUnitTestForUnitTest
+> Task :app:generateDebugUnitTestConfig
+> Task :app:compileDebugKotlin
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/MainActivity.kt:183:59 Condition is always 'true'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/data/auth/FirebaseAuthAdapter.kt:31:9 Condition is always 'true'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/data/local/AppDatabase.kt:177:29 'fun fallbackToDestructiveMigration(): RoomDatabase.Builder<AppDatabase>' is deprecated. Replace by overloaded version with parameter to indicate if all tables should be dropped or not.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/data/repository/AssessmentQuestionSelectionService.kt:305:13 'when' is exhaustive so 'else' is redundant here.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt:769:35 Unchecked cast of 'Any?' to 'List<ConceptEntity>'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt:770:35 Unchecked cast of 'Any?' to 'List<ChapterEntity>'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt:772:36 Unchecked cast of 'Any?' to 'List<QuestionEntity>'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt:773:37 Unchecked cast of 'Any?' to 'List<QuestionOptionEntity>'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt:775:34 Unchecked cast of 'Any?' to 'List<ConceptDependencyEntity>'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt:776:37 Unchecked cast of 'Any?' to 'List<NcertFactEntity>'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt:777:39 Unchecked cast of 'Any?' to 'List<SourceEvidenceEntity>'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt:778:37 Unchecked cast of 'Any?' to 'List<ContentClaimEntity>'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt:784:36 Unchecked cast of 'Any?' to 'List<SubjectEntity>'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt:785:35 Unchecked cast of 'Any?' to 'List<CourseEntity>'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt:1196:35 Unchecked cast of 'Any' to 'List<ConceptEntity>'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt:1197:35 Unchecked cast of 'Any' to 'List<ChapterEntity>'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt:1198:35 Unchecked cast of 'Any' to 'List<ConceptContentEntity>'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt:1199:38 Unchecked cast of 'Any' to 'List<LearnerMasteryEntity>'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt:1200:39 Unchecked cast of 'Any' to 'List<LearnerAttemptEntity>'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt:1201:38 Unchecked cast of 'Any' to 'List<DiagnosticEntity>'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt:1202:35 Unchecked cast of 'Any' to 'List<MistakeBookEntity>'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt:1203:43 Unchecked cast of 'Any' to 'List<QuestionEntity>'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/AssessmentComponents.kt:827:48 'val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/AssessmentComponents.kt:856:48 'val Icons.Filled.ArrowForward: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowForward.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/AssessmentComponents.kt:988:40 'val Icons.Filled.MenuBook: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.MenuBook.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/AssessmentComponents.kt:1388:40 'val Icons.Filled.MenuBook: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.MenuBook.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/AssessmentComponents.kt:1445:40 'val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/AssessmentComponents.kt:1581:25 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/AssessmentComponents.kt:1621:52 'val Icons.Filled.MenuBook: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.MenuBook.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt:167:23 'val Icons.Filled.MenuBook: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.MenuBook.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt:334:49 'val Icons.Filled.TrendingUp: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.TrendingUp.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt:503:17 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt:757:13 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt:993:17 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt:1012:13 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt:1161:25 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt:1235:17 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt:1334:44 'val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt:1501:29 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt:1875:40 'val Icons.Filled.MenuBook: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.MenuBook.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/DiagnosticAssessmentView.kt:361:53 'val Icons.Filled.MenuBook: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.MenuBook.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/DiagnosticAssessmentView.kt:378:57 'val Icons.Filled.Chat: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Chat.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/MistakeBookView.kt:609:61 'val Icons.Filled.Undo: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Undo.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/MistakeBookView.kt:642:57 'val Icons.Filled.Chat: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Chat.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/NeetCommercialPaywallView.kt:400:53 'val Icons.Filled.OpenInNew: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.OpenInNew.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/NeetStudentDashboardView.kt:185:61 'val Icons.Filled.TrendingDown: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.TrendingDown.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/NeetStudentDashboardView.kt:724:53 'val Icons.Filled.MenuBook: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.MenuBook.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/OLD_UnifiedStudentDashboardView.kt:346:52 'val Icons.Filled.ArrowForward: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowForward.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/StudentProgressIntelligenceScreen.kt:399:55 'val Icons.Filled.MenuBook: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.MenuBook.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/SundayExamComponents.kt:200:12 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/SundayExamComponents.kt:407:24 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/SundayExamComponents.kt:479:43 'val Icons.Filled.ArrowBack: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowBack.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/SundayExamComponents.kt:552:20 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/SundayExamComponents.kt:816:35 'val Icons.Filled.MenuBook: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.MenuBook.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/UnifiedNeet540DashboardView.kt:606:13 'fun LinearProgressIndicator(progress: Float, modifier: Modifier = ..., color: Color = ..., trackColor: Color = ..., strokeCap: StrokeCap = ...): Unit' is deprecated. Use the overload that takes `progress` as a lambda.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/UnifiedNeet540DashboardView.kt:617:13 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/UnifiedNeet540DashboardView.kt:748:13 'fun LinearProgressIndicator(progress: Float, modifier: Modifier = ..., color: Color = ..., trackColor: Color = ..., strokeCap: StrokeCap = ...): Unit' is deprecated. Use the overload that takes `progress` as a lambda.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/UnifiedNeet540DashboardView.kt:1229:53 'val Icons.Filled.ArrowForward: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowForward.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/UnifiedNeet540DashboardView.kt:1330:84 'val Icons.Filled.MenuBook: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.MenuBook.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/UnifiedNeet540DashboardView.kt:1427:54 'val Icons.Filled.MenuBook: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.MenuBook.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/UnifiedNeet540DashboardView.kt:1847:49 'val Icons.Filled.ArrowForward: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowForward.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/UnifiedNeet540DashboardView.kt:2025:13 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/UnifiedNeet540DashboardView.kt:2192:17 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/UnifiedNeet540DashboardView.kt:2345:13 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/UnifiedNeet540DashboardView.kt:2573:13 'fun LinearProgressIndicator(progress: Float, modifier: Modifier = ..., color: Color = ..., trackColor: Color = ..., strokeCap: StrokeCap = ...): Unit' is deprecated. Use the overload that takes `progress` as a lambda.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/UnifiedNeet540DashboardView.kt:2584:13 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/components/UnifiedStudentDashboardView.kt:348:51 'val Icons.Filled.ArrowForward: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.ArrowForward.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/screens/AITeacherSessionScreen.kt:329:44 'val Icons.Filled.HelpOutline: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.HelpOutline.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/screens/AITeacherSessionScreen.kt:596:57 'val Icons.Filled.Send: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Send.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/screens/AdaptiveLearningScreen.kt:961:88 'val Icons.Filled.MenuBook: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.MenuBook.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/screens/ContentStudioScreen.kt:297:25 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/screens/ContentStudioScreen.kt:693:25 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/screens/LearnerPortalScreen.kt:722:56 'val Icons.Filled.Chat: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Chat.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/screens/LearnerPortalScreen.kt:1134:73 'val Icons.Filled.Chat: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Chat.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/screens/LearnerPortalScreen.kt:1193:33 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/screens/LearnerPortalScreen.kt:1302:73 'val Icons.Filled.Send: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.Send.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/screens/PrepviaStudentDesign.kt:169:56 'val Icons.Filled.MenuBook: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.MenuBook.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/screens/PrepviaStudentDesign.kt:249:84 Condition is always 'false'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/screens/QualityIntelligenceScreen.kt:109:55 'val Icons.Filled.FactCheck: ImageVector' is deprecated. Use the AutoMirrored version at Icons.AutoMirrored.Filled.FactCheck.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/main/java/com/example/ui/screens/QualityIntelligenceScreen.kt:422:21 'fun Divider(modifier: Modifier = ..., thickness: Dp = ..., color: Color = ...): Unit' is deprecated. Renamed to HorizontalDivider.
+
+> Task :app:compileDebugJavaWithJavac
+> Task :app:processDebugJavaRes
+> Task :app:bundleDebugClassesToRuntimeJar
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:kspDebugUnitTestKotlin
+> Task :app:compileDebugUnitTestKotlin
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/test/java/com/example/BiologyInventoryDiagnosticTest.kt:200:16 Condition is always 'false'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/test/java/com/example/BiologyInventoryDiagnosticTest.kt:200:35 Condition is always 'false'.
+w: file:///C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/New/app/src/test/java/com/example/data/remote/security/LocalAndAsymmetricSecurityProviders.kt:118:53 Java type mismatch: inferred type is 'Nothing?', but 'String' was expected.
+
+> Task :app:compileDebugUnitTestJavaWithJavac
+> Task :app:processDebugUnitTestJavaRes
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/GradleHome/caches/modules-2/files-2.1/org.conscrypt/conscrypt-openjdk-uber/2.5.2/d858f142ea189c62771c505a6548d8606ac098fe/conscrypt-openjdk-uber-2.5.2.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/GradleHome/caches/modules-2/files-2.1/org.conscrypt/conscrypt-openjdk-uber/2.5.2/d858f142ea189c62771c505a6548d8606ac098fe/conscrypt-openjdk-uber-2.5.2.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+> Task :app:testDebugUnitTest
+
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/GradleHome/caches/modules-2/files-2.1/org.conscrypt/conscrypt-openjdk-uber/2.5.2/d858f142ea189c62771c505a6548d8606ac098fe/conscrypt-openjdk-uber-2.5.2.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.conscrypt.NativeLibraryUtil in an unnamed module (file:/C:/Users/S.Choudhary/AppData/Local/Temp/PREPVIA-ER6-Run-w2w4_f_u/GradleHome/caches/modules-2/files-2.1/org.conscrypt/conscrypt-openjdk-uber/2.5.2/d858f142ea189c62771c505a6548d8606ac098fe/conscrypt-openjdk-uber-2.5.2.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+
+> Task :app:finalizeTestRoborazziDebug SKIPPED
+
+BUILD SUCCESSFUL in 4m 59s
+35 actionable tasks: 35 executed

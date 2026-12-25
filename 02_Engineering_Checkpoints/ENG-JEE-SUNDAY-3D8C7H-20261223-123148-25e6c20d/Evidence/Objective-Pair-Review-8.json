@@ -1,0 +1,150 @@
+[
+  {
+    "PairID": "PAIR-01",
+    "Lineages": [
+      "q_anat_pyq_2",
+      "q_anat_pyq_4"
+    ],
+    "HistoricalExceptionIDs": [
+      "EX-002",
+      "EX-003",
+      "EX-043"
+    ],
+    "OriginalAndAlternatePointers": [
+      "CORRECTION_DRAFT:q_anat_pyq_2",
+      "CORRECTION_DRAFT:q_anat_pyq_4"
+    ],
+    "Decision": "PENDING_INDEPENDENT_DIVERSITY_REVIEW",
+    "Action": "Compare both original and draft learning objectives, solve without seeing keys, certify distinct reasoning and mutually compatible assessment placement; do not count two versions of one lineage.",
+    "CapacityCredit": 0
+  },
+  {
+    "PairID": "PAIR-02",
+    "Lineages": [
+      "q_b1_prot_1",
+      "q_bc_pro_1"
+    ],
+    "HistoricalExceptionIDs": [
+      "EX-006",
+      "EX-011",
+      "EX-044"
+    ],
+    "OriginalAndAlternatePointers": [
+      "CORRECTION_DRAFT:q_b1_prot_1",
+      "CORRECTION_DRAFT:q_bc_pro_1"
+    ],
+    "Decision": "PENDING_INDEPENDENT_DIVERSITY_REVIEW",
+    "Action": "Compare both original and draft learning objectives, solve without seeing keys, certify distinct reasoning and mutually compatible assessment placement; do not count two versions of one lineage.",
+    "CapacityCredit": 0
+  },
+  {
+    "PairID": "PAIR-03",
+    "Lineages": [
+      "q_b1_vir_1",
+      "q_bc_vir_1"
+    ],
+    "HistoricalExceptionIDs": [
+      "EX-007",
+      "EX-012",
+      "EX-045"
+    ],
+    "OriginalAndAlternatePointers": [
+      "HISTORICAL_ORIGINAL:q_b1_vir_1",
+      "CORRECTION_DRAFT:q_bc_vir_1"
+    ],
+    "Decision": "PENDING_INDEPENDENT_DIVERSITY_REVIEW",
+    "Action": "Compare both original and draft learning objectives, solve without seeing keys, certify distinct reasoning and mutually compatible assessment placement; do not count two versions of one lineage.",
+    "CapacityCredit": 0
+  },
+  {
+    "PairID": "PAIR-04",
+    "Lineages": [
+      "q_b1_whit_1",
+      "q_bc_fivek_1"
+    ],
+    "HistoricalExceptionIDs": [
+      "EX-008",
+      "EX-010",
+      "EX-046"
+    ],
+    "OriginalAndAlternatePointers": [
+      "HISTORICAL_ORIGINAL:q_b1_whit_1",
+      "CORRECTION_DRAFT:q_bc_fivek_1"
+    ],
+    "Decision": "PENDING_INDEPENDENT_DIVERSITY_REVIEW",
+    "Action": "Compare both original and draft learning objectives, solve without seeing keys, certify distinct reasoning and mutually compatible assessment placement; do not count two versions of one lineage.",
+    "CapacityCredit": 0
+  },
+  {
+    "PairID": "PAIR-05",
+    "Lineages": [
+      "q_b1_zs_1",
+      "q_photo_1"
+    ],
+    "HistoricalExceptionIDs": [
+      "EX-039",
+      "EX-050"
+    ],
+    "OriginalAndAlternatePointers": [
+      "HISTORICAL_ORIGINAL:q_b1_zs_1",
+      "CORRECTION_DRAFT:q_photo_1"
+    ],
+    "Decision": "PENDING_INDEPENDENT_DIVERSITY_REVIEW",
+    "Action": "Compare both original and draft learning objectives, solve without seeing keys, certify distinct reasoning and mutually compatible assessment placement; do not count two versions of one lineage.",
+    "CapacityCredit": 0
+  },
+  {
+    "PairID": "PAIR-06",
+    "Lineages": [
+      "q_b2_rnai_1",
+      "q_biotech_vec_4"
+    ],
+    "HistoricalExceptionIDs": [
+      "EX-014",
+      "EX-047"
+    ],
+    "OriginalAndAlternatePointers": [
+      "CORRECTION_DRAFT:q_b2_rnai_1",
+      "CORRECTION_DRAFT:q_biotech_vec_4"
+    ],
+    "Decision": "PENDING_INDEPENDENT_DIVERSITY_REVIEW",
+    "Action": "Compare both original and draft learning objectives, solve without seeing keys, certify distinct reasoning and mutually compatible assessment placement; do not count two versions of one lineage.",
+    "CapacityCredit": 0
+  },
+  {
+    "PairID": "PAIR-07",
+    "Lineages": [
+      "q_cell_1",
+      "q_cell_cyc_3"
+    ],
+    "HistoricalExceptionIDs": [
+      "EX-015",
+      "EX-048"
+    ],
+    "OriginalAndAlternatePointers": [
+      "CORRECTION_DRAFT:q_cell_1",
+      "CORRECTION_DRAFT:q_cell_cyc_3"
+    ],
+    "Decision": "PENDING_INDEPENDENT_DIVERSITY_REVIEW",
+    "Action": "Compare both original and draft learning objectives, solve without seeing keys, certify distinct reasoning and mutually compatible assessment placement; do not count two versions of one lineage.",
+    "CapacityCredit": 0
+  },
+  {
+    "PairID": "PAIR-08",
+    "Lineages": [
+      "q_cell_2",
+      "q_cell_cyc_1"
+    ],
+    "HistoricalExceptionIDs": [
+      "EX-016",
+      "EX-049"
+    ],
+    "OriginalAndAlternatePointers": [
+      "CORRECTION_DRAFT:q_cell_2",
+      "CORRECTION_DRAFT:q_cell_cyc_1"
+    ],
+    "Decision": "PENDING_INDEPENDENT_DIVERSITY_REVIEW",
+    "Action": "Compare both original and draft learning objectives, solve without seeing keys, certify distinct reasoning and mutually compatible assessment placement; do not count two versions of one lineage.",
+    "CapacityCredit": 0
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "LogicalQuestionID": "q_b2_abo_1",
+    "BookletCode": "F1",
+    "QuestionNumber": 142,
+    "PDFPage": 31,
+    "BookletSHA256": "3CCC62FAF37ECC6FC59EFF6FFB2363B8EC9894372A0A4301087B79AA9C96CA7D",
+    "PageEmbeddedImageSHA256": "E0D30E255FB6A20066DCCFE24C5C111547DD6F08F8AE3A2CA0CE5A7FF5331FF7",
+    "VisualFinding": "Metal ion supporting metabolism and neural signalling, rather than ABO inheritance.",
+    "Finding": "RECORDED_LOCATOR_MISMATCH_IN_CHECKED_BILINGUAL_VARIANT"
+  },
+  {
+    "LogicalQuestionID": "q_b2_bt_1",
+    "BookletCode": "F1",
+    "QuestionNumber": 110,
+    "PDFPage": 25,
+    "BookletSHA256": "3CCC62FAF37ECC6FC59EFF6FFB2363B8EC9894372A0A4301087B79AA9C96CA7D",
+    "PageEmbeddedImageSHA256": "7A09DD6EF4E4290EC1621B1D058F9C6A59D25FC6B0EE63B3CED4F2513F5B5B47",
+    "VisualFinding": "Nuclear isotope balance, rather than activation of Bt protoxin.",
+    "Finding": "RECORDED_LOCATOR_MISMATCH_IN_CHECKED_BILINGUAL_VARIANT"
+  },
+  {
+    "LogicalQuestionID": "q_b2_miller_1",
+    "BookletCode": "H2",
+    "QuestionNumber": 133,
+    "PDFPage": 30,
+    "BookletSHA256": "9E8054FFE2F8979D437BCAB6348E59148260833662494BB2E187FCBF81C72654",
+    "PageEmbeddedImageSHA256": "3DE2269FB2CE325D517271DDCDF75A4978AC912FFB49180D76D4E42FEAB27AF7",
+    "VisualFinding": "Pollination in water hyacinth and water lily, rather than Miller experiment temperature.",
+    "Finding": "RECORDED_LOCATOR_MISMATCH_IN_CHECKED_BILINGUAL_VARIANT"
+  },
+  {
+    "LogicalQuestionID": "q_chem_equil_4",
+    "BookletCode": "G3",
+    "QuestionNumber": 71,
+    "PDFPage": 16,
+    "BookletSHA256": "75166C09CE82B74B80B8886DFA2AF516EAC8D088791D746DA03450B2AD29CB32",
+    "PageEmbeddedImageSHA256": "C74A55E6FFC00B8D51DA151882B480105A921F6CC2BD49CD512CA54107C8E00B",
+    "VisualFinding": "Biotechnology matching exercise, rather than dilute acid pH.",
+    "Finding": "RECORDED_LOCATOR_MISMATCH_IN_CHECKED_BILINGUAL_VARIANT"
+  },
+  {
+    "LogicalQuestionID": "q_chem_hydro_2",
+    "BookletCode": "G1",
+    "QuestionNumber": 82,
+    "PDFPage": 19,
+    "BookletSHA256": "FBADAC25AB0FB495845E5D34E9938DFC3F9D5FE133FDFE98F72710EB8A73CA2E",
+    "PageEmbeddedImageSHA256": "4D614F960A45CCF2B3464E61A9E2D36DB038ACB724868109889B71867799AB15",
+    "VisualFinding": "DNA length computation, rather than alkene ozonolysis.",
+    "Finding": "RECORDED_LOCATOR_MISMATCH_IN_CHECKED_BILINGUAL_VARIANT"
+  },
+  {
+    "LogicalQuestionID": "q_chem_mole_2",
+    "BookletCode": "G3",
+    "QuestionNumber": 46,
+    "PDFPage": 10,
+    "BookletSHA256": "75166C09CE82B74B80B8886DFA2AF516EAC8D088791D746DA03450B2AD29CB32",
+    "PageEmbeddedImageSHA256": "784216144E9F7B7655B8CAFADB8A0D70275942F5087F49799DD5A338CF893DC8",
+    "VisualFinding": "Sheep breeding method, rather than comparing atom counts.",
+    "Finding": "RECORDED_LOCATOR_MISMATCH_IN_CHECKED_BILINGUAL_VARIANT"
+  },
+  {
+    "LogicalQuestionID": "q_chem_period_1",
+    "BookletCode": "G1",
+    "QuestionNumber": 55,
+    "PDFPage": 13,
+    "BookletSHA256": "FBADAC25AB0FB495845E5D34E9938DFC3F9D5FE133FDFE98F72710EB8A73CA2E",
+    "PageEmbeddedImageSHA256": "CDA56F23D3C9156B492687FD432A77F2D4B1CB7EDD4728B5810D0CC2CF17CE84",
+    "VisualFinding": "Plant group bearing strobili or cones, rather than ionic radii.",
+    "Finding": "RECORDED_LOCATOR_MISMATCH_IN_CHECKED_BILINGUAL_VARIANT"
+  },
+  {
+    "LogicalQuestionID": "q_chem_redox_1",
+    "BookletCode": "H2",
+    "QuestionNumber": 65,
+    "PDFPage": 16,
+    "BookletSHA256": "9E8054FFE2F8979D437BCAB6348E59148260833662494BB2E187FCBF81C72654",
+    "PageEmbeddedImageSHA256": "EA9824A91229318CC76C2457F090654D83C8839D7335A7F8A7496F649BF37C9A",
+    "VisualFinding": "Restriction enzyme statements, rather than oxidation states.",
+    "Finding": "RECORDED_LOCATOR_MISMATCH_IN_CHECKED_BILINGUAL_VARIANT"
+  },
+  {
+    "LogicalQuestionID": "q_chem_thermo_4",
+    "BookletCode": "G2",
+    "QuestionNumber": 67,
+    "PDFPage": 15,
+    "BookletSHA256": "449FDA0464DC903CE761D642F7A495A9A617E0F2E66584D7128BC5DE89B4690C",
+    "PageEmbeddedImageSHA256": "07B7CB8D9857A1AF61E6ED9B5592034CF7B9BC7C1CAF89D58F430675BFA68059",
+    "VisualFinding": "Hormonal levels associated with ovulation, rather than thermodynamic spontaneity.",
+    "Finding": "RECORDED_LOCATOR_MISMATCH_IN_CHECKED_BILINGUAL_VARIANT"
+  },
+  {
+    "LogicalQuestionID": "q_chem_mole_2",
+    "BookletCode": "F1",
+    "QuestionNumber": 147,
+    "PDFPage": 33,
+    "BookletSHA256": "3CCC62FAF37ECC6FC59EFF6FFB2363B8EC9894372A0A4301087B79AA9C96CA7D",
+    "PageEmbeddedImageSHA256": "408D0FF67CE5E7C79B70BF9A869A4F3F411C89BBC66C8A6DA8930149B54B5A97",
+    "VisualFinding": "Same atom-count objective and same four types of samples, but source order differs: oxygen, lithium, silver, magnesium; stored item ordering/text differs.",
+    "Finding": "RELATED_ALTERNATE_NOT_EXACT"
+  },
+  {
+    "LogicalQuestionID": "q_b2_miller_1",
+    "BookletCode": "G3",
+    "QuestionNumber": 72,
+    "PDFPage": 16,
+    "BookletSHA256": "75166C09CE82B74B80B8886DFA2AF516EAC8D088791D746DA03450B2AD29CB32",
+    "PageEmbeddedImageSHA256": "C74A55E6FFC00B8D51DA151882B480105A921F6CC2BD49CD512CA54107C8E00B",
+    "VisualFinding": "Related Miller experiment: combined gas mixture and temperature choices, not a temperature-only item.",
+    "Finding": "RELATED_ALTERNATE_NOT_EXACT"
+  }
+]

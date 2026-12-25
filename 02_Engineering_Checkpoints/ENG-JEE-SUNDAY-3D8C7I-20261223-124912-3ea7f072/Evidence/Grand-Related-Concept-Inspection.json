@@ -1,0 +1,67 @@
+{
+  "q_lw_sys_1": {
+    "LogicalQuestionID": "q_lw_sys_1",
+    "CurrentChapterID": "chap_living_world",
+    "CurrentConceptID": "c_biodiversity_systematics",
+    "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_lw_sys_1",
+    "FingerprintSHA256": "2c2b47a27291b7f071f095e745591e75e1c54a581ea887b4eb3ecabec27128d3",
+    "AlternateEvidenceID": null,
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ]
+  },
+  "q_nerve_1": {
+    "LogicalQuestionID": "q_nerve_1",
+    "CurrentChapterID": "chap_human_phys",
+    "CurrentConceptID": "c_action_potential",
+    "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_nerve_1",
+    "FingerprintSHA256": "89473bcafcd3bb4d86e3e5bac67af98834cec83339227e2caf4164b0a2908ed7",
+    "AlternateEvidenceID": null,
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ]
+  },
+  "q_nerve_2": {
+    "LogicalQuestionID": "q_nerve_2",
+    "CurrentChapterID": "chap_human_phys",
+    "CurrentConceptID": "c_action_potential",
+    "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_nerve_2",
+    "FingerprintSHA256": "0bb29091e8b1f93435e4abbf2cc212ee3a79bca10d0b26c89a1528c2911c8888",
+    "AlternateEvidenceID": "CORRECTION_DRAFT:q_nerve_2",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ]
+  },
+  "q_nerve_3": {
+    "LogicalQuestionID": "q_nerve_3",
+    "CurrentChapterID": "chap_human_phys",
+    "CurrentConceptID": "c_action_potential",
+    "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_nerve_3",
+    "FingerprintSHA256": "7052b2844810a359fa0e3270e5395169dec9067380f0904cddb42d4f25f13821",
+    "AlternateEvidenceID": null,
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ]
+  },
+  "q_so_musc_1": {
+    "LogicalQuestionID": "q_so_musc_1",
+    "CurrentChapterID": "chap_struct_org_animals",
+    "CurrentConceptID": "c_muscular_neural_tissues",
+    "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_so_musc_1",
+    "FingerprintSHA256": "8e0d95bcb630bffd6f35b4622408d794dc729a84f8bd857ebb8d8bd665184c6a",
+    "AlternateEvidenceID": "CORRECTION_DRAFT:q_so_musc_1",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ]
+  }
+}

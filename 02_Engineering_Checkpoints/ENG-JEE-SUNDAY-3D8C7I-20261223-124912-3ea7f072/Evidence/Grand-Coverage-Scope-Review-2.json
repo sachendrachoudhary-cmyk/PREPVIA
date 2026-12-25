@@ -1,0 +1,108 @@
+[
+  {
+    "AssessmentID": "asmt_neet_biology_grand_simulation",
+    "MissingCanonicalChapterID": "chap_neural",
+    "ProvisionalOfficialUnit": "BIO-U5",
+    "NmcPDFPage": 15,
+    "NtaPDFPage": 16,
+    "NmcPDFSHA256": "39DBF78828116EBFE5CF7D1063B28DB6B72148156D5364BA7A7381AFEED4D750",
+    "Official2026TopicExplicit": true,
+    "CurrentHistoricalAllocationCount": 0,
+    "TrackedMainSourceExactIDReferences": [
+      {
+        "Path": "app/src/main/java/com/example/data/seed/CurriculumData.kt",
+        "Line": 65,
+        "Text": "ChapterEntity(\"chap_neural\", subjectId, \"Neural Control and Coordination\", \"Class XI\"),",
+        "FileSHA256": "65696F2EAD9A367703D0F43BA18BBC204E93CE2B38BD1C05360CA9D1C7699919"
+      }
+    ],
+    "RelatedHistoricalLineageCandidates": [
+      {
+        "LogicalQuestionID": "q_nerve_1",
+        "CurrentChapterID": "chap_human_phys",
+        "CurrentConceptID": "c_action_potential",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_nerve_1",
+        "FingerprintSHA256": "89473bcafcd3bb4d86e3e5bac67af98834cec83339227e2caf4164b0a2908ed7",
+        "AlternateEvidenceID": null,
+        "AssessmentIDs": [
+          "asmt_adaptive_mastery_recovery",
+          "asmt_neet_biology_grand_simulation",
+          "asmt_pyq_special_sprint"
+        ]
+      },
+      {
+        "LogicalQuestionID": "q_nerve_2",
+        "CurrentChapterID": "chap_human_phys",
+        "CurrentConceptID": "c_action_potential",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_nerve_2",
+        "FingerprintSHA256": "0bb29091e8b1f93435e4abbf2cc212ee3a79bca10d0b26c89a1528c2911c8888",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_nerve_2",
+        "AssessmentIDs": [
+          "asmt_adaptive_mastery_recovery",
+          "asmt_neet_biology_grand_simulation",
+          "asmt_pyq_special_sprint"
+        ]
+      },
+      {
+        "LogicalQuestionID": "q_nerve_3",
+        "CurrentChapterID": "chap_human_phys",
+        "CurrentConceptID": "c_action_potential",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_nerve_3",
+        "FingerprintSHA256": "7052b2844810a359fa0e3270e5395169dec9067380f0904cddb42d4f25f13821",
+        "AlternateEvidenceID": null,
+        "AssessmentIDs": [
+          "asmt_adaptive_mastery_recovery",
+          "asmt_neet_biology_grand_simulation",
+          "asmt_pyq_special_sprint"
+        ]
+      }
+    ],
+    "Interpretation": "Existing action-potential questions in chap_human_phys are related scope candidates only; same-concept cluster and approved distinct objectives still need review. No automatic remap or grant.",
+    "FurtherAction": "Separately authorize mapping/eligible-bank probe; verify full assessment blueprint and distinct approved items. Determine true unique reserve only after rights and academic dispositions.",
+    "ReserveApproved": false,
+    "ProposedReserveCount": null,
+    "NewDraftsAuthored": 0,
+    "CapacityCredit": 0,
+    "EligibilityAuthorized": false
+  },
+  {
+    "AssessmentID": "asmt_neet_biology_grand_simulation",
+    "MissingCanonicalChapterID": "chap_biodiversity",
+    "ProvisionalOfficialUnit": "BIO-U10",
+    "NmcPDFPage": 17,
+    "NtaPDFPage": 18,
+    "NmcPDFSHA256": "39DBF78828116EBFE5CF7D1063B28DB6B72148156D5364BA7A7381AFEED4D750",
+    "Official2026TopicExplicit": true,
+    "CurrentHistoricalAllocationCount": 0,
+    "TrackedMainSourceExactIDReferences": [
+      {
+        "Path": "app/src/main/java/com/example/data/seed/CurriculumData.kt",
+        "Line": 89,
+        "Text": "ChapterEntity(\"chap_biodiversity\", subjectId, \"Biodiversity and Conservation\", \"Class XII\")",
+        "FileSHA256": "65696F2EAD9A367703D0F43BA18BBC204E93CE2B38BD1C05360CA9D1C7699919"
+      }
+    ],
+    "RelatedHistoricalLineageCandidates": [
+      {
+        "LogicalQuestionID": "q_lw_sys_1",
+        "CurrentChapterID": "chap_living_world",
+        "CurrentConceptID": "c_biodiversity_systematics",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_lw_sys_1",
+        "FingerprintSHA256": "2c2b47a27291b7f071f095e745591e75e1c54a581ea887b4eb3ecabec27128d3",
+        "AlternateEvidenceID": null,
+        "AssessmentIDs": [
+          "asmt_adaptive_mastery_recovery",
+          "asmt_neet_biology_grand_simulation",
+          "asmt_pyq_special_sprint"
+        ]
+      }
+    ],
+    "Interpretation": "Systematics item uses biodiversity-related concept name but tests systematics, not conservation. Do not infer coverage from name. Full eligible-bank and scope probe still required.",
+    "FurtherAction": "Separately authorize mapping/eligible-bank probe; verify full assessment blueprint and distinct approved items. Determine true unique reserve only after rights and academic dispositions.",
+    "ReserveApproved": false,
+    "ProposedReserveCount": null,
+    "NewDraftsAuthored": 0,
+    "CapacityCredit": 0,
+    "EligibilityAuthorized": false
+  }
+]

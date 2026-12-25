@@ -1,0 +1,23 @@
+{
+  "Checkpoint": "ENG-JEE-SUNDAY.3D.8C.6D",
+  "Status": "OWNER_CHECKPOINT_VERIFIED_PENDING_CTO_ACCEPTANCE",
+  "ManifestSHA256": "95B76D7038BC6CE0B597AFB5FC4C3735E1BABA72EA07E600258419DDCEAEE493",
+  "HandoverSHA256": "692ED817187124161B0592EC0EDDD2BB807BC6375E2666EC57EE8791BEA2732C",
+  "SummarySHA256": "40484E7B5F0B70B8951BD75B0C9D595749AC097A963EB063AF49986362DDA0DB",
+  "GenerationExitCode": 0,
+  "ManifestFiles": 17,
+  "RegeneratedEvidenceFiles": 13,
+  "VerifiedAt": "2026-12-22T17:57:49.9049422+05:30",
+  "Originals": 251,
+  "Drafts": 166,
+  "MinimumTechnicalShortfall": 91,
+  "RightsCleared": 0,
+  "AcademicReleaseApproved": 0,
+  "NewCapacityCredited": 0,
+  "Activated": 0,
+  "FreshRegressionExecuted": false,
+  "SourceModified": false,
+  "ProductionPromotion": false,
+  "CheckpointDirectory": "D:\\PREPVIA\\02_Engineering_Checkpoints\\ENG-JEE-SUNDAY-3D8C6D-20261222-175749-0b1d80ac",
+  "VerifyOnlyReceiptSHA256": "17604AF7A648F96B6C5B5D9265668F6F04E5D9F156DA05751AB33E8E892DBA76"
+}

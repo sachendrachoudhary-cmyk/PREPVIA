@@ -1,0 +1,407 @@
+[
+  {
+    "ID": "R01",
+    "Observed": "31 immutable descriptors from four source-provider groups; 18 Chemistry + 13 Biology; all six fixture tables empty.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "31 unique inert descriptors 18 Chemistry 13 Biology; zero rows and links.",
+    "Scenario": "Fresh empty fixture and exactly four providers",
+    "Stage": "ER4-catalog"
+  },
+  {
+    "ID": "R02",
+    "Observed": "20 pre-existing NEET Physics fixture rows unchanged; catalog digest identical.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Identical descriptor digest to R01; no change to existing Physics.",
+    "Scenario": "20 existing published NEET Physics rows",
+    "Stage": "ER4-catalog"
+  },
+  {
+    "ID": "R03",
+    "Observed": "JEE Mathematics and unpublished learner fixture unchanged; catalog independent of publication.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "No dependency on global published count; unchanged existing rows.",
+    "Scenario": "Unrelated published JEE Mathematics and existing unpublished learner paper",
+    "Stage": "ER4-catalog"
+  },
+  {
+    "ID": "R04",
+    "Observed": "Duplicate ID, absent ID, and absent provider rejected; no catalog accepted.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Fail closed; no partial registration accepted.",
+    "Scenario": "Duplicate or missing catalog seed ID",
+    "Stage": "ER4-catalog"
+  },
+  {
+    "ID": "R05",
+    "Observed": "All five descriptor alterations rejected against authority.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Safe rejection against pinned descriptor; no rewrite.",
+    "Scenario": "Changed requested count, marks, mode or exam",
+    "Stage": "ER4-catalog"
+  },
+  {
+    "ID": "R06",
+    "Observed": "Reversed provider/item order and repeated initialization reproduce identical digest; zero writes.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Identical register and deterministic digest; zero live writes.",
+    "Scenario": "Repeated catalog initialization with same authority",
+    "Stage": "ER4-catalog"
+  },
+  {
+    "ID": "R07",
+    "Observed": "All 31 real metadata rows held; synthetic planner and transaction deny a real reserved ID; zero eligibility/capacity/writes.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "31 held; zero eligibility, links, capacity credit or publication.",
+    "Scenario": "All real metadata with current held evidence",
+    "Stage": "ER4-planner"
+  },
+  {
+    "ID": "R08",
+    "Observed": "17 capacity-only descriptors remain held despite sufficient planning count.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Hold each despite sufficient count; no activation.",
+    "Scenario": "17 technical-capacity-only definitions without approvals",
+    "Stage": "ER4-planner"
+  },
+  {
+    "ID": "R09",
+    "Observed": "Ten deficit definitions: nine Biology, one Chemistry; 91 open; exact counts/marks unchanged.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Nine Biology and one Chemistry; 91 baseline shortfall carried, no count shrink or padding.",
+    "Scenario": "All ten baseline deficit definitions",
+    "Stage": "ER4-planner"
+  },
+  {
+    "ID": "R10",
+    "Observed": "Batch2: 20 historical + 5 draft lineage memberships = 25 planning slots; 5 technical shortfall, 0 eligible/credited.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "25 planning slots; zero eligible, five technical shortfall remains until credit authorized.",
+    "Scenario": "5 additional original drafts plus 20 historical batch 2 records",
+    "Stage": "ER4-planner"
+  },
+  {
+    "ID": "R11",
+    "Observed": "Original, revision, replacement of one lineage rejected as duplicate; no real capacity credit.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "One lineage maximum, reject duplicate selection. Replacement never credits capacity.",
+    "Scenario": "Original plus revision and replacement same lineage",
+    "Stage": "ER4-planner"
+  },
+  {
+    "ID": "R12",
+    "Observed": "Rights/origin, teacher, academic, scope and absent decision evidence each deny.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Hold; no inferred approval.",
+    "Scenario": "Unapproved AI draft or right/teacher decision absent",
+    "Stage": "ER4-planner"
+  },
+  {
+    "ID": "R13",
+    "Observed": "Changed exact version bytes invalidate existing fingerprint-bound synthetic decision.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Reject stale version, no transfer of decision.",
+    "Scenario": "Version fingerprint changed after decision",
+    "Stage": "ER4-planner"
+  },
+  {
+    "ID": "R14",
+    "Observed": "Normalized duplicate options, zero/two/out-of-range answer keys rejected.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Reject before commit; no session or paper.",
+    "Scenario": "Four options with repeated text, zero or two keys",
+    "Stage": "ER4-planner"
+  },
+  {
+    "ID": "R15",
+    "Observed": "All nine real mapping holds retained; even synthetic otherwise-valid unapproved mapping denied.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Hold exact mapping; no automatic alias or subject-wide substitute.",
+    "Scenario": "Nine legacy chapter aliases not authorized",
+    "Stage": "ER4-planner"
+  },
+  {
+    "ID": "R16",
+    "Observed": "Unknown concept, subject substring imitation, foreign chapter denied.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Reject unresolved canonical identity; no prefix inference.",
+    "Scenario": "Missing concept or suspicious subject substring",
+    "Stage": "ER4-planner"
+  },
+  {
+    "ID": "R17",
+    "Observed": "States of Matter real route held; synthetic route closed remains denied.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Hold; no implicit scope expansion or assessment activation.",
+    "Scenario": "States of Matter route excluded",
+    "Stage": "ER4-planner"
+  },
+  {
+    "ID": "R18",
+    "Observed": "All three Chemistry grand counts 20/25/16 preserved; one same-subject foreign-batch item denies each plan.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Reject foreign membership even if same subject; counts 20/25/16 preserved.",
+    "Scenario": "Three Chemistry grand batches with out-of-batch items",
+    "Stage": "ER4-planner"
+  },
+  {
+    "ID": "R19",
+    "Observed": "PYQ sprint actual release gap 20; Boolean without exact source/item and rights cannot satisfy synthetic gate.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Hold; no PYQ label and no substitution, gap 20.",
+    "Scenario": "PYQ sprint verified boolean without source/item or rights",
+    "Stage": "ER4-planner"
+  },
+  {
+    "ID": "R20",
+    "Observed": "Wrong exam and nonexact PYQ independently rejected; labels/keys not transferred.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Reject; no key transfer or attribution modification.",
+    "Scenario": "PYQ evidence is wrong exam or nonexact",
+    "Stage": "ER4-planner"
+  },
+  {
+    "ID": "R21",
+    "Observed": "No learner-specific history denies despite all other synthetic approvals; actual personalized hold retained.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Hold; no default learner or generic curriculum fallback.",
+    "Scenario": "Adaptive mode missing learner mistake/mastery evidence",
+    "Stage": "ER4-planner"
+  },
+  {
+    "ID": "R22",
+    "Observed": "Other learner history denied; matching synthetic learner evidence permits nonmutating fixture plan only.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Reject without disclosure; no learner crossover.",
+    "Scenario": "Adaptive fixture has another learner history",
+    "Stage": "ER4-planner"
+  },
+  {
+    "ID": "R23",
+    "Observed": "45 synthetic items with either required chapter missing deny; two real coverage holds unchanged.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Hold full coverage; no reserve credited or auto remap.",
+    "Scenario": "45 Biology items but chap_neural or chap_biodiversity uncovered",
+    "Stage": "ER4-planner"
+  },
+  {
+    "ID": "R24",
+    "Observed": "Mixed mode with no approved coverage blueprint denied; no generic fallback.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Hold rather than bypass strict policy.",
+    "Scenario": "Mixed mode tries generic fallback",
+    "Stage": "ER4-planner"
+  },
+  {
+    "ID": "R25",
+    "Observed": "Expired, revoked and duplicate/replayed decision row independently denied.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Reject; no approved plan or writes.",
+    "Scenario": "Reused/expired or revoked synthetic decision",
+    "Stage": "ER4-planner"
+  },
+  {
+    "ID": "R26",
+    "Observed": "Complete synthetic prerequisites yield deterministic ordered plan 3/12; no writes and no real approval.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Nonmutating candidate plan with exact deterministic order/count/digest; no real authority.",
+    "Scenario": "All synthetic prerequisites satisfied",
+    "Stage": "ER4-planner"
+  },
+  {
+    "ID": "R27",
+    "Observed": "Five collision/partial/history fixtures conflict without modifying any records.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Conflict hold, no modification, no deletion, zero new sessions.",
+    "Scenario": "Existing unpublished/partial or published divergent reserved ID",
+    "Stage": "Future synthetic transaction"
+  },
+  {
+    "ID": "R28",
+    "Observed": "Synthetic-only four-table atomic commit; exact count/marks, no session/result.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Atomic test-only definition links frozen paper and authorization; exact marks/count.",
+    "Scenario": "Absent synthetic target and authorized synthetic exact plan",
+    "Stage": "Future synthetic transaction"
+  },
+  {
+    "ID": "R29",
+    "Observed": "Two concurrent identical requests: one synthetic commit + one idempotent no-op, exact links.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "One test-only commit, exact idempotent no-op, no duplicate links.",
+    "Scenario": "Concurrent identical transaction requests",
+    "Stage": "Future synthetic transaction"
+  },
+  {
+    "ID": "R30",
+    "Observed": "Competing plans yield one winner and one conflict; later changed catalog revision preserves winner.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Race loser conflict; preserve winning rows and audit.",
+    "Scenario": "Concurrent differing plan or catalog revision",
+    "Stage": "Future synthetic transaction"
+  },
+  {
+    "ID": "R31",
+    "Observed": "Injected link failure rolls back all six fixture tables.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Rollback definition and links; no snapshot, auth or session.",
+    "Scenario": "Injected link insert exception",
+    "Stage": "Future synthetic transaction"
+  },
+  {
+    "ID": "R32",
+    "Observed": "Snapshot and authority-store fault injections each roll back full fixture transaction.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Rollback entire test-only transaction; no visible partial paper.",
+    "Scenario": "Injected snapshot or auth store failure",
+    "Stage": "Future synthetic transaction"
+  },
+  {
+    "ID": "R33",
+    "Observed": "Recomputed plan denies changed item and revoked decision between plan and commit.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Re-evaluate and abort; no writes.",
+    "Scenario": "Evidence fingerprint changed between plan and commit",
+    "Stage": "Future synthetic transaction"
+  },
+  {
+    "ID": "R34",
+    "Observed": "31 real reserved IDs × four access paths = 124 denials, zero content/session writes.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "No launch, no held content, no session or timer; reservation collision blocked.",
+    "Scenario": "Held direct ID, generic create, list or deep link",
+    "Stage": "Future access"
+  },
+  {
+    "ID": "R35",
+    "Observed": "Private unpublished synthetic paper owner access retained; other learner denied.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Owner access preserved; other learner rejected; no global isPublished check.",
+    "Scenario": "Unpublished legitimate rotated learner-owned paper",
+    "Stage": "Future access"
+  },
+  {
+    "ID": "R36",
+    "Observed": "Sunday-linked synthetic ID cannot start via generic route; dedicated route fixture intact.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Repository denies generic start for Sunday; dedicated policy unaffected.",
+    "Scenario": "Ordinary target ID confused with Sunday-linked ID",
+    "Stage": "Future access"
+  },
+  {
+    "ID": "R37",
+    "Observed": "Authorized synthetic frozen session resumes without changing timer/attempts/snapshot; other learner denied.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Resume exact snapshot/timer/history; no reset, no mutation.",
+    "Scenario": "Existing authorized frozen paper and in-progress session",
+    "Stage": "Future access"
+  },
+  {
+    "ID": "R38",
+    "Observed": "Corrupt snapshot or revoked synthetic authority denies new access/resume while preserving history.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "No new session, historical history preserved; incident decision needed for in-progress session.",
+    "Scenario": "Stale or corrupt snapshot / revocation",
+    "Stage": "Future access"
+  },
+  {
+    "ID": "R39",
+    "Observed": "Synthetic JEE Sunday rejects Biology; PCM fixtures pass nonmutating plan; static JEE PCM source pin preserved. Not fresh Android isolation.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Paper/route rejects Biology; only PCM; fresh end-to-end evidence required later.",
+    "Scenario": "Biology candidates supplied to JEE Sunday",
+    "Stage": "Future isolation"
+  },
+  {
+    "ID": "R40",
+    "Observed": "Bidirectional NEET/JEE Chemistry cross-assignment rejected in fixture; all 31 real descriptors NEET only and held.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "No new recovery drafts assigned to JEE; existing accepted non-target path unchanged.",
+    "Scenario": "NEET routes and JEE Chemistry cross-assignment",
+    "Stage": "Future isolation"
+  },
+  {
+    "ID": "R41",
+    "Observed": "Original Chemistry test09 unchanged; historical failure carried; no fresh native execution.",
+    "Outcome": "DEFERRED_NATIVE_NOT_EXECUTED",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Report actual raw outcome; does not pass just because catalog exists; no waiver.",
+    "Scenario": "Original Chemistry test09 exact unchanged ID",
+    "Stage": "Prior-test characterization"
+  },
+  {
+    "ID": "R42",
+    "Observed": "Original security test14 unchanged; historical failure carried; no fresh native execution.",
+    "Outcome": "DEFERRED_NATIVE_NOT_EXECUTED",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Report actual raw outcome; requires published Biology, no activation to satisfy.",
+    "Scenario": "Original security test14 exact unchanged ID",
+    "Stage": "Prior-test characterization"
+  },
+  {
+    "ID": "R43",
+    "Observed": "Legacy A-O test suite unchanged; incompatible C assertion remains a contract risk; not freshly executed.",
+    "Outcome": "DEFERRED_NATIVE_NOT_EXECUTED",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Report all; C expects old missing-row behavior; no silent edit; collision/history preservation mandatory.",
+    "Scenario": "Legacy AssessmentSeedingDataPreservationTest A B C D and E-O",
+    "Stage": "Prior-test characterization"
+  },
+  {
+    "ID": "R44",
+    "Observed": "Full original 1602 + new native/host/Android isolation tests explicitly deferred; no waiver or skip claim.",
+    "Outcome": "DEFERRED_NATIVE_NOT_EXECUTED",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Fresh full test ledger and no silent exclusions; every new failure triaged; 503/444 exact prior targeted/host coverage rechecked.",
+    "Scenario": "Original 1602 test IDs plus new tests",
+    "Stage": "Future regression"
+  },
+  {
+    "ID": "R45",
+    "Observed": "Owner receipt, regression flag, partial gates, synthetic gate flags and synthetic plan all deny real release.",
+    "Outcome": "PASS_SYNTHETIC_MODEL",
+    "PriorER3ExecutionStatus": "NOT_EXECUTED_DESIGN_ONLY",
+    "Required outcome": "Release denied; actual version-level evidence, G01-G09 and separate CTO authorization required.",
+    "Scenario": "Owner/regression receipt alone or partial gate approval",
+    "Stage": "Future release"
+  }
+]

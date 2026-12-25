@@ -1,0 +1,52 @@
+﻿Type,QuestionID,RelatedQuestionID,SourceCheckpoint,Evidence,Disposition,EligibilityChangeAuthorized,CapacityCredit
+CROSS_UNIT_MAPPING,q_anat_pyq_1,,ENG-JEE-SUNDAY.3D.8C.6C.1,U1 gymnosperm features; U2 vascular tissues; provisional cross-unit mapping.,REVIEW_MAPPING_NO_AUTOMATIC_EXCLUSION,False,0
+ACCEPTED_OBJECTIVE_OVERLAP,q_anat_pyq_2,q_anat_pyq_4,ENG-JEE-SUNDAY.3D.8C.6C.1,"Near-duplicate with q_anat_pyq_4; retain mechanism here, replace companion item with anatomy comparison.",HOLD_DIVERSITY_RECONCILIATION,False,0
+ACCEPTED_OBJECTIVE_OVERLAP,q_anat_pyq_4,q_anat_pyq_2,ENG-JEE-SUNDAY.3D.8C.6C.1,Near-duplicate q_anat_pyq_2. Do not count both original forms as diverse practice.,HOLD_DIVERSITY_RECONCILIATION,False,0
+SYLLABUS_BOUNDARY,q_anat_pyq_5,,ENG-JEE-SUNDAY.3D.8C.6C.1,U2 borderline legacy secondary growth; original held for syllabus confirmation. Replacement maps to stem anatomy (proposed concept remap).,HOLD_SCOPE_CONFIRMATION,False,0
+PROPOSED_CONCEPT_REMAP,q_anat_pyq_5,,ENG-JEE-SUNDAY.3D.8C.6C.1,c_secondary_growth_wood_periderm -> c_anatomy_stem_leaf_bulliform,HOLD_REMAP_APPROVAL,False,0
+ACCEPTED_OBJECTIVE_OVERLAP,q_b1_prot_1,q_bc_pro_1,ENG-JEE-SUNDAY.3D.8C.6C.1,Near-duplicate q_bc_pro_1; keep diatom concept here and replace other item with dinoflagellate topic.,HOLD_DIVERSITY_RECONCILIATION,False,0
+ACCEPTED_OBJECTIVE_OVERLAP,q_b1_vir_1,q_bc_vir_1,ENG-JEE-SUNDAY.3D.8C.6C.1,Near-duplicate q_bc_vir_1; retain this comparison and replace the second item with different skill.,HOLD_DIVERSITY_RECONCILIATION,False,0
+ACCEPTED_OBJECTIVE_OVERLAP,q_b1_whit_1,q_bc_fivek_1,ENG-JEE-SUNDAY.3D.8C.6C.1,"Near-duplicate q_bc_fivek_1; retain this one, replace other with application scenario.",HOLD_DIVERSITY_RECONCILIATION,False,0
+SYLLABUS_BOUNDARY,q_b2_sickle_1,,ENG-JEE-SUNDAY.3D.8C.6C.4,"Unit 7 Genetics and Evolution — missense mutation and translation; named sickle-cell disorder not explicitly listed under Mendelian disorders in 2026; provisional contextual example only, verify eligibility",HOLD_SCOPE_CONFIRMATION,False,0
+ACCEPTED_OBJECTIVE_OVERLAP,q_bc_fivek_1,q_b1_whit_1,ENG-JEE-SUNDAY.3D.8C.6C.1,Near-duplicate q_b1_whit_1.,HOLD_DIVERSITY_RECONCILIATION,False,0
+ACCEPTED_OBJECTIVE_OVERLAP,q_bc_pro_1,q_b1_prot_1,ENG-JEE-SUNDAY.3D.8C.6C.1,Near-duplicate q_b1_prot_1; new scenario tests a different member of the same broad concept.,HOLD_DIVERSITY_RECONCILIATION,False,0
+ACCEPTED_OBJECTIVE_OVERLAP,q_bc_vir_1,q_b1_vir_1,ENG-JEE-SUNDAY.3D.8C.6C.1,Near-duplicate q_b1_vir_1.,HOLD_DIVERSITY_RECONCILIATION,False,0
+SYLLABUS_BOUNDARY,q_biomol_5,,ENG-JEE-SUNDAY.3D.8C.6C.1,"U3 enzyme action/mechanism; Km/Vmax detail is advanced enrichment, not explicitly named in 2026 syllabus. Hold for scope reconciliation.",HOLD_SCOPE_CONFIRMATION,False,0
+ACCEPTED_OBJECTIVE_OVERLAP,q_biotech_vec_4,q_b2_rnai_1,ENG-JEE-SUNDAY.3D.8C.6C.2,Cross-tranche overlap with q_b2_rnai_1 draft/retained review; replacement evaluates what is transferred rather than selecting organism.,HOLD_DIVERSITY_RECONCILIATION,False,0
+ACCEPTED_OBJECTIVE_OVERLAP,q_cell_1,q_cell_cyc_3,ENG-JEE-SUNDAY.3D.8C.6C.4,"Near-duplicate of 6C3 q_cell_cyc_3, so new scenario tests chromatid products, not stage recall. Distinct from q_b2_dihybrid_1 phenotype probability.",HOLD_DIVERSITY_RECONCILIATION,False,0
+ACCEPTED_OBJECTIVE_OVERLAP,q_cell_2,q_cell_cyc_1,ENG-JEE-SUNDAY.3D.8C.6C.4,6C3 q_cell_cyc_1 already covers DNA replication in S and C/n changes. New scenario addresses absence of S phase between meiotic divisions.,HOLD_DIVERSITY_RECONCILIATION,False,0
+CROSS_UNIT_MAPPING,q_chem_atom_2,,ENG-JEE-SUNDAY.3D.8C.6B,U2 Heisenberg relation direct; replacement remains within unit.,REVIEW_MAPPING_NO_AUTOMATIC_EXCLUSION,False,0
+CROSS_UNIT_MAPPING,q_chem_atom_4,,ENG-JEE-SUNDAY.3D.8C.6B,U2 electronic configuration plus U11 magnetic properties; assess cross-unit mapping before use in strictly U2 mastery.,REVIEW_MAPPING_NO_AUTOMATIC_EXCLUSION,False,0
+CROSS_UNIT_MAPPING,q_chem_bond_4,,ENG-JEE-SUNDAY.3D.8C.6B,U3 hydrogen bonding; cross U17 phenols.,REVIEW_MAPPING_NO_AUTOMATIC_EXCLUSION,False,0
+CROSS_UNIT_MAPPING,q_chem_conc_1,,ENG-JEE-SUNDAY.3D.8C.6B,U5 molality/mole fraction; app basic concepts placement cross-unit.,REVIEW_MAPPING_NO_AUTOMATIC_EXCLUSION,False,0
+SYLLABUS_BOUNDARY,q_chem_ec_03,,ENG-JEE-SUNDAY.3D.8C.6B,"U7 electrolytic cells (quantitative Faraday is an application, not explicitly named); confirm strict scope.",HOLD_SCOPE_CONFIRMATION,False,0
+CROSS_UNIT_MAPPING,q_chem_emp_1,,ENG-JEE-SUNDAY.3D.8C.6B,"U1 empirical formula, U13 quantitative analysis.",REVIEW_MAPPING_NO_AUTOMATIC_EXCLUSION,False,0
+CROSS_UNIT_MAPPING,q_chem_goc_1,,ENG-JEE-SUNDAY.3D.8C.6B,U13 quantitative N estimation (basic principles).,REVIEW_MAPPING_NO_AUTOMATIC_EXCLUSION,False,0
+CROSS_UNIT_MAPPING,q_chem_goc_5,,ENG-JEE-SUNDAY.3D.8C.6B,U13 qualitative N/S; U20 practical chemistry crossover.,REVIEW_MAPPING_NO_AUTOMATIC_EXCLUSION,False,0
+SYLLABUS_BOUNDARY,q_chem_hydro_4,,ENG-JEE-SUNDAY.3D.8C.6B,"U15 syllabus explicitly benzene structure/aromaticity; COT is extension, hold from strict blueprint.",HOLD_SCOPE_CONFIRMATION,False,0
+SYLLABUS_BOUNDARY,q_chem_hydro_5,,ENG-JEE-SUNDAY.3D.8C.6B,U15 explicitly ethane Newman/Sawhorse conformations; hold butane for enrichment.,HOLD_SCOPE_CONFIRMATION,False,0
+CROSS_UNIT_MAPPING,q_chem_redox_2,,ENG-JEE-SUNDAY.3D.8C.6B,U7 redox stoichiometry; U20 permanganate titrimetry overlap.,REVIEW_MAPPING_NO_AUTOMATIC_EXCLUSION,False,0
+CROSS_UNIT_MAPPING,q_chem_redox_3,,ENG-JEE-SUNDAY.3D.8C.6B,U7 redox reactions (U10 halogens contextual).,REVIEW_MAPPING_NO_AUTOMATIC_EXCLUSION,False,0
+CROSS_UNIT_MAPPING,q_chem_sol_02,,ENG-JEE-SUNDAY.3D.8C.6B,U6 Henry's law (app Solutions: cross-unit mapping); R4 convention.,REVIEW_MAPPING_NO_AUTOMATIC_EXCLUSION,False,0
+SYLLABUS_BOUNDARY,q_enz_1,,ENG-JEE-SUNDAY.3D.8C.6C.7,"Unit 3: enzymes, action; SCOPE_BOUNDARY — kinetic constants not expressly listed; stored in plant physiology rather than Unit 3. No scope remap authorized.",HOLD_SCOPE_CONFIRMATION,False,0
+CROSS_UNIT_MAPPING,q_enz_2,,ENG-JEE-SUNDAY.3D.8C.6C.7,"Unit 3 enzymes; stored chapter plant physiology, mapping review only.",REVIEW_MAPPING_NO_AUTOMATIC_EXCLUSION,False,0
+SYLLABUS_BOUNDARY,q_hh_pyq_graft_rejection_neet2019,,ENG-JEE-SUNDAY.3D.8C.6C.4,Unit 8 Biology and Human Welfare — acquired cellular versus humoral immunity; transplant is contextual and not named explicitly as syllabus topic,HOLD_SCOPE_CONFIRMATION,False,0
+PROPOSED_CONCEPT_REMAP,q_hh_pyq_graft_rejection_neet2019,,ENG-JEE-SUNDAY.3D.8C.6C.4,c_antibody_structure_types -> c_innate_acquired_immunity,HOLD_REMAP_APPROVAL,False,0
+SYLLABUS_BOUNDARY,q_lw_aid_1,,ENG-JEE-SUNDAY.3D.8C.6C.5,Unit 1: contextual taxonomy; taxonomical aids not explicitly enumerated; ELIGIBILITY_REVIEW_REQUIRED,HOLD_SCOPE_CONFIRMATION,False,0
+PROPOSED_CONCEPT_REMAP,q_micro_pyq_1,,ENG-JEE-SUNDAY.3D.8C.6C.5,c_microbes_household_products -> c_microbes_industrial_bioactive,HOLD_REMAP_APPROVAL,False,0
+SYLLABUS_BOUNDARY,q_morph_fam_1,,ENG-JEE-SUNDAY.3D.8C.6C.6,Unit 2: original Solanaceae family not explicitly enumerated; replacement contextualizes Leguminosae/Fabaceae; ELIGIBILITY_REVIEW_REQUIRED,HOLD_SCOPE_CONFIRMATION,False,0
+SYLLABUS_BOUNDARY,q_pg_photo_1,,ENG-JEE-SUNDAY.3D.8C.6C.6,Unit 4 contextual plant development; photoperiodism/vernalisation not explicitly enumerated in 2026 syllabus; ELIGIBILITY_REVIEW_REQUIRED,HOLD_SCOPE_CONFIRMATION,False,0
+SYLLABUS_BOUNDARY,q_pg_plas_1,,ENG-JEE-SUNDAY.3D.8C.6C.6,Unit 4 contextual plant development and differentiation; developmental plasticity/heterophylly not explicitly enumerated; ELIGIBILITY_REVIEW_REQUIRED,HOLD_SCOPE_CONFIRMATION,False,0
+ACCEPTED_OBJECTIVE_OVERLAP,q_photo_1,q_b1_zs_1,ENG-JEE-SUNDAY.3D.8C.6C.7,"Near-identical learning task and correct answer to q_b1_zs_1, distinct IDs/fingerprints are not sufficient.",HOLD_DIVERSITY_RECONCILIATION,False,0
+SYLLABUS_BOUNDARY,q_plant_king_5,,ENG-JEE-SUNDAY.3D.8C.6C.7,"Unit 1: algae; SCOPE_BOUNDARY — named life-cycle patterns not expressly enumerated, confirm 2027 inclusion and assessment mapping before eligibility changes.",HOLD_SCOPE_CONFIRMATION,False,0
+SYLLABUS_BOUNDARY,q_so_cock_1,,ENG-JEE-SUNDAY.3D.8C.6C.7,"Unit 2: animal morphology/anatomy; SCOPE_BOUNDARY — 2026 wording insect (Frog) is ambiguous; historical 2024 FAQ clarified insect and frog, not proof of 2027 cockroach eligibility.",HOLD_SCOPE_CONFIRMATION,False,0
+PROPOSED_CONCEPT_REMAP,q_trans_3,,ENG-JEE-SUNDAY.3D.8C.6C.6,c_protein_synthesis -> c_transcription_prokaryote_eukaryote,HOLD_REMAP_APPROVAL,False,0
+ACCEPTED_OBJECTIVE_PAIR,q_anat_pyq_4,q_anat_pyq_2,ENG-JEE-SUNDAY.3D.8C.6C.1,Accepted original objective overlap; draft requires diversity confirmation,HOLD_DIVERSITY_RECONCILIATION,False,0
+ACCEPTED_OBJECTIVE_PAIR,q_bc_pro_1,q_b1_prot_1,ENG-JEE-SUNDAY.3D.8C.6C.1,Accepted original objective overlap; draft requires diversity confirmation,HOLD_DIVERSITY_RECONCILIATION,False,0
+ACCEPTED_OBJECTIVE_PAIR,q_bc_vir_1,q_b1_vir_1,ENG-JEE-SUNDAY.3D.8C.6C.1,Accepted original objective overlap; draft requires diversity confirmation,HOLD_DIVERSITY_RECONCILIATION,False,0
+ACCEPTED_OBJECTIVE_PAIR,q_bc_fivek_1,q_b1_whit_1,ENG-JEE-SUNDAY.3D.8C.6C.1,Accepted original objective overlap; draft requires diversity confirmation,HOLD_DIVERSITY_RECONCILIATION,False,0
+ACCEPTED_OBJECTIVE_PAIR,q_biotech_vec_4,q_b2_rnai_1,ENG-JEE-SUNDAY.3D.8C.6C.2,Accepted original objective overlap; draft requires diversity confirmation,HOLD_DIVERSITY_RECONCILIATION,False,0
+ACCEPTED_OBJECTIVE_PAIR,q_cell_1,q_cell_cyc_3,ENG-JEE-SUNDAY.3D.8C.6C.4,Accepted original objective overlap; draft requires diversity confirmation,HOLD_DIVERSITY_RECONCILIATION,False,0
+ACCEPTED_OBJECTIVE_PAIR,q_cell_2,q_cell_cyc_1,ENG-JEE-SUNDAY.3D.8C.6C.4,Accepted original objective overlap; draft requires diversity confirmation,HOLD_DIVERSITY_RECONCILIATION,False,0
+ACCEPTED_OBJECTIVE_PAIR,q_photo_1,q_b1_zs_1,ENG-JEE-SUNDAY.3D.8C.6C.7,Accepted original objective overlap; draft requires diversity confirmation,HOLD_DIVERSITY_RECONCILIATION,False,0
+ORIGINAL_DUPLICATE_OPTION_TEXT,q_lw_nom_1,,ENG-JEE-SUNDAY.3D.8C.6C.5,Case/whitespace/NFKC-normalized option strings repeat; accepted review/draft retained,HOLD_DISTRACTOR_VERIFICATION,False,0

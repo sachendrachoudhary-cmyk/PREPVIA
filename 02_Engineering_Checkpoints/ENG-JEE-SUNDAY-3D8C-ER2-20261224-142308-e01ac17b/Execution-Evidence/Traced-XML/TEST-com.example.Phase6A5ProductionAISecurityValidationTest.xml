@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.Phase6A5ProductionAISecurityValidationTest" tests="1" skipped="0" failures="1" errors="0" timestamp="2026-12-24T08:39:15.883Z" hostname="NB90178" time="24.169">
+  <properties/>
+  <testcase name="test14_existingAssessmentEngineUntouched" classname="com.example.Phase6A5ProductionAISecurityValidationTest" time="22.962">
+    <failure message="java.lang.AssertionError: Biology assessments must be present" type="java.lang.AssertionError">java.lang.AssertionError: Biology assessments must be present
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.assertTrue(Assert.java:42)
+	at com.example.Phase6A5ProductionAISecurityValidationTest$test14_existingAssessmentEngineUntouched$1.invokeSuspend(Phase6A5ProductionAISecurityValidationTest.kt:440)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:33)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:263)
+	at kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:94)
+	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking(Builders.kt:70)
+	at kotlinx.coroutines.BuildersKt.runBlocking(Unknown Source)
+	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlocking$default(Builders.kt:48)
+	at kotlinx.coroutines.BuildersKt.runBlocking$default(Unknown Source)
+	at com.example.Phase6A5ProductionAISecurityValidationTest.test14_existingAssessmentEngineUntouched(Phase6A5ProductionAISecurityValidationTest.kt:435)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.internal.runners.statements.RunBefores.evaluate(RunBefores.java:26)
+	at org.junit.internal.runners.statements.RunAfters.evaluate(RunAfters.java:27)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.robolectric.RobolectricTestRunner$HelperTestRunner$1.evaluate(RobolectricTestRunner.java:524)
+	at org.robolectric.internal.SandboxTestRunner.executeInSandbox(SandboxTestRunner.java:494)
+	at org.robolectric.internal.SandboxTestRunner.access$900(SandboxTestRunner.java:67)
+	at org.robolectric.internal.SandboxTestRunner$7.evaluate(SandboxTestRunner.java:442)
+	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+	at org.robolectric.internal.SandboxTestRunner.access$600(SandboxTestRunner.java:67)
+	at org.robolectric.internal.SandboxTestRunner$6.evaluate(SandboxTestRunner.java:333)
+	at org.robolectric.internal.SandboxTestRunner$3.evaluate(SandboxTestRunner.java:233)
+	at org.robolectric.internal.SandboxTestRunner$5.lambda$evaluate$0(SandboxTestRunner.java:317)
+	at org.robolectric.internal.bytecode.Sandbox.lambda$runOnMainThread$0(Sandbox.java:101)
+	at java.base/java.util.concurrent.FutureTask.run(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+	at java.base/java.lang.Thread.run(Unknown Source)
+</failure>
+  </testcase>
+  <system-out><![CDATA[PREPVIA_ER2|INIT_PUBLISHED_COUNT|0
+PREPVIA_ER2|PHYSICS_DONE|test_phys_batch1_grand_mechanics_assessment:subj_phys:NEET,test_phys_batch2_thermal_waves_mastery:subj_phys:NEET,test_phys_batch3_class12_grand_mastery:subj_phys:NEET,test_phys_bulk_matter_mastery:subj_phys:NEET,test_phys_current_electricity_mastery:subj_phys:NEET,test_phys_electrostatics_mastery:subj_phys:NEET,test_phys_emi_ac_mastery:subj_phys:NEET,test_phys_gravitation_mastery:subj_phys:NEET,test_phys_kinematics_mastery:subj_phys:NEET,test_phys_kinetic_theory_mastery:subj_phys:NEET,test_phys_laws_motion_mastery:subj_phys:NEET,test_phys_magnetism_mastery:subj_phys:NEET,test_phys_modern_physics_mastery:subj_phys:NEET,test_phys_optics_mastery:subj_phys:NEET,test_phys_oscillations_mastery:subj_phys:NEET,test_phys_rotational_motion_mastery:subj_phys:NEET,test_phys_thermodynamics_mastery:subj_phys:NEET,test_phys_units_measurements_mastery:subj_phys:NEET,test_phys_waves_mastery:subj_phys:NEET,test_phys_work_energy_power_mastery:subj_phys:NEET
+PREPVIA_ER2|GUARD_ROWS|test_phys_batch1_grand_mechanics_assessment:subj_phys:NEET,test_phys_batch2_thermal_waves_mastery:subj_phys:NEET,test_phys_batch3_class12_grand_mastery:subj_phys:NEET,test_phys_bulk_matter_mastery:subj_phys:NEET,test_phys_current_electricity_mastery:subj_phys:NEET,test_phys_electrostatics_mastery:subj_phys:NEET,test_phys_emi_ac_mastery:subj_phys:NEET,test_phys_gravitation_mastery:subj_phys:NEET,test_phys_kinematics_mastery:subj_phys:NEET,test_phys_kinetic_theory_mastery:subj_phys:NEET,test_phys_laws_motion_mastery:subj_phys:NEET,test_phys_magnetism_mastery:subj_phys:NEET,test_phys_modern_physics_mastery:subj_phys:NEET,test_phys_optics_mastery:subj_phys:NEET,test_phys_oscillations_mastery:subj_phys:NEET,test_phys_rotational_motion_mastery:subj_phys:NEET,test_phys_thermodynamics_mastery:subj_phys:NEET,test_phys_units_measurements_mastery:subj_phys:NEET,test_phys_waves_mastery:subj_phys:NEET,test_phys_work_energy_power_mastery:subj_phys:NEET
+PREPVIA_ER2|GUARD_RETURN
+PREPVIA_ER2|INIT_COMPLETE
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

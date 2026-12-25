@@ -1,0 +1,41 @@
+{
+  "CharacterizationExactCount": 22,
+  "CompanionIsolation5": {
+    "PrepviaAssessmentExamRoutingRegressionTest": [
+      "com.example.PrepviaAssessmentExamRoutingRegressionTest::mainAdvancedAndNeetAreDisjoint",
+      "com.example.PrepviaAssessmentExamRoutingRegressionTest::wrongSubjectAndUnpublishedDefinitionsStayHidden"
+    ],
+    "PrepviaNeetBiologyIsolationRegressionTest": [
+      "com.example.PrepviaNeetBiologyIsolationRegressionTest::canonicalBiologyCurriculumExcludesOtherSubjects",
+      "com.example.PrepviaNeetBiologyIsolationRegressionTest::jeeOnlyActivityCannotRaiseNeetBiologyReadiness",
+      "com.example.PrepviaNeetBiologyIsolationRegressionTest::biologyResultRequiresExactSubjectAndNeetExam"
+    ]
+  },
+  "FixtureLimit": "Existing tests may use temporary on-disk databases; isolate and never touch owner data.",
+  "FreshNativeExecuted": false,
+  "HistoricalFailureIDs": [
+    "com.example.Phase4AChemistryContentAuditTest::test09_chemistry_assessment_core_integration_audit",
+    "com.example.Phase6A5ProductionAISecurityValidationTest::test14_existingAssessmentEngineUntouched"
+  ],
+  "HistoricalNativePass": 1600,
+  "HistoricalNativeTotal": 1602,
+  "HistoricalTargetedExactIDs": 503,
+  "HostCountSeparate": 444,
+  "Legacy15": [
+    "com.example.AssessmentSeedingDataPreservationTest::A_unpublishedDefaultCollisionPreservesDefinitionLinksAndLearnerHistory",
+    "com.example.AssessmentSeedingDataPreservationTest::B_publishedAssessmentAndHistoryRemainUnchanged",
+    "com.example.AssessmentSeedingDataPreservationTest::C_missingDefaultDefinitionIsInsertedWithOnlySelectedLinks",
+    "com.example.AssessmentSeedingDataPreservationTest::D_repeatedStartupFallbackDoesNotChangeAnyAssessmentRows",
+    "com.example.AssessmentSeedingDataPreservationTest::E_mathJeeAndPhysicsSeedingPreservesExistingDefinitionsAndLearnerHistory",
+    "com.example.AssessmentSeedingDataPreservationTest::F_generatedAssessmentIdCollisionFailsWithoutChangingExistingRows",
+    "com.example.AssessmentSeedingDataPreservationTest::G_generatedAssessmentCreatesDefinitionAndLinksTogether",
+    "com.example.AssessmentSeedingDataPreservationTest::H_concurrentGeneratedAssessmentCollisionCreatesOnlyOneDefinitionAndLinkSet",
+    "com.example.AssessmentSeedingDataPreservationTest::I_sessionIdCollisionFailsAndPreservesExistingSessionAttemptsAndResult",
+    "com.example.AssessmentSeedingDataPreservationTest::J_successfulSessionCreationCanStoreItsAttemptsAndResult",
+    "com.example.AssessmentSeedingDataPreservationTest::K_concurrentSessionIdInsertHasOneWinnerAndCannotReplaceHistory",
+    "com.example.AssessmentSeedingDataPreservationTest::L_mathQuestionIdCollisionPreservesQuestionAndDependentAssessmentLink",
+    "com.example.AssessmentSeedingDataPreservationTest::M_mathOptionIdCollisionPreservesExistingOptionContent",
+    "com.example.AssessmentSeedingDataPreservationTest::N_missingMathQuestionAndOptionsAreInserted",
+    "com.example.AssessmentSeedingDataPreservationTest::O_repeatedMathAndJeeSeedingLeavesQuestionsOptionsAndDefinitionsIdentical"
+  ]
+}

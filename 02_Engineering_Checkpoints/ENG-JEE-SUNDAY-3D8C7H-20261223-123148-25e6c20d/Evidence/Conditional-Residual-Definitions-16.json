@@ -1,0 +1,227 @@
+[
+  {
+    "AssessmentID": "asmt_anatomy_core",
+    "Subject": "subj_bio",
+    "Requested": 15,
+    "ConservativeConditionalPool": 12,
+    "ConditionalResidualNotUnique": 3,
+    "HistoricalRiskLineages": [
+      "q_anat_pyq_1",
+      "q_anat_pyq_4",
+      "q_anat_pyq_5"
+    ],
+    "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 3,
+    "AdditionalUniqueDraftRequirementDetermined": false,
+    "NewCapacityCredit": 0
+  },
+  {
+    "AssessmentID": "asmt_biomolecules_core",
+    "Subject": "subj_bio",
+    "Requested": 15,
+    "ConservativeConditionalPool": 14,
+    "ConditionalResidualNotUnique": 1,
+    "HistoricalRiskLineages": [
+      "q_biomol_5"
+    ],
+    "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 1,
+    "AdditionalUniqueDraftRequirementDetermined": false,
+    "NewCapacityCredit": 0
+  },
+  {
+    "AssessmentID": "asmt_human_health_core",
+    "Subject": "subj_bio",
+    "Requested": 15,
+    "ConservativeConditionalPool": 14,
+    "ConditionalResidualNotUnique": 1,
+    "HistoricalRiskLineages": [
+      "q_hh_pyq_graft_rejection_neet2019"
+    ],
+    "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 1,
+    "AdditionalUniqueDraftRequirementDetermined": false,
+    "NewCapacityCredit": 0
+  },
+  {
+    "AssessmentID": "asmt_microbes_core",
+    "Subject": "subj_bio",
+    "Requested": 15,
+    "ConservativeConditionalPool": 14,
+    "ConditionalResidualNotUnique": 1,
+    "HistoricalRiskLineages": [
+      "q_micro_pyq_1"
+    ],
+    "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 1,
+    "AdditionalUniqueDraftRequirementDetermined": false,
+    "NewCapacityCredit": 0
+  },
+  {
+    "AssessmentID": "asmt_plant_kingdom_core",
+    "Subject": "subj_bio",
+    "Requested": 15,
+    "ConservativeConditionalPool": 14,
+    "ConditionalResidualNotUnique": 1,
+    "HistoricalRiskLineages": [
+      "q_plant_king_5"
+    ],
+    "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 1,
+    "AdditionalUniqueDraftRequirementDetermined": false,
+    "NewCapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_atomic_structure_mastery",
+    "Subject": "subj_chem",
+    "Requested": 4,
+    "ConservativeConditionalPool": 2,
+    "ConditionalResidualNotUnique": 2,
+    "HistoricalRiskLineages": [
+      "q_chem_atom_2",
+      "q_chem_atom_4"
+    ],
+    "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 2,
+    "AdditionalUniqueDraftRequirementDetermined": false,
+    "NewCapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_basic_concepts_mastery",
+    "Subject": "subj_chem",
+    "Requested": 5,
+    "ConservativeConditionalPool": 3,
+    "ConditionalResidualNotUnique": 2,
+    "HistoricalRiskLineages": [
+      "q_chem_conc_1",
+      "q_chem_emp_1"
+    ],
+    "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 2,
+    "AdditionalUniqueDraftRequirementDetermined": false,
+    "NewCapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_batch1_grand_assessment",
+    "Subject": "subj_chem",
+    "Requested": 20,
+    "ConservativeConditionalPool": 15,
+    "ConditionalResidualNotUnique": 5,
+    "HistoricalRiskLineages": [
+      "q_chem_atom_2",
+      "q_chem_atom_4",
+      "q_chem_bond_4",
+      "q_chem_conc_1",
+      "q_chem_emp_1"
+    ],
+    "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 5,
+    "AdditionalUniqueDraftRequirementDetermined": false,
+    "NewCapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_batch2_grand_assessment",
+    "Subject": "subj_chem",
+    "Requested": 25,
+    "ConservativeConditionalPool": 19,
+    "ConditionalResidualNotUnique": 6,
+    "HistoricalRiskLineages": [
+      "q_chem_goc_1",
+      "q_chem_goc_5",
+      "q_chem_hydro_4",
+      "q_chem_hydro_5",
+      "q_chem_redox_2",
+      "q_chem_redox_3"
+    ],
+    "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 6,
+    "AdditionalUniqueDraftRequirementDetermined": false,
+    "NewCapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_chemical_bonding_mastery",
+    "Subject": "subj_chem",
+    "Requested": 4,
+    "ConservativeConditionalPool": 3,
+    "ConditionalResidualNotUnique": 1,
+    "HistoricalRiskLineages": [
+      "q_chem_bond_4"
+    ],
+    "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 1,
+    "AdditionalUniqueDraftRequirementDetermined": false,
+    "NewCapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_class12_batch1_grand_diagnostic",
+    "Subject": "subj_chem",
+    "Requested": 16,
+    "ConservativeConditionalPool": 14,
+    "ConditionalResidualNotUnique": 2,
+    "HistoricalRiskLineages": [
+      "q_chem_ec_03",
+      "q_chem_sol_02"
+    ],
+    "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 2,
+    "AdditionalUniqueDraftRequirementDetermined": false,
+    "NewCapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_electrochem_mastery",
+    "Subject": "subj_chem",
+    "Requested": 3,
+    "ConservativeConditionalPool": 2,
+    "ConditionalResidualNotUnique": 1,
+    "HistoricalRiskLineages": [
+      "q_chem_ec_03"
+    ],
+    "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 1,
+    "AdditionalUniqueDraftRequirementDetermined": false,
+    "NewCapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_goc_mastery",
+    "Subject": "subj_chem",
+    "Requested": 5,
+    "ConservativeConditionalPool": 3,
+    "ConditionalResidualNotUnique": 2,
+    "HistoricalRiskLineages": [
+      "q_chem_goc_1",
+      "q_chem_goc_5"
+    ],
+    "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 2,
+    "AdditionalUniqueDraftRequirementDetermined": false,
+    "NewCapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_hydrocarbons_mastery",
+    "Subject": "subj_chem",
+    "Requested": 5,
+    "ConservativeConditionalPool": 3,
+    "ConditionalResidualNotUnique": 2,
+    "HistoricalRiskLineages": [
+      "q_chem_hydro_4",
+      "q_chem_hydro_5"
+    ],
+    "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 2,
+    "AdditionalUniqueDraftRequirementDetermined": false,
+    "NewCapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_redox_reactions_mastery",
+    "Subject": "subj_chem",
+    "Requested": 5,
+    "ConservativeConditionalPool": 3,
+    "ConditionalResidualNotUnique": 2,
+    "HistoricalRiskLineages": [
+      "q_chem_redox_2",
+      "q_chem_redox_3"
+    ],
+    "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 2,
+    "AdditionalUniqueDraftRequirementDetermined": false,
+    "NewCapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_solutions_mastery",
+    "Subject": "subj_chem",
+    "Requested": 4,
+    "ConservativeConditionalPool": 3,
+    "ConditionalResidualNotUnique": 1,
+    "HistoricalRiskLineages": [
+      "q_chem_sol_02"
+    ],
+    "PotentialRecoveryIfAllSeparatelyClearedHypothetical": 1,
+    "AdditionalUniqueDraftRequirementDetermined": false,
+    "NewCapacityCredit": 0
+  }
+]

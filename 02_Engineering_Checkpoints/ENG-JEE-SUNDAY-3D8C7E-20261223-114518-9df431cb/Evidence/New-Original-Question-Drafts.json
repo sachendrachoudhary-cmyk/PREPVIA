@@ -1,0 +1,1222 @@
+[
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_micro_001",
+    "ChapterID": "chap_microbes",
+    "ConceptID": "c_microbes_household_products",
+    "QuestionType": "mcq",
+    "Difficulty": "Medium",
+    "Prompt": "Two milk samples are maintained in the same classroom model. One contains active lactic acid bacteria and the other does not. In the first sample, a fall in pH coincides with formation of a soft curd. Which process most directly explains the change?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Microbes convert milk protein into oxygen",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Microbial fermentation produces lactic acid, promoting milk-protein coagulation",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Microbes remove all calcium from the milk",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Bacterial cells convert lactose directly into starch",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Lactic acid bacteria ferment milk sugars, increasing acidity. The decreased pH promotes aggregation of casein and curd formation.",
+    "LearningObjective": "Connect lactic acid production to curd formation.",
+    "SyllabusUnit": "Biology U8: microbes in human welfare",
+    "IndependentSolution": "Acid generation is the biochemical link between fermentation and coagulation of milk proteins.",
+    "DistractorReview": {
+      "A": "Oxygen production does not explain the acidity.",
+      "B": "Correct: fermentation acidifies milk and promotes coagulation.",
+      "C": "Removal of all calcium is not required for this change.",
+      "D": "Starch is not the product of lactic fermentation."
+    },
+    "DistinctObjectiveEvidence": "Unlike q_micro_pyq_2 organism-product matching, tests the acidification mechanism within milk.",
+    "ProposedAssessmentIDs": [
+      "asmt_microbes_core"
+    ],
+    "ExamScope": "NEET_ONLY_DRAFT",
+    "JeeSundayEligible": false,
+    "Provenance": "New AI-assisted original PREPVIA question authored on 23 Dec 2026 for 7E with new scenario and distractors; no claimed historical exam locator. Not a rights grant.",
+    "SupportingBasis": "NMC NEET UG 2026 Biology U8: microbes in human welfare; manifest-verified MicrobesChapterData.kt canonical concept (read-only).",
+    "FingerprintSHA256": "e9804e4d0748ba2ab7b11f381c6bb5062c7220c7e67a68eecb98db2d1a963fcf",
+    "CorrectKey": "B",
+    "AttributionStatus": "ORIGINAL_AI_ASSISTED_DRAFT_NOT_PYQ",
+    "RightsClearance": "PENDING_OWNER_ORIGIN_AND_RIGHTS_DISPOSITION",
+    "IndependentTeacherApproval": false,
+    "AcademicReleaseApproval": false,
+    "EligibilityAuthorized": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ReplacesQuestionID": null,
+    "Status": "NEW_ORIGINAL_DRAFT_PENDING_CTO_REVIEW",
+    "SourceConceptPath": "app/src/main/java/com/example/data/seed/MicrobesChapterData.kt"
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_micro_002",
+    "ChapterID": "chap_microbes",
+    "ConceptID": "c_microbes_household_products",
+    "QuestionType": "mcq",
+    "Difficulty": "Easy",
+    "Prompt": "A diagram of bread dough shows many gas pockets appearing during yeast fermentation before baking. Which product of fermentation expands these pockets?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Lactic acid",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Nitrogen gas",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Citric acid",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Carbon dioxide",
+        "Correct": true
+      }
+    ],
+    "Explanation": "During yeast fermentation, carbon dioxide is produced and becomes trapped in dough, forming gas pockets that contribute to its rise.",
+    "LearningObjective": "Explain dough expansion through the gaseous product of yeast fermentation.",
+    "SyllabusUnit": "Biology U8: microbes in human welfare",
+    "IndependentSolution": "The observed bubbles arise from CO2 generation, not the liquid products of fermentation.",
+    "DistractorReview": {
+      "A": "Lactic acid is not the gas expanding the dough.",
+      "B": "Nitrogen is not the characteristic fermentation gas.",
+      "C": "Citric acid is not the gas expanding the dough.",
+      "D": "Correct: carbon dioxide forms the pockets."
+    },
+    "DistinctObjectiveEvidence": "Distinct from the accepted matching item about industrial ethanol and from curd acidification.",
+    "ProposedAssessmentIDs": [
+      "asmt_microbes_core"
+    ],
+    "ExamScope": "NEET_ONLY_DRAFT",
+    "JeeSundayEligible": false,
+    "Provenance": "New AI-assisted original PREPVIA question authored on 23 Dec 2026 for 7E with new scenario and distractors; no claimed historical exam locator. Not a rights grant.",
+    "SupportingBasis": "NMC NEET UG 2026 Biology U8: microbes in human welfare; manifest-verified MicrobesChapterData.kt canonical concept (read-only).",
+    "FingerprintSHA256": "4e929d109b3e72f76b69bf5088f1a3f33e2b6a42bf8d28b63afa7324334ebb83",
+    "CorrectKey": "D",
+    "AttributionStatus": "ORIGINAL_AI_ASSISTED_DRAFT_NOT_PYQ",
+    "RightsClearance": "PENDING_OWNER_ORIGIN_AND_RIGHTS_DISPOSITION",
+    "IndependentTeacherApproval": false,
+    "AcademicReleaseApproval": false,
+    "EligibilityAuthorized": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ReplacesQuestionID": null,
+    "Status": "NEW_ORIGINAL_DRAFT_PENDING_CTO_REVIEW",
+    "SourceConceptPath": "app/src/main/java/com/example/data/seed/MicrobesChapterData.kt"
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_micro_003",
+    "ChapterID": "chap_microbes",
+    "ConceptID": "c_microbes_industrial_bioactive",
+    "QuestionType": "mcq",
+    "Difficulty": "Medium",
+    "Prompt": "In a model fruit-juice clarification process, cloudiness is partly due to pectin-rich material. Which microbial enzyme class is most directly suited to breaking down that material?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Pectinases",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Lipases",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "DNA polymerases",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Ureases",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Pectinases degrade pectin, a plant cell-wall polysaccharide that can contribute to juice turbidity. Microbial pectinases are used in fruit-juice processing.",
+    "LearningObjective": "Choose an industrial microbial enzyme by matching it to its substrate.",
+    "SyllabusUnit": "Biology U8: microbes in human welfare",
+    "IndependentSolution": "The relevant substrate is pectin, so the appropriate enzyme class is pectinase.",
+    "DistractorReview": {
+      "A": "Correct: pectin is the target substrate.",
+      "B": "Lipases hydrolyse lipid substrates.",
+      "C": "DNA polymerases synthesise DNA.",
+      "D": "Ureases hydrolyse urea."
+    },
+    "DistinctObjectiveEvidence": "Unlike q_micro_pyq_1 statin mechanism and q_micro_pyq_2 organism-product matching; tests enzyme-substrate application.",
+    "ProposedAssessmentIDs": [
+      "asmt_microbes_core"
+    ],
+    "ExamScope": "NEET_ONLY_DRAFT",
+    "JeeSundayEligible": false,
+    "Provenance": "New AI-assisted original PREPVIA question authored on 23 Dec 2026 for 7E with new scenario and distractors; no claimed historical exam locator. Not a rights grant.",
+    "SupportingBasis": "NMC NEET UG 2026 Biology U8: microbes in human welfare; manifest-verified MicrobesChapterData.kt canonical concept (read-only).",
+    "FingerprintSHA256": "963386e94e782fbf0dac3ecb31868bebe103651751a94f9bd9c774f9a4f1e9ef",
+    "CorrectKey": "A",
+    "AttributionStatus": "ORIGINAL_AI_ASSISTED_DRAFT_NOT_PYQ",
+    "RightsClearance": "PENDING_OWNER_ORIGIN_AND_RIGHTS_DISPOSITION",
+    "IndependentTeacherApproval": false,
+    "AcademicReleaseApproval": false,
+    "EligibilityAuthorized": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ReplacesQuestionID": null,
+    "Status": "NEW_ORIGINAL_DRAFT_PENDING_CTO_REVIEW",
+    "SourceConceptPath": "app/src/main/java/com/example/data/seed/MicrobesChapterData.kt"
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_micro_004",
+    "ChapterID": "chap_microbes",
+    "ConceptID": "c_microbes_industrial_bioactive",
+    "QuestionType": "mcq",
+    "Difficulty": "Medium",
+    "Prompt": "An archived classroom illustration shows a colony of Penicillium surrounded by an area in which nearby bacterial growth is inhibited. Which category of microbial product best explains the inhibition in the classic example?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "A biofertilizer that fixes atmospheric nitrogen",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "A fermentation gas that expands dough",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "An antibiotic produced by a microorganism",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "A photosynthetic pigment that absorbs light",
+        "Correct": false
+      }
+    ],
+    "Explanation": "The classic Penicillium example illustrates production of an antibacterial compound. Penicillin is an antibiotic produced by certain Penicillium fungi. The illustration demonstrates biological inhibition, not a clinical treatment recommendation.",
+    "LearningObjective": "Recognise the biological basis of a microbial antibiotic from inhibition.",
+    "SyllabusUnit": "Biology U8: microbes in human welfare",
+    "IndependentSolution": "Bacterial growth suppression around the fungal colony is consistent with a diffusible antibacterial metabolite.",
+    "DistractorReview": {
+      "A": "Nitrogen fixation does not explain this inhibition.",
+      "B": "Gas production is unrelated to the inhibitory zone.",
+      "C": "Correct: a microbial antibiotic can inhibit susceptible bacteria.",
+      "D": "A photosynthetic pigment is unrelated to the described effect."
+    },
+    "DistinctObjectiveEvidence": "Separate from industrial organic-acid and statin questions; tests antibiotic action in a historical conceptual illustration.",
+    "ProposedAssessmentIDs": [
+      "asmt_microbes_core"
+    ],
+    "ExamScope": "NEET_ONLY_DRAFT",
+    "JeeSundayEligible": false,
+    "Provenance": "New AI-assisted original PREPVIA question authored on 23 Dec 2026 for 7E with new scenario and distractors; no claimed historical exam locator. Not a rights grant.",
+    "SupportingBasis": "NMC NEET UG 2026 Biology U8: microbes in human welfare; manifest-verified MicrobesChapterData.kt canonical concept (read-only).",
+    "FingerprintSHA256": "fee6b696f05ecf537679cdab16cfc8a415d8008eff11e6bd53aca538003139f4",
+    "CorrectKey": "C",
+    "AttributionStatus": "ORIGINAL_AI_ASSISTED_DRAFT_NOT_PYQ",
+    "RightsClearance": "PENDING_OWNER_ORIGIN_AND_RIGHTS_DISPOSITION",
+    "IndependentTeacherApproval": false,
+    "AcademicReleaseApproval": false,
+    "EligibilityAuthorized": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ReplacesQuestionID": null,
+    "Status": "NEW_ORIGINAL_DRAFT_PENDING_CTO_REVIEW",
+    "SourceConceptPath": "app/src/main/java/com/example/data/seed/MicrobesChapterData.kt"
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_micro_005",
+    "ChapterID": "chap_microbes",
+    "ConceptID": "c_sewage_treatment_bod",
+    "QuestionType": "mcq",
+    "Difficulty": "Medium",
+    "Prompt": "A treatment-flow diagram shows coarse material being trapped on screens and suspended solids settling before the effluent enters an aeration tank. Which stage is represented by the screening and settling operations?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Anaerobic digestion of activated sludge",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Biological secondary treatment by flocs",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Nitrogen fixation by cyanobacteria",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Physical primary treatment",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Primary sewage treatment separates particulate matter by physical processes including screening and sedimentation. Aeration and microbial oxidation belong to biological secondary treatment.",
+    "LearningObjective": "Distinguish primary physical treatment from subsequent biological treatment.",
+    "SyllabusUnit": "Biology U8: microbes in human welfare",
+    "IndependentSolution": "The named operations remove particulate matter mechanically or by settling, rather than degrading it biologically.",
+    "DistractorReview": {
+      "A": "Digestion occurs in a different treatment stage.",
+      "B": "Aeration is the later biological stage.",
+      "C": "Nitrogen fixation is not the stated operation.",
+      "D": "Correct: screens and settling are primary physical processes."
+    },
+    "DistinctObjectiveEvidence": "Unlike q_micro_pyq_3 biological secondary treatment; targets the preceding physical stage.",
+    "ProposedAssessmentIDs": [
+      "asmt_microbes_core"
+    ],
+    "ExamScope": "NEET_ONLY_DRAFT",
+    "JeeSundayEligible": false,
+    "Provenance": "New AI-assisted original PREPVIA question authored on 23 Dec 2026 for 7E with new scenario and distractors; no claimed historical exam locator. Not a rights grant.",
+    "SupportingBasis": "NMC NEET UG 2026 Biology U8: microbes in human welfare; manifest-verified MicrobesChapterData.kt canonical concept (read-only).",
+    "FingerprintSHA256": "975e99134deaeefee010066d78b84dcbbd1828cb88532c44d2896354802062ff",
+    "CorrectKey": "D",
+    "AttributionStatus": "ORIGINAL_AI_ASSISTED_DRAFT_NOT_PYQ",
+    "RightsClearance": "PENDING_OWNER_ORIGIN_AND_RIGHTS_DISPOSITION",
+    "IndependentTeacherApproval": false,
+    "AcademicReleaseApproval": false,
+    "EligibilityAuthorized": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ReplacesQuestionID": null,
+    "Status": "NEW_ORIGINAL_DRAFT_PENDING_CTO_REVIEW",
+    "SourceConceptPath": "app/src/main/java/com/example/data/seed/MicrobesChapterData.kt"
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_micro_006",
+    "ChapterID": "chap_microbes",
+    "ConceptID": "c_sewage_treatment_bod",
+    "QuestionType": "mcq",
+    "Difficulty": "Medium",
+    "Prompt": "In an activated-sludge treatment diagram, settled microbial flocs are split into two streams. One stream is returned to the aeration tank instead of sending all of it to sludge digestion. What is the main purpose of this return stream?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "To provide a microbial inoculum for incoming effluent",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "To replace all incoming sewage with drinking water",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "To remove every dissolved salt by screening",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "To prevent microbes from participating in treatment",
+        "Correct": false
+      }
+    ],
+    "Explanation": "A portion of activated sludge is recycled to the aeration tank as an inoculum, maintaining an active microbial population for biological treatment.",
+    "LearningObjective": "Explain the function of recycling a fraction of activated sludge.",
+    "SyllabusUnit": "Biology U8: microbes in human welfare",
+    "IndependentSolution": "Returning live flocs replenishes the microbial community treating incoming organic matter.",
+    "DistractorReview": {
+      "A": "Correct: recycled sludge supplies active microorganisms.",
+      "B": "The returned material is not drinking water.",
+      "C": "Screening does not remove all dissolved salts.",
+      "D": "Biological treatment depends on microbial participation."
+    },
+    "DistinctObjectiveEvidence": "Unlike q_micro_pyq_3 BOD decrease; tests the process purpose of the recycled sludge stream.",
+    "ProposedAssessmentIDs": [
+      "asmt_microbes_core"
+    ],
+    "ExamScope": "NEET_ONLY_DRAFT",
+    "JeeSundayEligible": false,
+    "Provenance": "New AI-assisted original PREPVIA question authored on 23 Dec 2026 for 7E with new scenario and distractors; no claimed historical exam locator. Not a rights grant.",
+    "SupportingBasis": "NMC NEET UG 2026 Biology U8: microbes in human welfare; manifest-verified MicrobesChapterData.kt canonical concept (read-only).",
+    "FingerprintSHA256": "dc57eb73e6df961f984d10ad8b8f99d0c669149b4516b7933a196bd39990d218",
+    "CorrectKey": "A",
+    "AttributionStatus": "ORIGINAL_AI_ASSISTED_DRAFT_NOT_PYQ",
+    "RightsClearance": "PENDING_OWNER_ORIGIN_AND_RIGHTS_DISPOSITION",
+    "IndependentTeacherApproval": false,
+    "AcademicReleaseApproval": false,
+    "EligibilityAuthorized": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ReplacesQuestionID": null,
+    "Status": "NEW_ORIGINAL_DRAFT_PENDING_CTO_REVIEW",
+    "SourceConceptPath": "app/src/main/java/com/example/data/seed/MicrobesChapterData.kt"
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_micro_007",
+    "ChapterID": "chap_microbes",
+    "ConceptID": "c_biogas_production_methanogens",
+    "QuestionType": "mcq",
+    "Difficulty": "Medium",
+    "Prompt": "A textbook gas-mixture model contains 60 volume units of methane, 35 of carbon dioxide and 5 of other gases. What fraction of the mixture by volume is methane, assuming the listed units sum to the whole?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "35%",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "60%",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "65%",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "95%",
+        "Correct": false
+      }
+    ],
+    "Explanation": "The total volume is 60 + 35 + 5 = 100 units. Methane accounts for 60 of those units, or 60%. The numbers are synthetic model values, not a universal biogas composition.",
+    "LearningObjective": "Calculate methane's volume share in an illustrative biogas mixture.",
+    "SyllabusUnit": "Biology U8: microbes in human welfare",
+    "IndependentSolution": "Divide the stated methane volume by total volume, 60/100, and multiply by 100.",
+    "DistractorReview": {
+      "A": "This is the carbon dioxide share.",
+      "B": "Correct: methane accounts for 60% of the model.",
+      "C": "Adds the unspecified other-gas share to methane.",
+      "D": "Adds methane and carbon dioxide shares."
+    },
+    "DistinctObjectiveEvidence": "Unlike q_micro_pyq_4 methanogen habitat or anaerobic conditions; tests composition arithmetic.",
+    "ProposedAssessmentIDs": [
+      "asmt_microbes_core"
+    ],
+    "ExamScope": "NEET_ONLY_DRAFT",
+    "JeeSundayEligible": false,
+    "Provenance": "New AI-assisted original PREPVIA question authored on 23 Dec 2026 for 7E with new scenario and distractors; no claimed historical exam locator. Not a rights grant.",
+    "SupportingBasis": "NMC NEET UG 2026 Biology U8: microbes in human welfare; manifest-verified MicrobesChapterData.kt canonical concept (read-only).",
+    "FingerprintSHA256": "32c41785f971be6f812c7560dba7ad9ff1a1e4dbfb38b443cdfefaa3043f7806",
+    "CorrectKey": "B",
+    "AttributionStatus": "ORIGINAL_AI_ASSISTED_DRAFT_NOT_PYQ",
+    "RightsClearance": "PENDING_OWNER_ORIGIN_AND_RIGHTS_DISPOSITION",
+    "IndependentTeacherApproval": false,
+    "AcademicReleaseApproval": false,
+    "EligibilityAuthorized": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ReplacesQuestionID": null,
+    "Status": "NEW_ORIGINAL_DRAFT_PENDING_CTO_REVIEW",
+    "SourceConceptPath": "app/src/main/java/com/example/data/seed/MicrobesChapterData.kt"
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_micro_008",
+    "ChapterID": "chap_microbes",
+    "ConceptID": "c_biogas_production_methanogens",
+    "QuestionType": "mcq",
+    "Difficulty": "Easy",
+    "Prompt": "A conceptual biogas flowchart has a gaseous output and a separate residual slurry after organic matter is processed. Which agricultural use is commonly associated with the digested slurry when suitably managed?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Source of pure oxygen for aeration",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Replacement for all sunlight during photosynthesis",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Organic manure supplying nutrients to soil",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "A source of synthetic plastic polymer",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Digested organic slurry can retain nutrients and organic matter and is commonly used as manure when appropriately managed. It is distinct from the gaseous energy product.",
+    "LearningObjective": "Distinguish the useful organic residue from the gaseous output of biogas production.",
+    "SyllabusUnit": "Biology U8: microbes in human welfare",
+    "IndependentSolution": "The residual slurry is nutrient-containing organic material rather than gas or manufactured polymer.",
+    "DistractorReview": {
+      "A": "It is not a pure oxygen source.",
+      "B": "Manure does not replace light.",
+      "C": "Correct: the residue can serve as organic manure.",
+      "D": "It is not synthetic plastic."
+    },
+    "DistinctObjectiveEvidence": "Distinct from q_micro_pyq_4 and the preceding gas composition calculation; concerns reuse of the residue.",
+    "ProposedAssessmentIDs": [
+      "asmt_microbes_core"
+    ],
+    "ExamScope": "NEET_ONLY_DRAFT",
+    "JeeSundayEligible": false,
+    "Provenance": "New AI-assisted original PREPVIA question authored on 23 Dec 2026 for 7E with new scenario and distractors; no claimed historical exam locator. Not a rights grant.",
+    "SupportingBasis": "NMC NEET UG 2026 Biology U8: microbes in human welfare; manifest-verified MicrobesChapterData.kt canonical concept (read-only).",
+    "FingerprintSHA256": "b61ba3e3185dc8f94e731f1d0b5bc1e4777c9358438f4dbf3ed706bb8e7b948b",
+    "CorrectKey": "C",
+    "AttributionStatus": "ORIGINAL_AI_ASSISTED_DRAFT_NOT_PYQ",
+    "RightsClearance": "PENDING_OWNER_ORIGIN_AND_RIGHTS_DISPOSITION",
+    "IndependentTeacherApproval": false,
+    "AcademicReleaseApproval": false,
+    "EligibilityAuthorized": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ReplacesQuestionID": null,
+    "Status": "NEW_ORIGINAL_DRAFT_PENDING_CTO_REVIEW",
+    "SourceConceptPath": "app/src/main/java/com/example/data/seed/MicrobesChapterData.kt"
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_micro_009",
+    "ChapterID": "chap_microbes",
+    "ConceptID": "c_biocontrol_biofertilizers",
+    "QuestionType": "mcq",
+    "Difficulty": "Medium",
+    "Prompt": "A classroom comparison shows a root-zone fungus limiting the growth of a plant-pathogenic fungus. Which textbook biocontrol example best fits the beneficial organism?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Trichoderma",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Plasmodium",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Wuchereria",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Rhinovirus",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Certain Trichoderma fungi are used as biological control agents against plant pathogens, including fungi in the root environment.",
+    "LearningObjective": "Identify a fungal biocontrol agent from its antagonism toward plant pathogens.",
+    "SyllabusUnit": "Biology U8: microbes in human welfare",
+    "IndependentSolution": "The role described is an antagonistic beneficial fungus; Trichoderma is the textbook example.",
+    "DistractorReview": {
+      "A": "Correct: Trichoderma is a fungal biocontrol example.",
+      "B": "Plasmodium is a protozoan parasite, not this fungal agent.",
+      "C": "Wuchereria is a parasitic nematode.",
+      "D": "Rhinovirus is a virus associated with respiratory infection."
+    },
+    "DistinctObjectiveEvidence": "Unlike q_micro_pyq_5 baculovirus insect host range; tests fungal antagonist of plant pathogens.",
+    "ProposedAssessmentIDs": [
+      "asmt_microbes_core"
+    ],
+    "ExamScope": "NEET_ONLY_DRAFT",
+    "JeeSundayEligible": false,
+    "Provenance": "New AI-assisted original PREPVIA question authored on 23 Dec 2026 for 7E with new scenario and distractors; no claimed historical exam locator. Not a rights grant.",
+    "SupportingBasis": "NMC NEET UG 2026 Biology U8: microbes in human welfare; manifest-verified MicrobesChapterData.kt canonical concept (read-only).",
+    "FingerprintSHA256": "ab7040907aadc8dc0f238349ecd1c52b55b3e6f367e90327077e220e38385f3e",
+    "CorrectKey": "A",
+    "AttributionStatus": "ORIGINAL_AI_ASSISTED_DRAFT_NOT_PYQ",
+    "RightsClearance": "PENDING_OWNER_ORIGIN_AND_RIGHTS_DISPOSITION",
+    "IndependentTeacherApproval": false,
+    "AcademicReleaseApproval": false,
+    "EligibilityAuthorized": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ReplacesQuestionID": null,
+    "Status": "NEW_ORIGINAL_DRAFT_PENDING_CTO_REVIEW",
+    "SourceConceptPath": "app/src/main/java/com/example/data/seed/MicrobesChapterData.kt"
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_micro_010",
+    "ChapterID": "chap_microbes",
+    "ConceptID": "c_biocontrol_biofertilizers",
+    "QuestionType": "mcq",
+    "Difficulty": "Medium",
+    "Prompt": "Two otherwise comparable plant-root models differ in whether roots are associated with a beneficial mycorrhizal fungus. In nutrient-poor soil, which benefit is most directly associated with the fungal partner's extended hyphal network?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Conversion of all root cells into spores",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Replacement of the plant's chlorophyll",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Transport of oxygen exclusively to leaf stomata",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Improved access to mineral nutrients such as phosphorus",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Mycorrhizal fungal hyphae extend the soil volume explored by the root-fungus association and can increase mineral uptake, particularly phosphorus. The plant supplies carbon compounds to the fungus.",
+    "LearningObjective": "Connect mycorrhizal hyphal extension to mineral acquisition.",
+    "SyllabusUnit": "Biology U8: microbes in human welfare",
+    "IndependentSolution": "The extended absorptive network can access soil phosphorus beyond the root surface.",
+    "DistractorReview": {
+      "A": "The association does not turn root cells into spores.",
+      "B": "The fungus does not replace chlorophyll.",
+      "C": "That is not the direct nutritional function described.",
+      "D": "Correct: improved access to nutrients including phosphorus."
+    },
+    "DistinctObjectiveEvidence": "Distinct from insect-specific baculovirus and Trichoderma antagonism; tests symbiotic nutrition.",
+    "ProposedAssessmentIDs": [
+      "asmt_microbes_core"
+    ],
+    "ExamScope": "NEET_ONLY_DRAFT",
+    "JeeSundayEligible": false,
+    "Provenance": "New AI-assisted original PREPVIA question authored on 23 Dec 2026 for 7E with new scenario and distractors; no claimed historical exam locator. Not a rights grant.",
+    "SupportingBasis": "NMC NEET UG 2026 Biology U8: microbes in human welfare; manifest-verified MicrobesChapterData.kt canonical concept (read-only).",
+    "FingerprintSHA256": "de5b8d99da6b4da6d4871726a4ef0d623a4dd5cd872de95ad5a40cb13dac22bc",
+    "CorrectKey": "D",
+    "AttributionStatus": "ORIGINAL_AI_ASSISTED_DRAFT_NOT_PYQ",
+    "RightsClearance": "PENDING_OWNER_ORIGIN_AND_RIGHTS_DISPOSITION",
+    "IndependentTeacherApproval": false,
+    "AcademicReleaseApproval": false,
+    "EligibilityAuthorized": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ReplacesQuestionID": null,
+    "Status": "NEW_ORIGINAL_DRAFT_PENDING_CTO_REVIEW",
+    "SourceConceptPath": "app/src/main/java/com/example/data/seed/MicrobesChapterData.kt"
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_plant_001",
+    "ChapterID": "chap_plant_king",
+    "ConceptID": "c_algae_classes_pigments",
+    "QuestionType": "mcq",
+    "Difficulty": "Medium",
+    "Prompt": "A simplified pigment analysis of an algal sample detects chlorophyll a and chlorophyll b as its characteristic chlorophylls. Among the three major textbook algal classes, which class best matches that profile?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Phaeophyceae",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Rhodophyceae",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Chlorophyceae",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "All three have chlorophyll b as their characteristic accessory chlorophyll",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Green algae in Chlorophyceae characteristically contain chlorophyll a and b. Brown algae have chlorophyll a and c, and red algae characteristically have chlorophyll a and d in the textbook classification.",
+    "LearningObjective": "Classify green algae using their characteristic chlorophyll complement.",
+    "SyllabusUnit": "Biology U1: salient features of plant groups",
+    "IndependentSolution": "Chlorophyll b alongside chlorophyll a best supports Chlorophyceae among the specified groups.",
+    "DistractorReview": {
+      "A": "Brown algae characteristically contain a and c.",
+      "B": "Red algae have a distinct pigment complement.",
+      "C": "Correct: green algae have a and b.",
+      "D": "The three groups do not share this characteristic complement."
+    },
+    "DistinctObjectiveEvidence": "Unlike q_plant_king_1 reserve-polysaccharide structure and q_b1_pigm_1 chief photosynthetic pigment; classifies by diagnostic combination.",
+    "ProposedAssessmentIDs": [
+      "asmt_plant_kingdom_core"
+    ],
+    "ExamScope": "NEET_ONLY_DRAFT",
+    "JeeSundayEligible": false,
+    "Provenance": "New AI-assisted original PREPVIA question authored on 23 Dec 2026 for 7E with new scenario and distractors; no claimed historical exam locator. Not a rights grant.",
+    "SupportingBasis": "NMC NEET UG 2026 Biology U1: salient features of plant groups; manifest-verified PlantKingdomChapterData.kt canonical concept (read-only).",
+    "FingerprintSHA256": "c424203314edd36031d39dad75322d2be8dd57e1a506d3a899e5ca0863d51857",
+    "CorrectKey": "C",
+    "AttributionStatus": "ORIGINAL_AI_ASSISTED_DRAFT_NOT_PYQ",
+    "RightsClearance": "PENDING_OWNER_ORIGIN_AND_RIGHTS_DISPOSITION",
+    "IndependentTeacherApproval": false,
+    "AcademicReleaseApproval": false,
+    "EligibilityAuthorized": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ReplacesQuestionID": null,
+    "Status": "NEW_ORIGINAL_DRAFT_PENDING_CTO_REVIEW",
+    "SourceConceptPath": "app/src/main/java/com/example/data/seed/PlantKingdomChapterData.kt"
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_plant_002",
+    "ChapterID": "chap_plant_king",
+    "ConceptID": "c_algae_classes_pigments",
+    "QuestionType": "mcq",
+    "Difficulty": "Medium",
+    "Prompt": "A brown-algal model has chlorophylls that appear masked by a dominant brownish accessory pigment. Which pigment principally accounts for this characteristic colour?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Phycoerythrin",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Fucoxanthin",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Anthocyanin",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Haemoglobin",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Fucoxanthin, a xanthophyll pigment, contributes the typical brown colour of brown algae in addition to their chlorophylls.",
+    "LearningObjective": "Identify the accessory pigment responsible for brown-algal colour.",
+    "SyllabusUnit": "Biology U1: salient features of plant groups",
+    "IndependentSolution": "The brownish accessory pigment characteristic of Phaeophyceae is fucoxanthin.",
+    "DistractorReview": {
+      "A": "Phycoerythrin is associated with red algae.",
+      "B": "Correct: fucoxanthin is a xanthophyll contributing brown colour.",
+      "C": "Anthocyanins are not the characteristic brown-algal pigment.",
+      "D": "Haemoglobin is not the characteristic algal photosynthetic pigment."
+    },
+    "DistinctObjectiveEvidence": "Distinct from green-algal chlorophyll combination and accepted red-algal reserve material.",
+    "ProposedAssessmentIDs": [
+      "asmt_plant_kingdom_core"
+    ],
+    "ExamScope": "NEET_ONLY_DRAFT",
+    "JeeSundayEligible": false,
+    "Provenance": "New AI-assisted original PREPVIA question authored on 23 Dec 2026 for 7E with new scenario and distractors; no claimed historical exam locator. Not a rights grant.",
+    "SupportingBasis": "NMC NEET UG 2026 Biology U1: salient features of plant groups; manifest-verified PlantKingdomChapterData.kt canonical concept (read-only).",
+    "FingerprintSHA256": "868409f75d2ebee9b0d565e5cb8c3ec5473cc64635134a4f424b357027650c94",
+    "CorrectKey": "B",
+    "AttributionStatus": "ORIGINAL_AI_ASSISTED_DRAFT_NOT_PYQ",
+    "RightsClearance": "PENDING_OWNER_ORIGIN_AND_RIGHTS_DISPOSITION",
+    "IndependentTeacherApproval": false,
+    "AcademicReleaseApproval": false,
+    "EligibilityAuthorized": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ReplacesQuestionID": null,
+    "Status": "NEW_ORIGINAL_DRAFT_PENDING_CTO_REVIEW",
+    "SourceConceptPath": "app/src/main/java/com/example/data/seed/PlantKingdomChapterData.kt"
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_plant_003",
+    "ChapterID": "chap_plant_king",
+    "ConceptID": "c_algae_classes_pigments",
+    "QuestionType": "mcq",
+    "Difficulty": "Medium",
+    "Prompt": "A table compares reproductive cells of textbook green, brown and red algal groups. The red-algal entry has a blank for flagella. Which statement should complete that entry?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "All reproductive cells have two flagella",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Only the vegetative cells carry flagella",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Male gametes must carry four flagella",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Motile flagellated stages are absent",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Red algae characteristically lack flagellated cells, including in sexual reproduction. This distinguishes them from algal groups containing motile stages.",
+    "LearningObjective": "Recognise the absence of flagellated stages in red algae.",
+    "SyllabusUnit": "Biology U1: salient features of plant groups",
+    "IndependentSolution": "Rhodophyceae lack flagellated reproductive cells; a flagellar count is therefore not applicable.",
+    "DistractorReview": {
+      "A": "Red algae lack flagellated reproductive cells.",
+      "B": "Vegetative red algal cells do not introduce a flagellated stage.",
+      "C": "Male gametes are nonmotile in this respect.",
+      "D": "Correct: flagellated stages are absent."
+    },
+    "DistinctObjectiveEvidence": "Unlike q_plant_king_1 floridean starch, tests a reproductive structural characteristic, not life-cycle pattern matching.",
+    "ProposedAssessmentIDs": [
+      "asmt_plant_kingdom_core"
+    ],
+    "ExamScope": "NEET_ONLY_DRAFT",
+    "JeeSundayEligible": false,
+    "Provenance": "New AI-assisted original PREPVIA question authored on 23 Dec 2026 for 7E with new scenario and distractors; no claimed historical exam locator. Not a rights grant.",
+    "SupportingBasis": "NMC NEET UG 2026 Biology U1: salient features of plant groups; manifest-verified PlantKingdomChapterData.kt canonical concept (read-only).",
+    "FingerprintSHA256": "b0580984575075afa2f5110250d5dfd676d596958e1a7250b987b93ebc52b217",
+    "CorrectKey": "D",
+    "AttributionStatus": "ORIGINAL_AI_ASSISTED_DRAFT_NOT_PYQ",
+    "RightsClearance": "PENDING_OWNER_ORIGIN_AND_RIGHTS_DISPOSITION",
+    "IndependentTeacherApproval": false,
+    "AcademicReleaseApproval": false,
+    "EligibilityAuthorized": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ReplacesQuestionID": null,
+    "Status": "NEW_ORIGINAL_DRAFT_PENDING_CTO_REVIEW",
+    "SourceConceptPath": "app/src/main/java/com/example/data/seed/PlantKingdomChapterData.kt"
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_plant_004",
+    "ChapterID": "chap_plant_king",
+    "ConceptID": "c_bryophytes_mosses_liverworts",
+    "QuestionType": "mcq",
+    "Difficulty": "Easy",
+    "Prompt": "A model moss gametophyte is anchored by slender rhizoids rather than true roots. Which statement correctly describes those structures?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "They contain fully developed xylem and phloem like vascular roots",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "They help anchor the plant but are not true vascular roots",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "They are seeds enclosed in an ovary",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "They are pollen tubes carrying male gametes",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Moss gametophytes are attached by rhizoids. Bryophytes lack true vascular roots; rhizoids provide anchorage and may assist absorption.",
+    "LearningObjective": "Distinguish bryophyte anchoring structures from vascular roots.",
+    "SyllabusUnit": "Biology U1: salient features of plant groups",
+    "IndependentSolution": "Rhizoids are the attachment structures of nonvascular bryophytes, rather than true roots with vascular tissues.",
+    "DistractorReview": {
+      "A": "They do not have true root vascular organisation.",
+      "B": "Correct: rhizoids are not true roots.",
+      "C": "Bryophytes do not form seeds in ovaries.",
+      "D": "Rhizoids are not pollen tubes."
+    },
+    "DistinctObjectiveEvidence": "Unlike q_plant_king_2 gemmae reproduction; tests vegetative structure and anchorage.",
+    "ProposedAssessmentIDs": [
+      "asmt_plant_kingdom_core"
+    ],
+    "ExamScope": "NEET_ONLY_DRAFT",
+    "JeeSundayEligible": false,
+    "Provenance": "New AI-assisted original PREPVIA question authored on 23 Dec 2026 for 7E with new scenario and distractors; no claimed historical exam locator. Not a rights grant.",
+    "SupportingBasis": "NMC NEET UG 2026 Biology U1: salient features of plant groups; manifest-verified PlantKingdomChapterData.kt canonical concept (read-only).",
+    "FingerprintSHA256": "1d9cf11939b5dd87c8973128858f17cd0d989a934b55103619f1774db98fdf63",
+    "CorrectKey": "B",
+    "AttributionStatus": "ORIGINAL_AI_ASSISTED_DRAFT_NOT_PYQ",
+    "RightsClearance": "PENDING_OWNER_ORIGIN_AND_RIGHTS_DISPOSITION",
+    "IndependentTeacherApproval": false,
+    "AcademicReleaseApproval": false,
+    "EligibilityAuthorized": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ReplacesQuestionID": null,
+    "Status": "NEW_ORIGINAL_DRAFT_PENDING_CTO_REVIEW",
+    "SourceConceptPath": "app/src/main/java/com/example/data/seed/PlantKingdomChapterData.kt"
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_plant_005",
+    "ChapterID": "chap_plant_king",
+    "ConceptID": "c_bryophytes_mosses_liverworts",
+    "QuestionType": "mcq",
+    "Difficulty": "Medium",
+    "Prompt": "In a moss diagram, a germinating spore gives rise first to a green branching filamentous stage. Buds on this stage subsequently develop into leafy gametophores. What is this first stage called?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Protonema",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Prothallus of a fern",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Sporangial capsule",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Megasporangium",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Moss spores germinate to form the protonema, commonly a green filamentous stage from which leafy gametophores develop. This differs from a fern prothallus.",
+    "LearningObjective": "Identify the early moss gametophyte stage from its origin and development.",
+    "SyllabusUnit": "Biology U1: salient features of plant groups",
+    "IndependentSolution": "The sequence spore to branching filament to leafy shoots identifies moss protonema.",
+    "DistractorReview": {
+      "A": "Correct: the initial filamentous moss gametophyte stage.",
+      "B": "A prothallus is the fern gametophyte.",
+      "C": "A capsule is a spore-producing part of the moss sporophyte.",
+      "D": "A megasporangium produces megaspores and is not the moss filament."
+    },
+    "DistinctObjectiveEvidence": "Unlike q_plant_king_2 gemmae; asks spore-derived moss development, not general algal life-cycle patterns.",
+    "ProposedAssessmentIDs": [
+      "asmt_plant_kingdom_core"
+    ],
+    "ExamScope": "NEET_ONLY_DRAFT",
+    "JeeSundayEligible": false,
+    "Provenance": "New AI-assisted original PREPVIA question authored on 23 Dec 2026 for 7E with new scenario and distractors; no claimed historical exam locator. Not a rights grant.",
+    "SupportingBasis": "NMC NEET UG 2026 Biology U1: salient features of plant groups; manifest-verified PlantKingdomChapterData.kt canonical concept (read-only).",
+    "FingerprintSHA256": "96a9ffb13bb00ce85246fa0ffbeec96bd574d0054772895679503e26b9d4827a",
+    "CorrectKey": "A",
+    "AttributionStatus": "ORIGINAL_AI_ASSISTED_DRAFT_NOT_PYQ",
+    "RightsClearance": "PENDING_OWNER_ORIGIN_AND_RIGHTS_DISPOSITION",
+    "IndependentTeacherApproval": false,
+    "AcademicReleaseApproval": false,
+    "EligibilityAuthorized": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ReplacesQuestionID": null,
+    "Status": "NEW_ORIGINAL_DRAFT_PENDING_CTO_REVIEW",
+    "SourceConceptPath": "app/src/main/java/com/example/data/seed/PlantKingdomChapterData.kt"
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_plant_006",
+    "ChapterID": "chap_plant_king",
+    "ConceptID": "c_pteridophytes_heterospory",
+    "QuestionType": "mcq",
+    "Difficulty": "Medium",
+    "Prompt": "A terrestrial plant model has true roots, stems and leaves with xylem and phloem, but reproduces using spores rather than seeds. Which textbook group is the best match among the choices?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Bryophytes",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Gymnosperms",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Pteridophytes",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Angiosperms",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Pteridophytes are vascular plants that reproduce by spores instead of forming seeds. The combination of vascular organs and absence of seeds distinguishes them from bryophytes and seed plants.",
+    "LearningObjective": "Classify a vascular spore-bearing plant from structural and reproductive traits.",
+    "SyllabusUnit": "Biology U1: salient features of plant groups",
+    "IndependentSolution": "Presence of vascular tissues excludes bryophytes; absence of seeds excludes gymnosperms and angiosperms.",
+    "DistractorReview": {
+      "A": "Bryophytes lack true vascular organs.",
+      "B": "Gymnosperms produce seeds.",
+      "C": "Correct: pteridophytes are vascular spore-bearing plants.",
+      "D": "Angiosperms form seeds enclosed within fruits."
+    },
+    "DistinctObjectiveEvidence": "Unlike q_plant_king_3 heterosporous species pair; tests group-level vascular and reproductive traits.",
+    "ProposedAssessmentIDs": [
+      "asmt_plant_kingdom_core"
+    ],
+    "ExamScope": "NEET_ONLY_DRAFT",
+    "JeeSundayEligible": false,
+    "Provenance": "New AI-assisted original PREPVIA question authored on 23 Dec 2026 for 7E with new scenario and distractors; no claimed historical exam locator. Not a rights grant.",
+    "SupportingBasis": "NMC NEET UG 2026 Biology U1: salient features of plant groups; manifest-verified PlantKingdomChapterData.kt canonical concept (read-only).",
+    "FingerprintSHA256": "a901f80f4c42018b4619f7bb208d20d1b4770803dfad15f96576fdfef541cc95",
+    "CorrectKey": "C",
+    "AttributionStatus": "ORIGINAL_AI_ASSISTED_DRAFT_NOT_PYQ",
+    "RightsClearance": "PENDING_OWNER_ORIGIN_AND_RIGHTS_DISPOSITION",
+    "IndependentTeacherApproval": false,
+    "AcademicReleaseApproval": false,
+    "EligibilityAuthorized": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ReplacesQuestionID": null,
+    "Status": "NEW_ORIGINAL_DRAFT_PENDING_CTO_REVIEW",
+    "SourceConceptPath": "app/src/main/java/com/example/data/seed/PlantKingdomChapterData.kt"
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_plant_007",
+    "ChapterID": "chap_plant_king",
+    "ConceptID": "c_pteridophytes_heterospory",
+    "QuestionType": "mcq",
+    "Difficulty": "Medium",
+    "Prompt": "A diagram of a typical homosporous fern shows a small independent green gametophyte bearing sex organs after the spore germinates. Which term identifies this structure?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Moss protonema",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Prothallus",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Conifer seed cone",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Angiosperm embryo sac enclosed in an ovule",
+        "Correct": false
+      }
+    ],
+    "Explanation": "The gametophyte of a typical homosporous fern is called a prothallus. It commonly bears antheridia and archegonia and develops from a germinating spore.",
+    "LearningObjective": "Identify the typical fern gametophyte stage.",
+    "SyllabusUnit": "Biology U1: salient features of plant groups",
+    "IndependentSolution": "A free-living fern gametophyte bearing sex organs is the prothallus.",
+    "DistractorReview": {
+      "A": "Protonema is characteristic of moss spore development.",
+      "B": "Correct: a fern gametophyte is a prothallus.",
+      "C": "A cone belongs to gymnosperms.",
+      "D": "An angiosperm embryo sac is located within an ovule."
+    },
+    "DistinctObjectiveEvidence": "Unlike heterospory identification and moss protonema; concerns the gametophyte of a fern.",
+    "ProposedAssessmentIDs": [
+      "asmt_plant_kingdom_core"
+    ],
+    "ExamScope": "NEET_ONLY_DRAFT",
+    "JeeSundayEligible": false,
+    "Provenance": "New AI-assisted original PREPVIA question authored on 23 Dec 2026 for 7E with new scenario and distractors; no claimed historical exam locator. Not a rights grant.",
+    "SupportingBasis": "NMC NEET UG 2026 Biology U1: salient features of plant groups; manifest-verified PlantKingdomChapterData.kt canonical concept (read-only).",
+    "FingerprintSHA256": "363405f635e4bc7fb3787b218deb1e36f5b15055cb3798ed8b121d2337d06c4c",
+    "CorrectKey": "B",
+    "AttributionStatus": "ORIGINAL_AI_ASSISTED_DRAFT_NOT_PYQ",
+    "RightsClearance": "PENDING_OWNER_ORIGIN_AND_RIGHTS_DISPOSITION",
+    "IndependentTeacherApproval": false,
+    "AcademicReleaseApproval": false,
+    "EligibilityAuthorized": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ReplacesQuestionID": null,
+    "Status": "NEW_ORIGINAL_DRAFT_PENDING_CTO_REVIEW",
+    "SourceConceptPath": "app/src/main/java/com/example/data/seed/PlantKingdomChapterData.kt"
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_plant_008",
+    "ChapterID": "chap_plant_king",
+    "ConceptID": "c_pteridophytes_heterospory",
+    "QuestionType": "mcq",
+    "Difficulty": "Easy",
+    "Prompt": "A mature fern leaf is illustrated with small clusters of sporangia on its lower surface. What is the collective name for each cluster?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Gemma cup",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Pollen sac",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Rhizoid bundle",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Sorus",
+        "Correct": true
+      }
+    ],
+    "Explanation": "A sorus is a cluster of sporangia, commonly found on fern fertile fronds. Sporangia produce spores.",
+    "LearningObjective": "Recognise a sorus as a cluster of fern sporangia.",
+    "SyllabusUnit": "Biology U1: salient features of plant groups",
+    "IndependentSolution": "The observed clusters are sori, not separate gametophyte structures or pollen organs.",
+    "DistractorReview": {
+      "A": "Gemma cups are associated with liverwort vegetative reproduction.",
+      "B": "Pollen sacs occur in seed plants.",
+      "C": "Rhizoids serve anchorage.",
+      "D": "Correct: each cluster is a sorus."
+    },
+    "DistinctObjectiveEvidence": "Distinct from q_plant_king_3 heterospory and sibling fern gametophyte identity; tests sporophyte structure.",
+    "ProposedAssessmentIDs": [
+      "asmt_plant_kingdom_core"
+    ],
+    "ExamScope": "NEET_ONLY_DRAFT",
+    "JeeSundayEligible": false,
+    "Provenance": "New AI-assisted original PREPVIA question authored on 23 Dec 2026 for 7E with new scenario and distractors; no claimed historical exam locator. Not a rights grant.",
+    "SupportingBasis": "NMC NEET UG 2026 Biology U1: salient features of plant groups; manifest-verified PlantKingdomChapterData.kt canonical concept (read-only).",
+    "FingerprintSHA256": "0e736b92a67c0da9f4693509a272f59bb345ff187a2964ab385df15dcbf95329",
+    "CorrectKey": "D",
+    "AttributionStatus": "ORIGINAL_AI_ASSISTED_DRAFT_NOT_PYQ",
+    "RightsClearance": "PENDING_OWNER_ORIGIN_AND_RIGHTS_DISPOSITION",
+    "IndependentTeacherApproval": false,
+    "AcademicReleaseApproval": false,
+    "EligibilityAuthorized": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ReplacesQuestionID": null,
+    "Status": "NEW_ORIGINAL_DRAFT_PENDING_CTO_REVIEW",
+    "SourceConceptPath": "app/src/main/java/com/example/data/seed/PlantKingdomChapterData.kt"
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_plant_009",
+    "ChapterID": "chap_plant_king",
+    "ConceptID": "c_gymnosperms_conifers_cycas",
+    "QuestionType": "mcq",
+    "Difficulty": "Medium",
+    "Prompt": "A model reproductive shoot bears ovules on cone scales without an enclosing ovary. After fertilization the seeds remain unenclosed by a fruit. Which feature identifies this as a gymnosperm model?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Production of spores by a moss capsule",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Complete lack of vascular tissue",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Ovules not enclosed within an ovary",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Formation of a fruit wall from an ovary",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Gymnosperms have ovules that are not enclosed by an ovary; their seeds are not enclosed in fruits. The term naked seed refers to absence of ovary enclosure, not necessarily exposure to open air.",
+    "LearningObjective": "Distinguish gymnosperm ovule and seed enclosure from angiosperms.",
+    "SyllabusUnit": "Biology U1: salient features of plant groups",
+    "IndependentSolution": "The presence of ovules without an enclosing ovary identifies the defining seed-plant distinction.",
+    "DistractorReview": {
+      "A": "Mosses do not form ovules.",
+      "B": "Gymnosperms are vascular plants.",
+      "C": "Correct: absence of an enclosing ovary.",
+      "D": "Fruit development from an ovary is an angiosperm feature."
+    },
+    "DistinctObjectiveEvidence": "Unlike q_plant_king_4 nutritive female gametophyte ploidy; assesses ovule enclosure.",
+    "ProposedAssessmentIDs": [
+      "asmt_plant_kingdom_core"
+    ],
+    "ExamScope": "NEET_ONLY_DRAFT",
+    "JeeSundayEligible": false,
+    "Provenance": "New AI-assisted original PREPVIA question authored on 23 Dec 2026 for 7E with new scenario and distractors; no claimed historical exam locator. Not a rights grant.",
+    "SupportingBasis": "NMC NEET UG 2026 Biology U1: salient features of plant groups; manifest-verified PlantKingdomChapterData.kt canonical concept (read-only).",
+    "FingerprintSHA256": "07df0eaed86b8a3aa839ff96612d234ffc7f0beb53929024b0e4a632cc0180ce",
+    "CorrectKey": "C",
+    "AttributionStatus": "ORIGINAL_AI_ASSISTED_DRAFT_NOT_PYQ",
+    "RightsClearance": "PENDING_OWNER_ORIGIN_AND_RIGHTS_DISPOSITION",
+    "IndependentTeacherApproval": false,
+    "AcademicReleaseApproval": false,
+    "EligibilityAuthorized": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ReplacesQuestionID": null,
+    "Status": "NEW_ORIGINAL_DRAFT_PENDING_CTO_REVIEW",
+    "SourceConceptPath": "app/src/main/java/com/example/data/seed/PlantKingdomChapterData.kt"
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_plant_010",
+    "ChapterID": "chap_plant_king",
+    "ConceptID": "c_gymnosperms_conifers_cycas",
+    "QuestionType": "mcq",
+    "Difficulty": "Medium",
+    "Prompt": "A Cycas root diagram shows specialized coral-like roots associated with nitrogen-fixing cyanobacteria. Which name best identifies this root type?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Coralloid roots",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Pneumatophores",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Haustorial roots",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Prop roots",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Cycas develops coralloid roots associated with symbiotic nitrogen-fixing cyanobacteria. They are distinctive specialized roots of this gymnosperm.",
+    "LearningObjective": "Identify Cycas coralloid roots from structure and symbiotic association.",
+    "SyllabusUnit": "Biology U1: salient features of plant groups",
+    "IndependentSolution": "Coral-like root form and cyanobacterial association indicate coralloid roots.",
+    "DistractorReview": {
+      "A": "Correct: characteristic Cycas specialized roots.",
+      "B": "Pneumatophores are respiratory roots in certain waterlogged environments.",
+      "C": "Haustoria obtain resources from a host.",
+      "D": "Prop roots provide mechanical support."
+    },
+    "DistinctObjectiveEvidence": "Unlike q_plant_king_4 Pinus nutritive tissue and sibling ovule enclosure; assesses a characteristic Cycas root.",
+    "ProposedAssessmentIDs": [
+      "asmt_plant_kingdom_core"
+    ],
+    "ExamScope": "NEET_ONLY_DRAFT",
+    "JeeSundayEligible": false,
+    "Provenance": "New AI-assisted original PREPVIA question authored on 23 Dec 2026 for 7E with new scenario and distractors; no claimed historical exam locator. Not a rights grant.",
+    "SupportingBasis": "NMC NEET UG 2026 Biology U1: salient features of plant groups; manifest-verified PlantKingdomChapterData.kt canonical concept (read-only).",
+    "FingerprintSHA256": "4c3726e521698117a59d6a95124d030c07f84b7e7b78e494e29f83318092b3d7",
+    "CorrectKey": "A",
+    "AttributionStatus": "ORIGINAL_AI_ASSISTED_DRAFT_NOT_PYQ",
+    "RightsClearance": "PENDING_OWNER_ORIGIN_AND_RIGHTS_DISPOSITION",
+    "IndependentTeacherApproval": false,
+    "AcademicReleaseApproval": false,
+    "EligibilityAuthorized": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ReplacesQuestionID": null,
+    "Status": "NEW_ORIGINAL_DRAFT_PENDING_CTO_REVIEW",
+    "SourceConceptPath": "app/src/main/java/com/example/data/seed/PlantKingdomChapterData.kt"
+  }
+]

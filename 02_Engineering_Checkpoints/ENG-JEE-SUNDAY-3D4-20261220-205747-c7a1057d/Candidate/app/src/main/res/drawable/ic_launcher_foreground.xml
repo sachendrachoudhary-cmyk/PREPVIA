@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Drop Shadow Accent -->
+    <path
+        android:pathData="M38,40 L46,40 L46,80 L38,80 Z"
+        android:fillColor="#33000000" />
+
+    <!-- Academic Cap / Apex Chevron -->
+    <path
+        android:pathData="M54,27 L78,39 L54,51 L30,39 Z"
+        android:fillColor="#FBBF24" />
+
+    <!-- Primary 'P' Monogram Stem (Prepvia) -->
+    <path
+        android:pathData="M38,40 L47,40 L47,78 L38,78 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Primary 'P' Monogram Loop -->
+    <path
+        android:pathData="M47,40 L64,40 C72,40 77,44 77,51 C77,58 72,62 64,62 L47,62 Z M47,46 L62,46 C66,46 69,48 69,51 C69,54 66,56 62,56 L47,56 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Scientific Spark / Knowledge Star (NEET & JEE Apex) -->
+    <path
+        android:pathData="M78,28 L80,33 L85,35 L80,37 L78,42 L76,37 L71,35 L76,33 Z"
+        android:fillColor="#FBBF24" />
+
+    <!-- Base underline / foundation bar -->
+    <path
+        android:pathData="M34,81 L74,81 L74,84 L34,84 Z"
+        android:fillColor="#E0E7FF" />
+</vector>

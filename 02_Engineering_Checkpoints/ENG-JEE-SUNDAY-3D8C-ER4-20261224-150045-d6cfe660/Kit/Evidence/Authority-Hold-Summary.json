@@ -1,0 +1,29 @@
+{
+  "DistinctLogicalLineages": 342,
+  "ER3KitManifestSHA256": "F0FD5ABDE807FE07073083CF7401AF2E6F851C1DB9A911BFC6B978C9C2DB816C",
+  "GateClosures": 0,
+  "GateCount": 9,
+  "GateEdges": 11,
+  "GrantedDecisionCounts": {
+    "AcademicReleaseApproved": 0,
+    "EligibilityAuthorized": 0,
+    "ExactPYQLabelAuthorized": 0,
+    "IndependentTeacherApproved": 0,
+    "OriginDecisionGranted": 0,
+    "OriginalLabelAuthorized": 0,
+    "RightsCleared": 0,
+    "ScopeDecisionGranted": 0
+  },
+  "HistoricalClaimsCarried": 150,
+  "HistoricalWithoutClaim": 101,
+  "NewCapacityCredited": 0,
+  "Prior7PManifestSHA256": "6987D5A7A68DABB4D380F32734D06D90BBA5D000302334A395FB95C4D7FFF491",
+  "VersionEvidenceRecords": 508,
+  "VersionFingerprintsUnique": 508,
+  "VersionPacketSHA256": "81998680695D57F75C307071247F78845B42BDACD2B6EC79CCA5A1D868BBFCD3",
+  "VersionTypeCounts": {
+    "CORRECTION_DRAFT": 166,
+    "HISTORICAL_ORIGINAL": 251,
+    "NEW_ORIGINAL_DRAFT": 91
+  }
+}

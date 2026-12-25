@@ -1,0 +1,20 @@
+{
+  "PreparationOnly": true,
+  "PythonSyntaxFilesChecked": 4,
+  "IndependentDisposableCloneReplays": 2,
+  "EvidenceFilesByteIdentical": 8,
+  "SyntheticScenariosPassedEachRun": 41,
+  "DeferredNativeScenarios": 4,
+  "ManifestPositiveCheck": true,
+  "ManifestNegativeCasesRejected": [
+    "tampered_artifact",
+    "unexpected_extra_file",
+    "wrong_manifest_hash"
+  ],
+  "SourceHashesBeforeAndAfter": 473,
+  "OwnerWindowsVerificationExecuted": false,
+  "OwnerInstalledER3ReceiptLocallyVerified": false,
+  "FreshAndroidTestsExecuted": 0,
+  "PermanentRuntimeImplementation": false,
+  "Limit": "Preparation runs used accepted reference copies and isolated Python model only; owner must pin actual installed receipts and replay the authority chain. No fresh native regression or release."
+}

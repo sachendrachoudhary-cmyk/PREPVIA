@@ -1,0 +1,37 @@
+[
+  {
+    "File": "2022021530.pdf",
+    "SHA256": "375A71E294B979FDBBE3837374ED4293A1F2A2D44E7828A24A466F16A49B0D0D",
+    "Bytes": 5132053,
+    "Exam": "NEET-UG",
+    "Year": 2020,
+    "Code": "E1",
+    "PDFPages": 44,
+    "Language": "Hindi+English; English column inspected",
+    "OfficialURL": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021530.pdf",
+    "OfficialArchivePage": "https://neet.nta.nic.in/document/eng-hindi-set-e1-neet-qp-2020/",
+    "Acquisition": "OWNER_DOWNLOADED_ORIGINAL_FILENAME",
+    "CoverEmbeddedImageSHA256": [
+      "8E03B651D29839BEDDF8000BED87617EB01700006AC81CC1A8298815CD2ADC24"
+    ],
+    "PublisherDigitalSignatureValidated": false
+  },
+  {
+    "File": "2022021555.pdf",
+    "SHA256": "5B6D11DFAA2918E6E638DA7A178CBC41A26573967E76C6D1F0E352D533F715F4",
+    "Bytes": 7913526,
+    "Exam": "NEET-UG",
+    "Year": 2020,
+    "Code": "E1",
+    "PDFPages": 24,
+    "Language": "English",
+    "OfficialURL": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021555.pdf",
+    "OfficialArchivePage": "https://neet.nta.nic.in/document/english-set-e1-neet-qp-2020/",
+    "Acquisition": "OWNER_DOWNLOADED_ORIGINAL_FILENAME",
+    "CoverEmbeddedImageSHA256": [
+      "8F08C72AED427A4E899868B351883305DC31E49B7DCF39C9AEAD2ED70AED0E7A",
+      "8F08C72AED427A4E899868B351883305DC31E49B7DCF39C9AEAD2ED70AED0E7A"
+    ],
+    "PublisherDigitalSignatureValidated": false
+  }
+]

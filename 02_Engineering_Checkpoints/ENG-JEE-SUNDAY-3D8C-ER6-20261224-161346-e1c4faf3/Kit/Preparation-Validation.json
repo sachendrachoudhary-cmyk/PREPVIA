@@ -1,0 +1,24 @@
+{
+  "Checkpoint": "ENG-JEE-SUNDAY.3D.8C.ER6",
+  "Status": "PREPARED_FOR_OWNER_NATIVE_EXECUTION",
+  "AcceptedER5InputsComparedInPreparation": 5,
+  "TrackedSourceHashesVerified": 473,
+  "WhitelistedTestSourcesWritten": 5,
+  "ExactNewMethodNamesMatched": 41,
+  "OriginalCharacterizationIDsMatched": 22,
+  "TargetCountMarkDurationRowsChecked": 31,
+  "LocalCloneInventoryChecks": [
+    478,
+    473
+  ],
+  "UnexpectedSourceNegativeCheckRejected": true,
+  "SyntheticXMLParserChecksPassed": 8,
+  "PythonSyntaxParsed": true,
+  "KotlinCompilationPerformed": false,
+  "AndroidTestsExecuted": 0,
+  "FreshGradleExecuted": false,
+  "OwnerAuthorityReplayRequired": true,
+  "FinalER6CheckpointCreated": false,
+  "Final7QAcceptance": false,
+  "Limits": "Static preparation against reconstructed accepted source and ER5 design; native compilation and execution, Windows owner receipt replay, and actual raw JUnit evidence pending."
+}

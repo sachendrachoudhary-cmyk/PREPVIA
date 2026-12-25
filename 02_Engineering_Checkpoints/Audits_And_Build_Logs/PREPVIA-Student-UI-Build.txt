@@ -1,0 +1,226 @@
+﻿& {
+    $ErrorActionPreference = 'Stop'
+    $repo = Join-Path $env:LOCALAPPDATA 'PREPVIA-D-Git-Staging-20261126-152659-690cf723'
+    $commit = '60fce86a8cbb9f661ee86c446f9016c86245b806'
+    $tree = & git.exe -C $repo rev-parse "$commit^{tree}"
+    if ($LASTEXITCODE -ne 0 -or $tree -cne '113f921be1d39827573702a4ed5b5325e3f1375f') {
+        throw 'The verified complimentary coupon checkpoint was not found in the local PREPVIA repository.'
+    }
+    $activity = 'app/src/main/java/com/example/MainActivity.kt'
+    $portal = 'app/src/main/java/com/example/ui/screens/LearnerPortalScreen.kt'
+    $design = 'app/src/main/java/com/example/ui/screens/PrepviaStudentDesign.kt'
+    $activityBefore = & git.exe -C $repo rev-parse ($commit + ':' + $activity)
+    if ($LASTEXITCODE -ne 0 -or $activityBefore -cne 'fd7ae1172c3e4a6135de2d98aeb31abf32c18b83') {
+        throw 'The activity source does not match the integration preimage.'
+    }
+    $portalBefore = & git.exe -C $repo rev-parse ($commit + ':' + $portal)
+    if ($LASTEXITCODE -ne 0 -or $portalBefore -cne '2e12129adb27042db2639fa0d11480e4a69c5d62') {
+        throw 'The learner portal source does not match the integration preimage.'
+    }
+    Write-Host "VERIFIED COUPON CHECKPOINT: $commit"
+
+    $sdk = Join-Path $env:LOCALAPPDATA 'Android\Sdk'
+    $java = 'C:\Program Files\Android\Android Studio\jbr'
+    $gradleHome = Join-Path $env:LOCALAPPDATA 'PREPVIA-C8-Restore-8d464dc4d86f\gradle-home'
+    $aapt2 = Join-Path $sdk 'build-tools\36.0.0\aapt2.exe'
+    $gradle = @(
+        foreach ($homePath in @($gradleHome, (Join-Path $env:USERPROFILE '.gradle'))) {
+            $wrapperCache = Join-Path $homePath 'wrapper\dists\gradle-9.3.1-bin'
+            if (Test-Path -LiteralPath $wrapperCache) {
+                Get-ChildItem -LiteralPath $wrapperCache -Directory | ForEach-Object {
+                    $launcher = Join-Path $_.FullName 'gradle-9.3.1\bin\gradle.bat'
+                    if (Test-Path -LiteralPath $launcher -PathType Leaf) { $launcher }
+                }
+            }
+        }
+    ) | Select-Object -First 1
+    if (-not $gradle -or -not (Test-Path -LiteralPath $gradleHome -PathType Container) -or
+        -not (Test-Path -LiteralPath (Join-Path $java 'bin\java.exe') -PathType Leaf) -or
+        -not (Test-Path -LiteralPath $aapt2 -PathType Leaf)) {
+        throw 'One of the existing offline Gradle, Java or Android SDK tools could not be found.'
+    }
+
+    $worktree = Join-Path $env:LOCALAPPDATA ('PREPVIA-Student-UI-' + [Guid]::NewGuid().ToString('N').Substring(0, 8))
+    & git.exe -C $repo -c core.autocrlf=false worktree add --detach $worktree $commit
+    if ($LASTEXITCODE -ne 0) { throw 'Could not create the separate integration worktree.' }
+    Write-Host "UI INTEGRATION WORKTREE: $worktree"
+
+    $encodedPatch = @'
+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
+'@
+    $inputStream = [IO.MemoryStream]::new([Convert]::FromBase64String($encodedPatch))
+    $patchFile = Join-Path $env:TEMP ([IO.Path]::GetRandomFileName())
+    try {
+        $outputStream = [IO.File]::Create($patchFile)
+        try {
+            $decompressor = [IO.Compression.GZipStream]::new($inputStream, [IO.Compression.CompressionMode]::Decompress)
+            try { $decompressor.CopyTo($outputStream) } finally { $decompressor.Dispose() }
+        } finally {
+            $outputStream.Dispose()
+        }
+        if ((Get-FileHash -LiteralPath $patchFile -Algorithm SHA256).Hash -cne '9CF0E5EB2BEFA2866C788C6A6BDE57B460EA0E85C517AB5810D5C29AA7940CED') {
+            throw 'UI patch integrity check failed.'
+        }
+        & git.exe -C $worktree -c core.autocrlf=false -c core.whitespace=cr-at-eol apply --check --index $patchFile
+        if ($LASTEXITCODE -ne 0) { throw 'Patch preflight failed. No changes were applied.' }
+        & git.exe -C $worktree -c core.autocrlf=false -c core.whitespace=cr-at-eol apply --index $patchFile
+        if ($LASTEXITCODE -ne 0) { throw 'UI patch application failed.' }
+    } finally {
+        $inputStream.Dispose()
+        Remove-Item -LiteralPath $patchFile -ErrorAction SilentlyContinue
+    }
+
+    $changed = @(& git.exe -C $worktree diff --cached --name-only)
+    if ($LASTEXITCODE -ne 0 -or $changed.Count -ne 3 -or
+        ($activity -cnotin $changed) -or ($portal -cnotin $changed) -or ($design -cnotin $changed)) {
+        throw 'The integration changed an unexpected source path.'
+    }
+    & git.exe -C $worktree -c core.autocrlf=false -c core.whitespace=cr-at-eol diff --cached --check
+    if ($LASTEXITCODE -ne 0) { throw 'Integration diff check failed.' }
+    Write-Host 'STUDENT UI SOURCE APPLIED: 3 FILES'
+
+    $localProperties = Join-Path $worktree 'local.properties'
+    if (-not (Test-Path -LiteralPath $localProperties)) {
+        [IO.File]::WriteAllText($localProperties, ('sdk.dir=' + $sdk.Replace('\', '/') + [Environment]::NewLine), [Text.UTF8Encoding]::new($false))
+    }
+    $priorJava = $env:JAVA_HOME
+    $priorGradle = $env:GRADLE_USER_HOME
+    try {
+        $env:JAVA_HOME = $java
+        $env:GRADLE_USER_HOME = $gradleHome
+        & $gradle -p $worktree --offline --no-daemon ':app:assembleDebug'
+        if ($LASTEXITCODE -ne 0) { throw 'Android integration build failed. Use the Gradle error above to diagnose it.' }
+    } finally {
+        $env:JAVA_HOME = $priorJava
+        $env:GRADLE_USER_HOME = $priorGradle
+    }
+
+    $apk = Join-Path $worktree 'app\build\outputs\apk\debug\app-debug.apk'
+    $badging = & $aapt2 dump badging $apk
+    $appId = 'com.aistudio.neetteachingengine.kpvztx'
+    if ($LASTEXITCODE -ne 0 -or -not ($badging -match "^package: name='$([Regex]::Escape($appId))'") -or
+        -not ($badging -match "^launchable-activity: name='com\.example\.MainActivity'")) {
+        throw 'Built APK did not match the normal PREPVIA application and launcher.'
+    }
+
+    $firebaseFile = @('app\src\debug\google-services.json', 'app\src\google-services.json', 'app\google-services.json') |
+        Where-Object { Test-Path -LiteralPath (Join-Path $worktree $_) -PathType Leaf }
+    Write-Host "VERIFIED APP ID: $appId"
+    Write-Host "BUILD HAS LOCAL FIREBASE CONFIG FILE: $([bool]$firebaseFile)"
+    Write-Host "DEBUG APK: $apk"
+    Write-Host 'PREPVIA STUDENT UI BUILD VERIFIED'
+}

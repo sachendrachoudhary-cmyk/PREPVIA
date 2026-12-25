@@ -1,0 +1,247 @@
+[
+  {
+    "Finding": "Chemistry exact count assertion",
+    "SourcePath": "app/src/test/java/com/example/Phase4AChemistryContentAuditTest.kt",
+    "SHA256": "F4476E3F92BF782AEFE3FDA8B3EA80ACD39DC3F10F175F4D5CE708C30A1F3E58",
+    "Line": 380,
+    "ExactLine": "assertEquals(\"Must contain 18 pre-configured Chemistry assessments (15 Chapter Tests + 3 Grand Subject Tests)\", 18, assessments.size)"
+  },
+  {
+    "Finding": "Chemistry published query",
+    "SourcePath": "app/src/test/java/com/example/Phase4AChemistryContentAuditTest.kt",
+    "SHA256": "F4476E3F92BF782AEFE3FDA8B3EA80ACD39DC3F10F175F4D5CE708C30A1F3E58",
+    "Line": 376,
+    "ExactLine": "val assessments = db.assessmentDao().getAllPublishedAssessmentsSync().filter {"
+  },
+  {
+    "Finding": "Security published query",
+    "SourcePath": "app/src/test/java/com/example/Phase6A5ProductionAISecurityValidationTest.kt",
+    "SHA256": "34C53847DA998E5FB8A85DA27C24630A4ADC93C556BB2FEC1441D534589736B9",
+    "Line": 436,
+    "ExactLine": "val definitions = db.assessmentDao().getAllPublishedAssessmentsSync()"
+  },
+  {
+    "Finding": "Biology presence assertion",
+    "SourcePath": "app/src/test/java/com/example/Phase6A5ProductionAISecurityValidationTest.kt",
+    "SHA256": "34C53847DA998E5FB8A85DA27C24630A4ADC93C556BB2FEC1441D534589736B9",
+    "Line": 440,
+    "ExactLine": "assertTrue(\"Biology assessments must be present\", biologyExams.isNotEmpty())"
+  },
+  {
+    "Finding": "Physics before guard",
+    "SourcePath": "app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt",
+    "SHA256": "A05B57931ED9E1F1742D7218BE9AD4584EDA1957B6D7897840E6BD195747BF86",
+    "Line": 609,
+    "ExactLine": "seedPhysicsBatch3OnDemand()"
+  },
+  {
+    "Finding": "Fallback called later",
+    "SourcePath": "app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt",
+    "SHA256": "A05B57931ED9E1F1742D7218BE9AD4584EDA1957B6D7897840E6BD195747BF86",
+    "Line": 619,
+    "ExactLine": "seedDefaultAssessmentsIfNonePublished()"
+  },
+  {
+    "Finding": "Physics Batch 3 seeds Batch 1",
+    "SourcePath": "app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt",
+    "SHA256": "A05B57931ED9E1F1742D7218BE9AD4584EDA1957B6D7897840E6BD195747BF86",
+    "Line": 225,
+    "ExactLine": "seedPhysicsBatch1OnDemand()"
+  },
+  {
+    "Finding": "Physics rows inserted",
+    "SourcePath": "app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt",
+    "SHA256": "A05B57931ED9E1F1742D7218BE9AD4584EDA1957B6D7897840E6BD195747BF86",
+    "Line": 100,
+    "ExactLine": "db.assessmentDao().insertAssessmentsIfAbsent(assessments)"
+  },
+  {
+    "Finding": "Physics non-Sunday published seed",
+    "SourcePath": "app/src/main/java/com/example/data/seed/PhysicsBatch1SeedData.kt",
+    "SHA256": "EF3FD359490726FA816A89B9C32C334BC060269EF25A7427A1996688C93B0905",
+    "Line": 194,
+    "ExactLine": "isPublished = true"
+  },
+  {
+    "Finding": "Published DAO with Sunday exclusion",
+    "SourcePath": "app/src/main/java/com/example/data/local/AssessmentDao.kt",
+    "SHA256": "8BCD0C10F9CBEA30310386E1BBEC6D91D184EEFB79C4CDB3BF953A2353B04B8D",
+    "Line": 27,
+    "ExactLine": "@Query(\"SELECT * FROM assessment_definitions WHERE isPublished = 1 AND NOT EXISTS (SELECT 1 FROM sunday_exam_definitions e WHERE e.assessmentDefinitionId = assessment_definitions.id) ORDER BY createdAt DESC\")"
+  },
+  {
+    "Finding": "Global guard skips unrelated subjects",
+    "SourcePath": "app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt",
+    "SHA256": "A05B57931ED9E1F1742D7218BE9AD4584EDA1957B6D7897840E6BD195747BF86",
+    "Line": 698,
+    "ExactLine": "if (db.assessmentDao().getAllPublishedAssessmentsSync().isNotEmpty()) return"
+  },
+  {
+    "Finding": "31 defaults after guard",
+    "SourcePath": "app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt",
+    "SHA256": "A05B57931ED9E1F1742D7218BE9AD4584EDA1957B6D7897840E6BD195747BF86",
+    "Line": 700,
+    "ExactLine": "val defaults = AssessmentSeedData.getDefaultAssessments() +"
+  },
+  {
+    "Finding": "Chemistry default batch 2",
+    "SourcePath": "app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt",
+    "SHA256": "A05B57931ED9E1F1742D7218BE9AD4584EDA1957B6D7897840E6BD195747BF86",
+    "Line": 702,
+    "ExactLine": "com.example.data.seed.ChemistryBatch2SeedData.getDefaultAssessments() +"
+  },
+  {
+    "Finding": "Unsafe counterfactual count shrink",
+    "SourcePath": "app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt",
+    "SHA256": "A05B57931ED9E1F1742D7218BE9AD4584EDA1957B6D7897840E6BD195747BF86",
+    "Line": 714,
+    "ExactLine": "questionCount = count,"
+  },
+  {
+    "Finding": "Unsafe counterfactual mark shrink",
+    "SourcePath": "app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt",
+    "SHA256": "A05B57931ED9E1F1742D7218BE9AD4584EDA1957B6D7897840E6BD195747BF86",
+    "Line": 715,
+    "ExactLine": "maximumMarks = count * definition.marksPerQuestion"
+  },
+  {
+    "Finding": "Non-destructive insertion but unsafe eligibility",
+    "SourcePath": "app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt",
+    "SHA256": "A05B57931ED9E1F1742D7218BE9AD4584EDA1957B6D7897840E6BD195747BF86",
+    "Line": 728,
+    "ExactLine": "val insertedRowId = db.assessmentDao().insertAssessmentIfAbsent(safeDefinition)"
+  },
+  {
+    "Finding": "Repair route excludes 31 defaults",
+    "SourcePath": "app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt",
+    "SHA256": "A05B57931ED9E1F1742D7218BE9AD4584EDA1957B6D7897840E6BD195747BF86",
+    "Line": 685,
+    "ExactLine": "ensureAssessmentQuestionLinks(com.example.data.seed.MathematicsCurriculumFoundation.getDefaultAssessments())"
+  },
+  {
+    "Finding": "Physics repair exact count",
+    "SourcePath": "app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt",
+    "SHA256": "A05B57931ED9E1F1742D7218BE9AD4584EDA1957B6D7897840E6BD195747BF86",
+    "Line": 330,
+    "ExactLine": "if (selected.size != effectiveDefinition.questionCount) {"
+  },
+  {
+    "Finding": "Link repair not missing-definition creator",
+    "SourcePath": "app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt",
+    "SHA256": "A05B57931ED9E1F1742D7218BE9AD4584EDA1957B6D7897840E6BD195747BF86",
+    "Line": 302,
+    "ExactLine": "if (effectiveDefinition == null) {"
+  },
+  {
+    "Finding": "NEET route exclusion",
+    "SourcePath": "app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt",
+    "SHA256": "A05B57931ED9E1F1742D7218BE9AD4584EDA1957B6D7897840E6BD195747BF86",
+    "Line": 409,
+    "ExactLine": "\"NEET\" -> all.filter { it.id != \"chap_chem_states_of_matter\" }"
+  },
+  {
+    "Finding": "Technical-only selector pool",
+    "SourcePath": "app/src/main/java/com/example/data/repository/AssessmentQuestionSelectionService.kt",
+    "SHA256": "4E7E566982E6BB20914C737C332997FB8CFB712F504356A9D71CA2F715C8E842",
+    "Line": 177,
+    "ExactLine": "val allQuestions = AceStudentMcqPool.eligible(db).filter { it.id != \"q_phys_num_spec_01\" }"
+  },
+  {
+    "Finding": "Historical PYQ flag not independent clearance",
+    "SourcePath": "app/src/main/java/com/example/data/repository/AssessmentQuestionSelectionService.kt",
+    "SHA256": "4E7E566982E6BB20914C737C332997FB8CFB712F504356A9D71CA2F715C8E842",
+    "Line": 180,
+    "ExactLine": "val pyqMappings = db.pyqMappingDao().getAllMappingsSync().filter { it.isVerified }"
+  },
+  {
+    "Finding": "Literal chapter mismatch risk",
+    "SourcePath": "app/src/main/java/com/example/data/repository/AssessmentQuestionSelectionService.kt",
+    "SHA256": "4E7E566982E6BB20914C737C332997FB8CFB712F504356A9D71CA2F715C8E842",
+    "Line": 222,
+    "ExactLine": "val chapterConceptIds = allConcepts.values.filter { it.chapterId == chapterId }.map { it.id }.toSet()"
+  },
+  {
+    "Finding": "Subject-wide fallback threatens batch scope",
+    "SourcePath": "app/src/main/java/com/example/data/repository/AssessmentQuestionSelectionService.kt",
+    "SHA256": "4E7E566982E6BB20914C737C332997FB8CFB712F504356A9D71CA2F715C8E842",
+    "Line": 225,
+    "ExactLine": "scopedSubjectQuestions"
+  },
+  {
+    "Finding": "Structural eligibility distinct from academic release",
+    "SourcePath": "app/src/main/java/com/example/data/repository/AceStudentMcqPool.kt",
+    "SHA256": "35ED45A2670794059EA423832791F9E33EC8FF682F83C3FBA171A17132AB350A",
+    "Line": 8,
+    "ExactLine": "/** Structural screening only; neither rights clearance nor scientific approval. */"
+  },
+  {
+    "Finding": "Biology alias supported",
+    "SourcePath": "app/src/main/java/com/example/data/model/UnifiedLearningModels.kt",
+    "SHA256": "F5500D797620435BFEF860A1FA95402A5F30AFBC2E5C0A82E35313F0D7DCE358",
+    "Line": 36,
+    "ExactLine": "lower == \"subj_bio\" || lower == \"biology\" || lower.contains(\"bio\") -> BIOLOGY"
+  },
+  {
+    "Finding": "Preserve existing unpublished collision",
+    "SourcePath": "app/src/test/java/com/example/AssessmentSeedingDataPreservationTest.kt",
+    "SHA256": "56690D52D97C669C5DED642DC5CBA3714B864403CDDC106D0506DFB555A4B27D",
+    "Line": 40,
+    "ExactLine": "assertEquals(before, assessmentSnapshot(db, definition.id))"
+  },
+  {
+    "Finding": "Legacy test encodes shrink behavior",
+    "SourcePath": "app/src/test/java/com/example/AssessmentSeedingDataPreservationTest.kt",
+    "SHA256": "56690D52D97C669C5DED642DC5CBA3714B864403CDDC106D0506DFB555A4B27D",
+    "Line": 73,
+    "ExactLine": "assertEquals(expectedQuestionIds.size, inserted.questionCount)"
+  },
+  {
+    "Finding": "Repeated fallback idempotency",
+    "SourcePath": "app/src/test/java/com/example/AssessmentSeedingDataPreservationTest.kt",
+    "SHA256": "56690D52D97C669C5DED642DC5CBA3714B864403CDDC106D0506DFB555A4B27D",
+    "Line": 85,
+    "ExactLine": "assertEquals(first, assessmentTablesSnapshot(db))"
+  },
+  {
+    "Finding": "Historical 4B runtime corroboration",
+    "SourcePath": "ENG-JEE-SUNDAY-3D8C4B-20261221-183853-9c1882c8/Candidate/app/src/test/java/com/example/PrepviaAssessmentCapacityRecoveryProbeTest.kt",
+    "SHA256": "53C128B7BCDB71C3759876A18F832235DBB55600153E75DA6D62B899AF865195",
+    "Line": 38,
+    "ExactLine": "repo.initializeSeedDataIfNeeded()"
+  },
+  {
+    "Finding": "Historical 4B runtime corroboration",
+    "SourcePath": "ENG-JEE-SUNDAY-3D8C4B-20261221-183853-9c1882c8/Candidate/app/src/test/java/com/example/PrepviaAssessmentCapacityRecoveryProbeTest.kt",
+    "SHA256": "53C128B7BCDB71C3759876A18F832235DBB55600153E75DA6D62B899AF865195",
+    "Line": 51,
+    "ExactLine": "assertEquals(31, definitions.size)"
+  },
+  {
+    "Finding": "Historical 4B runtime corroboration",
+    "SourcePath": "ENG-JEE-SUNDAY-3D8C4B-20261221-183853-9c1882c8/Candidate/app/src/test/java/com/example/PrepviaAssessmentCapacityRecoveryProbeTest.kt",
+    "SHA256": "53C128B7BCDB71C3759876A18F832235DBB55600153E75DA6D62B899AF865195",
+    "Line": 58,
+    "ExactLine": "assertTrue(existingBefore.values.none { it })"
+  },
+  {
+    "Finding": "Historical 4B runtime corroboration",
+    "SourcePath": "ENG-JEE-SUNDAY-3D8C4B-20261221-183853-9c1882c8/Candidate/app/src/test/java/com/example/PrepviaAssessmentCapacityRecoveryProbeTest.kt",
+    "SHA256": "53C128B7BCDB71C3759876A18F832235DBB55600153E75DA6D62B899AF865195",
+    "Line": 232,
+    "ExactLine": "dao.getAllPublishedAssessmentsSync().map { it.id }.toSet()"
+  },
+  {
+    "Finding": "Historical 4B runtime corroboration",
+    "SourcePath": "ENG-JEE-SUNDAY-3D8C4B-20261221-183853-9c1882c8/Candidate/app/src/test/java/com/example/PrepviaAssessmentCapacityRecoveryProbeTest.kt",
+    "SHA256": "53C128B7BCDB71C3759876A18F832235DBB55600153E75DA6D62B899AF865195",
+    "Line": 235,
+    "ExactLine": "assertEquals("
+  },
+  {
+    "Finding": "Historical 4B runtime corroboration",
+    "SourcePath": "ENG-JEE-SUNDAY-3D8C4B-20261221-183853-9c1882c8/Candidate/app/src/test/java/com/example/PrepviaAssessmentCapacityRecoveryProbeTest.kt",
+    "SHA256": "53C128B7BCDB71C3759876A18F832235DBB55600153E75DA6D62B899AF865195",
+    "Line": 238,
+    "ExactLine": "it.id to (dao.getAssessmentById(it.id) != null)"
+  }
+]

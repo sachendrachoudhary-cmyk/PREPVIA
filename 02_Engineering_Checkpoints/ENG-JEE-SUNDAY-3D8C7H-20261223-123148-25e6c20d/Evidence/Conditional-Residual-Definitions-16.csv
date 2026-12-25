@@ -1,0 +1,17 @@
+﻿AssessmentID,Subject,Requested,ConservativeConditionalPool,ConditionalResidualNotUnique,HistoricalRiskLineages,PotentialRecoveryIfAllSeparatelyClearedHypothetical,AdditionalUniqueDraftRequirementDetermined,NewCapacityCredit
+asmt_anatomy_core,subj_bio,15,12,3,"[""q_anat_pyq_1"",""q_anat_pyq_4"",""q_anat_pyq_5""]",3,False,0
+asmt_biomolecules_core,subj_bio,15,14,1,"[""q_biomol_5""]",1,False,0
+asmt_human_health_core,subj_bio,15,14,1,"[""q_hh_pyq_graft_rejection_neet2019""]",1,False,0
+asmt_microbes_core,subj_bio,15,14,1,"[""q_micro_pyq_1""]",1,False,0
+asmt_plant_kingdom_core,subj_bio,15,14,1,"[""q_plant_king_5""]",1,False,0
+test_chem_atomic_structure_mastery,subj_chem,4,2,2,"[""q_chem_atom_2"",""q_chem_atom_4""]",2,False,0
+test_chem_basic_concepts_mastery,subj_chem,5,3,2,"[""q_chem_conc_1"",""q_chem_emp_1""]",2,False,0
+test_chem_batch1_grand_assessment,subj_chem,20,15,5,"[""q_chem_atom_2"",""q_chem_atom_4"",""q_chem_bond_4"",""q_chem_conc_1"",""q_chem_emp_1""]",5,False,0
+test_chem_batch2_grand_assessment,subj_chem,25,19,6,"[""q_chem_goc_1"",""q_chem_goc_5"",""q_chem_hydro_4"",""q_chem_hydro_5"",""q_chem_redox_2"",""q_chem_redox_3""]",6,False,0
+test_chem_chemical_bonding_mastery,subj_chem,4,3,1,"[""q_chem_bond_4""]",1,False,0
+test_chem_class12_batch1_grand_diagnostic,subj_chem,16,14,2,"[""q_chem_ec_03"",""q_chem_sol_02""]",2,False,0
+test_chem_electrochem_mastery,subj_chem,3,2,1,"[""q_chem_ec_03""]",1,False,0
+test_chem_goc_mastery,subj_chem,5,3,2,"[""q_chem_goc_1"",""q_chem_goc_5""]",2,False,0
+test_chem_hydrocarbons_mastery,subj_chem,5,3,2,"[""q_chem_hydro_4"",""q_chem_hydro_5""]",2,False,0
+test_chem_redox_reactions_mastery,subj_chem,5,3,2,"[""q_chem_redox_2"",""q_chem_redox_3""]",2,False,0
+test_chem_solutions_mastery,subj_chem,4,3,1,"[""q_chem_sol_02""]",1,False,0

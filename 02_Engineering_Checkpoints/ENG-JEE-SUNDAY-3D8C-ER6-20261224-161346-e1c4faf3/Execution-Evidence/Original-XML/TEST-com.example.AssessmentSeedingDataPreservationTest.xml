@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.AssessmentSeedingDataPreservationTest" tests="15" skipped="0" failures="0" errors="0" timestamp="2026-12-24T10:16:24.948Z" hostname="NB90178" time="32.652">
+  <properties/>
+  <testcase name="I_sessionIdCollisionFailsAndPreservesExistingSessionAttemptsAndResult" classname="com.example.AssessmentSeedingDataPreservationTest" time="8.64"/>
+  <testcase name="G_generatedAssessmentCreatesDefinitionAndLinksTogether" classname="com.example.AssessmentSeedingDataPreservationTest" time="1.962"/>
+  <testcase name="D_repeatedStartupFallbackDoesNotChangeAnyAssessmentRows" classname="com.example.AssessmentSeedingDataPreservationTest" time="2.003"/>
+  <testcase name="M_mathOptionIdCollisionPreservesExistingOptionContent" classname="com.example.AssessmentSeedingDataPreservationTest" time="1.655"/>
+  <testcase name="L_mathQuestionIdCollisionPreservesQuestionAndDependentAssessmentLink" classname="com.example.AssessmentSeedingDataPreservationTest" time="1.721"/>
+  <testcase name="K_concurrentSessionIdInsertHasOneWinnerAndCannotReplaceHistory" classname="com.example.AssessmentSeedingDataPreservationTest" time="1.534"/>
+  <testcase name="O_repeatedMathAndJeeSeedingLeavesQuestionsOptionsAndDefinitionsIdentical" classname="com.example.AssessmentSeedingDataPreservationTest" time="1.719"/>
+  <testcase name="B_publishedAssessmentAndHistoryRemainUnchanged" classname="com.example.AssessmentSeedingDataPreservationTest" time="1.515"/>
+  <testcase name="F_generatedAssessmentIdCollisionFailsWithoutChangingExistingRows" classname="com.example.AssessmentSeedingDataPreservationTest" time="1.535"/>
+  <testcase name="C_missingDefaultDefinitionIsInsertedWithOnlySelectedLinks" classname="com.example.AssessmentSeedingDataPreservationTest" time="1.935"/>
+  <testcase name="N_missingMathQuestionAndOptionsAreInserted" classname="com.example.AssessmentSeedingDataPreservationTest" time="1.548"/>
+  <testcase name="J_successfulSessionCreationCanStoreItsAttemptsAndResult" classname="com.example.AssessmentSeedingDataPreservationTest" time="1.515"/>
+  <testcase name="A_unpublishedDefaultCollisionPreservesDefinitionLinksAndLearnerHistory" classname="com.example.AssessmentSeedingDataPreservationTest" time="1.861"/>
+  <testcase name="H_concurrentGeneratedAssessmentCollisionCreatesOnlyOneDefinitionAndLinkSet" classname="com.example.AssessmentSeedingDataPreservationTest" time="1.568"/>
+  <testcase name="E_mathJeeAndPhysicsSeedingPreservesExistingDefinitionsAndLearnerHistory" classname="com.example.AssessmentSeedingDataPreservationTest" time="1.609"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

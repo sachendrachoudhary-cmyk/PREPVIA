@@ -1,0 +1,34 @@
+[
+  {
+    "AssessmentID": "asmt_adaptive_mastery_recovery",
+    "Disposition": "HOLD_PERSONALIZED_MODE",
+    "Finding": "NONE",
+    "Action": "Define mastery/recovery selector evidence and learner-specific test fixture; no generic pool treated as personalized approval.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "Activated": false
+  },
+  {
+    "AssessmentID": "asmt_neet_biology_grand_simulation",
+    "Disposition": "HOLD_FULL_SYLLABUS_COVERAGE",
+    "Finding": "30_OF_32_CHAPTERS_NEURAL_AND_BIODIVERSITY_EMPTY",
+    "Action": "Resolve 2 exact missing chapter IDs and verify full grand blueprint, no inferred approval from 195 historical members.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "Activated": false
+  },
+  {
+    "AssessmentID": "asmt_pyq_special_sprint",
+    "Disposition": "HOLD_PYQ_PROVENANCE",
+    "Finding": "NONE",
+    "Action": "Require authenticated exact PYQ and distinct rights disposition before any PYQ-only selection.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "Activated": false
+  },
+  {
+    "AssessmentID": "test_chem_states_of_matter_mastery",
+    "Disposition": "HOLD_ROUTE",
+    "Finding": "EXCLUDED_BY_CURRENT_CANDIDATE_NEET_ROUTE",
+    "Action": "Maintain route exclusion; verify official scope and route contract; separate authorization required, no computed shortage for excluded route.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "Activated": false
+  }
+]

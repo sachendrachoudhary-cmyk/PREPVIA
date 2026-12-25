@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ER6RecoveryAccessIsolationContractTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-24T10:12:57.504Z" hostname="NB90178" time="6.786">
+  <properties/>
+  <testcase name="rotated_paper_owner_is_preserved" classname="com.example.ER6RecoveryAccessIsolationContractTest" time="5.792"/>
+  <testcase name="neet_recovery_not_assigned_to_jee" classname="com.example.ER6RecoveryAccessIsolationContractTest" time="0.106"/>
+  <testcase name="jee_contract_rejects_biology" classname="com.example.ER6RecoveryAccessIsolationContractTest" time="0.091"/>
+  <testcase name="corrupt_or_revoked_snapshot_fails_closed" classname="com.example.ER6RecoveryAccessIsolationContractTest" time="0.162"/>
+  <testcase name="frozen_session_resume_retains_history" classname="com.example.ER6RecoveryAccessIsolationContractTest" time="0.075"/>
+  <testcase name="held_access_paths_fail_closed" classname="com.example.ER6RecoveryAccessIsolationContractTest" time="0.082"/>
+  <testcase name="generic_sunday_start_is_denied" classname="com.example.ER6RecoveryAccessIsolationContractTest" time="0.133"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

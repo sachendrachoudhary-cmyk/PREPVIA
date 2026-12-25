@@ -1,0 +1,29 @@
+[
+  {
+    "LogicalQuestionID": "q_b2_human_ev_1",
+    "EvidenceID": "HISTORICAL_ORIGINAL:q_b2_human_ev_1",
+    "FingerprintSHA256": "3b8b068d037eb377b61ba5f297dcf1a17eb587defc134e872d50737cfeedd11d",
+    "RecordedYear": "2019",
+    "OriginalKeyLabels": [
+      "C"
+    ],
+    "SourceYear": 2019,
+    "Finding": "RECORDED_LOCATOR_KEY_ONLY",
+    "CrossYear": false,
+    "BookletItemRecovered": false,
+    "StemMatchEstablished": false,
+    "OrderedOptionsMatchEstablished": false,
+    "FinalKeyFile": "20190605125750.pdf",
+    "FinalKeySHA256": "FDB593F365502C8E1AFF61901EAFBB2DDD235879D0CA651EB7ECD481B0275769",
+    "FinalKeyPDFPage": 10,
+    "FinalKeyPageTextSHA256": "986693D5CF060C953EB496A10871B2AD4BC63FC4A24B4D6C9613446A70AA4A81",
+    "FinalKeyCode": "Q4",
+    "FinalKeyQuestionNumber": 177,
+    "FinalKeyRawEntry": "1",
+    "FinalKeySession": "2019-05-05",
+    "KeyTransferAuthorized": false,
+    "KeyAloneCannotEstablishItemIdentity": true,
+    "ExactPYQAuthenticated": false,
+    "ClaimChanged": false
+  }
+]

@@ -1,0 +1,787 @@
+===== PREPVIA ASSESSMENT AND QUESTION MODELS =====
+
+===== AssessmentModels.kt =====
+package com.example.data.model
+
+import androidx.room.Entity
+import androidx.room.ForeignKey
+import androidx.room.Index
+import androidx.room.PrimaryKey
+import java.util.UUID
+
+/**
+ * Phase 3D.1 — Subject-Agnostic Assessment Core Domain Models
+ *
+ * Designed to support:
+ * - Current: BIOLOGY (NEET)
+ * - Future: CHEMISTRY (NEET/JEE), PHYSICS (NEET/JEE), MATHEMATICS (JEE)
+ * - Future: Sunday Competitive Exams (11:00 AM IST)
+ */
+
+enum class AssessmentType {
+    PRACTICE,
+    CHAPTER_TEST,
+    TOPIC_TEST,
+    SUBJECT_TEST,
+    FULL_SYLLABUS_TEST,
+    PYQ_TEST,
+    MISTAKE_TEST,
+    REVISION_TEST,
+    COMPETITIVE_EXAM
+}
+
+enum class AssessmentStatus {
+    NOT_STARTED,
+    IN_PROGRESS,
+    SUBMITTED,
+    AUTO_SUBMITTED,
+    EXPIRED,
+    EVALUATED,
+    RESULT_RELEASED
+}
+
+enum class QuestionNavStatus {
+    UNANSWERED,
+    ANSWERED,
+    MARKED_FOR_REVIEW,
+    ANSWERED_AND_MARKED
+}
+
+enum class AssessmentQuestionSource {
+    NCERT,
+    NEET_STYLE,
+    JEE_STYLE,
+    PYQ,
+    RECOVERY,
+    ADAPTIVE
+}
+
+enum class AssessmentSelectionMode {
+    FIXED,
+    CURRICULUM,
+    ADAPTIVE,
+    MISTAKE_BASED,
+    PYQ,
+    MIXED
+}
+
+/**
+ * Subject-Agnostic Assessment Definition Entity
+ */
+@Entity(
+    tableName = "assessment_definitions",
+    indices = [
+        Index("subjectId"),
+        Index("examType"),
+        Index("assessmentType"),
+        Index("chapterId"),
+        Index("isPublished")
+    ]
+)
+data class AssessmentDefinitionEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val title: String,
+    val description: String = "",
+    val subjectId: String = "BIOLOGY", // BIOLOGY, PHYSICS, CHEMISTRY, MATHEMATICS
+    val examType: String = "NEET", // NEET, JEE_MAIN, JEE_ADVANCED
+    val assessmentType: String = AssessmentType.CHAPTER_TEST.name,
+    val selectionMode: String = AssessmentSelectionMode.CURRICULUM.name,
+    val chapterId: String? = null,
+    val topicId: String? = null,
+    val conceptId: String? = null,
+    val durationSeconds: Int = 1800, // Default 30 minutes
+    val questionCount: Int = 15,
+    val maximumMarks: Int = 60,
+    val marksPerQuestion: Int = 4,
+    val negativeMarks: Int = 1,
+    val shuffleQuestions: Boolean = false,
+    val shuffleOptions: Boolean = false,
+    val allowNavigation: Boolean = true,
+    val allowBackNavigation: Boolean = true,
+    val autoSubmitOnTimeout: Boolean = true,
+    val startTime: Long? = null, // Future Sunday Exam compatibility
+    val endTime: Long? = null,
+    val resultReleaseTime: Long? = null,
+    val isPublished: Boolean = true,
+    val createdAt: Long = System.currentTimeMillis()
+)
+
+/**
+ * Maps Questions to Assessments with order index and custom weights
+ */
+@Entity(
+    tableName = "assessment_questions",
+    foreignKeys = [
+        ForeignKey(
+            entity = AssessmentDefinitionEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["assessmentId"],
+            onDelete = ForeignKey.CASCADE
+        ),
+        ForeignKey(
+            entity = QuestionEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["questionId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index("assessmentId"), Index("questionId"), Index("conceptId")]
+)
+data class AssessmentQuestionEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val assessmentId: String,
+    val questionId: String,
+    val orderIndex: Int = 1,
+    val marks: Int = 4,
+    val negativeMarks: Int = 1,
+    val conceptId: String = ""
+)
+
+/**
+ * Persistent Assessment Session (survives process recreation, rotation, backgrounding)
+ */
+@Entity(
+    tableName = "assessment_sessions",
+    foreignKeys = [
+        ForeignKey(
+            entity = AssessmentDefinitionEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["assessmentId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index("assessmentId"), Index("studentId"), Index("status")]
+)
+data class AssessmentSessionEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val assessmentId: String,
+    val studentId: String = "default_learner",
+    val startedAt: Long = System.currentTimeMillis(),
+    val durationSeconds: Int = 1800,
+    val expiresAt: Long = System.currentTimeMillis() + (1800 * 1000L),
+    val submittedAt: Long? = null,
+    val score: Int = 0,
+    val maximumMarks: Int = 0,
+    val correctCount: Int = 0,
+    val incorrectCount: Int = 0,
+    val unattemptedCount: Int = 0,
+    val accuracyPct: Double = 0.0,
+    val percentage: Double = 0.0,
+    val timeSpentSeconds: Int = 0,
+    val status: String = AssessmentStatus.IN_PROGRESS.name,
+    val isEvaluated: Boolean = false,
+    val createdAt: Long = System.currentTimeMillis()
+)
+
+/**
+ * Persistent Answer / Attempt for each question in a session
+ */
+@Entity(
+    tableName = "assessment_attempts",
+    foreignKeys = [
+        ForeignKey(
+            entity = AssessmentSessionEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["sessionId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index("sessionId"), Index("questionId"), Index("conceptId")]
+)
+data class AssessmentAttemptEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val sessionId: String,
+    val questionId: String,
+    val conceptId: String = "",
+    val selectedOptionId: String? = null,
+    val isCorrect: Boolean = false,
+    val timeSpentSeconds: Int = 0,
+    val isMarkedForReview: Boolean = false,
+    val confidenceLevel: Int? = null, // 1 (Guessing) to 5 (Very High)
+    val answeredAt: Long = System.currentTimeMillis()
+)
+
+/**
+ * Persistent Assessment Result Record (Evaluated score & analytics)
+ */
+@Entity(
+    tableName = "assessment_results",
+    foreignKeys = [
+        ForeignKey(
+            entity = AssessmentSessionEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["sessionId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index("sessionId"), Index("assessmentId"), Index("studentId"), Index("evaluatedAt")]
+)
+data class AssessmentResultEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val assessmentId: String,
+    val sessionId: String,
+    val studentId: String = "default_learner",
+    val assessmentTitle: String,
+    val subjectId: String = "BIOLOGY",
+    val examType: String = "NEET",
+    val assessmentType: String = AssessmentType.CHAPTER_TEST.name,
+    val score: Int = 0,
+    val maximumMarks: Int = 0,
+    val percentage: Double = 0.0,
+    val correctCount: Int = 0,
+    val incorrectCount: Int = 0,
+    val unattemptedCount: Int = 0,
+    val accuracyPct: Double = 0.0,
+    val timeSpentSeconds: Int = 0,
+    val completionStatus: String = AssessmentStatus.SUBMITTED.name,
+    val evaluatedAt: Long = System.currentTimeMillis(),
+    val weakConcepts: List<String> = emptyList(), // Concepts needing remediation
+    val conceptBreakdownJson: String = "[]" // Serialized concept-level performance
+)
+
+/**
+ * Concept-level performance data for adaptive learning loop
+ */
+data class ConceptAssessmentMetric(
+    val conceptId: String,
+    val conceptTitle: String,
+    val totalQuestions: Int,
+    val attempted: Int,
+    val correct: Int,
+    val incorrect: Int,
+    val accuracyPct: Double,
+    val needsRemediation: Boolean
+)
+
+/**
+ * Question Display Model in Assessment Runner
+ */
+data class AssessmentQuestionDisplay(
+    val question: QuestionEntity,
+    val options: List<QuestionOptionEntity>,
+    val pyqMapping: PyqMappingEntity? = null,
+    val conceptName: String = "",
+    val orderIndex: Int = 1,
+    val marks: Int = 4,
+    val negativeMarks: Int = 1,
+    val selectedOptionId: String? = null,
+    val isMarkedForReview: Boolean = false,
+    val status: QuestionNavStatus = QuestionNavStatus.UNANSWERED,
+    val timeSpentSeconds: Int = 0,
+    val confidenceLevel: Int? = null
+)
+
+/**
+ * Comprehensive Post-Assessment Review Item
+ */
+data class AssessmentReviewItem(
+    val questionDisplay: AssessmentQuestionDisplay,
+    val correctOption: QuestionOptionEntity?,
+    val selectedOption: QuestionOptionEntity?,
+    val isCorrect: Boolean,
+    val explanation: String,
+    val ncertCitation: String,
+    val pyqProvenance: String?
+)
+
+/**
+ * In-Memory Active Session UI State
+ */
+data class AssessmentSessionState(
+    val definition: AssessmentDefinitionEntity,
+    val session: AssessmentSessionEntity,
+    val questions: List<AssessmentQuestionDisplay>,
+    val currentQuestionIndex: Int = 0,
+    val remainingTimeSeconds: Long = 0L,
+    val isSubmitting: Boolean = false,
+    val isFinished: Boolean = false,
+    val result: AssessmentResultEntity? = null,
+    val reviewItems: List<AssessmentReviewItem> = emptyList()
+)
+
+===== Models.kt =====
+package com.example.data.model
+
+import androidx.room.Entity
+import androidx.room.ForeignKey
+import androidx.room.Index
+import androidx.room.PrimaryKey
+import java.util.UUID
+
+@Entity(tableName = "courses")
+data class CourseEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val name: String,
+    val description: String = ""
+)
+
+@Entity(
+    tableName = "subjects",
+    foreignKeys = [
+        ForeignKey(
+            entity = CourseEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["courseId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index("courseId")]
+)
+data class SubjectEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val courseId: String,
+    val name: String
+)
+
+@Entity(
+    tableName = "chapters",
+    foreignKeys = [
+        ForeignKey(
+            entity = SubjectEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["subjectId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index("subjectId")]
+)
+data class ChapterEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val subjectId: String,
+    val name: String,
+    val levelLabel: String = "Class XI" // e.g. 'Class XI', 'Class XII'
+)
+
+@Entity(
+    tableName = "concepts",
+    foreignKeys = [
+        ForeignKey(
+            entity = ChapterEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["chapterId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index("chapterId")]
+)
+data class ConceptEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val chapterId: String,
+    val name: String,
+    val slug: String,
+    val difficulty: String = "Medium", // Easy, Medium, Hard
+    val prerequisites: List<String> = emptyList(), // self-referencing concept IDs
+    val orderIndex: Int = 1
+)
+
+@Entity(
+    tableName = "concept_content",
+    foreignKeys = [
+        ForeignKey(
+            entity = ConceptEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["conceptId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index("conceptId")]
+)
+data class ConceptContentEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val conceptId: String,
+    val version: Int = 1,
+    val explanationSimple: String,
+    val explanationStandard: String,
+    val explanationAdvanced: String,
+    val analogy: String,
+    val examples: List<String> = emptyList(),
+    val keyPoints: List<String> = emptyList(),
+    val commonMistakes: List<String> = emptyList(),
+    val misconceptions: List<String> = emptyList(),
+    val formulaJson: String? = null, // Reserved schema field
+    val visualSpec: String? = null, // AI's structured diagram spec in JSON
+    val diagramAssetUrl: String? = null,
+    val sourceNotes: String = "",
+    val sourceTier: Int = 3, // 1=official, 2=expert, 3=AI-pending
+    val status: String = "draft", // 'draft', 'ai_reviewed', 'approved', 'published'
+    val aiProvider: String = "Gemini 3.1 Pro Preview",
+    val generatedAt: Long = System.currentTimeMillis(),
+    val approvedBy: String? = null,
+    val approvedAt: Long? = null
+)
+
+@Entity(
+    tableName = "questions",
+    foreignKeys = [
+        ForeignKey(
+            entity = ConceptEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["conceptId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index("conceptId")]
+)
+data class QuestionEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val conceptId: String,
+    val difficulty: String = "Medium",
+    val questionType: String = "mcq",
+    val prompt: String,
+    val explanation: String,
+    val status: String = "draft", // 'draft', 'verified', 'rejected', 'published'
+    val aiProvider: String = "Gemini 3.1 Pro Preview",
+    val generatedAt: Long = System.currentTimeMillis(),
+    val verifiedAt: Long? = null
+)
+
+@Entity(
+    tableName = "question_options",
+    foreignKeys = [
+        ForeignKey(
+            entity = QuestionEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["questionId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index("questionId")]
+)
+data class QuestionOptionEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val questionId: String,
+    val label: String, // A, B, C, D
+    val text: String,
+    val isCorrect: Boolean = false
+)
+
+@Entity(
+    tableName = "tutor_sessions",
+    foreignKeys = [
+        ForeignKey(
+            entity = ConceptEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["conceptId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index("conceptId")]
+)
+data class TutorSessionEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val studentId: String = "default_learner",
+    val conceptId: String,
+    val createdAt: Long = System.currentTimeMillis()
+)
+
+@Entity(
+    tableName = "tutor_messages",
+    foreignKeys = [
+        ForeignKey(
+            entity = TutorSessionEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["sessionId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index("sessionId")]
+)
+data class TutorMessageEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val sessionId: String,
+    val role: String, // 'user', 'assistant', 'system'
+    val content: String,
+    val tokensUsed: Int = 0,
+    val createdAt: Long = System.currentTimeMillis()
+)
+
+@Entity(
+    tableName = "learner_attempts",
+    foreignKeys = [
+        ForeignKey(
+            entity = QuestionEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["questionId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index("questionId"), Index("conceptId")]
+)
+data class LearnerAttemptEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val studentId: String = "default_learner",
+    val questionId: String,
+    val conceptId: String,
+    val selectedOptionId: String,
+    val isCorrect: Boolean,
+    val createdAt: Long = System.currentTimeMillis()
+)
+
+@Entity(tableName = "ai_requests")
+data class AiRequestEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val taskType: String, // 'concept_generation', 'compare_review', 'tutor_chat', 'search_grounding'
+    val provider: String = "Google Gemini",
+    val model: String,
+    val tokensIn: Int,
+    val tokensOut: Int,
+    val costUsd: Double,
+    val conceptId: String? = null,
+    val promptSnippet: String? = null,
+    val createdAt: Long = System.currentTimeMillis()
+)
+
+@Entity(tableName = "learner_mastery", primaryKeys = ["conceptId", "studentId"])
+data class LearnerMasteryEntity(
+    val conceptId: String,
+    val studentId: String = "default_learner",
+    val masteryScore: Int = 0, // 0 - 100
+    val totalAttempts: Int = 0,
+    val correctAttempts: Int = 0,
+    val lastAttemptAt: Long = 0L,
+    val revisionDueAt: Long = 0L
+)
+
+// Stage 2 MVP Entities (PRD §7)
+@Entity(tableName = "learner_profile")
+data class LearnerProfileEntity(
+    @PrimaryKey val id: String = "default_learner",
+    val targetExam: String = "NEET", // NEET (Active), JEE (Reserved)
+    val fullName: String = "NEET Aspirant",
+    val targetSubject: String = "NEET Biology",
+    val createdAt: Long = System.currentTimeMillis()
+)
+
+@Entity(
+    tableName = "diagnostics",
+    foreignKeys = [
+        ForeignKey(
+            entity = ConceptEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["conceptId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index("conceptId"), Index("learnerId")]
+)
+data class DiagnosticEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val learnerId: String = "default_learner",
+    val conceptId: String,
+    val scorePct: Int, // 0 - 100
+    val level: String, // 'Beginner', 'Intermediate', 'Advanced'
+    val flagTutorFollowUp: Boolean = false, // score < 33% flag for tutor follow-up
+    val takenAt: Long = System.currentTimeMillis()
+)
+
+@Entity(
+    tableName = "mistake_book",
+    foreignKeys = [
+        ForeignKey(
+            entity = QuestionEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["questionId"],
+            onDelete = ForeignKey.CASCADE
+        ),
+        ForeignKey(
+            entity = ConceptEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["conceptId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index("questionId"), Index("conceptId"), Index("learnerId")]
+)
+data class MistakeBookEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val learnerId: String = "default_learner",
+    val questionId: String,
+    val conceptId: String,
+    val selectedOptionId: String,
+    val attemptedAt: Long = System.currentTimeMillis(),
+    val isResolved: Boolean = false,
+    val resolvedAt: Long? = null
+)
+
+// Phase 2A Extended Entities & Content Factory Models
+@Entity(
+    tableName = "concept_dependencies",
+    foreignKeys = [
+        ForeignKey(
+            entity = ConceptEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["fromConceptId"],
+            onDelete = ForeignKey.CASCADE
+        ),
+        ForeignKey(
+            entity = ConceptEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["toConceptId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index("fromConceptId"), Index("toConceptId")]
+)
+data class ConceptDependencyEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val fromConceptId: String,
+    val toConceptId: String,
+    val relationType: String = "PREREQUISITE", // PREREQUISITE, DEPENDENT, RELATED, COMMONLY_CONFUSED
+    val note: String = ""
+)
+
+@Entity(
+    tableName = "ncert_facts",
+    foreignKeys = [
+        ForeignKey(
+            entity = ConceptEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["conceptId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index("conceptId"), Index("category")]
+)
+data class NcertFactEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val conceptId: String,
+    val category: String, // DEFINITION, FACT, PROCESS, STRUCTURE, FUNCTION, EXCEPTION, COMPARISON, SEQUENCE, EXAM_IMPORTANT, COMMONLY_CONFUSED
+    val statement: String,
+    val ncertSourceRef: String = "NCERT Biology Class XII Chapter 11",
+    val isVerified: Boolean = true
+)
+
+@Entity(tableName = "content_generation_queue")
+data class ContentQueueItemEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val conceptId: String,
+    val conceptName: String,
+    val chapterName: String,
+    val unitName: String = "",
+    val status: String = "APPROVED", // QUEUED, PROCESSING, GENERATED, VALIDATING, FAILED, REVIEW_REQUIRED, APPROVED, PUBLISHED
+    val qualityScore: Double = 96.0,
+    val tokensUsed: Int = 0,
+    val costUsd: Double = 0.0,
+    val errorMsg: String? = null,
+    val queuedAt: Long = System.currentTimeMillis(),
+    val completedAt: Long? = System.currentTimeMillis()
+)
+
+@Entity(
+    tableName = "pyq_mappings",
+    foreignKeys = [
+        ForeignKey(
+            entity = QuestionEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["questionId"],
+            onDelete = ForeignKey.CASCADE
+        ),
+        ForeignKey(
+            entity = ConceptEntity::class,
+            parentColumns = ["id"],
+            childColumns = ["conceptId"],
+            onDelete = ForeignKey.CASCADE
+        )
+    ],
+    indices = [Index("questionId"), Index("conceptId")]
+)
+data class PyqMappingEntity(
+    @PrimaryKey val id: String = UUID.randomUUID().toString(),
+    val questionId: String,
+    val conceptId: String,
+    val examName: String = "NEET-UG",
+    val examYear: String = "2023",
+    val verifiedAnswer: String = "",
+    val isVerified: Boolean = true,
+    val sourceReference: String = "NEET-UG Official Question Paper & NTA Key",
+    val verificationStatus: String = "VERIFIED", // VERIFIED, AI_VERIFIED_ONLY, HUMAN_VERIFIED, SOURCE_UNAVAILABLE, REQUIRES_REVIEW, REJECTED
+    val humanVerifiedBy: String? = "NTA National Evaluation Committee",
+    val humanVerifiedAt: Long? = System.currentTimeMillis()
+)
+
+// Combined UI models
+data class ConceptWithFullDetails(
+    val concept: ConceptEntity,
+    val chapterName: String = "",
+    val subjectName: String = "",
+    val courseName: String = "",
+    val content: ConceptContentEntity? = null,
+    val questions: List<QuestionWithOptions> = emptyList(),
+    val mastery: LearnerMasteryEntity? = null,
+    val prerequisites: List<ConceptEntity> = emptyList(),
+    val dependentConcepts: List<ConceptEntity> = emptyList(),
+    val ncertFacts: List<NcertFactEntity> = emptyList(),
+    val evidenceList: List<SourceEvidenceEntity> = emptyList(),
+    val claimsList: List<ContentClaimEntity> = emptyList(),
+    val health: ContentHealthEntity? = null,
+    val audit: HumanAuditEntity? = null
+)
+
+data class QuestionWithOptions(
+    val question: QuestionEntity,
+    val options: List<QuestionOptionEntity> = emptyList(),
+    val pyqMapping: PyqMappingEntity? = null
+)
+
+data class MistakeWithDetails(
+    val mistake: MistakeBookEntity,
+    val question: QuestionEntity,
+    val options: List<QuestionOptionEntity>,
+    val conceptName: String,
+    val selectedOptionText: String,
+    val correctOptionText: String,
+    val explanation: String
+)
+
+data class ConceptWithStage2Metrics(
+    val concept: ConceptEntity,
+    val chapterName: String = "",
+    val content: ConceptContentEntity? = null,
+    val mastery: LearnerMasteryEntity? = null,
+    val diagnostic: DiagnosticEntity? = null,
+    val unresolvedMistakesCount: Int = 0,
+    val questionsCount: Int = 0
+)
+
+data class StudentDashboardMetrics(
+    val overallAccuracyPct: Int = 0,
+    val totalAttempts: Int = 0,
+    val conceptsMasteredCount: Int = 0,
+    val weakestConcept: ConceptWithStage2Metrics? = null,
+    val revisionsDueList: List<ConceptWithStage2Metrics> = emptyList(),
+    val allConceptsRanked: List<ConceptWithStage2Metrics> = emptyList(),
+    val unresolvedMistakesTotal: Int = 0
+)
+
+data class CurriculumUnit(
+    val unitNumber: String,
+    val unitTitle: String,
+    val classLevel: String,
+    val chaptersCount: Int,
+    val rationalisedStatus: String = "Active (Rationalised 2024-2026)"
+)
+
+data class FullContentPackage(
+    val conceptId: String,
+    val title: String,
+    val learningObjectives: List<String>,
+    val prerequisites: List<String>,
+    val whyItMattersNeet: String,
+    val simpleExplanation: String,
+    val standardExplanation: String,
+    val detailedExplanation: String,
+    val keyNcertFacts: List<String>,
+    val terminology: List<String>,
+    val processExplanation: String,
+    val examples: List<String>,
+    val commonMisconceptions: List<String>,
+    val commonNeetTraps: List<String>,
+    val memoryAids: List<String>,
+    val quickRevision: String,
+    val examFocusedSummary: String,
+    val relatedConcepts: List<String>,
+    val visualSpecification: String?,
+    val practiceQuestions: List<QuestionWithOptions>,
+    val assessmentQuestions: List<QuestionWithOptions>
+)
+

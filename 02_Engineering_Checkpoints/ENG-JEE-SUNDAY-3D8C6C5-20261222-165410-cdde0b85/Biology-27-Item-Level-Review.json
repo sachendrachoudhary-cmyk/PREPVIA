@@ -1,0 +1,2673 @@
+[
+  {
+    "QuestionID": "q_cardiac_1",
+    "ChapterID": "chap_human_phys",
+    "ConceptID": "c_cardiac_cycle",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:686",
+    "OriginalHistoricalReviewSHA256": "0c6782014fb173b73080001e54e27c24710f87b78e49160c654269877f9dac34",
+    "OriginalRuntimeFingerprintSHA256": "ed87c0aa9a88953448dbe59ce428d4a57c293ac3590f7f4a6a1bd0104f33a15a",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "The first heart sound ('Lub') is produced by the closure of which valves?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Aortic and Pulmonary semilunar valves",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Bicuspid (Mitral) and Tricuspid AV valves",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Eustachian valve only",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Sinoatrial node firing",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "The first heart sound ('Lub') corresponds to the closure of the Atrioventricular (AV) valves (Tricuspid and Bicuspid/Mitral) at the onset of ventricular systole.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "B",
+    "ProposedKey": "B",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "At ventricular systole, ventricular pressure exceeds atrial pressure, closing mitral and tricuspid valves; the resulting vibrations are S1. B is the unique best response.",
+    "DistractorAssessment": "A belongs to S2; C is a remnant at the inferior vena cava, not the S1 mechanism; D is the electrical pacemaker event, not valve closure.",
+    "ExplanationFinding": "Correct association and timing; strictly the audible sound arises from vibrations associated with valve closure rather than a simple collision.",
+    "NEET2026UnitAndScope": "Unit 5: cardiac cycle and heart sounds",
+    "DifficultyAssessment": "Medium is acceptable (basic identification).",
+    "DuplicationAssessment": "Distinct from cycle duration and cardiac output; no exact stem duplicate in 251.",
+    "RevisionRationale": "Keep wording at textbook level; retain mechanistic nuance in this review.",
+    "ReferenceIDs": "SYL; HEART",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No recorded PYQ claim in exact historical evidence. This is not an originality or rights certification.",
+    "ProvenanceReference": "Not applicable; scientific references listed separately.",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_cardiac_2",
+    "ChapterID": "chap_human_phys",
+    "ConceptID": "c_cardiac_cycle",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:703",
+    "OriginalHistoricalReviewSHA256": "44b0c5b9d7e9ea3f2440e3a900685eab12725e377f90f849281eac388debae8b",
+    "OriginalRuntimeFingerprintSHA256": "e3410d314d5ae2857bea3c508a640ac4f46fa7085f36b95db3408e5f033b51c3",
+    "ProposedFingerprintSHA256": "da72f90dca365e4512ede84e58cb26fef295772c2c2e352d9716210e8a78e544",
+    "OriginalPrompt": "In a healthy resting human adult, the typical duration of one complete cardiac cycle is approximately:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "0.8 seconds",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "0.3 seconds",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "1.2 seconds",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "0.1 seconds",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "At a standard resting heart rate of 72 beats/minute, duration of one cardiac cycle is 60 / 72 ≈ 0.8 seconds.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Cycle duration T = 60/HR seconds. At 72 bpm, T = 0.833 s (approximately 0.8); no single universal duration.",
+    "DistractorAssessment": "B resembles ventricular systole only; C corresponds to 50 bpm; D corresponds to 600 bpm; none fit a specified rate of 75.",
+    "ExplanationFinding": "Numerical answer valid as approximation, but replacement character obscures equation and unspecified resting rate varies.",
+    "NEET2026UnitAndScope": "Unit 5: cardiac cycle",
+    "DifficultyAssessment": "Medium; one-step quantitative.",
+    "DuplicationAssessment": "Distinct test of period rather than S1/output.",
+    "RevisionRationale": "Explicit rate and exact calculation, no encoding corruption.",
+    "ReferenceIDs": "SYL; HEART",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No recorded PYQ claim in exact historical evidence. This is not an originality or rights certification.",
+    "ProvenanceReference": "Not applicable; scientific references listed separately.",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_cardiac_2",
+      "OriginalQuestionID": "q_cardiac_2",
+      "ConceptID": "c_cardiac_cycle",
+      "OriginalConceptID": "c_cardiac_cycle",
+      "ChapterID": "chap_human_phys",
+      "QuestionType": "mcq",
+      "Prompt": "A resting adult has a steady heart rate of 75 beats per minute. What is the time for one cardiac cycle?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "0.30 s",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "1.20 s",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "0.80 s",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "0.10 s",
+          "Correct": false
+        }
+      ],
+      "Explanation": "One cycle occurs per beat. Convert one minute to 60 s: 60/75 = 0.80 s.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "e3410d314d5ae2857bea3c508a640ac4f46fa7085f36b95db3408e5f033b51c3",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "da72f90dca365e4512ede84e58cb26fef295772c2c2e352d9716210e8a78e544"
+    }
+  },
+  {
+    "QuestionID": "q_cardiac_3",
+    "ChapterID": "chap_human_phys",
+    "ConceptID": "c_cardiac_cycle",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:720",
+    "OriginalHistoricalReviewSHA256": "cda6a0d1843336ccd6b45b13b2fbb7ee1058a189a454a1567b3734989446e77d",
+    "OriginalRuntimeFingerprintSHA256": "6815d9d4d5aaf2add9a541ba5b7b3f2a3ff5e8425ea99454b060d209b5341c17",
+    "ProposedFingerprintSHA256": "08f0ef81b64080c34ef62b10e1de9e9a3b610dca419444c9f7b9949f29d56513",
+    "OriginalPrompt": "If stroke volume is 70 mL and heart rate is 72 bpm, what is the resting Cardiac Output?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "5.04 Liters/min",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "2.5 Liters/min",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "7.2 Liters/min",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "10 Liters/min",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Cardiac Output = Stroke Volume x Heart Rate = 70 mL x 72 bpm = 5040 mL/min ≈ 5.04 Liters/minute.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Cardiac output = 70 mL/beat × 72 beats/min = 5040 mL/min = 5.04 L/min, so A.",
+    "DistractorAssessment": "2.5, 7.2 and 10 L/min do not follow the specified product. They may occur under different conditions but not these data.",
+    "ExplanationFinding": "The equation is correct except a corrupted character between units.",
+    "NEET2026UnitAndScope": "Unit 5: circulation and cardiac output",
+    "DifficultyAssessment": "Hard overstates single multiplication; Medium after revision.",
+    "DuplicationAssessment": "Distinct from heart sounds and period.",
+    "RevisionRationale": "Correct typography and calibrate difficulty; retain arithmetic.",
+    "ReferenceIDs": "SYL; HEART",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No recorded PYQ claim in exact historical evidence. This is not an originality or rights certification.",
+    "ProvenanceReference": "Not applicable; scientific references listed separately.",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_cardiac_3",
+      "OriginalQuestionID": "q_cardiac_3",
+      "ConceptID": "c_cardiac_cycle",
+      "OriginalConceptID": "c_cardiac_cycle",
+      "ChapterID": "chap_human_phys",
+      "QuestionType": "mcq",
+      "Prompt": "A ventricle ejects 70 mL per beat when the heart rate is 72 beats/min. Calculate cardiac output in litres per minute.",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "7.20 L/min",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "5.04 L/min",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "2.50 L/min",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "10.00 L/min",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Multiply stroke volume by heart rate: 70 × 72 = 5040 mL/min. Divide by 1000 mL/L to get 5.04 L/min.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "6815d9d4d5aaf2add9a541ba5b7b3f2a3ff5e8425ea99454b060d209b5341c17",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "08f0ef81b64080c34ef62b10e1de9e9a3b610dca419444c9f7b9949f29d56513"
+    }
+  },
+  {
+    "QuestionID": "q_nerve_1",
+    "ChapterID": "chap_human_phys",
+    "ConceptID": "c_action_potential",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:739",
+    "OriginalHistoricalReviewSHA256": "d072382ad358950edf2487c73275196df5883662e45a434fa28ba2e68a9898f8",
+    "OriginalRuntimeFingerprintSHA256": "89473bcafcd3bb4d86e3e5bac67af98834cec83339227e2caf4164b0a2908ed7",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "During the depolarization phase of an action potential, which ion movement takes place?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Rapid influx of Na+ into axon",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Rapid efflux of K+ out of axon",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Efflux of Cl- ions",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Influx of K+ ions",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Depolarization is caused by rapid influx of Na+ ions through voltage-gated sodium channels into the axoplasm.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "In a typical axonal action potential, opening voltage-gated Na+ channels drives Na+ inward; A is correct.",
+    "DistractorAssessment": "K+ efflux usually repolarises; Cl− exit can depolarise in other contexts but is not the standard axonal upstroke; K+ influx is not the relevant dominant current.",
+    "ExplanationFinding": "Correct in context of a typical fast axon (not every excitable cell).",
+    "NEET2026UnitAndScope": "Unit 5: neural control and conduction of nerve impulse",
+    "DifficultyAssessment": "Medium appropriate.",
+    "DuplicationAssessment": "Distinct from gradients and myelination.",
+    "RevisionRationale": "Keep standard axon interpretation; avoid generalization beyond context.",
+    "ReferenceIDs": "SYL; NEURAL",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No recorded PYQ claim in exact historical evidence. This is not an originality or rights certification.",
+    "ProvenanceReference": "Not applicable; scientific references listed separately.",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_nerve_2",
+    "ChapterID": "chap_human_phys",
+    "ConceptID": "c_action_potential",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:756",
+    "OriginalHistoricalReviewSHA256": "b2d101a556b947e62a0e0d0a84d1a84a0899bf4da75802bcb1a48bd46ca33f6b",
+    "OriginalRuntimeFingerprintSHA256": "0bb29091e8b1f93435e4abbf2cc212ee3a79bca10d0b26c89a1528c2911c8888",
+    "ProposedFingerprintSHA256": "07f5b9c311873e5a9a86b362b4674d701b360bc8bfb5e67fcc9e0d5660ccfd41",
+    "OriginalPrompt": "The resting membrane potential (-70 mV) is actively maintained by the Na+/K+ pump transporting:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "3 Na+ outwards for 2 K+ inwards",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "2 Na+ outwards for 3 K+ inwards",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "3 K+ outwards for 2 Na+ inwards",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Equal numbers of Na+ and K+",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "The electrogenic Na+/K+ ATPase pump actively expels 3 Na+ ions outwards and imports 2 K+ ions inwards per ATP consumed.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "D",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Na+/K+-ATPase uses ATP to export 3 Na+ and import 2 K+; net one positive charge outside. Resting voltage is mainly relative ion permeability, especially K+ leak with maintained gradients.",
+    "DistractorAssessment": "B reverses stoichiometry; C reverses ion directions; D loses asymmetrical stoichiometry.",
+    "ExplanationFinding": "Stoichiometry correct, but stem implies pump alone directly sets −70 mV; resting potential depends on passive permeability as well.",
+    "NEET2026UnitAndScope": "Unit 5: neural membrane physiology",
+    "DifficultyAssessment": "Hard overstates recall; Medium with electrogenicity.",
+    "DuplicationAssessment": "Distinct from action potential and conduction modes.",
+    "RevisionRationale": "Separate the pump's maintenance of ionic gradients from the immediate voltage mechanism.",
+    "ReferenceIDs": "SYL; NEURAL",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No recorded PYQ claim in exact historical evidence. This is not an originality or rights certification.",
+    "ProvenanceReference": "Not applicable; scientific references listed separately.",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_nerve_2",
+      "OriginalQuestionID": "q_nerve_2",
+      "ConceptID": "c_action_potential",
+      "OriginalConceptID": "c_action_potential",
+      "ChapterID": "chap_human_phys",
+      "QuestionType": "mcq",
+      "Prompt": "During one ATP-driven transport cycle, how does the sodium-potassium pump in a neuron help maintain ionic gradients?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Exports 2 Na+ and imports 3 K+",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Exports 3 K+ and imports 2 Na+",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Exports and imports equal numbers of both ions",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Exports 3 Na+ and imports 2 K+",
+          "Correct": true
+        }
+      ],
+      "Explanation": "Na+/K+-ATPase moves three Na+ out and two K+ in per ATP. The gradients support resting voltage, which also depends strongly on membrane permeability, notably K+ leak channels.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "0bb29091e8b1f93435e4abbf2cc212ee3a79bca10d0b26c89a1528c2911c8888",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "07f5b9c311873e5a9a86b362b4674d701b360bc8bfb5e67fcc9e0d5660ccfd41"
+    }
+  },
+  {
+    "QuestionID": "q_nerve_3",
+    "ChapterID": "chap_human_phys",
+    "ConceptID": "c_action_potential",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:773",
+    "OriginalHistoricalReviewSHA256": "e38c0423acd242fe8d11ea7518ecdb0c854b24e740b0d15ee080eb9c75e994cc",
+    "OriginalRuntimeFingerprintSHA256": "7052b2844810a359fa0e3270e5395169dec9067380f0904cddb42d4f25f13821",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "Saltatory conduction of nerve impulses is characteristic of:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Myelinated nerve fibers",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Unmyelinated nerve fibers",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Electrical synapses only",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Smooth muscle membranes",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Saltatory conduction occurs in myelinated nerve fibers where the action potential jumps rapidly between Nodes of Ranvier.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Myelin insulates internodes; depolarising current spreads passively and triggers regenerated action potentials at nodes of Ranvier; A.",
+    "DistractorAssessment": "B propagates continuously; C is cell-to-cell transmission rather than internodal propagation; D lacks the myelinated axon architecture.",
+    "ExplanationFinding": "The textbook shorthand 'jumps' means regeneration at nodes, not physical teleportation.",
+    "NEET2026UnitAndScope": "Unit 5: neural impulse conduction",
+    "DifficultyAssessment": "Medium appropriate.",
+    "DuplicationAssessment": "Different from depolarisation ion flux and pump stoichiometry.",
+    "RevisionRationale": "No material error in the stated textbook context.",
+    "ReferenceIDs": "SYL; NEURAL",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No recorded PYQ claim in exact historical evidence. This is not an originality or rights certification.",
+    "ProvenanceReference": "Not applicable; scientific references listed separately.",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_b1_emb_1",
+    "ChapterID": "chap_human_repro",
+    "ConceptID": "c_embryonic_development_parturition",
+    "QuestionType": "mcq",
+    "SourceLocation": "Batch1ExpansionData.kt:1498",
+    "OriginalHistoricalReviewSHA256": "7be9d6991b163c0af78ce420708bf92f54688b51e610baefafdfac9e201eaf4e",
+    "OriginalRuntimeFingerprintSHA256": "78a24220bdda96a4a97f68791d30be06fc1ea8e81b2c6c265cc2d58911fcd18a",
+    "ProposedFingerprintSHA256": "470742049987f12db2972ae87f025d47ec7c3716544ef01fb96fabaab80e95e8",
+    "OriginalPrompt": "Which of the following hormones is produced in women ONLY during pregnancy and serves as the basis for clinical pregnancy tests?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "hCG (Human Chorionic Gonadotropin)",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Luteinizing Hormone (LH)",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Estrogen",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Oxytocin",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Human Chorionic Gonadotropin (hCG), human Placental Lactogen (hPL), and Relaxin (in late pregnancy) are secreted strictly during pregnancy. hCG in urine is detected by pregnancy test kits.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REPLACEMENT_DRAFT",
+    "IndependentSolution": "hCG is the analyte measured in typical urine pregnancy tests, but hCG can also arise from pituitary or pathological sources outside pregnancy. A is intended but exclusivity false.",
+    "DistractorAssessment": "LH, estrogen and oxytocin are not the usual analyte and occur outside pregnancy; they do not rescue the false exclusive premise.",
+    "ExplanationFinding": "Strict pregnancy-only statement for hCG is false; urine detection alone is not proof of pregnancy location or viability. Replace with physiological placental role, no clinical advice.",
+    "NEET2026UnitAndScope": "Unit 6: implantation and pregnancy",
+    "DifficultyAssessment": "Hard recall inappropriate; Medium mechanism.",
+    "DuplicationAssessment": "Distinct from menstrual-cycle hormone trigger; replacement tests luteal support after implantation.",
+    "RevisionRationale": "New original educational scenario tests the same pregnancy hormone concept without an absolute diagnostic claim.",
+    "ReferenceIDs": "SYL; REPRO; HCG",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No recorded PYQ claim in exact historical evidence. This is not an originality or rights certification.",
+    "ProvenanceReference": "Not applicable; scientific references listed separately.",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_b1_emb_1_replacement_draft_r1",
+      "OriginalQuestionID": "q_b1_emb_1",
+      "ConceptID": "c_embryonic_development_parturition",
+      "OriginalConceptID": "c_embryonic_development_parturition",
+      "ChapterID": "chap_human_repro",
+      "QuestionType": "mcq",
+      "Prompt": "During early pregnancy, trophoblast cells release a hormone that helps the corpus luteum continue secreting progesterone. Which hormone performs this role?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Oxytocin",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Follicle-stimulating hormone",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Human chorionic gonadotropin (hCG)",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "Prolactin",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Trophoblast-derived hCG supports the corpus luteum in early pregnancy, maintaining progesterone secretion until placental steroid production is sufficient. This concerns its pregnancy role, not exclusive production in pregnancy.",
+      "Difficulty": "Medium",
+      "DraftKind": "REPLACEMENT_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "78a24220bdda96a4a97f68791d30be06fc1ea8e81b2c6c265cc2d58911fcd18a",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "470742049987f12db2972ae87f025d47ec7c3716544ef01fb96fabaab80e95e8"
+    }
+  },
+  {
+    "QuestionID": "q_b1_fert_1",
+    "ChapterID": "chap_human_repro",
+    "ConceptID": "c_fertilization_cortical_reaction",
+    "QuestionType": "mcq",
+    "SourceLocation": "Batch1ExpansionData.kt:1479",
+    "OriginalHistoricalReviewSHA256": "99cff7759a973112a96211b19a47f79d04c52c710a5da783d4465c182d8930c0",
+    "OriginalRuntimeFingerprintSHA256": "665f37fa54c09da80ee7b14dcef0314acec0a78a3c3aaad3e2f049bab1ffd0ee",
+    "ProposedFingerprintSHA256": "de502f1e733fddd714e5c5707769cfb6ccf5e3b2d75f75474fac31eeaae4d0cf",
+    "OriginalPrompt": "What immediate structural change in the ovum prevents polyspermy upon the entry of the first fertilizing sperm?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Cortical granule exocytosis hardening the Zona Pellucida",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Dissolution of Corona Radiata cells",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Immediate shedding of the second polar body",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Degeneration of maternal pronucleus",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Sperm contact triggers the cortical reaction, releasing cortical granules that alter the biochemical properties of the Zona Pellucida, establishing an impermeable block to other sperm.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Sperm-oocyte fusion triggers intracellular Ca2+ signalling and cortical granule exocytosis, modifying zona pellucida and reducing further sperm binding/penetration.",
+    "DistractorAssessment": "B concerns surrounding cumulus cells; C reflects meiosis II completion rather than the cortical block; D does not normally occur.",
+    "ExplanationFinding": "Correct targeted mechanism; mere contact not sufficient, and impermeability is overabsolute; mature ovulated cell is secondary oocyte.",
+    "NEET2026UnitAndScope": "Unit 6: fertilisation",
+    "DifficultyAssessment": "Medium appropriate.",
+    "DuplicationAssessment": "Distinct from sperm binding in zona in corpus, if overlapping concept; here post-fusion block.",
+    "RevisionRationale": "Specify fusion-triggered process and reduce absolute wording.",
+    "ReferenceIDs": "SYL; REPRO; CORTICAL",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No recorded PYQ claim in exact historical evidence. This is not an originality or rights certification.",
+    "ProvenanceReference": "Not applicable; scientific references listed separately.",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_b1_fert_1",
+      "OriginalQuestionID": "q_b1_fert_1",
+      "ConceptID": "c_fertilization_cortical_reaction",
+      "OriginalConceptID": "c_fertilization_cortical_reaction",
+      "ChapterID": "chap_human_repro",
+      "QuestionType": "mcq",
+      "Prompt": "What response after sperm-oocyte membrane fusion helps prevent additional sperm from penetrating the zona pellucida?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Degeneration of the maternal pronucleus",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Release of cortical granule contents that modify the zona pellucida",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "Dissolution of the entire zona pellucida",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Cessation of all calcium signalling in the oocyte",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Fusion triggers a rise in intracellular calcium, inducing cortical granule exocytosis. The granule contents modify the zona pellucida and help block additional sperm binding or penetration.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "665f37fa54c09da80ee7b14dcef0314acec0a78a3c3aaad3e2f049bab1ffd0ee",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "de502f1e733fddd714e5c5707769cfb6ccf5e3b2d75f75474fac31eeaae4d0cf"
+    }
+  },
+  {
+    "QuestionID": "q_b1_gam_1",
+    "ChapterID": "chap_human_repro",
+    "ConceptID": "c_spermatogenesis_vs_oogenesis",
+    "QuestionType": "mcq",
+    "SourceLocation": "Batch1ExpansionData.kt:1441",
+    "OriginalHistoricalReviewSHA256": "9cc9e04ab5cb3ed3aa8835eb25ca4047f5d7314568bf004be23108bc8bfa53be",
+    "OriginalRuntimeFingerprintSHA256": "0d9a07367c1959f7654d68bd6fbcd4eb67b10e2c5aceed903ac807b186962b65",
+    "ProposedFingerprintSHA256": "7b89573e2c9dac30133ce41f43655c045c3bbe5e019e2d690ffe282347afb20b",
+    "OriginalPrompt": "At which meiotic stage is human oogenesis arrested in the female fetus prior to birth?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Prophase I (Diplotene stage)",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Metaphase II",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Anaphase I",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Telophase II",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "In human females, oogonia enter Meiosis I during fetal embryonic development and become arrested at the Diplotene stage of Prophase I as primary oocytes until puberty.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "D",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Human primary oocytes enter meiosis I prenatally and arrest in diplotene (dictyate) of prophase I. Individual selected oocytes resume later, sometimes decades after birth.",
+    "DistractorAssessment": "B is the second arrest at metaphase II; C and D are not the prenatal arrest stage.",
+    "ExplanationFinding": "Correct key but 'until puberty' implies all primary oocytes resume then; many remain arrested until later ovulatory cycles or undergo atresia.",
+    "NEET2026UnitAndScope": "Unit 6: gametogenesis",
+    "DifficultyAssessment": "Hard overstates recall; Medium.",
+    "DuplicationAssessment": "Distinct from gamete yield count.",
+    "RevisionRationale": "Preserve stage, correct time course and distinguish two arrests.",
+    "ReferenceIDs": "SYL; REPRO; OOCYTE",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No recorded PYQ claim in exact historical evidence. This is not an originality or rights certification.",
+    "ProvenanceReference": "Not applicable; scientific references listed separately.",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_b1_gam_1",
+      "OriginalQuestionID": "q_b1_gam_1",
+      "ConceptID": "c_spermatogenesis_vs_oogenesis",
+      "OriginalConceptID": "c_spermatogenesis_vs_oogenesis",
+      "ChapterID": "chap_human_repro",
+      "QuestionType": "mcq",
+      "Prompt": "A human primary oocyte in an ovarian follicle has entered meiosis before birth but has not yet completed meiosis I. In which stage is it normally arrested?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Telophase II",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Metaphase II",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Anaphase I",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Diplotene of prophase I",
+          "Correct": true
+        }
+      ],
+      "Explanation": "Primary oocytes arrest in diplotene (dictyate) of prophase I before birth. Selected oocytes resume meiosis I in later menstrual cycles; the ovulated secondary oocyte is usually arrested in metaphase II.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "0d9a07367c1959f7654d68bd6fbcd4eb67b10e2c5aceed903ac807b186962b65",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "7b89573e2c9dac30133ce41f43655c045c3bbe5e019e2d690ffe282347afb20b"
+    }
+  },
+  {
+    "QuestionID": "q_b1_gam_2",
+    "ChapterID": "chap_human_repro",
+    "ConceptID": "c_spermatogenesis_vs_oogenesis",
+    "QuestionType": "mcq",
+    "SourceLocation": "Batch1ExpansionData.kt:1585",
+    "OriginalHistoricalReviewSHA256": "f867b490b50e63b01df03ab4d055eeed18a4c2666cdc8408bde97d6632561622",
+    "OriginalRuntimeFingerprintSHA256": "75dc01874c821a986256f2da8bc8ce917bc3a44a86bbdafe5bd4928c2b944871",
+    "ProposedFingerprintSHA256": "f92ba54c1a074d82ce46c5c5fc0b54623c59e83f069d5f9e35274819556c56e9",
+    "OriginalPrompt": "How many functional spermatozoa and functional ova are produced respectively from 100 primary spermatocytes and 100 primary oocytes?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "400 spermatozoa and 100 ova",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "100 spermatozoa and 100 ova",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "400 spermatozoa and 400 ova",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "200 spermatozoa and 50 ova",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "1 primary spermatocyte produces 4 functional spermatozoa (100 -> 400). 1 primary oocyte produces only 1 functional ovum and polar bodies (100 -> 100).",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Ideal complete differentiation: each primary spermatocyte -> four sperm; each primary oocyte -> at most one ovum plus polar bodies. 100 gives 400 and 100 if all complete.",
+    "DistractorAssessment": "B omits the four spermatids per spermatocyte; C counts polar bodies as functional ova; D miscounts both.",
+    "ExplanationFinding": "Correct ideal arithmetic but omits attrition, secondary oocyte ovulation and fertilisation-triggered meiosis II.",
+    "NEET2026UnitAndScope": "Unit 6: spermatogenesis and oogenesis",
+    "DifficultyAssessment": "Medium appropriate.",
+    "DuplicationAssessment": "Distinct from arrest stages.",
+    "RevisionRationale": "State ideal model explicitly rather than promising actual gamete yield.",
+    "ReferenceIDs": "SYL; REPRO; OOCYTE",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No recorded PYQ claim in exact historical evidence. This is not an originality or rights certification.",
+    "ProvenanceReference": "Not applicable; scientific references listed separately.",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_b1_gam_2",
+      "OriginalQuestionID": "q_b1_gam_2",
+      "ConceptID": "c_spermatogenesis_vs_oogenesis",
+      "OriginalConceptID": "c_spermatogenesis_vs_oogenesis",
+      "ChapterID": "chap_human_repro",
+      "QuestionType": "mcq",
+      "Prompt": "In an idealised comparison, assume 100 primary spermatocytes and 100 primary oocytes each complete their respective meiotic and maturation processes, with no cell loss and fertilisation-induced completion of meiosis II where needed. How many sperm and ova result, respectively?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "100 and 100",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "400 and 100",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "400 and 400",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "200 and 50",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Each primary spermatocyte forms four spermatids that can mature into sperm. Each primary oocyte gives one ovum after asymmetric divisions; polar bodies are not functional ova. Thus 400 sperm and 100 ova in this ideal model.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "75dc01874c821a986256f2da8bc8ce917bc3a44a86bbdafe5bd4928c2b944871",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "f92ba54c1a074d82ce46c5c5fc0b54623c59e83f069d5f9e35274819556c56e9"
+    }
+  },
+  {
+    "QuestionID": "q_b1_mal_1",
+    "ChapterID": "chap_human_repro",
+    "ConceptID": "c_male_reproductive_histology",
+    "QuestionType": "mcq",
+    "SourceLocation": "Batch1ExpansionData.kt:1422",
+    "OriginalHistoricalReviewSHA256": "14f6dc42ced079c93868704831e66f30221abafc28905a4a0b34f579014e7f6a",
+    "OriginalRuntimeFingerprintSHA256": "dfa181179194601818bbbd628c4898f3a19bd395424680469e263978924c3b6b",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "In the human testis, which cells provide nourishment to developing male germ cells, and which cells secrete testosterone?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Sertoli cells nourish; Leydig cells secrete testosterone",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Leydig cells nourish; Sertoli cells secrete testosterone",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Spermatogonia nourish; Cowper's gland secretes testosterone",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Rete testis nourishes; Prostate secretes testosterone",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Sertoli cells (nurse cells) provide nourishment to developing spermatogenic cells, while Leydig (interstitial) cells secrete testosterone (androgens) under LH stimulation.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Sertoli cells support and nourish developing germ cells; LH stimulates interstitial Leydig cells to produce androgens.",
+    "DistractorAssessment": "B reverses roles; C confuses germ cells and bulbourethral glands; D confuses transport pathway and accessory gland.",
+    "ExplanationFinding": "Correct textbook histology and endocrine regulation.",
+    "NEET2026UnitAndScope": "Unit 6: male reproductive system and gametogenesis",
+    "DifficultyAssessment": "Medium appropriate.",
+    "DuplicationAssessment": "Distinct from meiotic timing/yield and ovarian hormones.",
+    "RevisionRationale": "No material change.",
+    "ReferenceIDs": "SYL; REPRO",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM",
+    "ProvenanceEvidence": "No recorded PYQ claim in exact historical evidence. This is not an originality or rights certification.",
+    "ProvenanceReference": "Not applicable; scientific references listed separately.",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_b1_men_1",
+    "ChapterID": "chap_human_repro",
+    "ConceptID": "c_menstrual_cycle_hormones",
+    "QuestionType": "mcq",
+    "SourceLocation": "Batch1ExpansionData.kt:1460",
+    "OriginalHistoricalReviewSHA256": "d435fe4a6536df9cf47eb68c37ab2eddc68b70dd0e4961906069afac640d30e0",
+    "OriginalRuntimeFingerprintSHA256": "b320b819ee2c4fff64d2dc5930072aaf3babe8f5be49bb208820ca366f049047",
+    "ProposedFingerprintSHA256": "00845111d56c8934d3cf34c29e783293a27a376268f1f5877501d14778ff997b",
+    "OriginalPrompt": "What specific endocrine event triggers the rupture of the mature Graafian follicle and ovulation on approximately day 14 of the menstrual cycle?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Rapid LH Surge (Luteinizing Hormone peak)",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Sudden drop in Estrogen level",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "High Progesterone secretion from corpus albicans",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Complete cessation of FSH secretion",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "A rapid surge in Luteinizing Hormone (LH surge) in the middle of the 28-day cycle triggers the rupture of the Graafian follicle and the release of the secondary oocyte (ovulation).",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Midcycle high estradiol positive feedback produces a surge of LH; this drives ovulation in the idealised 28-day cycle. A.",
+    "DistractorAssessment": "B is the wrong feedback pattern; C is wrong because corpus albicans is a scar, not the progesterone-producing corpus luteum; D is false (FSH also peaks).",
+    "ExplanationFinding": "Correct LH mechanism; day 14 is an ideal-cycle approximation, not an invariant.",
+    "NEET2026UnitAndScope": "Unit 6: menstrual cycle",
+    "DifficultyAssessment": "Hard overstates single-hormone recall; Medium.",
+    "DuplicationAssessment": "Distinct from hCG-mediated early pregnancy support.",
+    "RevisionRationale": "Clarify 28-day model and replace distracting absolute statements; remove unverified attribution from draft.",
+    "ReferenceIDs": "SYL; REPRO",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2020"
+      },
+      {
+        "Field": "Source location",
+        "Value": "Batch1ExpansionData.kt:1634"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "Secondary 2020 solved biology paper includes LH/ovulation discussion, but the exact source code and stem have not been matched.",
+    "ProvenanceReference": "https://cdn1.byjus.com/wp-content/uploads/2020/09/neet-2020-question-paper-biology.pdf#page=27",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_b1_men_1",
+      "OriginalQuestionID": "q_b1_men_1",
+      "ConceptID": "c_menstrual_cycle_hormones",
+      "OriginalConceptID": "c_menstrual_cycle_hormones",
+      "ChapterID": "chap_human_repro",
+      "QuestionType": "mcq",
+      "Prompt": "In an idealised 28-day ovarian cycle, which hormonal event is the immediate endocrine trigger for ovulation around the middle of the cycle?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "A midcycle fall in all gonadotropins",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "A sustained rise in oxytocin",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "A rapid surge of luteinizing hormone (LH)",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "Progesterone release from the corpus albicans",
+          "Correct": false
+        }
+      ],
+      "Explanation": "High estradiol near midcycle promotes positive feedback on LH secretion. The LH surge promotes follicular rupture and release of the secondary oocyte. Actual ovulation timing varies.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "b320b819ee2c4fff64d2dc5930072aaf3babe8f5be49bb208820ca366f049047",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "00845111d56c8934d3cf34c29e783293a27a376268f1f5877501d14778ff997b"
+    }
+  },
+  {
+    "QuestionID": "q_lw_aid_1",
+    "ChapterID": "chap_living_world",
+    "ConceptID": "c_taxonomical_aids_herbarium_keys",
+    "QuestionType": "mcq",
+    "SourceLocation": "LivingWorldChapterData.kt:334",
+    "OriginalHistoricalReviewSHA256": "07bf31194801316dc7f85ad90ada345e320f1faf4f689faa8209d4f54525b8b4",
+    "OriginalRuntimeFingerprintSHA256": "06aa430e1aaeb2bbf282556bd326547516d49045af1cabc581f5ddae6a694fff",
+    "ProposedFingerprintSHA256": "dd9521a969e8c8340005336c4320158d5b7ec0765907371d7f38efcf8e198d25",
+    "OriginalPrompt": "Which of the following information is NOT provided on the label of a standard herbarium sheet?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Height of the plant",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Date of collection",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Name of the collector",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Botanical name and family",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Herbarium sheet labels carry date and place of collection, English, local and botanical names, family, and collector's name. They do NOT provide information on height of the plant.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "D",
+    "ReviewDisposition": "REPLACEMENT_DRAFT",
+    "IndependentSolution": "A school text often lists basic label fields, not height. Real herbarium labels may include field-observed stature, including a documented UConn specimen description of a 2 m shrub. No universally forbidden field; A only under an unstated textbook restriction.",
+    "DistractorAssessment": "B, C, D are all legitimate label fields; A can also be legitimate; no defensible universal NOT response.",
+    "ExplanationFinding": "Overgeneralises an older textbook list; the 2026 syllabus names taxonomy/systematics but not taxonomical aids explicitly.",
+    "NEET2026UnitAndScope": "Unit 1: contextual taxonomy; taxonomical aids not explicitly enumerated; ELIGIBILITY_REVIEW_REQUIRED",
+    "DifficultyAssessment": "Medium due reasoning; legacy recall low.",
+    "DuplicationAssessment": "Distinct from nomenclature and ranking; voucher scenario contextualizes evidence in identification.",
+    "RevisionRationale": "Replace with identification evidence scenario; retain concept pending approved scope and eligibility decision.",
+    "ReferenceIDs": "SYL; LIVING; HERBARIUM",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2016"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2016 Phase II Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "LivingWorldChapterData.kt:424"
+      }
+    ],
+    "ProvenanceDisposition": "SECONDARY_CORROBORATION_UNVERIFIED",
+    "ProvenanceEvidence": "Secondary 2016 Phase II DD paper contains closely matching herbarium-height question, but answer order differs; official stem/key and reuse rights not authenticated.",
+    "ProvenanceReference": "https://www.zigyan.com/free-resources/previous-year-paper/neet/2016/neet-2016-phase-2-question-paper-with-solutions-96.pdf#page=29",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_lw_aid_1_replacement_draft_r1",
+      "OriginalQuestionID": "q_lw_aid_1",
+      "ConceptID": "c_taxonomical_aids_herbarium_keys",
+      "OriginalConceptID": "c_taxonomical_aids_herbarium_keys",
+      "ChapterID": "chap_living_world",
+      "QuestionType": "mcq",
+      "Prompt": "Two students identify a field-collected flowering plant differently. Which material would best enable a taxonomist to re-examine their identification later?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "A written list of unrelated species observed that day",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Only a memory of the flower colour",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Only the height of the plant, without a specimen record",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "A labelled preserved voucher specimen with collection locality and diagnostic features",
+          "Correct": true
+        }
+      ],
+      "Explanation": "A preserved voucher linked to collection details allows the specialist to inspect diagnostic structures and reassess the identification. Other observations can supplement, but do not replace, this evidence.",
+      "Difficulty": "Medium",
+      "DraftKind": "REPLACEMENT_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "06aa430e1aaeb2bbf282556bd326547516d49045af1cabc581f5ddae6a694fff",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "dd9521a969e8c8340005336c4320158d5b7ec0765907371d7f38efcf8e198d25"
+    }
+  },
+  {
+    "QuestionID": "q_lw_cat_1",
+    "ChapterID": "chap_living_world",
+    "ConceptID": "c_taxonomic_hierarchy_categories",
+    "QuestionType": "mcq",
+    "SourceLocation": "LivingWorldChapterData.kt:315",
+    "OriginalHistoricalReviewSHA256": "862891843e976de3623c8a0750376b6d2d1ec512003feffb61b64964e14b2434",
+    "OriginalRuntimeFingerprintSHA256": "06faf30698c24d8739e35c4040730f520ed730aece68f950314623912915cdeb",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "Match the taxonomic categories of Housefly (Musca domestica) with their correct taxonomic ranks:\n(a) Family — (i) Diptera\n(b) Order — (ii) Arthropoda\n(c) Class — (iii) Muscidae\n(d) Phylum — (iv) Insecta",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "a-(iii), b-(i), c-(iv), d-(ii)",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "a-(i), b-(iii), c-(iv), d-(ii)",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "a-(iii), b-(iv), c-(i), d-(ii)",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "a-(iv), b-(i), c-(iii), d-(ii)",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "In Musca domestica: Family is Muscidae (iii), Order is Diptera (i), Class is Insecta (iv), and Phylum is Arthropoda (ii). Thus, a-(iii), b-(i), c-(iv), d-(ii).",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Housefly is in Muscidae (family), Diptera (order), Insecta (class), Arthropoda (phylum), so A maps iii/i/iv/ii.",
+    "DistractorAssessment": "B swaps family and order; C swaps order and class; D swaps family and class. All are distinguishable.",
+    "ExplanationFinding": "Correct rank mapping; formatting already complete.",
+    "NEET2026UnitAndScope": "Unit 1: taxonomic hierarchy",
+    "DifficultyAssessment": "Hard slightly high for rank matching; Medium recommendation only.",
+    "DuplicationAssessment": "Same broad animal classification domain as earlier animal kingdom tranche, but 4-rank mapping differs from single characteristic questions.",
+    "RevisionRationale": "Preserve academically correct text; unverified attribution remains held in review metadata.",
+    "ReferenceIDs": "SYL; LIVING",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2022"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2022 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "LivingWorldChapterData.kt:416"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "Secondary 2021 M1 Q161 and N3 Q151 ask for the organism belonging to Muscidae, not this 4-rank matching question. Secondary 2022 S1 paper covers hierarchy but not this item.",
+    "ProvenanceReference": "https://www.zigyan.com/free-resources/previous-year-paper/neet/2021/neet-2021-question-paper-with-solutions-106.pdf#page=66",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_lw_def_1",
+    "ChapterID": "chap_living_world",
+    "ConceptID": "c_living_world_defining_features",
+    "QuestionType": "mcq",
+    "SourceLocation": "LivingWorldChapterData.kt:258",
+    "OriginalHistoricalReviewSHA256": "c9bfa4383339ca7847492983b229e46e2a0920c092d191299f22f9f37a1ecafc",
+    "OriginalRuntimeFingerprintSHA256": "343e08d78a2f9210d36ee30c75369632a82ba48b40d15013c1542fd515ee32e4",
+    "ProposedFingerprintSHA256": "54e4394aaf08455a70c6abb0019102723c1d58a8b1540e9162dc223d9282eee5",
+    "OriginalPrompt": "Which of the following sets of features represent the defining properties of all living organisms without any exception?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Metabolism, Cellular organisation, and Consciousness",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Growth, Reproduction, and Self-consciousness",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Reproduction, Metabolism, and Locomotion",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Intrinsic growth, Reproduction, and Photoperiodism",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Metabolism, cellular organisation, and consciousness/responsiveness to environmental stimuli are present in all living beings without exception. Growth and reproduction are characteristics of life, but not defining features because non-living things can grow externally and organisms like mules/worker bees cannot reproduce.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REPLACEMENT_DRAFT",
+    "IndependentSolution": "Metabolism and cellular organisation describe living cellular organisms broadly; responsiveness differs from subjective consciousness and can be dormant or undetectable. Reproduction is not necessary for every individual.",
+    "DistractorAssessment": "B, C, D rely on individual reproduction or other nonuniversal traits. A conflates biological responsiveness with consciousness, so the absolute stem is scientifically unsafe.",
+    "ExplanationFinding": "Correct textbook contrast with reproduction, but the absolute use of consciousness is oversimplified. Dormant cells may show no readily measurable current metabolism.",
+    "NEET2026UnitAndScope": "Unit 1: What is living?",
+    "DifficultyAssessment": "Medium appropriate.",
+    "DuplicationAssessment": "Distinct from classification; no exact duplicate; replacement tests a fundamental individual-level distinction.",
+    "RevisionRationale": "Create an original applied scenario rather than proving a universal list.",
+    "ReferenceIDs": "SYL; LIVING",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2021"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2021 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "LivingWorldChapterData.kt:392"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "A teaching question bank discusses these properties, but no exact 2021 official paper item and key found; not evidence of PYQ authenticity.",
+    "ProvenanceReference": "https://www.docdroid.net/file/download/MxZnUHL/beat-the-neet-biology-unit-1-pdf.pdf#page=2",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_lw_def_1_replacement_draft_r1",
+      "OriginalQuestionID": "q_lw_def_1",
+      "ConceptID": "c_living_world_defining_features",
+      "OriginalConceptID": "c_living_world_defining_features",
+      "ChapterID": "chap_living_world",
+      "QuestionType": "mcq",
+      "Prompt": "A healthy adult worker bee is sterile but obtains energy from food, maintains cellular organisation, and reacts to its surroundings. Which conclusion is justified?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Reproduction by every individual is necessary for life.",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "An individual can be living even if it cannot reproduce.",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "Lack of reproduction means its cells cannot metabolise.",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Reaction to stimuli proves that it can produce offspring.",
+          "Correct": false
+        }
+      ],
+      "Explanation": "A living individual can maintain cellular functions and respond to surroundings without being able to reproduce. Reproduction is important for continuity of populations, not a necessary property of every individual.",
+      "Difficulty": "Medium",
+      "DraftKind": "REPLACEMENT_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "343e08d78a2f9210d36ee30c75369632a82ba48b40d15013c1542fd515ee32e4",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "54e4394aaf08455a70c6abb0019102723c1d58a8b1540e9162dc223d9282eee5"
+    }
+  },
+  {
+    "QuestionID": "q_lw_nom_1",
+    "ChapterID": "chap_living_world",
+    "ConceptID": "c_binomial_nomenclature_rules",
+    "QuestionType": "mcq",
+    "SourceLocation": "LivingWorldChapterData.kt:296",
+    "OriginalHistoricalReviewSHA256": "518240b5f94569a869c7d62c8c4044be1c9142a4a229157dabae7bc8b94441db",
+    "OriginalRuntimeFingerprintSHA256": "353519eb1254486e509c43440cb6b79cb6b91cfc544e0a74179dc5e50e9bd2bf",
+    "ProposedFingerprintSHA256": "2009ffab30342d6cac26d78b49c52caef506343eca69d49ee3d5fdfe732b73e9",
+    "OriginalPrompt": "According to the rules of binomial nomenclature, which of the following scientific names is written correctly for the mango plant described by Linnaeus?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Mangifera indica Linn.",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Mangifera Indica Linn.",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Mangifera indica Linn",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "mangifera indica Linn.",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "The genus name starts with a capital letter (Mangifera), specific epithet with a lowercase letter (indica), printed in italics, and author citation is in roman script abbreviated at the end (Linn.), i.e., Mangifera indica Linn.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Genus Mangifera begins uppercase, epithet indica lowercase; both italicised in formatted text. Kew accepted author citation is L. (roman); NCERT historically illustrates Linn. in the teaching example.",
+    "DistractorAssessment": "B capitalises indica; D lowercases genus; C differs only in punctuation of a nonstandard author rendering. Plain-text options cannot prove italic formatting.",
+    "ExplanationFinding": "Key intended per legacy textbook convention, but formal author abbreviation is L.; punctuation-only distinction over legacy Linn. and unavailable typography makes item weak.",
+    "NEET2026UnitAndScope": "Unit 1: binomial nomenclature",
+    "DifficultyAssessment": "Medium appropriate.",
+    "DuplicationAssessment": "Distinct from hierarchy and systematics.",
+    "RevisionRationale": "Test genus/epithet formatting explicitly and distinguish optional author citation.",
+    "ReferenceIDs": "SYL; LIVING; KEW",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2019"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2019 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "LivingWorldChapterData.kt:408"
+      }
+    ],
+    "ProvenanceDisposition": "SECONDARY_CORROBORATION_UNVERIFIED",
+    "ProvenanceEvidence": "Secondary 2019 P1 Q144 has a closely related mango nomenclature question, but formatting and options differ; official original/key and rights not authenticated.",
+    "ProvenanceReference": "https://www.zigyan.com/free-resources/previous-year-paper/neet/2019/neet-2019-main-question-paper-with-solutions-98.pdf#page=52",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_lw_nom_1",
+      "OriginalQuestionID": "q_lw_nom_1",
+      "ConceptID": "c_binomial_nomenclature_rules",
+      "OriginalConceptID": "c_binomial_nomenclature_rules",
+      "ChapterID": "chap_living_world",
+      "QuestionType": "mcq",
+      "Prompt": "A student must enter the genus and specific epithet of mango in a plain-text field (author citation omitted). Which entry has correct capitalization?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Indica mangifera",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "mangifera-indica",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Mangifera indica",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "Mangifera Indicus",
+          "Correct": false
+        }
+      ],
+      "Explanation": "The genus starts with an uppercase letter and the specific epithet with a lowercase letter. In typeset text both words are italicised; the standardized author citation L. is written separately in roman type when included.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "353519eb1254486e509c43440cb6b79cb6b91cfc544e0a74179dc5e50e9bd2bf",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "2009ffab30342d6cac26d78b49c52caef506343eca69d49ee3d5fdfe732b73e9"
+    }
+  },
+  {
+    "QuestionID": "q_lw_sys_1",
+    "ChapterID": "chap_living_world",
+    "ConceptID": "c_biodiversity_systematics",
+    "QuestionType": "mcq",
+    "SourceLocation": "LivingWorldChapterData.kt:277",
+    "OriginalHistoricalReviewSHA256": "6795e941192df15b415409b29b894ed30f6ba6b0a89193683a5b7ade177ff5c2",
+    "OriginalRuntimeFingerprintSHA256": "2c2b47a27291b7f071f095e745591e75e1c54a581ea887b4eb3ecabec27128d3",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "The term 'Systematics' refers to:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Diversity of kinds of organisms and their evolutionary relationships",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Identification and classification of plants and animals only",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Nomenclature and preservation of plant specimens in herbaria",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Study of habitat and geographical distribution exclusively",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Systematics is derived from the Latin word 'systema' and refers to the scientific study of the diversity of organisms and all their comparative and evolutionary (phylogenetic) relationships.",
+    "OriginalDifficulty": "Easy",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Systematics investigates organismal diversity and relationships, including phylogeny; A encompasses the others' narrower activities.",
+    "DistractorAssessment": "B omits evolutionary relationships; C combines nomenclature with preservation; D is limited to biogeography.",
+    "ExplanationFinding": "Correct conceptual scope; etymology is not required to justify key.",
+    "NEET2026UnitAndScope": "Unit 1: taxonomy and systematics",
+    "DifficultyAssessment": "Easy correct.",
+    "DuplicationAssessment": "Distinct from ranking, voucher evidence, binomial rules.",
+    "RevisionRationale": "Keep academically sound definition; hold claimed attribution.",
+    "ReferenceIDs": "SYL; LIVING",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2018"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2018 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "LivingWorldChapterData.kt:400"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "Secondary 2018 QQ paper search located a related evolution item but no matching systematics definition; no exact official source or rights evidence.",
+    "ProvenanceReference": "https://www.zigyan.com/free-resources/previous-year-paper/neet/2018/neet-2018-question-paper-91.pdf#page=11",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_loco_dis_1",
+    "ChapterID": "chap_locomotion",
+    "ConceptID": "c_muscular_skeletal_disorders",
+    "QuestionType": "mcq",
+    "SourceLocation": "LocomotionChapterData.kt:386",
+    "OriginalHistoricalReviewSHA256": "36e0bd604a0d016dbd84d82dee0abbfa489dfb0f07eb952d88bf0418ff4dddf7",
+    "OriginalRuntimeFingerprintSHA256": "2863744d371a1745db87cc1f3da20c6d11973bad4cf1d3474520c925b476c8ca",
+    "ProposedFingerprintSHA256": "060cd4e214dd0d552ab606c93e832a552dbbf91b8ab02ed449f2eeeab477401f",
+    "OriginalPrompt": "A decrease in the level of which hormone is a primary cause of osteoporosis in elderly women?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Estrogen",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Progesterone",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Thyroxine",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Aldosterone",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "In post-menopausal women, deficiency of Estrogen hormone accelerates bone resorption and demineralization, causing osteoporosis.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "D",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Decreased estrogen after menopause increases osteoclast-driven bone resorption and can increase osteoporosis risk. A best fits the mechanism.",
+    "DistractorAssessment": "B is not the principal cited mechanism; excess thyroid hormone (not a decrease) can increase bone loss; D is not the relevant menopause mechanism.",
+    "ExplanationFinding": "Risk factor described as near-universal cause; osteoporosis is multifactorial, including age, genetics, medications and other factors.",
+    "NEET2026UnitAndScope": "Unit 5: skeletal system and disorders (osteoporosis)",
+    "DifficultyAssessment": "Hard overstated; Medium epidemiology/mechanism.",
+    "DuplicationAssessment": "Distinct from muscle/joints/ribs.",
+    "RevisionRationale": "Revise to risk mechanism rather than diagnosis or deterministic causation.",
+    "ReferenceIDs": "SYL; LOCO; BONE",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2020"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2020 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "LocomotionChapterData.kt:437"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "Secondary 2020 Phase II Z6 Q79 pairs osteoporosis with decreased estrogen in a disorder-matching question; this is not the exact stem/options.",
+    "ProvenanceReference": "https://www.zigyan.com/free-resources/previous-year-paper/neet/2020/neet-2020-phase-2-question-paper-103.pdf#page=15",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_loco_dis_1",
+      "OriginalQuestionID": "q_loco_dis_1",
+      "ConceptID": "c_muscular_skeletal_disorders",
+      "OriginalConceptID": "c_muscular_skeletal_disorders",
+      "ChapterID": "chap_locomotion",
+      "QuestionType": "mcq",
+      "Prompt": "Reduced levels of which hormone after menopause are associated with increased bone resorption and increased risk of osteoporosis?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Aldosterone",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Thyroxine",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Progesterone",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Estrogen",
+          "Correct": true
+        }
+      ],
+      "Explanation": "Declining estrogen after menopause can increase osteoclast-mediated resorption. This contributes to osteoporosis risk alongside other factors; it is not a sufficient diagnosis or the sole cause.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "2863744d371a1745db87cc1f3da20c6d11973bad4cf1d3474520c925b476c8ca",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "060cd4e214dd0d552ab606c93e832a552dbbf91b8ab02ed449f2eeeab477401f"
+    }
+  },
+  {
+    "QuestionID": "q_loco_joint_1",
+    "ChapterID": "chap_locomotion",
+    "ConceptID": "c_joints_types_mechanics",
+    "QuestionType": "mcq",
+    "SourceLocation": "LocomotionChapterData.kt:367",
+    "OriginalHistoricalReviewSHA256": "245fe9020aa2648d7e482c5ae3cbb0e90aa3f57ddfdf4efeb0016ecfb8db3f3b",
+    "OriginalRuntimeFingerprintSHA256": "a95a605a974a283ad7d949865f14806da320abe9a834fa34d8c394797f3fd56e",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "The joint between the carpal and metacarpal of the human thumb is an example of a:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Saddle joint",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Pivot joint",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Gliding joint",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Hinge joint",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "The joint between carpal (trapezium) and metacarpal of thumb is a Saddle joint allowing multiaxial opposition.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "The first carpometacarpal joint (trapezium and first metacarpal) has saddle-shaped articulating surfaces; combined motions permit opposition. A.",
+    "DistractorAssessment": "Pivot allows axial rotation; gliding permits limited sliding; hinge is mainly one-axis flexion/extension. None describe thumb CMC.",
+    "ExplanationFinding": "Accurate NCERT concept; saddle joint is classically biaxial, with opposition a combined motion.",
+    "NEET2026UnitAndScope": "Unit 5: joints",
+    "DifficultyAssessment": "Medium appropriate.",
+    "DuplicationAssessment": "Distinct from muscle structure and skeleton.",
+    "RevisionRationale": "Keep text; review clarifies biaxial versus combined motion.",
+    "ReferenceIDs": "SYL; LOCO",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2021"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2021 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "LocomotionChapterData.kt:429"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "Aakash 2021-labelled test series includes the fact, but this is a coaching test rather than official NEET exam; no official exact match located.",
+    "ProvenanceReference": "https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_answers/2020-03/Solutions_AIATS%20Medical-2021%20%28XI%20Studying%29_Test-8_%28Code-C%20%26%20D%29_%2815-03-2020%29.pdf#page=30",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_loco_sarco_1",
+    "ChapterID": "chap_locomotion",
+    "ConceptID": "c_muscle_types_structure",
+    "QuestionType": "mcq",
+    "SourceLocation": "LocomotionChapterData.kt:310",
+    "OriginalHistoricalReviewSHA256": "e8776f5e81a5dcf40fe1e9153f1fe688198ea0993771ceae4527dec836404d26",
+    "OriginalRuntimeFingerprintSHA256": "674760d0d344f1edcdf564baeb2f07f87893ce25a39ddee8375184e83878a161",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "The functional and structural contractile unit of a skeletal muscle fiber is:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Sarcomere",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Fascicle",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "H-Zone",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Myosin head",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "A sarcomere is the functional unit of contraction bounded between two successive Z-lines in a myofibril.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Sarcomere spans adjacent Z discs and repeats along a myofibril; it is the structural contractile unit. A.",
+    "DistractorAssessment": "Fascicle is a bundle of muscle fibres; H zone is only central part; myosin head generates force but is not the repeating contractile unit.",
+    "ExplanationFinding": "Correct structural explanation.",
+    "NEET2026UnitAndScope": "Unit 5: skeletal muscle and contractile proteins",
+    "DifficultyAssessment": "Medium appropriate.",
+    "DuplicationAssessment": "Distinct from sliding-band behaviour, even though related.",
+    "RevisionRationale": "Keep content; hold PYQ claim.",
+    "ReferenceIDs": "SYL; LOCO",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2021"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2021 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "LocomotionChapterData.kt:405"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "Secondary 2021 M1 Q187 tests contraction events and mentions sarcomere shortening; not exact contractile-unit question.",
+    "ProvenanceReference": "https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/sm_sa/Ans%26Sol_NEET-2021%20%28Code-M1%29.pdf#page=47",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_loco_skel_1",
+    "ChapterID": "chap_locomotion",
+    "ConceptID": "c_human_skeletal_system",
+    "QuestionType": "mcq",
+    "SourceLocation": "LocomotionChapterData.kt:348",
+    "OriginalHistoricalReviewSHA256": "03a78abdacd56dfb87eccfd000bdbbaa6d1fe8b9882011a3e6a3a5d0bc9a6526",
+    "OriginalRuntimeFingerprintSHA256": "763f1819d012360df2844a188ed14da6d261228b1408da9f703227471738befa",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "Which pairs of ribs in humans are referred to as floating ribs?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "11th and 12th pairs",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "8th, 9th, and 10th pairs",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "1st to 7th pairs",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "1st and 2nd pairs",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "The 11th and 12th pairs of ribs are not attached ventrally to the sternum or any other rib and are called floating ribs.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Pairs 11 and 12 attach posteriorly to vertebrae without anterior attachment to sternum/other ribs, so A.",
+    "DistractorAssessment": "8–10 join the cartilage of superior ribs indirectly; 1–7 articulate with sternum directly; 1–2 are true ribs.",
+    "ExplanationFinding": "Correct and self-contained.",
+    "NEET2026UnitAndScope": "Unit 5: skeletal system",
+    "DifficultyAssessment": "Medium; low recall complexity.",
+    "DuplicationAssessment": "Distinct from joint and muscular physiology.",
+    "RevisionRationale": "No text change; provenance hold.",
+    "ReferenceIDs": "SYL; LOCO",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2019"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2019 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "LocomotionChapterData.kt:421"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "Secondary 2019 P1 Q180 tests correct rib-related statements, including floating ribs. It is not the same four-pair option set.",
+    "ProvenanceReference": "https://www.zigyan.com/free-resources/previous-year-paper/neet/2019/neet-2019-main-question-paper-with-solutions-98.pdf#page=62",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_loco_slide_1",
+    "ChapterID": "chap_locomotion",
+    "ConceptID": "c_sliding_filament_theory",
+    "QuestionType": "mcq",
+    "SourceLocation": "LocomotionChapterData.kt:329",
+    "OriginalHistoricalReviewSHA256": "0302d04c7f578d74deafd4a47e7770ba2b18380bdaa69387e811f14936be31ae",
+    "OriginalRuntimeFingerprintSHA256": "002eefdfdab60e52ad22cb116d67487246811f67f89dd76c978b5ff497dfcd25",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "During skeletal muscle contraction, which of the following events occurs?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "I-band shortens while A-band length remains unchanged",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "A-band shortens while I-band length remains unchanged",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Both A-band and I-band lengthen",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Z-lines move farther apart from each other",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "During contraction, the I-band and H-zone shorten while the length of the A-band remains strictly constant.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "In ordinary shortening by sliding filament theory, actin overlaps myosin more; I band and H zone decrease, A band corresponds to constant thick-filament length, Z discs approach.",
+    "DistractorAssessment": "B incorrectly changes A; C contradicts shortening; D describes lengthening rather than shortening.",
+    "ExplanationFinding": "Correct standard sliding-filament model; not claiming measurable absolute invariance in every experimental setting.",
+    "NEET2026UnitAndScope": "Unit 5: muscle contraction",
+    "DifficultyAssessment": "Hard slightly high; Medium concept application.",
+    "DuplicationAssessment": "Distinct from the structural definition of sarcomere.",
+    "RevisionRationale": "No material correction; retain provenance hold.",
+    "ReferenceIDs": "SYL; LOCO",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2022"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2022 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "LocomotionChapterData.kt:413"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "Secondary Re-NEET 2022 W6 Q163 asks sliding filament theory and invariant A band, different wording and options.",
+    "ProvenanceReference": "https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/sm_sa/Ans%26Sol_Re-NEET-2022_%28Code-W6%29_%28PCBZ%29.pdf#page=66",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_micro_pyq_1",
+    "ChapterID": "chap_microbes",
+    "ConceptID": "c_microbes_household_products",
+    "QuestionType": "mcq",
+    "SourceLocation": "MicrobesChapterData.kt:362",
+    "OriginalHistoricalReviewSHA256": "a8a558afce0f187b4e0acf8ce915f6d0d239ae392ee16dbf8403a4a161eaed5c",
+    "OriginalRuntimeFingerprintSHA256": "2e8b8cc983705721f932bc0377b95a508ef2a84aa4c1077000ac507d48f7162e",
+    "ProposedFingerprintSHA256": "13f327f4d3d299f1ed73b44caf67baf36c1cf23eb68c5c67db98c8707efaae62",
+    "OriginalPrompt": "[NEET 2018] Which of the following is a commercial blood cholesterol lowering agent?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Statin",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Cyclosporin A",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Streptokinase",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Lipase",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Statins produced by the yeast Monascus purpureus act as competitive inhibitors of the enzyme HMG-CoA reductase, thereby lowering blood cholesterol levels.",
+    "OriginalDifficulty": "Easy",
+    "OriginalKey": "A",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REPLACEMENT_DRAFT",
+    "IndependentSolution": "Statins inhibit HMG-CoA reductase and can lower LDL cholesterol. A is intended. Monascus purpureus is a filamentous fungus producing monacolin K, not a yeast in the strict taxonomic sense.",
+    "DistractorAssessment": "Cyclosporin A is immunosuppressive; streptokinase activates plasminogen; lipase catalyses lipid hydrolysis. None are the targeted class.",
+    "ExplanationFinding": "Key valid but incorrect fungal description, likely wrong reference year and inappropriate household-products concept.",
+    "NEET2026UnitAndScope": "Unit 8: industrial microbial bioactive molecules",
+    "DifficultyAssessment": "Easy original; Medium for mechanism.",
+    "DuplicationAssessment": "Distinct from four industrial product match and other microbes topics; replacement changes reasoning task.",
+    "RevisionRationale": "Replace with mechanism-focused scenario; proposed concept remap c_microbes_household_products → c_microbes_industrial_bioactive, not applied; avoid clinical use guidance.",
+    "ReferenceIDs": "SYL; MICRO; MONASCUS",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2018"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2018 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "MicrobesChapterData.kt:486"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_YEAR_CONFLICT_SECONDARY",
+    "ProvenanceEvidence": "Near-identical commercial cholesterol-lowering agent stem is in secondary 2019 P1 paper, not established as 2018; option order differs. Not proof of absence from all 2018 variants.",
+    "ProvenanceReference": "https://www.zigyan.com/free-resources/previous-year-paper/neet/2019/neet-2019-main-question-paper-with-solutions-98.pdf#page=38",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_microbes_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_micro_pyq_1_replacement_draft_r1",
+      "OriginalQuestionID": "q_micro_pyq_1",
+      "ConceptID": "c_microbes_industrial_bioactive",
+      "OriginalConceptID": "c_microbes_household_products",
+      "ChapterID": "chap_microbes",
+      "QuestionType": "mcq",
+      "Prompt": "A microbial fermentation product inhibits HMG-CoA reductase in a laboratory enzyme assay. Which class of bioactive compounds has that characteristic mechanism?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Plasminogen activators",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Statins",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "Calcineurin-inhibiting immunosuppressants",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Digestive lipases",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Statins competitively inhibit HMG-CoA reductase, an enzyme in cholesterol synthesis. Monascus is a filamentous fungus that can produce monacolin K, a statin. This tests a biochemical mechanism, not individual treatment.",
+      "Difficulty": "Medium",
+      "DraftKind": "REPLACEMENT_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "2e8b8cc983705721f932bc0377b95a508ef2a84aa4c1077000ac507d48f7162e",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "13f327f4d3d299f1ed73b44caf67baf36c1cf23eb68c5c67db98c8707efaae62"
+    }
+  },
+  {
+    "QuestionID": "q_micro_pyq_2",
+    "ChapterID": "chap_microbes",
+    "ConceptID": "c_microbes_industrial_bioactive",
+    "QuestionType": "mcq",
+    "SourceLocation": "MicrobesChapterData.kt:380",
+    "OriginalHistoricalReviewSHA256": "edf5bc6593f9d5f44ba6862bb02e364fd6b984a82dafd060cdad6df7edae43e2",
+    "OriginalRuntimeFingerprintSHA256": "d62055647b65ef660926e44818e3106d8f9a9511801853f2a6ed332f6f2eb3b2",
+    "ProposedFingerprintSHA256": "ce0d8dd5a5201d2d7a928851f10fd9408c11c72a04e472a1e6d7fc2d30a4bed6",
+    "OriginalPrompt": "[NEET 2021] Match the following organisms with the products they produce:\n(a) Lactobacillus -> (i) Cheese\n(b) Saccharomyces cerevisiae -> (ii) Curd\n(c) Aspergillus niger -> (iii) Citric Acid\n(d) Acetobacter aceti -> (iv) Bread / Ethanol\n(e) Clostridium butylicum -> (v) Butyric Acid",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "a-(ii), b-(iv), c-(iii), d-(acetic acid), e-(v)",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "a-(iv), b-(ii), c-(v), d-(iii), e-(i)",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "a-(iii), b-(i), c-(iv), d-(ii), e-(v)",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "a-(i), b-(iv), c-(ii), d-(v), e-(iii)",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Lactobacillus produces Curd; Saccharomyces cerevisiae ferments dough for Bread/Ethanol; Aspergillus niger produces Citric Acid; Acetobacter aceti produces Acetic Acid; Clostridium butylicum produces Butyric Acid.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REPLACEMENT_DRAFT",
+    "IndependentSolution": "Lactobacillus can acidify milk; S. cerevisiae produces ethanol and carbon dioxide; A. niger citric acid; A. aceti acetic acid; C. butylicum butyric acid. Acetic acid is missing from the numbered product column, so no complete legal match.",
+    "DistractorAssessment": "A inserts an unlisted product rather than a valid match; B/C/D mismatch organism-product pairs; cheese and curd may share lactic acid bacteria and are not unique taxonomy markers.",
+    "ExplanationFinding": "The explanation supplies the missing product but does not repair the malformed matching list. Replace with a complete bounded industrial product scenario.",
+    "NEET2026UnitAndScope": "Unit 8: microbes in industrial products",
+    "DifficultyAssessment": "Hard reasonable for multi-pair analysis; Medium when clearly bounded.",
+    "DuplicationAssessment": "Related to statin industrial topic but different product pathways; no exact duplicate.",
+    "RevisionRationale": "Original four complete distinct teaching-example pairs, all options valid permutations; exclude ambiguous cheese/curd.",
+    "ReferenceIDs": "SYL; MICRO",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2021"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2021 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "MicrobesChapterData.kt:494"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "Secondary 2021 M1 question paper includes a four-acid matching item with Aspergillus, Acetobacter, Clostridium and Lactobacillus. Original five-item list is not exact; official rights/key not authenticated.",
+    "ProvenanceReference": "https://www.zigyan.com/free-resources/previous-year-paper/neet/2021/neet-2021-question-paper-105.pdf#page=36",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_microbes_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_micro_pyq_2_replacement_draft_r1",
+      "OriginalQuestionID": "q_micro_pyq_2",
+      "ConceptID": "c_microbes_industrial_bioactive",
+      "OriginalConceptID": "c_microbes_industrial_bioactive",
+      "ChapterID": "chap_microbes",
+      "QuestionType": "mcq",
+      "Prompt": "Four fermentation cultures are used in a textbook industrial microbiology exercise: (a) Saccharomyces cerevisiae, (b) Aspergillus niger, (c) Acetobacter aceti, and (d) Clostridium butylicum. Match them to characteristic products (i) acetic acid, (ii) ethanol, (iii) butyric acid, (iv) citric acid.",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "a–iv, b–ii, c–iii, d–i",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "a–i, b–iii, c–ii, d–iv",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "a–ii, b–iv, c–i, d–iii",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "a–iii, b–i, c–iv, d–ii",
+          "Correct": false
+        }
+      ],
+      "Explanation": "The characteristic examples are S. cerevisiae–ethanol, A. niger–citric acid, A. aceti–acetic acid and C. butylicum–butyric acid. All four target products are present, so a–ii, b–iv, c–i, d–iii.",
+      "Difficulty": "Medium",
+      "DraftKind": "REPLACEMENT_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "d62055647b65ef660926e44818e3106d8f9a9511801853f2a6ed332f6f2eb3b2",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "ce0d8dd5a5201d2d7a928851f10fd9408c11c72a04e472a1e6d7fc2d30a4bed6"
+    }
+  },
+  {
+    "QuestionID": "q_micro_pyq_3",
+    "ChapterID": "chap_microbes",
+    "ConceptID": "c_sewage_treatment_bod",
+    "QuestionType": "mcq",
+    "SourceLocation": "MicrobesChapterData.kt:398",
+    "OriginalHistoricalReviewSHA256": "f58fb9e7a36a61e4d727c6b2c406eb753f9f2abc5595f6b6f11bce29b8c7db6a",
+    "OriginalRuntimeFingerprintSHA256": "ac4b4dd7e57ad1767ec5dd61e7524336c7abde94042dfe82ec1ebd607dfcc6f9",
+    "ProposedFingerprintSHA256": "f4d735df4b05d3009d8df7c56805ec4a8482c916d2ed3ca59024dabb099a7138",
+    "OriginalPrompt": "[NEET 2020] In sewage treatment, secondary treatment is also referred to as:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Biological treatment",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Physical treatment",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Chemical chlorination",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Mechanical filtration",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Secondary treatment is biological treatment where aerobic microbes growing as flocs consume the organic matter in effluent, significantly reducing the Biochemical Oxygen Demand (BOD).",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Secondary treatment employs biological conversion of organic pollutants; in the conventional activated-sludge process aerated flocs consume biodegradable matter, reducing BOD. A.",
+    "DistractorAssessment": "Physical settling/filtration are primary-treatment operations; chlorination is a disinfection step, not the defining biological process.",
+    "ExplanationFinding": "Correct description for activated sludge; not every secondary treatment process is aerobic. Remove unverified year prefix.",
+    "NEET2026UnitAndScope": "Unit 8: sewage treatment",
+    "DifficultyAssessment": "Medium appropriate.",
+    "DuplicationAssessment": "Different from methanogenesis in digesters; tests treatment of aqueous effluent.",
+    "RevisionRationale": "Specify conventional activated sludge and causal relation to BOD.",
+    "ReferenceIDs": "SYL; MICRO",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2020"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2020 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "MicrobesChapterData.kt:502"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "A 2020 NTA Abhyas practice item describes secondary biological treatment in its explanation, but a practice test is not the official NEET question. No exact match authenticated.",
+    "ProvenanceReference": "https://www.examabhyas.com/pyq/nta-abhyas-neet/zoology/microbes-and-welfare/during-treatment-sewage-water-chemical-process-carried-out-step-water-6afd93cbe9b7384568fc65cb",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_microbes_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_micro_pyq_3",
+      "OriginalQuestionID": "q_micro_pyq_3",
+      "ConceptID": "c_sewage_treatment_bod",
+      "OriginalConceptID": "c_sewage_treatment_bod",
+      "ChapterID": "chap_microbes",
+      "QuestionType": "mcq",
+      "Prompt": "In a conventional activated-sludge plant, primary effluent is aerated with microbial flocs. Which process chiefly decreases its biodegradable organic load and biochemical oxygen demand (BOD)?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Mechanical screening of large solids",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Biological oxidation by microorganisms",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "Chlorination alone",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Addition of inert sand",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Aerated microbial flocs consume biodegradable organic matter, reducing the oxygen demand of the effluent. This is biological secondary treatment; screening and disinfection serve different purposes.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "ac4b4dd7e57ad1767ec5dd61e7524336c7abde94042dfe82ec1ebd607dfcc6f9",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "f4d735df4b05d3009d8df7c56805ec4a8482c916d2ed3ca59024dabb099a7138"
+    }
+  },
+  {
+    "QuestionID": "q_micro_pyq_4",
+    "ChapterID": "chap_microbes",
+    "ConceptID": "c_biogas_production_methanogens",
+    "QuestionType": "mcq",
+    "SourceLocation": "MicrobesChapterData.kt:416",
+    "OriginalHistoricalReviewSHA256": "3e4f8b97cd8ad2c9a6de39cefce857231318feb684654c558d26e8458ea99969",
+    "OriginalRuntimeFingerprintSHA256": "0a5a6923a3707a7ed9971ba1f27f581e1ffc2312f9770841a9b57aa37f52030d",
+    "ProposedFingerprintSHA256": "4212d4a8ac3c4be4d8d41a03e45708e7373e68701dcc9edaaef37ef0dfcb30ac",
+    "OriginalPrompt": "[NEET 2021] Methanogenic bacteria are NOT found in:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Aerobic aeration tank of STP",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Rumen of cattle",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Anaerobic sludge digester",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Biogas plant digester",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Methanogens are obligate anaerobes found in cattle rumen, anaerobic sludge digesters, and gobar gas plants. They are NOT found in the aerobic environment of an activated sludge aeration tank.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "D",
+    "ReviewDisposition": "REPLACEMENT_DRAFT",
+    "IndependentSolution": "Methanogens are predominantly anaerobic archaea. Rumen and anaerobic digesters favour methanogenesis, but oxygenated tanks can contain anoxic microzones and detectable methanogens. Absolute absence is not demonstrated.",
+    "DistractorAssessment": "B, C and D are typical anaerobic environments; A is the intended least favourable bulk condition, not an assured absence. No unconditional NOT-found key.",
+    "ExplanationFinding": "Wrong domain label (bacteria rather than Archaea) and unjustified absence assertion; 2024 aerobic granular sludge review documents enrichment of methanogenic archaea.",
+    "NEET2026UnitAndScope": "Unit 8: biogas and sewage digesters",
+    "DifficultyAssessment": "Medium appropriate.",
+    "DuplicationAssessment": "Distinct from activated-sludge BOD; replacement asks optimal methane-producing setting.",
+    "RevisionRationale": "Original comparison of oxygen conditions rather than organism absence; no false PYQ prefix.",
+    "ReferenceIDs": "SYL; MICRO; ARCHAEA",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2021"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2021 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "MicrobesChapterData.kt:510"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "Search located various activated-sludge sewage MCQs and older exam references to methanogens, not this exact 2021 stem. No official source/key established.",
+    "ProvenanceReference": "https://www.zigyan.com/free-resources/previous-year-paper/neet/2016/neet-2016-phase-2-question-paper-with-solutions-96.pdf#page=29",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_microbes_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_micro_pyq_4_replacement_draft_r1",
+      "OriginalQuestionID": "q_micro_pyq_4",
+      "ConceptID": "c_biogas_production_methanogens",
+      "OriginalConceptID": "c_biogas_production_methanogens",
+      "ChapterID": "chap_microbes",
+      "QuestionType": "mcq",
+      "Prompt": "In a biogas plant, which reactor condition best supports sustained methane formation by methanogenic archaea?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Continuous oxygen bubbling throughout the reactor",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Exposure to ultraviolet disinfection",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Complete removal of the biodegradable feed",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "An oxygen-free digester with suitable anaerobic substrates",
+          "Correct": true
+        }
+      ],
+      "Explanation": "Methanogens are anaerobic archaea; an oxygen-free digester with available substrates supports methane formation. Their presence in other settings is not ruled out merely by bulk aeration.",
+      "Difficulty": "Medium",
+      "DraftKind": "REPLACEMENT_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "0a5a6923a3707a7ed9971ba1f27f581e1ffc2312f9770841a9b57aa37f52030d",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "4212d4a8ac3c4be4d8d41a03e45708e7373e68701dcc9edaaef37ef0dfcb30ac"
+    }
+  },
+  {
+    "QuestionID": "q_micro_pyq_5",
+    "ChapterID": "chap_microbes",
+    "ConceptID": "c_biocontrol_biofertilizers",
+    "QuestionType": "mcq",
+    "SourceLocation": "MicrobesChapterData.kt:434",
+    "OriginalHistoricalReviewSHA256": "120e25b61120da0b7f1b8564519c71b889f8876d73ed599879e966744bd12912",
+    "OriginalRuntimeFingerprintSHA256": "a0396228b2e809f47774b33679038101ec71b89472dc8abf47e50c1174086270",
+    "ProposedFingerprintSHA256": "130e60b70b519bacb5b55912af000f0df131151a9e7d88ea838292446edacd66",
+    "OriginalPrompt": "[NEET 2023] Which of the following statements is INCORRECT regarding Baculoviruses (Nucleopolyhedrovirus)?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "They are broad-spectrum insecticides affecting non-target insects",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "They belong to the genus Nucleopolyhedrovirus",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "They have no negative impact on plants, mammals, and birds",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "They are excellent candidates for Integrated Pest Management (IPM)",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Baculoviruses are species-specific, narrow-spectrum bio-insecticides that have NO negative impacts on non-target organisms, plants, mammals, birds, or honeybees. They are NOT broad-spectrum.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "REPLACEMENT_DRAFT",
+    "IndependentSolution": "Baculovirus biocontrol agents typically have narrow host ranges; A is false as meant. However B uses outdated taxonomic genus terminology, and C asserts total absence of non-target impacts. Multiple statements may be problematic.",
+    "DistractorAssessment": "A is false in usual host-specific context; B is taxonomically outdated (ICTV uses Alpha-, Beta-, Gamma-, Deltabaculovirus); C is an unsupported absolute; D is reasonable for suitable IPM agents.",
+    "ExplanationFinding": "Original item has more than one scientifically objectionable option. Current taxonomy and context-specific safety must replace categorical assurances.",
+    "NEET2026UnitAndScope": "Unit 8: microbes as biocontrol agents",
+    "DifficultyAssessment": "Hard original; Medium for application.",
+    "DuplicationAssessment": "Distinct from industrial products and waste treatment, no exact stem duplicate.",
+    "RevisionRationale": "New host-range/IPM evidence scenario; no guarantee of zero risk, no release or real-world pest-control advice.",
+    "ReferenceIDs": "SYL; MICRO; ICTV",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2023"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2023 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "MicrobesChapterData.kt:518"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "A 2023-labelled coaching test solution describes narrow-spectrum baculoviruses but this is not official NEET. No exact 2023 item/key or rights authenticated.",
+    "ProvenanceReference": "https://resources-prod.aakash.ac.in/Aakash/s3fs-public/pdf_answers/2023-03/AIATS%20Medical_RM-2022_Test-06_Code-E%26F_%2819-03-2023%29_Solution.pdf#page=35",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_microbes_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_micro_pyq_5_replacement_draft_r1",
+      "OriginalQuestionID": "q_micro_pyq_5",
+      "ConceptID": "c_biocontrol_biofertilizers",
+      "OriginalConceptID": "c_biocontrol_biofertilizers",
+      "ChapterID": "chap_microbes",
+      "QuestionType": "mcq",
+      "Prompt": "In a classroom comparison of biological insect-control agents, why can a baculovirus with a demonstrated narrow host range be useful in integrated pest management?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "It may target susceptible pests while limiting disruption of many non-target species.",
+          "Correct": true
+        },
+        {
+          "Label": "B",
+          "Text": "It infects every insect species equally.",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "It is guaranteed to have no ecological effects in every setting.",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "It directly increases soil nitrogen by fixing atmospheric nitrogen.",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Many baculoviruses infect a restricted set of susceptible insect hosts, which can make them useful targeted biocontrol agents. Host range and possible non-target effects still require evaluation; they are not universal nitrogen fixers.",
+      "Difficulty": "Medium",
+      "DraftKind": "REPLACEMENT_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "a0396228b2e809f47774b33679038101ec71b89472dc8abf47e50c1174086270",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "130e60b70b519bacb5b55912af000f0df131151a9e7d88ea838292446edacd66"
+    }
+  }
+]

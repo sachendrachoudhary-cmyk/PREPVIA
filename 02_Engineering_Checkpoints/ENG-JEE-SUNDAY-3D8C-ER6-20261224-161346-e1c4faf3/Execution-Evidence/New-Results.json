@@ -1,0 +1,345 @@
+{
+  "GradleExit": 0,
+  "ExpectedIDs": [
+    "com.example.ER6RecoveryAccessIsolationContractTest::corrupt_or_revoked_snapshot_fails_closed",
+    "com.example.ER6RecoveryAccessIsolationContractTest::frozen_session_resume_retains_history",
+    "com.example.ER6RecoveryAccessIsolationContractTest::generic_sunday_start_is_denied",
+    "com.example.ER6RecoveryAccessIsolationContractTest::held_access_paths_fail_closed",
+    "com.example.ER6RecoveryAccessIsolationContractTest::jee_contract_rejects_biology",
+    "com.example.ER6RecoveryAccessIsolationContractTest::neet_recovery_not_assigned_to_jee",
+    "com.example.ER6RecoveryAccessIsolationContractTest::rotated_paper_owner_is_preserved",
+    "com.example.ER6RecoveryCatalogContractTest::catalog_empty_database_is_inert",
+    "com.example.ER6RecoveryCatalogContractTest::catalog_ignores_published_physics",
+    "com.example.ER6RecoveryCatalogContractTest::catalog_ignores_unrelated_and_learner_rows",
+    "com.example.ER6RecoveryCatalogContractTest::catalog_is_deterministic_without_writes",
+    "com.example.ER6RecoveryCatalogContractTest::catalog_rejects_changed_contract_fields",
+    "com.example.ER6RecoveryCatalogContractTest::catalog_rejects_missing_and_duplicate_ids",
+    "com.example.ER6RecoveryEligibilityContractTest::adaptive_rejects_other_learner",
+    "com.example.ER6RecoveryEligibilityContractTest::adaptive_requires_learner_evidence",
+    "com.example.ER6RecoveryEligibilityContractTest::all_real_records_stay_held",
+    "com.example.ER6RecoveryEligibilityContractTest::baseline_deficits_preserve_counts",
+    "com.example.ER6RecoveryEligibilityContractTest::batch_two_drafts_do_not_credit_capacity",
+    "com.example.ER6RecoveryEligibilityContractTest::canonical_identity_not_substring",
+    "com.example.ER6RecoveryEligibilityContractTest::every_approval_required",
+    "com.example.ER6RecoveryEligibilityContractTest::excluded_chemistry_route_stays_held",
+    "com.example.ER6RecoveryEligibilityContractTest::fingerprint_mismatch_rejects_decision",
+    "com.example.ER6RecoveryEligibilityContractTest::grand_batch_exact_membership",
+    "com.example.ER6RecoveryEligibilityContractTest::grand_requires_all_chapters",
+    "com.example.ER6RecoveryEligibilityContractTest::invalid_mcq_rejected_before_commit",
+    "com.example.ER6RecoveryEligibilityContractTest::legacy_aliases_remain_held",
+    "com.example.ER6RecoveryEligibilityContractTest::mixed_mode_has_no_generic_fallback",
+    "com.example.ER6RecoveryEligibilityContractTest::one_version_per_lineage",
+    "com.example.ER6RecoveryEligibilityContractTest::partial_gate_or_receipt_cannot_release",
+    "com.example.ER6RecoveryEligibilityContractTest::pyq_requires_bound_primary_and_rights",
+    "com.example.ER6RecoveryEligibilityContractTest::pyq_wrong_exam_or_nonexact_rejected",
+    "com.example.ER6RecoveryEligibilityContractTest::stale_revoked_reused_authority_rejected",
+    "com.example.ER6RecoveryEligibilityContractTest::synthetic_exact_plan_is_pure",
+    "com.example.ER6RecoveryEligibilityContractTest::technical_capacity_does_not_grant_approval",
+    "com.example.ER6RecoveryRoomTransactionContractTest::concurrent_divergent_commit_conflicts",
+    "com.example.ER6RecoveryRoomTransactionContractTest::concurrent_identical_commits_once",
+    "com.example.ER6RecoveryRoomTransactionContractTest::divergent_existing_id_conflicts",
+    "com.example.ER6RecoveryRoomTransactionContractTest::exact_synthetic_plan_commits_atomically",
+    "com.example.ER6RecoveryRoomTransactionContractTest::link_error_or_ignored_link_rolls_back",
+    "com.example.ER6RecoveryRoomTransactionContractTest::snapshot_or_authorization_error_rolls_back",
+    "com.example.ER6RecoveryRoomTransactionContractTest::stale_plan_aborts_inside_transaction"
+  ],
+  "ObservedIDs": [
+    "com.example.ER6RecoveryAccessIsolationContractTest::corrupt_or_revoked_snapshot_fails_closed",
+    "com.example.ER6RecoveryAccessIsolationContractTest::frozen_session_resume_retains_history",
+    "com.example.ER6RecoveryAccessIsolationContractTest::generic_sunday_start_is_denied",
+    "com.example.ER6RecoveryAccessIsolationContractTest::held_access_paths_fail_closed",
+    "com.example.ER6RecoveryAccessIsolationContractTest::jee_contract_rejects_biology",
+    "com.example.ER6RecoveryAccessIsolationContractTest::neet_recovery_not_assigned_to_jee",
+    "com.example.ER6RecoveryAccessIsolationContractTest::rotated_paper_owner_is_preserved",
+    "com.example.ER6RecoveryCatalogContractTest::catalog_empty_database_is_inert",
+    "com.example.ER6RecoveryCatalogContractTest::catalog_ignores_published_physics",
+    "com.example.ER6RecoveryCatalogContractTest::catalog_ignores_unrelated_and_learner_rows",
+    "com.example.ER6RecoveryCatalogContractTest::catalog_is_deterministic_without_writes",
+    "com.example.ER6RecoveryCatalogContractTest::catalog_rejects_changed_contract_fields",
+    "com.example.ER6RecoveryCatalogContractTest::catalog_rejects_missing_and_duplicate_ids",
+    "com.example.ER6RecoveryEligibilityContractTest::adaptive_rejects_other_learner",
+    "com.example.ER6RecoveryEligibilityContractTest::adaptive_requires_learner_evidence",
+    "com.example.ER6RecoveryEligibilityContractTest::all_real_records_stay_held",
+    "com.example.ER6RecoveryEligibilityContractTest::baseline_deficits_preserve_counts",
+    "com.example.ER6RecoveryEligibilityContractTest::batch_two_drafts_do_not_credit_capacity",
+    "com.example.ER6RecoveryEligibilityContractTest::canonical_identity_not_substring",
+    "com.example.ER6RecoveryEligibilityContractTest::every_approval_required",
+    "com.example.ER6RecoveryEligibilityContractTest::excluded_chemistry_route_stays_held",
+    "com.example.ER6RecoveryEligibilityContractTest::fingerprint_mismatch_rejects_decision",
+    "com.example.ER6RecoveryEligibilityContractTest::grand_batch_exact_membership",
+    "com.example.ER6RecoveryEligibilityContractTest::grand_requires_all_chapters",
+    "com.example.ER6RecoveryEligibilityContractTest::invalid_mcq_rejected_before_commit",
+    "com.example.ER6RecoveryEligibilityContractTest::legacy_aliases_remain_held",
+    "com.example.ER6RecoveryEligibilityContractTest::mixed_mode_has_no_generic_fallback",
+    "com.example.ER6RecoveryEligibilityContractTest::one_version_per_lineage",
+    "com.example.ER6RecoveryEligibilityContractTest::partial_gate_or_receipt_cannot_release",
+    "com.example.ER6RecoveryEligibilityContractTest::pyq_requires_bound_primary_and_rights",
+    "com.example.ER6RecoveryEligibilityContractTest::pyq_wrong_exam_or_nonexact_rejected",
+    "com.example.ER6RecoveryEligibilityContractTest::stale_revoked_reused_authority_rejected",
+    "com.example.ER6RecoveryEligibilityContractTest::synthetic_exact_plan_is_pure",
+    "com.example.ER6RecoveryEligibilityContractTest::technical_capacity_does_not_grant_approval",
+    "com.example.ER6RecoveryRoomTransactionContractTest::concurrent_divergent_commit_conflicts",
+    "com.example.ER6RecoveryRoomTransactionContractTest::concurrent_identical_commits_once",
+    "com.example.ER6RecoveryRoomTransactionContractTest::divergent_existing_id_conflicts",
+    "com.example.ER6RecoveryRoomTransactionContractTest::exact_synthetic_plan_commits_atomically",
+    "com.example.ER6RecoveryRoomTransactionContractTest::link_error_or_ignored_link_rolls_back",
+    "com.example.ER6RecoveryRoomTransactionContractTest::snapshot_or_authorization_error_rolls_back",
+    "com.example.ER6RecoveryRoomTransactionContractTest::stale_plan_aborts_inside_transaction"
+  ],
+  "MissingIDs": [],
+  "UnexpectedIDs": [],
+  "Cases": {
+    "com.example.ER6RecoveryAccessIsolationContractTest::rotated_paper_owner_is_preserved": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "FBABC40989118D867C41AA44E22BA1E467034FE4CFFB71BC87325BFFB6453DE1"
+    },
+    "com.example.ER6RecoveryAccessIsolationContractTest::neet_recovery_not_assigned_to_jee": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "FBABC40989118D867C41AA44E22BA1E467034FE4CFFB71BC87325BFFB6453DE1"
+    },
+    "com.example.ER6RecoveryAccessIsolationContractTest::jee_contract_rejects_biology": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "FBABC40989118D867C41AA44E22BA1E467034FE4CFFB71BC87325BFFB6453DE1"
+    },
+    "com.example.ER6RecoveryAccessIsolationContractTest::corrupt_or_revoked_snapshot_fails_closed": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "FBABC40989118D867C41AA44E22BA1E467034FE4CFFB71BC87325BFFB6453DE1"
+    },
+    "com.example.ER6RecoveryAccessIsolationContractTest::frozen_session_resume_retains_history": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "FBABC40989118D867C41AA44E22BA1E467034FE4CFFB71BC87325BFFB6453DE1"
+    },
+    "com.example.ER6RecoveryAccessIsolationContractTest::held_access_paths_fail_closed": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "FBABC40989118D867C41AA44E22BA1E467034FE4CFFB71BC87325BFFB6453DE1"
+    },
+    "com.example.ER6RecoveryAccessIsolationContractTest::generic_sunday_start_is_denied": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "FBABC40989118D867C41AA44E22BA1E467034FE4CFFB71BC87325BFFB6453DE1"
+    },
+    "com.example.ER6RecoveryCatalogContractTest::catalog_rejects_changed_contract_fields": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "ED67EBFF0CC4D308D1A4C2D81878422AC19911AC68F91739B620C464DD243119"
+    },
+    "com.example.ER6RecoveryCatalogContractTest::catalog_ignores_unrelated_and_learner_rows": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "ED67EBFF0CC4D308D1A4C2D81878422AC19911AC68F91739B620C464DD243119"
+    },
+    "com.example.ER6RecoveryCatalogContractTest::catalog_empty_database_is_inert": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "ED67EBFF0CC4D308D1A4C2D81878422AC19911AC68F91739B620C464DD243119"
+    },
+    "com.example.ER6RecoveryCatalogContractTest::catalog_is_deterministic_without_writes": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "ED67EBFF0CC4D308D1A4C2D81878422AC19911AC68F91739B620C464DD243119"
+    },
+    "com.example.ER6RecoveryCatalogContractTest::catalog_rejects_missing_and_duplicate_ids": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "ED67EBFF0CC4D308D1A4C2D81878422AC19911AC68F91739B620C464DD243119"
+    },
+    "com.example.ER6RecoveryCatalogContractTest::catalog_ignores_published_physics": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "ED67EBFF0CC4D308D1A4C2D81878422AC19911AC68F91739B620C464DD243119"
+    },
+    "com.example.ER6RecoveryEligibilityContractTest::excluded_chemistry_route_stays_held": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "29A3E1B4D59797C253B284A813F42B2EA621835427E237F01798BEE3131A1978"
+    },
+    "com.example.ER6RecoveryEligibilityContractTest::synthetic_exact_plan_is_pure": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "29A3E1B4D59797C253B284A813F42B2EA621835427E237F01798BEE3131A1978"
+    },
+    "com.example.ER6RecoveryEligibilityContractTest::all_real_records_stay_held": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "29A3E1B4D59797C253B284A813F42B2EA621835427E237F01798BEE3131A1978"
+    },
+    "com.example.ER6RecoveryEligibilityContractTest::pyq_requires_bound_primary_and_rights": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "29A3E1B4D59797C253B284A813F42B2EA621835427E237F01798BEE3131A1978"
+    },
+    "com.example.ER6RecoveryEligibilityContractTest::partial_gate_or_receipt_cannot_release": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "29A3E1B4D59797C253B284A813F42B2EA621835427E237F01798BEE3131A1978"
+    },
+    "com.example.ER6RecoveryEligibilityContractTest::one_version_per_lineage": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "29A3E1B4D59797C253B284A813F42B2EA621835427E237F01798BEE3131A1978"
+    },
+    "com.example.ER6RecoveryEligibilityContractTest::stale_revoked_reused_authority_rejected": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "29A3E1B4D59797C253B284A813F42B2EA621835427E237F01798BEE3131A1978"
+    },
+    "com.example.ER6RecoveryEligibilityContractTest::adaptive_rejects_other_learner": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "29A3E1B4D59797C253B284A813F42B2EA621835427E237F01798BEE3131A1978"
+    },
+    "com.example.ER6RecoveryEligibilityContractTest::grand_batch_exact_membership": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "29A3E1B4D59797C253B284A813F42B2EA621835427E237F01798BEE3131A1978"
+    },
+    "com.example.ER6RecoveryEligibilityContractTest::grand_requires_all_chapters": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "29A3E1B4D59797C253B284A813F42B2EA621835427E237F01798BEE3131A1978"
+    },
+    "com.example.ER6RecoveryEligibilityContractTest::legacy_aliases_remain_held": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "29A3E1B4D59797C253B284A813F42B2EA621835427E237F01798BEE3131A1978"
+    },
+    "com.example.ER6RecoveryEligibilityContractTest::mixed_mode_has_no_generic_fallback": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "29A3E1B4D59797C253B284A813F42B2EA621835427E237F01798BEE3131A1978"
+    },
+    "com.example.ER6RecoveryEligibilityContractTest::canonical_identity_not_substring": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "29A3E1B4D59797C253B284A813F42B2EA621835427E237F01798BEE3131A1978"
+    },
+    "com.example.ER6RecoveryEligibilityContractTest::every_approval_required": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "29A3E1B4D59797C253B284A813F42B2EA621835427E237F01798BEE3131A1978"
+    },
+    "com.example.ER6RecoveryEligibilityContractTest::baseline_deficits_preserve_counts": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "29A3E1B4D59797C253B284A813F42B2EA621835427E237F01798BEE3131A1978"
+    },
+    "com.example.ER6RecoveryEligibilityContractTest::technical_capacity_does_not_grant_approval": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "29A3E1B4D59797C253B284A813F42B2EA621835427E237F01798BEE3131A1978"
+    },
+    "com.example.ER6RecoveryEligibilityContractTest::adaptive_requires_learner_evidence": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "29A3E1B4D59797C253B284A813F42B2EA621835427E237F01798BEE3131A1978"
+    },
+    "com.example.ER6RecoveryEligibilityContractTest::fingerprint_mismatch_rejects_decision": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "29A3E1B4D59797C253B284A813F42B2EA621835427E237F01798BEE3131A1978"
+    },
+    "com.example.ER6RecoveryEligibilityContractTest::batch_two_drafts_do_not_credit_capacity": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "29A3E1B4D59797C253B284A813F42B2EA621835427E237F01798BEE3131A1978"
+    },
+    "com.example.ER6RecoveryEligibilityContractTest::invalid_mcq_rejected_before_commit": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "29A3E1B4D59797C253B284A813F42B2EA621835427E237F01798BEE3131A1978"
+    },
+    "com.example.ER6RecoveryEligibilityContractTest::pyq_wrong_exam_or_nonexact_rejected": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "29A3E1B4D59797C253B284A813F42B2EA621835427E237F01798BEE3131A1978"
+    },
+    "com.example.ER6RecoveryRoomTransactionContractTest::exact_synthetic_plan_commits_atomically": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "849300B6813E0A1B72A5B973FB941E3C173723CF6055B89B213588321F3E2B54"
+    },
+    "com.example.ER6RecoveryRoomTransactionContractTest::link_error_or_ignored_link_rolls_back": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "849300B6813E0A1B72A5B973FB941E3C173723CF6055B89B213588321F3E2B54"
+    },
+    "com.example.ER6RecoveryRoomTransactionContractTest::stale_plan_aborts_inside_transaction": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "849300B6813E0A1B72A5B973FB941E3C173723CF6055B89B213588321F3E2B54"
+    },
+    "com.example.ER6RecoveryRoomTransactionContractTest::divergent_existing_id_conflicts": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "849300B6813E0A1B72A5B973FB941E3C173723CF6055B89B213588321F3E2B54"
+    },
+    "com.example.ER6RecoveryRoomTransactionContractTest::concurrent_divergent_commit_conflicts": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "849300B6813E0A1B72A5B973FB941E3C173723CF6055B89B213588321F3E2B54"
+    },
+    "com.example.ER6RecoveryRoomTransactionContractTest::snapshot_or_authorization_error_rolls_back": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "849300B6813E0A1B72A5B973FB941E3C173723CF6055B89B213588321F3E2B54"
+    },
+    "com.example.ER6RecoveryRoomTransactionContractTest::concurrent_identical_commits_once": {
+      "Outcome": "PASS",
+      "Message": "",
+      "FailureType": "",
+      "XMLSHA256": "849300B6813E0A1B72A5B973FB941E3C173723CF6055B89B213588321F3E2B54"
+    }
+  },
+  "Expected": 41,
+  "Executed": 41,
+  "Passed": 41,
+  "ExpectedHistoricalFailures": 0,
+  "Errors": [],
+  "ExactOutcomeAccepted": true
+}

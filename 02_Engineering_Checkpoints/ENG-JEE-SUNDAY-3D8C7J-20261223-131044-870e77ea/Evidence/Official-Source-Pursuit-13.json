@@ -1,0 +1,119 @@
+[
+  {
+    "Exam": "NEET-UG",
+    "Year": "2015",
+    "Session": "RETEST",
+    "SourceType": "CBSE_AUTHORITY_CONTEXT",
+    "URL": "https://www.cbse.gov.in/newsite_old/attach/08-07-2015.pdf#page=85",
+    "Finding": "CBSE report distinguishes cancelled May examination from July 25 re-test. No official item or final key located in checked results.",
+    "MissingEvidence": "Retrieve retest booklet and final key; do not substitute cancelled May paper."
+  },
+  {
+    "Exam": "NEET-UG",
+    "Year": "2016",
+    "Session": "PHASE_I_OR_II",
+    "SourceType": "CBSE_ARCHIVE_SEARCH",
+    "URL": "https://www.cbse.gov.in/",
+    "Finding": "Official CBSE searches did not yield the necessary booklet and final-key pair.",
+    "MissingEvidence": "Retrieve exact phase and original code/language booklet plus final key."
+  },
+  {
+    "Exam": "NEET-UG",
+    "Year": "2017",
+    "Session": "UNSPECIFIED",
+    "SourceType": "CBSE_ARCHIVE_SEARCH",
+    "URL": "https://www.cbse.gov.in/",
+    "Finding": "Official CBSE searches did not yield the necessary booklet and final-key pair.",
+    "MissingEvidence": "Retrieve CBSE booklet and final key."
+  },
+  {
+    "Exam": "NEET-UG",
+    "Year": "2018",
+    "Session": "UNSPECIFIED",
+    "SourceType": "CBSE_AUTHORITY_CONTEXT",
+    "URL": "https://www.cbse.gov.in/CBSENew/annual-report/Annual_Report_2018_19.pdf#page=54",
+    "Finding": "Annual report confirms CBSE examination and historical candidate access to key and booklet code; not the paper or key itself.",
+    "MissingEvidence": "Retrieve code/language booklet and official final key."
+  },
+  {
+    "Exam": "NEET-UG",
+    "Year": "2019",
+    "Session": "UNSPECIFIED",
+    "SourceType": "OFFICIAL_FINAL_KEY_LOCATED_ONLINE",
+    "URL": "https://www.nta.ac.in/Download/Notice/20190605125750.pdf",
+    "Finding": "Official final-key entries located for multiple booklet codes; no original paper bytes acquired in this checkpoint.",
+    "MissingEvidence": "Match session and code; archive original booklet and final key before comparing."
+  },
+  {
+    "Exam": "NEET-UG",
+    "Year": "2020",
+    "Session": "UNSPECIFIED",
+    "SourceType": "OFFICIAL_BOOKLET_ARCHIVE",
+    "URL": "https://neet.nta.nic.in/archive/",
+    "Finding": "Official multilingual 2020 archive lists many codes. Six code-specific documents selected; no assumption of complete coverage or identical ordering across languages.",
+    "MissingEvidence": "For remaining items identify exact session, code, language and question locator; inspect the corresponding paper/key."
+  },
+  {
+    "Exam": "NEET-UG",
+    "Year": "2021",
+    "Session": "UNSPECIFIED",
+    "SourceType": "OFFICIAL_FINAL_KEY_LOCATED_ONLINE",
+    "URL": "https://nta.ac.in/Download/Notice/Notice_20211101205130.pdf",
+    "Finding": "NTA notice confirms final key for result dated 1 Nov 2021, and archive lists it; no original paper bytes acquired.",
+    "MissingEvidence": "Archive exact booklet and final key; verify code and position, including language/version."
+  },
+  {
+    "Exam": "NEET-UG",
+    "Year": "2022",
+    "Session": "UNSPECIFIED",
+    "SourceType": "OFFICIAL_FINAL_KEY_INDEX_LOCATED",
+    "URL": "https://neet.nta.nic.in/archive/",
+    "Finding": "Official archive lists final answer keys for NEET UG 2022; no original paper bytes acquired.",
+    "MissingEvidence": "Acquire actual final-key bytes and correct paper/session/code/language; distinguish re-exam."
+  },
+  {
+    "Exam": "NEET-UG",
+    "Year": "2023",
+    "Session": "UNSPECIFIED",
+    "SourceType": "OFFICIAL_FINAL_KEY_INDEX_LOCATED",
+    "URL": "https://nta.ac.in/NoticeBoardArchive",
+    "Finding": "NTA archive lists final key for 7 May and 6 June 2023; no original paper bytes acquired.",
+    "MissingEvidence": "Acquire final key and exact dated paper; distinguish Manipur session."
+  },
+  {
+    "Exam": "JEE-Main",
+    "Year": "2021",
+    "Session": "FEBRUARY",
+    "SourceType": "OFFICIAL_FINAL_KEY_INDEX_LOCATED",
+    "URL": "https://jeemain.nta.nic.in/document/national-testing-agency-jee-main-feb-2021-final-answer-key-on-which-result-compiled-on-08-03-2021/",
+    "Finding": "Final answer-key notice located; exact question IDs not recorded in claims. Date/shift is not sufficient.",
+    "MissingEvidence": "Get original CBT question paper/recorded question IDs for Feb 24 shifts 1 and 2, and final key; compare item options/numerical answer."
+  },
+  {
+    "Exam": "JEE-Main",
+    "Year": "2022",
+    "Session": "JUNE_SESSION_1",
+    "SourceType": "OFFICIAL_CHALLENGE_NOTICE",
+    "URL": "https://nta.ac.in/Download/Notice/Notice_20220702204623.pdf",
+    "Finding": "Official notice describes candidate question-paper access and provisional keys; provisional-final index is not treated as result-final key.",
+    "MissingEvidence": "Acquire June 28 Shift 1 exact question ID and paper, plus final result key."
+  },
+  {
+    "Exam": "JEE-Main",
+    "Year": "2022",
+    "Session": "JULY_SESSION_2",
+    "SourceType": "OFFICIAL_CHALLENGE_NOTICE",
+    "URL": "https://nta.ac.in/Download/Notice/Notice_20220803205533.pdf",
+    "Finding": "Official notice describes candidate question-paper access and provisional keys; final result-key bytes not acquired.",
+    "MissingEvidence": "Acquire July 26 Shift 1 exact question ID and paper, plus final result key."
+  },
+  {
+    "Exam": "JEE-Main",
+    "Year": "2023",
+    "Session": "JANUARY_SESSION_1",
+    "SourceType": "OFFICIAL_FINAL_KEY_INDEX_LOCATED",
+    "URL": "https://jeemain.nta.nic.in/document/jee-main-2023-session-1-final-answer-keys/",
+    "Finding": "Official final key indexed for session 1; no question ID or original paper acquired.",
+    "MissingEvidence": "Acquire Jan 24 Shift 1 question ID and paper; compare item to final key."
+  }
+]

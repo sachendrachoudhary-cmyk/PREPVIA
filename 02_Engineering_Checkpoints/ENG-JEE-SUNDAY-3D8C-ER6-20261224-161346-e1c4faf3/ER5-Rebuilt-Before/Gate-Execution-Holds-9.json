@@ -1,0 +1,457 @@
+{
+  "ER5GateClosuresGranted": 0,
+  "ER5NativeTestSupport": "R45 planned, not executed; actual decisions required independently.",
+  "ER5Scope": "Engineering design only; no approval or gate closure.",
+  "PriorER4AuthorityHoldSummary": {
+    "DistinctLogicalLineages": 342,
+    "ER3KitManifestSHA256": "F0FD5ABDE807FE07073083CF7401AF2E6F851C1DB9A911BFC6B978C9C2DB816C",
+    "GateClosures": 0,
+    "GateCount": 9,
+    "GateEdges": 11,
+    "GrantedDecisionCounts": {
+      "AcademicReleaseApproved": 0,
+      "EligibilityAuthorized": 0,
+      "ExactPYQLabelAuthorized": 0,
+      "IndependentTeacherApproved": 0,
+      "OriginDecisionGranted": 0,
+      "OriginalLabelAuthorized": 0,
+      "RightsCleared": 0,
+      "ScopeDecisionGranted": 0
+    },
+    "HistoricalClaimsCarried": 150,
+    "HistoricalWithoutClaim": 101,
+    "NewCapacityCredited": 0,
+    "Prior7PManifestSHA256": "6987D5A7A68DABB4D380F32734D06D90BBA5D000302334A395FB95C4D7FFF491",
+    "VersionEvidenceRecords": 508,
+    "VersionFingerprintsUnique": 508,
+    "VersionPacketSHA256": "81998680695D57F75C307071247F78845B42BDACD2B6EC79CCA5A1D868BBFCD3",
+    "VersionTypeCounts": {
+      "CORRECTION_DRAFT": 166,
+      "HISTORICAL_ORIGINAL": 251,
+      "NEW_ORIGINAL_DRAFT": 91
+    }
+  },
+  "PriorGateRecords": [
+    {
+      "ClosureDecisionIntake": {
+        "Decision": null,
+        "DecisionDate": null,
+        "DecisionGranted": false,
+        "DecisionType": "GATE_CLOSURE",
+        "QualificationOrAuthorityEvidence": null,
+        "Reason": null,
+        "ReviewerIdentity": null,
+        "ReviewerRole": null,
+        "SignedDecisionArtifactSHA256": null,
+        "SupportingArtifactSHA256": null
+      },
+      "DecisionGranted": false,
+      "EvidenceToSubmit": [
+        "Signed scope and authority record"
+      ],
+      "ExecutionAction": "Record explicit authorized scope, authority hashes and preservation constraints; no implementation.",
+      "ExecutionReadiness": "AWAIT_SEPARATE_AUTHORIZATION_OR_REVIEWER_EVIDENCE",
+      "GateClosed": false,
+      "GateClosureEvidenceRequired": "Accepted 7H owner checkpoint and separate CTO authorization for next work.",
+      "GateID": "G01",
+      "GateName": "Preserve authority and explicit scope",
+      "PrerequisiteGateIDs": [],
+      "PriorGateRecord": {
+        "7OPlanningEffect": "Consolidated recommendations only; closure evidence and decision still required.",
+        "DecisionGranted": false,
+        "GateClosed": false,
+        "GateID": "G01",
+        "PriorGateRecord": {
+          "AccountableRoleProposed": "CTO / engineering custodian",
+          "Action": "Verify receipts and immutable source, keep 7H evidence only.",
+          "ClosureEvidence": "Accepted 7H owner checkpoint and separate CTO authorization for next work.",
+          "DecisionGranted": false,
+          "DependsOn": [],
+          "Gate": "Preserve authority and explicit scope",
+          "GateID": "G01",
+          "Status": "OPEN_NOT_AUTHORIZED"
+        }
+      },
+      "ProposedAccountableRole": "CTO / engineering custodian"
+    },
+    {
+      "ClosureDecisionIntake": {
+        "Decision": null,
+        "DecisionDate": null,
+        "DecisionGranted": false,
+        "DecisionType": "GATE_CLOSURE",
+        "QualificationOrAuthorityEvidence": null,
+        "Reason": null,
+        "ReviewerIdentity": null,
+        "ReviewerRole": null,
+        "SignedDecisionArtifactSHA256": null,
+        "SupportingArtifactSHA256": null
+      },
+      "DecisionGranted": false,
+      "EvidenceToSubmit": [
+        "Scope decisions for exact version and definition IDs",
+        "Applicable official syllabus archive/hash"
+      ],
+      "ExecutionAction": "Review 30 scope recommendations, nine mapping holds and two grand coverage issues. Verify updated official syllabus if published before release.",
+      "ExecutionReadiness": "BLOCKED_BY_OPEN_PREREQUISITES",
+      "GateClosed": false,
+      "GateClosureEvidenceRequired": "Signed scope decisions with exact version and definition IDs; unresolved holds remain.",
+      "GateID": "G02",
+      "GateName": "Official syllabus / strict scope",
+      "PrerequisiteGateIDs": [
+        "G01"
+      ],
+      "PriorGateRecord": {
+        "7OPlanningEffect": "Consolidated recommendations only; closure evidence and decision still required.",
+        "DecisionGranted": false,
+        "GateClosed": false,
+        "GateID": "G02",
+        "PriorGateRecord": {
+          "AccountableRoleProposed": "Academic scope lead",
+          "Action": "Obtain verifiable official applicable syllabus archive, record date/URL/hash; preserve NEET 2026 provisional basis until verified update. Evaluate 14 scope rows and cross-unit/remap boundaries.",
+          "ClosureEvidence": "Signed scope decisions with exact version and definition IDs; unresolved holds remain.",
+          "DecisionGranted": false,
+          "DependsOn": [
+            "G01"
+          ],
+          "Gate": "Official syllabus / strict scope",
+          "GateID": "G02",
+          "Status": "OPEN_NOT_AUTHORIZED"
+        }
+      },
+      "ProposedAccountableRole": "Academic scope lead"
+    },
+    {
+      "ClosureDecisionIntake": {
+        "Decision": null,
+        "DecisionDate": null,
+        "DecisionGranted": false,
+        "DecisionType": "GATE_CLOSURE",
+        "QualificationOrAuthorityEvidence": null,
+        "Reason": null,
+        "ReviewerIdentity": null,
+        "ReviewerRole": null,
+        "SignedDecisionArtifactSHA256": null,
+        "SupportingArtifactSHA256": null
+      },
+      "DecisionGranted": false,
+      "EvidenceToSubmit": [
+        "Signed origin and rights decisions with supporting artifacts",
+        "Exact primary paper/item/key where applicable"
+      ],
+      "ExecutionAction": "Complete 508 separate origin/rights reviews; 150 claimed and 101 unknown originals. Exact-PYQ labels withheld until authenticated.",
+      "ExecutionReadiness": "BLOCKED_BY_OPEN_PREREQUISITES",
+      "GateClosed": false,
+      "GateClosureEvidenceRequired": "Per-version signed origin/rights disposition, primary paper/key for exact PYQ when applicable; uncertainty blocks eligibility.",
+      "GateID": "G03",
+      "GateName": "Historical attribution and origin rights",
+      "PrerequisiteGateIDs": [
+        "G01"
+      ],
+      "PriorGateRecord": {
+        "7OPlanningEffect": "Consolidated recommendations only; closure evidence and decision still required.",
+        "DecisionGranted": false,
+        "GateClosed": false,
+        "GateID": "G03",
+        "PriorGateRecord": {
+          "AccountableRoleProposed": "Owner / rights reviewer",
+          "Action": "Resolve 150 claim records and all 508 version rights records; keep historical claims and draft attributions separate.",
+          "ClosureEvidence": "Per-version signed origin/rights disposition, primary paper/key for exact PYQ when applicable; uncertainty blocks eligibility.",
+          "DecisionGranted": false,
+          "DependsOn": [
+            "G01"
+          ],
+          "Gate": "Historical attribution and origin rights",
+          "GateID": "G03",
+          "Status": "OPEN_NOT_AUTHORIZED"
+        }
+      },
+      "ProposedAccountableRole": "Owner / rights reviewer"
+    },
+    {
+      "ClosureDecisionIntake": {
+        "Decision": null,
+        "DecisionDate": null,
+        "DecisionGranted": false,
+        "DecisionType": "GATE_CLOSURE",
+        "QualificationOrAuthorityEvidence": null,
+        "Reason": null,
+        "ReviewerIdentity": null,
+        "ReviewerRole": null,
+        "SignedDecisionArtifactSHA256": null,
+        "SupportingArtifactSHA256": null
+      },
+      "DecisionGranted": false,
+      "EvidenceToSubmit": [
+        "Independent signed academic decisions",
+        "Exception/diversity dispositions"
+      ],
+      "ExecutionAction": "Blind solve before key reference access; assess item quality and resolve 51 exceptions, eight pairs and 31 concept clusters.",
+      "ExecutionReadiness": "BLOCKED_BY_OPEN_PREREQUISITES",
+      "GateClosed": false,
+      "GateClosureEvidenceRequired": "Fingerprint-specific signed decision and exception disposition; reject/revise/hold explicitly. No AI or CTO technical checkpoint impersonates independent review.",
+      "GateID": "G04",
+      "GateName": "Independent academic quality/diversity",
+      "PrerequisiteGateIDs": [
+        "G01",
+        "G02"
+      ],
+      "PriorGateRecord": {
+        "7OPlanningEffect": "Consolidated recommendations only; closure evidence and decision still required.",
+        "DecisionGranted": false,
+        "GateClosed": false,
+        "GateID": "G04",
+        "PriorGateRecord": {
+          "AccountableRoleProposed": "Independent subject experts",
+          "Action": "Review 342 lineage tasks, alternate versions, 51 exception rows, 8 pairs, 31 clusters; independently solve and assess content, not merely rerun fingerprints.",
+          "ClosureEvidence": "Fingerprint-specific signed decision and exception disposition; reject/revise/hold explicitly. No AI or CTO technical checkpoint impersonates independent review.",
+          "DecisionGranted": false,
+          "DependsOn": [
+            "G01",
+            "G02"
+          ],
+          "Gate": "Independent academic quality/diversity",
+          "GateID": "G04",
+          "Status": "OPEN_NOT_AUTHORIZED"
+        }
+      },
+      "ProposedAccountableRole": "Independent subject experts"
+    },
+    {
+      "ClosureDecisionIntake": {
+        "Decision": null,
+        "DecisionDate": null,
+        "DecisionGranted": false,
+        "DecisionType": "GATE_CLOSURE",
+        "QualificationOrAuthorityEvidence": null,
+        "Reason": null,
+        "ReviewerIdentity": null,
+        "ReviewerRole": null,
+        "SignedDecisionArtifactSHA256": null,
+        "SupportingArtifactSHA256": null
+      },
+      "DecisionGranted": false,
+      "EvidenceToSubmit": [
+        "Signed selection/capacity ledger",
+        "Separate further authoring authority if needed"
+      ],
+      "ExecutionAction": "Select at most one approved version per lineage after G02-G04. Recompute pools for 31 definitions, actual unique additional deficit only after decision.",
+      "ExecutionReadiness": "BLOCKED_BY_OPEN_PREREQUISITES",
+      "GateClosed": false,
+      "GateClosureEvidenceRequired": "Explicit selection decisions, authorized rights and academic decisions, actual unique deficits; separate authoring authority for any additional drafts.",
+      "GateID": "G05",
+      "GateName": "Selection decisions and capacity reconciliation",
+      "PrerequisiteGateIDs": [
+        "G02",
+        "G03",
+        "G04"
+      ],
+      "PriorGateRecord": {
+        "7OPlanningEffect": "Consolidated recommendations only; closure evidence and decision still required.",
+        "DecisionGranted": false,
+        "GateClosed": false,
+        "GateID": "G05",
+        "PriorGateRecord": {
+          "AccountableRoleProposed": "CTO / academic release lead",
+          "Action": "Select at most one reviewed approved version per lineage; recalculate 31 definition pools and conditional risk membership, preserve counts. Identify actual unique deficit only after held items resolved.",
+          "ClosureEvidence": "Explicit selection decisions, authorized rights and academic decisions, actual unique deficits; separate authoring authority for any additional drafts.",
+          "DecisionGranted": false,
+          "DependsOn": [
+            "G02",
+            "G03",
+            "G04"
+          ],
+          "Gate": "Selection decisions and capacity reconciliation",
+          "GateID": "G05",
+          "Status": "OPEN_NOT_AUTHORIZED"
+        }
+      },
+      "ProposedAccountableRole": "CTO / academic release lead"
+    },
+    {
+      "ClosureDecisionIntake": {
+        "Decision": null,
+        "DecisionDate": null,
+        "DecisionGranted": false,
+        "DecisionType": "GATE_CLOSURE",
+        "QualificationOrAuthorityEvidence": null,
+        "Reason": null,
+        "ReviewerIdentity": null,
+        "ReviewerRole": null,
+        "SignedDecisionArtifactSHA256": null,
+        "SupportingArtifactSHA256": null
+      },
+      "DecisionGranted": false,
+      "EvidenceToSubmit": [
+        "Approved mapping/route probe and reproducible results"
+      ],
+      "ExecutionAction": "Plan isolated mapping probes for nine legacy IDs, four special modes, two grand chapters; preserve exam routes/counts.",
+      "ExecutionReadiness": "BLOCKED_BY_OPEN_PREREQUISITES",
+      "GateClosed": false,
+      "GateClosureEvidenceRequired": "Separate approved mapping/route plan, reproducible selector probe and review of required question counts.",
+      "GateID": "G06",
+      "GateName": "Mappings, routes and special modes",
+      "PrerequisiteGateIDs": [
+        "G05"
+      ],
+      "PriorGateRecord": {
+        "7OPlanningEffect": "Consolidated recommendations only; closure evidence and decision still required.",
+        "DecisionGranted": false,
+        "GateClosed": false,
+        "GateID": "G06",
+        "PriorGateRecord": {
+          "AccountableRoleProposed": "Assessment architect / QA",
+          "Action": "Plan 9 mapping probes, 4 special-mode checks, 2 missing grand chapter scopes; isolate JEE PCM and NEET-only Biology.",
+          "ClosureEvidence": "Separate approved mapping/route plan, reproducible selector probe and review of required question counts.",
+          "DecisionGranted": false,
+          "DependsOn": [
+            "G05"
+          ],
+          "Gate": "Mappings, routes and special modes",
+          "GateID": "G06",
+          "Status": "OPEN_NOT_AUTHORIZED"
+        }
+      },
+      "ProposedAccountableRole": "Assessment architect / QA"
+    },
+    {
+      "ClosureDecisionIntake": {
+        "Decision": null,
+        "DecisionDate": null,
+        "DecisionGranted": false,
+        "DecisionType": "GATE_CLOSURE",
+        "QualificationOrAuthorityEvidence": null,
+        "Reason": null,
+        "ReviewerIdentity": null,
+        "ReviewerRole": null,
+        "SignedDecisionArtifactSHA256": null,
+        "SupportingArtifactSHA256": null
+      },
+      "DecisionGranted": false,
+      "EvidenceToSubmit": [
+        "Authorized source deltas, rollback plan",
+        "Fresh targeted native/host evidence"
+      ],
+      "ExecutionAction": "Disposable candidate only after separate authorization. Investigate both exact historical failures; no assertion waiver or assessment activation to pass.",
+      "ExecutionReadiness": "BLOCKED_BY_OPEN_PREREQUISITES",
+      "GateClosed": false,
+      "GateClosureEvidenceRequired": "Prior tests unchanged or separately justified/authorized contract-preserving test change; root cause and fresh targeted results, no production mutations.",
+      "GateID": "G07",
+      "GateName": "Isolated engineering recovery",
+      "PrerequisiteGateIDs": [
+        "G06"
+      ],
+      "PriorGateRecord": {
+        "7OPlanningEffect": "Consolidated recommendations only; closure evidence and decision still required.",
+        "DecisionGranted": false,
+        "GateClosed": false,
+        "GateID": "G07",
+        "PriorGateRecord": {
+          "AccountableRoleProposed": "Android/database/security leads",
+          "Action": "Use disposable candidate and synthetic fixtures only under separate authorization. Investigate exact two historical assertions; review narrowly scoped deltas, migration, rollback and access/security.",
+          "ClosureEvidence": "Prior tests unchanged or separately justified/authorized contract-preserving test change; root cause and fresh targeted results, no production mutations.",
+          "DecisionGranted": false,
+          "DependsOn": [
+            "G06"
+          ],
+          "Gate": "Isolated engineering recovery",
+          "GateID": "G07",
+          "Status": "OPEN_NOT_AUTHORIZED"
+        }
+      },
+      "ProposedAccountableRole": "Android/database/security leads"
+    },
+    {
+      "ClosureDecisionIntake": {
+        "Decision": null,
+        "DecisionDate": null,
+        "DecisionGranted": false,
+        "DecisionType": "GATE_CLOSURE",
+        "QualificationOrAuthorityEvidence": null,
+        "Reason": null,
+        "ReviewerIdentity": null,
+        "ReviewerRole": null,
+        "SignedDecisionArtifactSHA256": null,
+        "SupportingArtifactSHA256": null
+      },
+      "DecisionGranted": false,
+      "EvidenceToSubmit": [
+        "Fresh required regression results; zero failures; explicit isolation evidence"
+      ],
+      "ExecutionAction": "Fresh full regression and end-to-end isolation after authorized changes; investigate failures, no silent skip.",
+      "ExecutionReadiness": "BLOCKED_BY_OPEN_PREREQUISITES",
+      "GateClosed": false,
+      "GateClosureEvidenceRequired": "Fresh accepted all required tests, zero failures/no silent skips, no unresolved historical failure or waiver.",
+      "GateID": "G08",
+      "GateName": "Fresh complete regression and isolation",
+      "PrerequisiteGateIDs": [
+        "G07"
+      ],
+      "PriorGateRecord": {
+        "7OPlanningEffect": "Consolidated recommendations only; closure evidence and decision still required.",
+        "DecisionGranted": false,
+        "GateClosed": false,
+        "GateID": "G08",
+        "PriorGateRecord": {
+          "AccountableRoleProposed": "QA / security",
+          "Action": "Run full test inventory with exact expected IDs and all existing native/host suites, fresh runtime JEE PCM and NEET isolation including Biology rejection, routes, selection, restore, scoring and permissions.",
+          "ClosureEvidence": "Fresh accepted all required tests, zero failures/no silent skips, no unresolved historical failure or waiver.",
+          "DecisionGranted": false,
+          "DependsOn": [
+            "G07"
+          ],
+          "Gate": "Fresh complete regression and isolation",
+          "GateID": "G08",
+          "Status": "OPEN_NOT_AUTHORIZED"
+        }
+      },
+      "ProposedAccountableRole": "QA / security"
+    },
+    {
+      "ClosureDecisionIntake": {
+        "Decision": null,
+        "DecisionDate": null,
+        "DecisionGranted": false,
+        "DecisionType": "GATE_CLOSURE",
+        "QualificationOrAuthorityEvidence": null,
+        "Reason": null,
+        "ReviewerIdentity": null,
+        "ReviewerRole": null,
+        "SignedDecisionArtifactSHA256": null,
+        "SupportingArtifactSHA256": null
+      },
+      "DecisionGranted": false,
+      "EvidenceToSubmit": [
+        "Signed scoped release and promotion record"
+      ],
+      "ExecutionAction": "Review prior gate closure evidence and signed release decision; no implicit activation/promotion.",
+      "ExecutionReadiness": "BLOCKED_BY_OPEN_PREREQUISITES",
+      "GateClosed": false,
+      "GateClosureEvidenceRequired": "Signed release receipt and scoped promotion decision; no implicit activation.",
+      "GateID": "G09",
+      "GateName": "Release decision and promotion",
+      "PrerequisiteGateIDs": [
+        "G08"
+      ],
+      "PriorGateRecord": {
+        "7OPlanningEffect": "Consolidated recommendations only; closure evidence and decision still required.",
+        "DecisionGranted": false,
+        "GateClosed": false,
+        "GateID": "G09",
+        "PriorGateRecord": {
+          "AccountableRoleProposed": "CTO / release manager",
+          "Action": "Review provenance, rights, academic selection, technical evidence and rollback; explicit separate eligibility, activation and production release authorization.",
+          "ClosureEvidence": "Signed release receipt and scoped promotion decision; no implicit activation.",
+          "DecisionGranted": false,
+          "DependsOn": [
+            "G08"
+          ],
+          "Gate": "Release decision and promotion",
+          "GateID": "G09",
+          "Status": "OPEN_NOT_AUTHORIZED"
+        }
+      },
+      "ProposedAccountableRole": "CTO / release manager"
+    }
+  ]
+}

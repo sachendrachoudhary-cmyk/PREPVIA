@@ -1,0 +1,7 @@
+{
+  "app/src/test/java/com/example/ER6RecoveryAccessIsolationContractTest.kt": "FC2F493A3FE700CA1CDA8A6A64C5768DDACA44BCBAC6C2CAC932A80A1BDCE426",
+  "app/src/test/java/com/example/ER6RecoveryCatalogContractTest.kt": "F0E24D82ABC4216082B01507C80A4FA4A44B6CFA4DC6AD9974B1CDCAAE6356DC",
+  "app/src/test/java/com/example/ER6RecoveryEligibilityContractTest.kt": "FD2EC5A031B05A2C53FE8BDC9269C61731C843A75FFF2CCFF58D0497A0E694AB",
+  "app/src/test/java/com/example/ER6RecoveryRoomTransactionContractTest.kt": "3180B094ADC50BB9B50189DAB9139DA7A42D8B949A50EFF9D674EB17A0A70660",
+  "app/src/test/java/com/example/ER6RecoveryTestSupport.kt": "209B643A5D2BED2D27639A7ACEFAAC87DB940F3BE96A49E7418D34700BAE09A3"
+}

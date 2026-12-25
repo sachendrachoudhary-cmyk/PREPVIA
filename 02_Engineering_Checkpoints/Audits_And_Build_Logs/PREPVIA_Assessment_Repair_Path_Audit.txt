@@ -1,0 +1,609 @@
+===== PREPVIA ASSESSMENT REPAIR PATH AUDIT =====
+
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:33:
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:34:    @Query("SELECT * FROM assessment_definitions WHERE id = :assessmentId LIMIT 1")
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:35:    suspend fun getAssessmentById(assessmentId: String): AssessmentDefinitionEntity?
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:36:
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:37:    @Insert(onConflict = OnConflictStrategy.REPLACE)
+> app\src\main\java\com\example\data\local\AssessmentDao.kt:38:    suspend fun insertAssessment(assessment: AssessmentDefinitionEntity)
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:39:
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:40:    @Insert(onConflict = OnConflictStrategy.REPLACE)
+> app\src\main\java\com\example\data\local\AssessmentDao.kt:41:    suspend fun insertAssessments(assessments: List<AssessmentDefinitionEntity>)
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:42:
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:43:    // ==========================================
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:44:    // Assessment Questions
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:45:    // ==========================================
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:46:    @Query("SELECT * FROM assessment_questions WHERE assessmentId = :assessmentId ORDER BY orderIndex ASC")
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:47:    suspend fun getQuestionsForAssessment(assessmentId: String): List<AssessmentQuestionEntity>
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:48:
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:49:    @Insert(onConflict = OnConflictStrategy.REPLACE)
+> app\src\main\java\com\example\data\local\AssessmentDao.kt:50:    suspend fun insertAssessmentQuestions(questions: List<AssessmentQuestionEntity>)
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:51:
+> app\src\main\java\com\example\data\local\AssessmentDao.kt:52:    @Query("DELETE FROM assessment_questions WHERE assessmentId = :assessmentId")
+> app\src\main\java\com\example\data\local\AssessmentDao.kt:53:    suspend fun deleteQuestionsForAssessment(assessmentId: String)
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:54:
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:55:    // ==========================================
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:56:    // Assessment Sessions
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:57:    // ==========================================
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:58:    @Insert(onConflict = OnConflictStrategy.REPLACE)
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:59:    suspend fun insertSession(session: AssessmentSessionEntity)
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:60:
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:61:    @Update
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:87:
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:88:    @Query("SELECT * FROM assessment_attempts WHERE sessionId = :sessionId")
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:89:    suspend fun getAttemptsForSessionSync(sessionId: String): List<AssessmentAttemptEntity>
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:90:
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:91:    @Query("SELECT * FROM assessment_attempts")
+> app\src\main\java\com\example\data\local\AssessmentDao.kt:92:    suspend fun getAllAttemptsSync(): List<AssessmentAttemptEntity>
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:93:
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:94:    @Query("SELECT * FROM assessment_attempts WHERE sessionId = :sessionId AND questionId = :questionId LIMIT 1")
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:95:    suspend fun getAttempt(sessionId: String, questionId: String): AssessmentAttemptEntity?
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:96:
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:97:    // ==========================================
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:98:    // Assessment Results
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:99:    // ==========================================
+  app\src\main\java\com\example\data\local\AssessmentDao.kt:100:    @Insert(onConflict = OnConflictStrategy.REPLACE)
+  app\src\main\java\com\example\data\local\Daos.kt:227:
+  app\src\main\java\com\example\data\local\Daos.kt:228:    @Query("SELECT * FROM learner_attempts WHERE studentId = :studentId")
+  app\src\main\java\com\example\data\local\Daos.kt:229:    fun getAllAttempts(studentId: String): Flow<List<LearnerAttemptEntity>>
+  app\src\main\java\com\example\data\local\Daos.kt:230:
+  app\src\main\java\com\example\data\local\Daos.kt:231:    @Query("SELECT * FROM learner_attempts WHERE studentId = :studentId")
+> app\src\main\java\com\example\data\local\Daos.kt:232:    suspend fun getAllAttemptsSync(studentId: String): List<LearnerAttemptEntity>
+  app\src\main\java\com\example\data\local\Daos.kt:233:}
+  app\src\main\java\com\example\data\local\Daos.kt:234:
+  app\src\main\java\com\example\data\local\Daos.kt:235:@Dao
+  app\src\main\java\com\example\data\local\Daos.kt:236:interface LearnerProfileDao {
+  app\src\main\java\com\example\data\local\Daos.kt:237:    @Query("SELECT * FROM learner_profile WHERE id = :id LIMIT 1")
+  app\src\main\java\com\example\data\local\Daos.kt:238:    fun getProfile(id: String): Flow<LearnerProfileEntity?>
+  app\src\main\java\com\example\data\local\Daos.kt:239:
+  app\src\main\java\com\example\data\local\Daos.kt:240:    @Query("SELECT * FROM learner_profile WHERE id = :id LIMIT 1")
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:51:    )
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:52:
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:53:    /**
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:54:     * Creates a new assessment definition and associates questions.
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:55:     */
+> app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:56:    suspend fun createAssessment(
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:57:        title: String,
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:58:        description: String = "",
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:59:        subjectId: String = "BIOLOGY",
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:60:        examType: String = "NEET",
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:61:        assessmentType: String = "CHAPTER_TEST",
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:62:        selectionMode: AssessmentSelectionMode = AssessmentSelectionMode.CURRICULUM,
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:63:        chapterId: String? = null,
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:64:        topicId: String? = null,
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:110:            negativeMarks = negativeMarks,
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:111:            isPublished = true,
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:112:            createdAt = System.currentTimeMillis()
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:113:        )
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:114:
+> app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:115:        db.assessmentDao().insertAssessment(definition)
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:116:
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:117:        val questionEntities = selectedQuestions.mapIndexed { index, q ->
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:118:            AssessmentQuestionEntity(
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:119:                id = UUID.randomUUID().toString(),
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:120:                assessmentId = assessmentId,
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:121:                questionId = q.id,
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:122:                orderIndex = index + 1,
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:123:                marks = marksPerQuestion,
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:124:                negativeMarks = negativeMarks,
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:125:                conceptId = q.conceptId
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:126:            )
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:127:        }
+> app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:128:        db.assessmentDao().insertAssessmentQuestions(questionEntities)
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:129:
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:130:        return@withContext definition
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:131:    }
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:132:
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:133:    /**
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:134:     * Starts a new session or resumes an ongoing session.
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:135:     * Prevents timer reset on screen rotation, backgrounding, or activity recreation.
+  app\src\main\java\com\example\data\repository\AssessmentEngineService.kt:136:     */
+  app\src\main\java\com\example\data\repository\AssessmentQuestionSelectionService.kt:130:        val allConcepts = db.conceptDao().getAllConceptsSync().associateBy { it.id }
+  app\src\main\java\com\example\data\repository\AssessmentQuestionSelectionService.kt:131:        val allChapters = db.chapterDao().getAllChaptersSync().associateBy { it.id }
+  app\src\main\java\com\example\data\repository\AssessmentQuestionSelectionService.kt:132:        val pyqMappings = db.pyqMappingDao().getAllMappingsSync().filter { it.isVerified }
+  app\src\main\java\com\example\data\repository\AssessmentQuestionSelectionService.kt:133:        val pyqQuestionIds = pyqMappings.map { it.questionId }.toSet()
+  app\src\main\java\com\example\data\repository\AssessmentQuestionSelectionService.kt:134:        val pyqByQuestionId = pyqMappings.associateBy { it.questionId }
+> app\src\main\java\com\example\data\repository\AssessmentQuestionSelectionService.kt:135:        val attemptedQuestionIds = db.assessmentDao().getAllAttemptsSync()
+  app\src\main\java\com\example\data\repository\AssessmentQuestionSelectionService.kt:136:            .map { it.questionId }
+  app\src\main\java\com\example\data\repository\AssessmentQuestionSelectionService.kt:137:            .toSet()
+  app\src\main\java\com\example\data\repository\AssessmentQuestionSelectionService.kt:138:
+  app\src\main\java\com\example\data\repository\AssessmentQuestionSelectionService.kt:139:        // Filter allQuestions by subjectId if not ALL or COMBINED
+  app\src\main\java\com\example\data\repository\AssessmentQuestionSelectionService.kt:140:        val targetSubject = SubjectType.fromId(subjectId)
+  app\src\main\java\com\example\data\repository\AssessmentQuestionSelectionService.kt:141:        val subjectQuestions = if (subjectId.equals("ALL", ignoreCase = true) || targetSubject == SubjectType.COMBINED) {
+  app\src\main\java\com\example\data\repository\AssessmentQuestionSelectionService.kt:142:            allQuestions
+  app\src\main\java\com\example\data\repository\AssessmentQuestionSelectionService.kt:143:        } else {
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:91:     * Computes the daily question velocity, time, and streak tracker directly from LearnerDao.
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:92:     */
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:93:    suspend fun computeDailyVelocity(
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:94:        studentId: String = "default_learner"
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:95:    ): DailyVelocityTracker = withContext(Dispatchers.IO) {
+> app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:96:        val allAttempts = db.learnerDao().getAllAttemptsSync(studentId)
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:97:
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:98:        val cal = Calendar.getInstance().apply {
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:99:            set(Calendar.HOUR_OF_DAY, 0)
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:100:            set(Calendar.MINUTE, 0)
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:101:            set(Calendar.SECOND, 0)
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:102:            set(Calendar.MILLISECOND, 0)
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:103:        }
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:104:        val startOfTodayMillis = cal.timeInMillis
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:302:     * Guarantees fair, unskewed recommendations across Biology (50%), Chemistry (25%), and Physics (25%).
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:303:     */
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:304:    suspend fun computeAntiBiasFairness(
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:305:        studentId: String = "default_learner"
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:306:    ): Double = withContext(Dispatchers.IO) {
+> app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:307:        val attempts = db.learnerDao().getAllAttemptsSync(studentId)
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:308:        if (attempts.isEmpty()) {
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:309:            return@withContext 100.0 // Baseline neutral for fresh learner
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:310:        }
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:311:
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:312:        val allQuestions = db.questionDao().getAllQuestionsSync().associateBy { it.id }
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:313:        var bioCount = 0
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:314:        var chemCount = 0
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:315:        var physCount = 0
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:390:                        whyNow = "Immediate error remediation stops memory consolidation of incorrect concepts.",
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:391:                        destinationRoute = "mistake_book",
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:392:                        isExecutable = true
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:393:                    )
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:394:                } else {
+> app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:395:                    val wrongAttempts = db.learnerDao().getAllAttemptsSync(studentId).filter { !it.isCorrect }
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:396:                    val initialTargetQIds = wrongAttempts.take(5).map { it.questionId }.distinct()
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:397:                    val targetQIds = if (initialTargetQIds.isNotEmpty()) initialTargetQIds else allQuestions.take(5).map { it.id }
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:398:                    val firstQ = allQuestions.find { it.id == targetQIds.firstOrNull() }
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:399:                    TacticalMissionPayload(
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:400:                        missionType = missionType,
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:401:                        title = "Proactive Mistake Prevention",
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:402:                        description = "Reinforcing high-misconception patterns across curriculum.",
+  app\src\main\java\com\example\data\repository\StudentCommandCenterService.kt:403:                        subjectType = subjectFilter ?: SubjectType.BIOLOGY,
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:50:        val allConcepts = db.conceptDao().getAllConceptsSync()
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:51:        val allQuestions = db.questionDao().getAllQuestionsSync()
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:52:        val pyqMappings = db.pyqMappingDao().getAllMappingsSync()
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:53:        val chapters = db.chapterDao().getAllChaptersSync()
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:54:
+> app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:55:        val allAttempts = db.learnerDao().getAllAttemptsSync(studentId)
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:56:        val conceptStates = db.learnerConceptStateDao().getAllConceptStatesSync(studentId)
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:57:        val retentionStates = db.retentionStateDao().getAllRetentionStatesSync(studentId)
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:58:        val diagnoses = db.mistakeDiagnosisDao().getAllDiagnosesSync(studentId)
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:59:        val unresolvedMistakes = db.mistakeBookDao().getUnresolvedMistakesSync(studentId)
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:60:        val pastResults = db.assessmentDao().getAllResultsForStudentSync(studentId)
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:61:
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:62:        val totalConcepts = allConcepts.size.coerceAtLeast(1)
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:63:        val totalQuestions = allQuestions.size
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:473:        studentId: String = "default_learner"
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:474:    ): ChemistryOverallReadiness = withContext(Dispatchers.IO) {
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:475:        val allConcepts = db.conceptDao().getAllConceptsSync().filter { it.chapterId.contains("chem", ignoreCase = true) && !it.chapterId.contains("chemical_coord", ignoreCase = true) }
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:476:        val conceptStates = db.learnerConceptStateDao().getAllConceptStatesSync(studentId).associateBy { it.conceptId }
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:477:        val activeDiagnoses = db.mistakeDiagnosisDao().getUnresolvedDiagnosesSync(studentId).filter { it.conceptId.contains("chem", ignoreCase = true) && !it.conceptId.contains("chemical_coord", ignoreCase = 
+true) }
+> app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:478:        val allAttempts = db.learnerDao().getAllAttemptsSync(studentId).filter { it.conceptId.contains("chem", ignoreCase = true) && !it.conceptId.contains("chemical_coord", ignoreCase = true) }
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:479:
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:480:        fun evaluateSubDiscipline(subDiscipline: ChemistrySubDiscipline): ChemistrySubDisciplineProgress {
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:481:            val subConcepts = allConcepts.filter { ChemistrySubDiscipline.fromChapterId(it.chapterId) == subDiscipline }
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:482:            val total = subConcepts.size
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:483:            if (total == 0) return ChemistrySubDisciplineProgress(subDiscipline = subDiscipline)
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:484:
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:485:            val states = subConcepts.mapNotNull { conceptStates[it.id] }
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:486:            val studied = states.count { it.learningAttempts > 0 }
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:558:            .filter { conceptIds.contains(it.conceptId) }
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:559:            .associateBy { it.conceptId }
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:560:        val allDiagnoses = db.mistakeDiagnosisDao().getAllDiagnosesSync(studentId)
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:561:            .filter { conceptIds.contains(it.conceptId) }
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:562:        val activeDiagnoses = allDiagnoses.filter { it.recoveryStatus != "RESOLVED" }
+> app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:563:        val allAttempts = db.learnerDao().getAllAttemptsSync(studentId)
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:564:            .filter { conceptIds.contains(it.conceptId) }
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:565:        val retentionStates = db.retentionStateDao().getAllRetentionStatesSync(studentId)
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:566:            .filter { conceptIds.contains(it.conceptId) }
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:567:        val pastResults = db.assessmentDao().getAllResultsForStudentSync(studentId)
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:568:            .filter { it.subjectId.contains("phys", ignoreCase = true) || it.subjectId == "PHYSICS" }
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:569:
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:570:        val totalConcepts = allConcepts.size.coerceAtLeast(1)
+  app\src\main\java\com\example\data\repository\StudentProgressIntelligenceService.kt:571:        val now = System.currentTimeMillis()
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:240:        val actualCount = if (check.isAvailable) questionCount else check.availableCount.coerceAtLeast(1)
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:241:
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:242:        val examId = "sunday_exam_${UUID.randomUUID().toString().take(8)}"
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:243:
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:244:        // Pre-create the underlying assessment definition using MIXED question strategy (60% core NCERT, 40% PYQs)
+> app\src\main\java\com\example\data\repository\SundayExamService.kt:245:        val asmtDef = assessmentEngineService.createAssessment(
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:246:            title = title,
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:247:            description = description,
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:248:            subjectId = "BIOLOGY",
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:249:            examType = "NEET",
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:250:            assessmentType = AssessmentType.COMPETITIVE_EXAM.name,
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:251:            selectionMode = AssessmentSelectionMode.MIXED,
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:252:            durationSeconds = durationSeconds,
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:253:            questionCount = actualCount,
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:351:            }
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:352:        }
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:353:
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:354:        // 3. Obtain or link AssessmentDefinition
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:355:        val asmtDefId = exam.assessmentDefinitionId ?: run {
+> app\src\main\java\com\example\data\repository\SundayExamService.kt:356:            val newAsmt = assessmentEngineService.createAssessment(
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:357:                title = exam.title,
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:358:                description = exam.description,
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:359:                subjectId = exam.subjectId,
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:360:                examType = exam.examType,
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:361:                assessmentType = AssessmentType.COMPETITIVE_EXAM.name,
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:362:                selectionMode = AssessmentSelectionMode.MIXED,
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:363:                durationSeconds = exam.durationSeconds,
+  app\src\main\java\com\example\data\repository\SundayExamService.kt:364:                questionCount = exam.questionCount,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:85:        db.conceptDependencyDao().insertDependencies(com.example.data.seed.PhysicsBatch1SeedData.getAllDependencies())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:86:        db.ncertFactDao().insertFacts(com.example.data.seed.PhysicsBatch1SeedData.getAllNcertFacts())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:87:        val qIdsB1 = db.questionDao().getAllQuestionsSync().map { it.id }.toSet()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:88:        val cIdsB1 = db.conceptDao().getAllConceptsSync().map { it.id }.toSet()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:89:        db.pyqMappingDao().insertPyqMappings(com.example.data.seed.PhysicsBatch1SeedData.getAllPyqMappings().filter { it.questionId in qIdsB1 && it.conceptId in cIdsB1 })
+> app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:90:        db.assessmentDao().insertAssessments(com.example.data.seed.PhysicsBatch1SeedData.getDefaultAssessments())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:91:        db.revisionCardDao().insertRevisionCards(com.example.data.seed.PhysicsBatch1SeedData.getAllRevisionCards())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:92:        db.sourceEvidenceDao().insertEvidence(com.example.data.seed.PhysicsBatch1SeedData.getAllSourceEvidence())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:93:        db.contentClaimDao().insertClaims(com.example.data.seed.PhysicsBatch1SeedData.getAllContentClaims())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:94:    }
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:95:
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:96:    fun getPhysicsBatch2Chapters(): List<ChapterEntity> = com.example.data.seed.PhysicsBatch2SeedData.getBatch2Chapters()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:97:    fun getPhysicsBatch2Concepts(): List<ConceptEntity> = com.example.data.seed.PhysicsBatch2SeedData.getAllConcepts()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:98:    fun getPhysicsBatch2Questions(): List<Pair<QuestionEntity, List<QuestionOptionEntity>>> = com.example.data.seed.PhysicsBatch2SeedData.getAllQuestions()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:114:        db.conceptDependencyDao().insertDependencies(com.example.data.seed.PhysicsBatch2SeedData.getAllDependencies())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:115:        db.ncertFactDao().insertFacts(com.example.data.seed.PhysicsBatch2SeedData.getAllNcertFacts())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:116:        val qIdsB2 = db.questionDao().getAllQuestionsSync().map { it.id }.toSet()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:117:        val cIdsB2 = db.conceptDao().getAllConceptsSync().map { it.id }.toSet()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:118:        db.pyqMappingDao().insertPyqMappings(com.example.data.seed.PhysicsBatch2SeedData.getAllPyqMappings().filter { it.questionId in qIdsB2 && it.conceptId in cIdsB2 })
+> app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:119:        db.assessmentDao().insertAssessments(com.example.data.seed.PhysicsBatch2SeedData.getDefaultAssessments())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:120:        db.revisionCardDao().insertRevisionCards(com.example.data.seed.PhysicsBatch2SeedData.getAllRevisionCards())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:121:        db.sourceEvidenceDao().insertEvidence(com.example.data.seed.PhysicsBatch2SeedData.getAllSourceEvidence())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:122:        db.contentClaimDao().insertClaims(com.example.data.seed.PhysicsBatch2SeedData.getAllContentClaims())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:123:    }
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:124:
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:125:    fun getPhysicsBatch3Chapters(): List<ChapterEntity> = com.example.data.seed.PhysicsBatch3SeedData.getBatch3Chapters()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:126:    fun getPhysicsBatch3Concepts(): List<ConceptEntity> = com.example.data.seed.PhysicsBatch3SeedData.getAllConcepts()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:127:    fun getPhysicsBatch3Questions(): List<Pair<QuestionEntity, List<QuestionOptionEntity>>> = com.example.data.seed.PhysicsBatch3SeedData.getAllQuestions()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:147:        val qIdsMath = db.questionDao().getAllQuestionsSync().map { it.id }.toSet()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:148:        val cIdsMath = db.conceptDao().getAllConceptsSync().map { it.id }.toSet()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:149:        db.pyqMappingDao().insertPyqMappings(com.example.data.seed.MathematicsCurriculumFoundation.getAllPyqMappings().filter { it.questionId in qIdsMath && it.conceptId in cIdsMath })
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:150:        db.revisionCardDao().insertRevisionCards(com.example.data.seed.MathematicsCurriculumFoundation.getAllRevisionCards())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:151:        val mathAssessments = com.example.data.seed.MathematicsCurriculumFoundation.getDefaultAssessments()
+> app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:152:        db.assessmentDao().insertAssessments(mathAssessments)
+> app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:153:        ensureAssessmentQuestionLinks(mathAssessments)
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:154:    }
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:155:
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:156:    fun getJeePhysicsChapters(): List<ChapterEntity> = com.example.data.seed.JeePhysicsCurriculumFoundation.getAllChapters()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:157:    fun getJeePhysicsConcepts(): List<ConceptEntity> = com.example.data.seed.JeePhysicsCurriculumFoundation.getAllConcepts()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:158:    fun getJeePhysicsQuestions(): List<Pair<QuestionEntity, List<QuestionOptionEntity>>> = com.example.data.seed.JeePhysicsCurriculumFoundation.getAllQuestions()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:159:
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:160:    suspend fun seedJeePhysicsOnDemand() = withContext(Dispatchers.IO) {
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:161:        db.courseDao().insertCourses(listOf(com.example.data.seed.JeePhysicsCurriculumFoundation.COURSE_JEE))
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:174:        val qIdsJp = db.questionDao().getAllQuestionsSync().map { it.id }.toSet()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:175:        val cIdsJp = db.conceptDao().getAllConceptsSync().map { it.id }.toSet()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:176:        db.pyqMappingDao().insertPyqMappings(com.example.data.seed.JeePhysicsCurriculumFoundation.getAllPyqMappings().filter { it.questionId in qIdsJp && it.conceptId in cIdsJp })
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:177:        db.revisionCardDao().insertRevisionCards(com.example.data.seed.JeePhysicsCurriculumFoundation.getAllRevisionCards())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:178:        val jeePhysicsAssessments = com.example.data.seed.JeePhysicsCurriculumFoundation.getDefaultAssessments()
+> app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:179:        db.assessmentDao().insertAssessments(jeePhysicsAssessments)
+> app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:180:        ensureAssessmentQuestionLinks(jeePhysicsAssessments)
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:181:    }
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:182:
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:183:    fun getJeeChemistryChapters(): List<ChapterEntity> = com.example.data.seed.JeeChemistryCurriculumFoundation.getAllChapters()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:184:    fun getJeeChemistryConcepts(): List<ConceptEntity> = com.example.data.seed.JeeChemistryCurriculumFoundation.getAllConcepts()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:185:    fun getJeeChemistryQuestions(): List<Pair<QuestionEntity, List<QuestionOptionEntity>>> = com.example.data.seed.JeeChemistryCurriculumFoundation.getAllQuestions()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:186:
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:187:    suspend fun seedJeeChemistryOnDemand() = withContext(Dispatchers.IO) {
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:188:        db.courseDao().insertCourses(listOf(com.example.data.seed.JeeChemistryCurriculumFoundation.COURSE_JEE))
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:201:        val qIdsJc = db.questionDao().getAllQuestionsSync().map { it.id }.toSet()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:202:        val cIdsJc = db.conceptDao().getAllConceptsSync().map { it.id }.toSet()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:203:        db.pyqMappingDao().insertPyqMappings(com.example.data.seed.JeeChemistryCurriculumFoundation.getAllPyqMappings().filter { it.questionId in qIdsJc && it.conceptId in cIdsJc })
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:204:        db.revisionCardDao().insertRevisionCards(com.example.data.seed.JeeChemistryCurriculumFoundation.getAllRevisionCards())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:205:        val jeeChemistryAssessments = com.example.data.seed.JeeChemistryCurriculumFoundation.getDefaultAssessments()
+> app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:206:        db.assessmentDao().insertAssessments(jeeChemistryAssessments)
+> app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:207:        ensureAssessmentQuestionLinks(jeeChemistryAssessments)
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:208:    }
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:209:
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:210:    suspend fun seedPhysicsBatch3OnDemand() = withContext(Dispatchers.IO) {
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:211:        // Ensure Batch 1 and Batch 2 are present
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:212:        seedPhysicsBatch1OnDemand()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:213:        seedPhysicsBatch2OnDemand()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:214:
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:215:        // Seed Batch 3 Chapters & Concepts
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:225:        db.conceptDependencyDao().insertDependencies(com.example.data.seed.PhysicsBatch3SeedData.getAllDependencies())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:226:        db.ncertFactDao().insertFacts(com.example.data.seed.PhysicsBatch3SeedData.getAllNcertFacts())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:227:        val qIdsB3 = db.questionDao().getAllQuestionsSync().map { it.id }.toSet()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:228:        val cIdsB3 = db.conceptDao().getAllConceptsSync().map { it.id }.toSet()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:229:        db.pyqMappingDao().insertPyqMappings(com.example.data.seed.PhysicsBatch3SeedData.getAllPyqMappings().filter { it.questionId in qIdsB3 && it.conceptId in cIdsB3 })
+> app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:230:        db.assessmentDao().insertAssessments(com.example.data.seed.PhysicsBatch3SeedData.getDefaultAssessments())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:231:        db.revisionCardDao().insertRevisionCards(com.example.data.seed.PhysicsBatch3SeedData.getAllRevisionCards())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:232:        db.sourceEvidenceDao().insertEvidence(com.example.data.seed.PhysicsBatch3SeedData.getAllSourceEvidence())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:233:        db.contentClaimDao().insertClaims(com.example.data.seed.PhysicsBatch3SeedData.getAllContentClaims())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:234:    }
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:235:
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:236:       /** Repairs missing assessment-question links without replacing existing links or learner data. */
+> app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:237:    private suspend fun ensureAssessmentQuestionLinks(
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:238:        definitions: List<AssessmentDefinitionEntity>
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:239:    ) {
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:240:        for (definition in definitions) {
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:241:            val existingDefinition =
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:242:                db.assessmentDao().getAssessmentById(definition.id)
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:243:
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:244:            val effectiveDefinition = existingDefinition ?: definition
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:245:
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:246:            if (existingDefinition == null) {
+> app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:247:                db.assessmentDao().insertAssessment(definition)
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:248:            }
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:249:
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:250:            // Preserve existing links and learner data.
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:251:            val linksBeforeRepair =
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:252:                db.assessmentDao().getQuestionsForAssessment(effectiveDefinition.id)
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:253:            if (effectiveDefinition.id == "asmt_jee_math_algebra_diagnostic") {
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:254:                android.util.Log.i(
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:255:                    "PREPVIA_InitTrace",
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:331:
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:332:            val count = links.size
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:333:
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:334:            // Update the parent definition before creating its child links.
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:335:            // REPLACE can delete the existing parent row and cascade-delete child links.
+> app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:336:            db.assessmentDao().insertAssessment(
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:337:                effectiveDefinition.copy(
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:338:                    questionCount = count,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:339:                    maximumMarks = count * effectiveDefinition.marksPerQuestion
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:340:                )
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:341:            )
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:342:
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:343:            if (effectiveDefinition.id == "asmt_jee_math_algebra_diagnostic") {
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:344:                android.util.Log.i(
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:346:                    "Inserting target assessment links: count=${links.size}, " +
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:347:                        "questionIds=${links.joinToString { it.questionId }}"
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:348:                )
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:349:            }
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:350:
+> app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:351:            db.assessmentDao().insertAssessmentQuestions(links)
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:352:
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:353:            if (effectiveDefinition.id == "asmt_jee_math_algebra_diagnostic") {
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:354:                val persistedCount =
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:355:                    db.assessmentDao().getQuestionsForAssessment(effectiveDefinition.id).size
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:356:                android.util.Log.i(
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:357:                    "PREPVIA_InitTrace",
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:358:                    "Target assessment links verified after insertion; persistedLinks=$persistedCount"
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:359:                )
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:637:                val count = questions.size
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:638:                val updatedDef = def.copy(
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:639:                    questionCount = count,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:640:                    maximumMarks = count * def.marksPerQuestion
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:641:                )
+> app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:642:                db.assessmentDao().insertAssessment(updatedDef)
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:643:                val qEntities = questions.mapIndexed { idx, q ->
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:644:                    AssessmentQuestionEntity(
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:645:                        assessmentId = def.id,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:646:                        questionId = q.id,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:647:                        orderIndex = idx + 1,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:648:                        marks = def.marksPerQuestion,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:649:                        negativeMarks = def.negativeMarks,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:650:                        conceptId = q.conceptId
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:651:                    )
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:652:                }
+> app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:653:                db.assessmentDao().insertAssessmentQuestions(qEntities)
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:654:            }
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:655:        }
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:656:
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:657:        // Seed Sunday Common NEET Biology Exam if not present
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:658:        val existingSundayExams = db.sundayExamDao().getAllExamsSync()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:659:        if (existingSundayExams.isEmpty()) {
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:660:            sundayExamService.createSundayExam(
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:661:                title = "SUNDAY COMMON NEET BIOLOGY TEST",
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:710:        }
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:711:
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:712:
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:713:        android.util.Log.i("PREPVIA_InitTrace", "Reached assessment repair calls")
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:714:        // Repair assessments left behind by earlier builds where definitions existed but links were absent.
+> app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:715:        ensureAssessmentQuestionLinks(com.example.data.seed.MathematicsCurriculumFoundation.getDefaultAssessments())
+> app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:716:        ensureAssessmentQuestionLinks(com.example.data.seed.JeePhysicsCurriculumFoundation.getDefaultAssessments())
+> app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:717:        ensureAssessmentQuestionLinks(com.example.data.seed.JeeChemistryCurriculumFoundation.getDefaultAssessments())
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:718:        android.util.Log.i("PREPVIA_InitTrace", "All assessment repair calls completed")
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:719:    }
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:720:
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:721:    val allEvidence: Flow<List<SourceEvidenceEntity>> = db.sourceEvidenceDao().getAllEvidence()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:722:    val allClaims: Flow<List<ContentClaimEntity>> = db.contentClaimDao().getAllClaims()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:723:    val allHumanAudits: Flow<List<HumanAuditEntity>> = db.humanAuditDao().getAllAudits()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:724:    val qualityAuditQueue: Flow<List<QualityAuditQueueItemEntity>> = db.qualityAuditQueueDao().getAllQueueItems()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:725:    val allQualitySignals: Flow<List<QualitySignalEntity>> = db.qualitySignalDao().getAllSignals()
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:1989:            attemptStatus = attemptStatus,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:1990:            studentId = studentId
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:1991:        )
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:1992:    }
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:1993:
+> app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:1994:    suspend fun createAssessment(
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:1995:        title: String,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:1996:        description: String = "",
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:1997:        subjectId: String = "BIOLOGY",
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:1998:        examType: String = "NEET",
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:1999:        assessmentType: String = "CHAPTER_TEST",
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:2000:        selectionMode: AssessmentSelectionMode = AssessmentSelectionMode.CURRICULUM,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:2001:        chapterId: String? = null,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:2002:        topicId: String? = null,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:2008:        durationSeconds: Int = 1800,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:2009:        questionCount: Int = 15,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:2010:        marksPerQuestion: Int = 4,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:2011:        negativeMarks: Int = 1
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:2012:    ): AssessmentDefinitionEntity {
+> app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:2013:        return assessmentEngineService.createAssessment(
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:2014:            title = title,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:2015:            description = description,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:2016:            subjectId = subjectId,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:2017:            examType = examType,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:2018:            assessmentType = assessmentType,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:2019:            selectionMode = selectionMode,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:2020:            chapterId = chapterId,
+  app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt:2021:            topicId = topicId,
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:85:            !it.id.startsWith("c_chem_") &&
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:86:            !it.id.startsWith("concept_chem")
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:87:        }
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:88:        val conceptStates = db.learnerConceptStateDao().getAllConceptStatesSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:89:            .filter { state -> allConcepts.any { it.id == state.conceptId } }
+> app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:90:        val attempts = db.learnerDao().getAllAttemptsSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:91:            .filter { attempt -> allConcepts.any { it.id == attempt.conceptId } }
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:92:        val retentionStates = db.retentionStateDao().getAllRetentionStatesSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:93:            .filter { ret -> allConcepts.any { it.id == ret.conceptId } }
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:94:        val pastResults = db.assessmentDao().getAllResultsForStudentSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:95:            .filter { it.subjectId.contains("bio", ignoreCase = true) || it.subjectId == "BIOLOGY" }
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:96:
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:97:        val totalConcepts = allConcepts.size.coerceAtLeast(1)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:98:        val hasActivity = attempts.isNotEmpty() || pastResults.isNotEmpty() || conceptStates.any { it.learningAttempts > 0 }
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:167:        val allConcepts = db.conceptDao().getAllConceptsSync().filter { 
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:168:            it.chapterId.startsWith("chap_chem_") || it.id.startsWith("c_chem_") || it.id.startsWith("concept_chem")
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:169:        }
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:170:        val conceptStates = db.learnerConceptStateDao().getAllConceptStatesSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:171:            .filter { state -> allConcepts.any { it.id == state.conceptId } }
+> app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:172:        val attempts = db.learnerDao().getAllAttemptsSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:173:            .filter { attempt -> allConcepts.any { it.id == attempt.conceptId } }
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:174:        val retentionStates = db.retentionStateDao().getAllRetentionStatesSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:175:            .filter { ret -> allConcepts.any { it.id == ret.conceptId } }
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:176:        val activeDiagnoses = db.mistakeDiagnosisDao().getUnresolvedDiagnosesSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:177:            .filter { it.conceptId.contains("chem", ignoreCase = true) }
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:178:        val pastResults = db.assessmentDao().getAllResultsForStudentSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:179:            .filter { it.subjectId.contains("chem", ignoreCase = true) || it.subjectId == "CHEMISTRY" }
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:180:
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:857:        val allConcepts = if (dbConcepts.isNotEmpty()) dbConcepts else authoredConcepts.distinctBy { it.id }
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:858:        val conceptIds = allConcepts.map { it.id }.toSet()
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:859:
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:860:        val conceptStates = db.learnerConceptStateDao().getAllConceptStatesSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:861:            .filter { conceptIds.contains(it.conceptId) }
+> app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:862:        val attempts = db.learnerDao().getAllAttemptsSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:863:            .filter { conceptIds.contains(it.conceptId) }
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:864:        val retentionStates = db.retentionStateDao().getAllRetentionStatesSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:865:            .filter { conceptIds.contains(it.conceptId) }
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:866:        val pastResults = db.assessmentDao().getAllResultsForStudentSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:867:            .filter { it.subjectId.contains("phys", ignoreCase = true) || it.subjectId == "PHYSICS" }
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:868:
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:869:        val totalConcepts = allConcepts.size.coerceAtLeast(1)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:870:        val hasActivity = attempts.isNotEmpty() || pastResults.isNotEmpty() || conceptStates.any { it.learningAttempts > 0 }
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:978:    suspend fun computePhysicsChapterReadinessList(
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:979:        studentId: String = "default_learner"
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:980:    ): List<UnifiedChapterReadiness> = withContext(Dispatchers.IO) {
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:981:        val conceptStates = db.learnerConceptStateDao().getAllConceptStatesSync(studentId).associateBy { it.conceptId }
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:982:        val retentionStates = db.retentionStateDao().getAllRetentionStatesSync(studentId)
+> app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:983:        val attempts = db.learnerDao().getAllAttemptsSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:984:        val activeDiagnoses = db.mistakeDiagnosisDao().getUnresolvedDiagnosesSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:985:        val now = System.currentTimeMillis()
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:986:
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:987:        val physChapters = (db.chapterDao().getAllChaptersSync().filter { it.subjectId == "subj_phys" || it.id.startsWith("chap_phys_") } +
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:988:            PhysicsCurriculumFoundation.ALL_PHYSICS_CHAPTERS).distinctBy { it.id }
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:989:
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:990:        physChapters.map { chap ->
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:991:            val chConcepts = (db.conceptDao().getAllConceptsSync().filter { it.chapterId == chap.id } +
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1080:
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1081:        val allChapters = db.chapterDao().getAllChaptersSync()
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1082:        val allConcepts = db.conceptDao().getAllConceptsSync()
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1083:        val conceptStates = db.learnerConceptStateDao().getAllConceptStatesSync(studentId).associateBy { it.conceptId }
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1084:        val retentionStates = db.retentionStateDao().getAllRetentionStatesSync(studentId)
+> app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1085:        val attempts = db.learnerDao().getAllAttemptsSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1086:        val pyqMappings = db.pyqMappingDao().getAllMappingsSync().filter { it.isVerified }.associateBy { it.questionId }
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1087:        val activeDiagnoses = db.mistakeDiagnosisDao().getUnresolvedDiagnosesSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1088:        val pastResults = db.assessmentDao().getAllResultsForStudentSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1089:        val now = System.currentTimeMillis()
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1090:
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1091:        val results = mutableListOf<UnifiedChapterReadiness>()
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1092:
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1093:        for (chapter in allChapters) {
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1497:            maximumMarks = actualCount * 4,
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1498:            marksPerQuestion = 4,
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1499:            negativeMarks = 1,
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1500:            isPublished = true
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1501:        )
+> app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1502:        db.assessmentDao().insertAssessment(def)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1503:
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1504:        val questionEntities = totalSelected.mapIndexed { idx, q ->
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1505:            AssessmentQuestionEntity(
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1506:                assessmentId = def.id,
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1507:                questionId = q.id,
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1508:                orderIndex = idx + 1,
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1509:                marks = 4,
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1510:                negativeMarks = 1,
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1511:                conceptId = q.conceptId
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1512:            )
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1513:        }
+> app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1514:        db.assessmentDao().insertAssessmentQuestions(questionEntities)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1515:
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1516:        def
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1517:    }
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1518:
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1519:    /**
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1520:     * Checks availability of valid, active questions across Biology, Chemistry, and Physics.
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1521:     * Prevents false claims of 180-question NEET availability when Physics scope is limited to Batch 1.
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1522:     */
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1608:            maximumMarks = actualCount * 4,
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1609:            marksPerQuestion = 4,
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1610:            negativeMarks = 1,
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1611:            isPublished = true
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1612:        )
+> app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1613:        db.assessmentDao().insertAssessment(def)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1614:
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1615:        val questionEntities = totalSelected.mapIndexed { idx, q ->
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1616:            AssessmentQuestionEntity(
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1617:                assessmentId = def.id,
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1618:                questionId = q.id,
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1619:                orderIndex = idx + 1,
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1620:                marks = 4,
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1621:                negativeMarks = 1,
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1622:                conceptId = q.conceptId
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1623:            )
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1624:        }
+> app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1625:        db.assessmentDao().insertAssessmentQuestions(questionEntities)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1626:
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1627:        def
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1628:    }
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1629:
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1630:    /**
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1631:     * Generates a comprehensive subject-wise breakdown for a completed assessment.
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1632:     */
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1633:    suspend fun generateAssessmentBreakdown(
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1910:     * Computes truthful learning trend metrics (7-day and 30-day accuracy, mastery progression).
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1911:     */
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1912:    suspend fun computeLearningTrend(
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1913:        studentId: String = "default_learner"
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1914:    ): LearningTrendSnapshot = withContext(Dispatchers.IO) {
+> app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1915:        val attempts = db.learnerDao().getAllAttemptsSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1916:        val now = System.currentTimeMillis()
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1917:        val sevenDaysMs = 7 * 86400000L
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1918:        val thirtyDaysMs = 30 * 86400000L
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1919:
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1920:        if (attempts.size < 5) {
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1921:            return@withContext LearningTrendSnapshot(
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1922:                isDataSufficient = false,
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1923:                trendSummary = "Not enough data for a trend."
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1958:     * Computes persistent study streak based on actual completed activities (attempts, lessons, tests).
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1959:     */
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1960:    suspend fun computeStudyStreak(
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1961:        studentId: String = "default_learner"
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1962:    ): StudyStreakRecord = withContext(Dispatchers.IO) {
+> app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1963:        val attempts = db.learnerDao().getAllAttemptsSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1964:        val sessions = db.teachingSessionDao().getAllSessionsSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1965:        val results = db.assessmentDao().getAllResultsForStudentSync(studentId)
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1966:
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1967:        val totalActivities = attempts.size + sessions.size + results.size
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1968:        if (totalActivities == 0) {
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1969:            return@withContext StudyStreakRecord(
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1970:                currentStreakDays = 0,
+  app\src\main\java\com\example\data\repository\UnifiedLearningPriorityService.kt:1971:                longestStreakDays = 0,
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2347:                _uiState.value = _uiState.value.copy(
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2348:                    isGenerating = true,
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2349:                    configuredTestPreFlight = null
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2350:                )
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2351:
+> app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2352:                val def = repository.createAssessment(
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2353:                    title = preFlight.title,
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2354:                    description = preFlight.scopeDescription,
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2355:                    subjectId = "BIOLOGY",
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2356:                    examType = "NEET",
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2357:                    assessmentType = when (preFlight.selectionMode) {
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2358:                        AssessmentSelectionMode.CURRICULUM -> if (preFlight.conceptId != null) AssessmentType.TOPIC_TEST.name else AssessmentType.CHAPTER_TEST.name
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2359:                        AssessmentSelectionMode.PYQ -> AssessmentType.PYQ_TEST.name
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2360:                        AssessmentSelectionMode.MISTAKE_BASED -> AssessmentType.MISTAKE_TEST.name
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2394:    ) {
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2395:        viewModelScope.launch {
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2396:            val learnerId = authenticatedLearnerId() ?: return@launch
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2397:            try {
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2398:                _uiState.value = _uiState.value.copy(isGenerating = true)
+> app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2399:                val def = repository.createAssessment(
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2400:                    title = title,
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2401:                    description = description,
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2402:                    subjectId = "BIOLOGY",
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2403:                    examType = "NEET",
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2404:                    assessmentType = AssessmentType.CHAPTER_TEST.name,
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2405:                    selectionMode = selectionMode,
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2406:                    chapterId = chapterId,
+  app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt:2407:                    durationSeconds = durationSeconds,
+
+
+

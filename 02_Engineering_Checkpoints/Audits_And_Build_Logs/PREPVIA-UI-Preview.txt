@@ -1,0 +1,646 @@
+﻿& {
+    $ErrorActionPreference = 'Stop'
+    $repo = Join-Path $env:LOCALAPPDATA 'PREPVIA-D-Git-Staging-20261126-152659-690cf723'
+    $commit = '4feec3b523f4e40390ec9688956b07b13b5fd089'
+    $tree = & git.exe -C $repo rev-parse "$commit^{tree}"
+    if ($LASTEXITCODE -ne 0 -or $tree -cne '8097d53252b3501ad5423246d5e797c937822026') {
+        throw 'Verified PREPVIA baseline could not be located.'
+    }
+
+    $sdk = Join-Path $env:LOCALAPPDATA 'Android\Sdk'
+    $java = 'C:\Program Files\Android\Android Studio\jbr'
+    $gradleHome = Join-Path $env:LOCALAPPDATA 'PREPVIA-C8-Restore-8d464dc4d86f\gradle-home'
+    $adb = Join-Path $sdk 'platform-tools\adb.exe'
+    $aapt2 = Join-Path $sdk 'build-tools\36.0.0\aapt2.exe'
+    $gradle = @(
+        foreach ($homePath in @($gradleHome, (Join-Path $env:USERPROFILE '.gradle'))) {
+            $wrapperCache = Join-Path $homePath 'wrapper\dists\gradle-9.3.1-bin'
+            if (Test-Path -LiteralPath $wrapperCache) {
+                Get-ChildItem -LiteralPath $wrapperCache -Directory | ForEach-Object {
+                    $launcher = Join-Path $_.FullName 'gradle-9.3.1\bin\gradle.bat'
+                    if (Test-Path -LiteralPath $launcher -PathType Leaf) { $launcher }
+                }
+            }
+        }
+    ) | Select-Object -First 1
+    if (-not $gradle -or -not (Test-Path -LiteralPath $gradleHome -PathType Container) -or
+        -not (Test-Path -LiteralPath (Join-Path $java 'bin\java.exe') -PathType Leaf) -or
+        -not (Test-Path -LiteralPath $adb -PathType Leaf) -or
+        -not (Test-Path -LiteralPath $aapt2 -PathType Leaf)) {
+        throw 'One of the existing offline Gradle, Java or Android SDK tools could not be found.'
+    }
+
+    $devices = @(& $adb devices | Where-Object { $_ -match '^\S+\s+device\s*$' })
+    if ($LASTEXITCODE -ne 0 -or $devices.Count -ne 1) {
+        throw 'Connect and unlock exactly one USB debugging phone, then retry.'
+    }
+    $serial = ($devices[0] -split '\s+')[0]
+    $preview = Join-Path $env:LOCALAPPDATA ('PREPVIA-UI-Preview-' + [Guid]::NewGuid().ToString('N').Substring(0, 8))
+    & git.exe -C $repo worktree add --detach $preview $commit
+    if ($LASTEXITCODE -ne 0) { throw 'Could not create the isolated preview copy.' }
+    Write-Host "PREVIEW WORKTREE: $preview"
+
+    function Write-PreviewFile([string]$RelativePath, [string]$Content) {
+        $path = Join-Path $preview $RelativePath
+        if (Test-Path -LiteralPath $path) { throw "Unexpected existing preview input: $RelativePath" }
+        [IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($path)) | Out-Null
+        [IO.File]::WriteAllText($path, $Content + [Environment]::NewLine, [Text.UTF8Encoding]::new($false))
+    }
+
+    $debugManifest = @'
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <application android:label="PREPVIA UI Preview" tools:replace="android:label">
+        <activity android:name="com.example.ui.prototype.PrepviaPrototypeActivity"
+            android:exported="true" />
+    </application>
+</manifest>
+'@
+    Write-PreviewFile 'app\src\debug\AndroidManifest.xml' $debugManifest
+    Write-PreviewFile 'app\src\debug\java\com\example\ui\prototype\theme\PrototypeTheme.kt' @'
+package com.example.ui.prototype.theme
+
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Shapes
+import androidx.compose.material3.Typography
+import androidx.compose.material3.lightColorScheme
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.dp
+import androidx.compose.foundation.shape.RoundedCornerShape
+
+private val PrepviaInk = Color(0xFF0F1B3D)
+private val PrepviaMarigold = Color(0xFFF5A524)
+private val PrepviaPaper = Color(0xFFF7F6F2)
+private val PrepviaMuted = Color(0xFF5B6478)
+private val PrepviaBorder = Color(0xFFE6E3DA)
+
+private val PrepviaLightColors = lightColorScheme(
+    primary = PrepviaInk,
+    onPrimary = Color.White,
+    secondary = PrepviaMarigold,
+    onSecondary = PrepviaInk,
+    background = PrepviaPaper,
+    onBackground = PrepviaInk,
+    surface = Color.White,
+    onSurface = PrepviaInk,
+    outline = PrepviaBorder,
+    onSurfaceVariant = PrepviaMuted
+)
+
+private val PrepviaShapes = Shapes(
+    small = RoundedCornerShape(12.dp),
+    medium = RoundedCornerShape(16.dp),
+    large = RoundedCornerShape(20.dp)
+)
+
+@Composable
+fun PrepviaPrototypeTheme(content: @Composable () -> Unit) {
+    MaterialTheme(
+        colorScheme = PrepviaLightColors,
+        typography = Typography(),
+        shapes = PrepviaShapes,
+        content = content
+    )
+}
+'@
+
+    Write-PreviewFile 'app\src\debug\java\com\example\ui\prototype\components\PrototypeComponents.kt' @'
+package com.example.ui.prototype.components
+
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.dp
+
+@Composable
+fun PrepviaCard(
+    modifier: Modifier = Modifier,
+    content: @Composable () -> Unit
+) {
+    Card(
+        modifier = modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(16.dp),
+        colors = CardDefaults.cardColors(containerColor = Color.White),
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline)
+    ) {
+        Column(Modifier.padding(16.dp), content = { content() })
+    }
+}
+
+@Composable
+fun PrepviaPrimaryButton(
+    text: String,
+    modifier: Modifier = Modifier,
+    onClick: () -> Unit = {}
+) {
+    Button(
+        onClick = onClick,
+        modifier = modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(12.dp),
+        colors = ButtonDefaults.buttonColors(
+            containerColor = MaterialTheme.colorScheme.primary
+        )
+    ) {
+        Text(text)
+    }
+}
+
+@Composable
+fun PrepviaSubjectCard(
+    subject: String,
+    detail: String,
+    modifier: Modifier = Modifier,
+    onClick: () -> Unit = {}
+) {
+    OutlinedButton(
+        onClick = onClick,
+        modifier = modifier,
+        shape = RoundedCornerShape(14.dp)
+    ) {
+        Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            Text(subject, style = MaterialTheme.typography.titleMedium)
+            Text(detail, style = MaterialTheme.typography.bodySmall)
+        }
+    }
+}
+
+@Composable
+fun PrepviaSectionTitle(title: String, action: String? = null) {
+    Row(
+        modifier = Modifier.fillMaxWidth(),
+        horizontalArrangement = Arrangement.SpaceBetween
+    ) {
+        Text(title, style = MaterialTheme.typography.titleLarge)
+        if (action != null) {
+            Text(action, color = MaterialTheme.colorScheme.secondary)
+        }
+    }
+}
+'@
+
+    Write-PreviewFile 'app\src\debug\java\com\example\ui\prototype\navigation\PrototypeNavGraph.kt' @'
+package com.example.ui.prototype.navigation
+
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.material3.TextButton
+import androidx.compose.ui.unit.dp
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Home
+import androidx.compose.material.icons.filled.MenuBook
+import androidx.compose.material.icons.filled.EditNote
+import androidx.compose.material.icons.filled.Insights
+import androidx.compose.material3.Icon
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.ui.Modifier
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.compose.currentBackStackEntryAsState
+import androidx.navigation.compose.rememberNavController
+import com.example.ui.prototype.screens.AiTeacherScreen
+import com.example.ui.prototype.screens.HomeScreen
+import com.example.ui.prototype.screens.LearnScreen
+import com.example.ui.prototype.screens.LoginScreen
+import com.example.ui.prototype.screens.PracticeScreen
+import com.example.ui.prototype.screens.ProgressScreen
+import com.example.ui.prototype.screens.RegisterScreen
+import com.example.ui.prototype.screens.SearchScreen
+import com.example.ui.prototype.theme.PrepviaPrototypeTheme
+
+private data class PrototypeTab(val route: String, val label: String)
+
+@Composable
+fun PrepviaPrototypeApp() {
+    val navController = rememberNavController()
+    val tabs = listOf(
+        PrototypeTab("home", "Home"),
+        PrototypeTab("learn", "Learn"),
+        PrototypeTab("practice", "Practice"),
+        PrototypeTab("progress", "Progress")
+    )
+    val backStackEntry by navController.currentBackStackEntryAsState()
+    val currentRoute = backStackEntry?.destination?.route
+    val showBottomBar = tabs.any { it.route == currentRoute }
+
+    PrepviaPrototypeTheme {
+        Scaffold(
+            topBar = {
+                Column(Modifier.padding(horizontal = 12.dp)) {
+                    Text("PREPVIA UI Preview")
+                    Row(Modifier.horizontalScroll(rememberScrollState())) {
+                        if (showBottomBar) {
+                            listOf(
+                                PrototypeTab("search", "Search"),
+                                PrototypeTab("ai_teacher", "AI Teacher"),
+                                PrototypeTab("login", "Log in"),
+                                PrototypeTab("register", "Register")
+                            ).forEach { screen ->
+                                TextButton(onClick = { navController.navigate(screen.route) }) {
+                                    Text(screen.label)
+                                }
+                            }
+                        } else {
+                            TextButton(onClick = { navController.popBackStack() }) { Text("Back") }
+                        }
+                    }
+                }
+            },
+            bottomBar = {
+                if (showBottomBar) {
+                    NavigationBar {
+                        tabs.forEach { tab ->
+                            NavigationBarItem(
+                                selected = currentRoute == tab.route,
+                                onClick = {
+                                    navController.navigate(tab.route) {
+                                        launchSingleTop = true
+                                        restoreState = true
+                                        popUpTo("home") { saveState = true }
+                                    }
+                                },
+                                icon = {
+                                    val image = when (tab.route) {
+                                        "home" -> Icons.Default.Home
+                                        "learn" -> Icons.Default.MenuBook
+                                        "practice" -> Icons.Default.EditNote
+                                        else -> Icons.Default.Insights
+                                    }
+                                    Icon(image, contentDescription = tab.label)
+                                },
+                                label = { Text(tab.label) }
+                            )
+                        }
+                    }
+                }
+            }
+        ) { innerPadding ->
+            NavHost(
+                navController = navController,
+                startDestination = "home",
+                modifier = Modifier.padding(innerPadding)
+            ) {
+                composable("home") { HomeScreen() }
+                composable("learn") { LearnScreen() }
+                composable("practice") { PracticeScreen() }
+                composable("progress") { ProgressScreen() }
+                composable("search") { SearchScreen() }
+                composable("ai_teacher") { AiTeacherScreen() }
+                composable("login") { LoginScreen() }
+                composable("register") { RegisterScreen() }
+            }
+        }
+    }
+}
+'@
+
+    Write-PreviewFile 'app\src\debug\java\com\example\ui\prototype\screens\HomeScreen.kt' @'
+package com.example.ui.prototype.screens
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import com.example.ui.prototype.components.PrepviaCard
+import com.example.ui.prototype.components.PrepviaSectionTitle
+import com.example.ui.prototype.components.PrepviaSubjectCard
+
+@Composable
+fun HomeScreen() {
+    Column(
+        Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp),
+        verticalArrangement = Arrangement.spacedBy(16.dp)
+    ) {
+        Text("PREPVIA", style = MaterialTheme.typography.headlineMedium)
+        Text("Your Path to Exam Mastery", style = MaterialTheme.typography.bodyMedium)
+        PrepviaCard {
+            Text("Continue learning", style = MaterialTheme.typography.titleLarge)
+            Text("Biology • Human Physiology")
+            Text("Your next lesson is ready")
+        }
+        PrepviaSectionTitle("Explore subjects")
+        PrepviaSubjectCard("Biology", "NEET • Class 11 & 12")
+        PrepviaSubjectCard("Physics", "Concepts, numericals and PYQs")
+        PrepviaSubjectCard("Chemistry", "Physical, Organic and Inorganic")
+        PrepviaSectionTitle("Your study tools")
+        PrepviaCard {
+            Text("Study Notes  •  Practice  •  PYQs")
+            Text("Mistake Book  •  Spaced Revision  •  Weekly Challenge")
+        }
+    }
+}
+'@
+
+    Write-PreviewFile 'app\src\debug\java\com\example\ui\prototype\screens\LearnScreen.kt' @'
+package com.example.ui.prototype.screens
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import com.example.ui.prototype.components.PrepviaCard
+import com.example.ui.prototype.components.PrepviaSectionTitle
+
+@Composable
+fun LearnScreen() {
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+        Text("Learn", style = MaterialTheme.typography.headlineMedium)
+        Text("Choose a subject, chapter and topic.")
+        PrepviaSectionTitle("Continue your syllabus")
+        listOf("Biology — Human Physiology", "Physics — Laws of Motion", "Chemistry — Atomic Structure").forEach {
+            PrepviaCard { Text(it, style = MaterialTheme.typography.titleMedium); Text("Topics • Notes • Key points • Questions") }
+        }
+        Text("AI Teacher will be available in the learning context.")
+    }
+}
+'@
+
+    Write-PreviewFile 'app\src\debug\java\com\example\ui\prototype\screens\PracticeScreen.kt' @'
+package com.example.ui.prototype.screens
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import com.example.ui.prototype.components.PrepviaCard
+import com.example.ui.prototype.components.PrepviaSectionTitle
+
+@Composable
+fun PracticeScreen() {
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+        Text("Practice", style = MaterialTheme.typography.headlineMedium)
+        Text("Build accuracy and exam readiness.")
+        PrepviaSectionTitle("Practice modes")
+        listOf("Chapter practice", "Mock tests", "Previous year questions", "Adaptive practice", "Mistake Book").forEach {
+            PrepviaCard { Text(it, style = MaterialTheme.typography.titleMedium); Text("Prototype preview • sample content") }
+        }
+    }
+}
+'@
+
+    Write-PreviewFile 'app\src\debug\java\com\example\ui\prototype\screens\ProgressScreen.kt' @'
+package com.example.ui.prototype.screens
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import com.example.ui.prototype.components.PrepviaCard
+import com.example.ui.prototype.components.PrepviaSectionTitle
+
+@Composable
+fun ProgressScreen() {
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+        Text("Your progress", style = MaterialTheme.typography.headlineMedium)
+        PrepviaCard { Text("Syllabus coverage", style = MaterialTheme.typography.titleMedium); Text("Sample progress display — not connected to learner records") }
+        PrepviaSectionTitle("Subject mastery")
+        listOf("Biology", "Physics", "Chemistry", "Mathematics").forEach {
+            PrepviaCard { Text(it, style = MaterialTheme.typography.titleMedium); Text("Mastery and revision indicators will be designed here.") }
+        }
+        Text("Progress screen uses sample-only values in this prototype.")
+    }
+}
+'@
+
+    Write-PreviewFile 'app\src\debug\java\com\example\ui\prototype\screens\SearchScreen.kt' @'
+package com.example.ui.prototype.screens
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+
+@Composable
+fun SearchScreen() {
+    var query by remember { mutableStateOf("") }
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+        Text("Search PREPVIA", style = MaterialTheme.typography.headlineMedium)
+        OutlinedTextField(value = query, onValueChange = { query = it }, label = { Text("Search topics, notes, questions or PYQs") })
+        Text("Search results will be connected after prototype approval.")
+    }
+}
+'@
+
+    Write-PreviewFile 'app\src\debug\java\com\example\ui\prototype\screens\AiTeacherScreen.kt' @'
+package com.example.ui.prototype.screens
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+
+@Composable
+fun AiTeacherScreen() {
+    var message by remember { mutableStateOf("") }
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+        Text("AI Teacher", style = MaterialTheme.typography.headlineMedium)
+        Text("Ask about the topic you are studying.")
+        Text("Explain simply  •  Give me a PYQ  •  Quiz me")
+        OutlinedTextField(value = message, onValueChange = { message = it }, label = { Text("Type your question") })
+        Text("This is a visual prototype. No AI request is sent.")
+    }
+}
+'@
+
+    Write-PreviewFile 'app\src\debug\java\com\example\ui\prototype\screens\LoginScreen.kt' @'
+package com.example.ui.prototype.screens
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import com.example.ui.prototype.components.PrepviaPrimaryButton
+
+@Composable
+fun LoginScreen() {
+    var email by remember { mutableStateOf("") }
+    var password by remember { mutableStateOf("") }
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(24.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+        Text("Welcome to PREPVIA", style = MaterialTheme.typography.headlineMedium)
+        Text("Your Path to Exam Mastery")
+        OutlinedTextField(value = email, onValueChange = { email = it }, label = { Text("Email or mobile") })
+        OutlinedTextField(value = password, onValueChange = { password = it }, label = { Text("Password") }, visualTransformation = androidx.compose.ui.text.input.PasswordVisualTransformation())
+        PrepviaPrimaryButton("Log in")
+        Text("Prototype only — authentication is not connected.")
+    }
+}
+'@
+
+    Write-PreviewFile 'app\src\debug\java\com\example\ui\prototype\screens\RegisterScreen.kt' @'
+package com.example.ui.prototype.screens
+
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import com.example.ui.prototype.components.PrepviaPrimaryButton
+
+@Composable
+fun RegisterScreen() {
+    var name by remember { mutableStateOf("") }
+    var email by remember { mutableStateOf("") }
+    Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(24.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
+        Text("Create your account", style = MaterialTheme.typography.headlineMedium)
+        OutlinedTextField(value = name, onValueChange = { name = it }, label = { Text("Student name") })
+        OutlinedTextField(value = email, onValueChange = { email = it }, label = { Text("Email or mobile") })
+        Text("Choose NEET or JEE • Sample trial and subscription information")
+        PrepviaPrimaryButton("Continue")
+        Text("Prototype only — registration and billing are not connected.")
+    }
+}
+'@
+
+    Write-PreviewFile 'app\src\debug\java\com\example\ui\prototype\PrepviaPrototypeActivity.kt' @'
+package com.example.ui.prototype
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.setContent
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.safeDrawingPadding
+import androidx.compose.ui.Modifier
+import com.example.ui.prototype.navigation.PrepviaPrototypeApp
+
+class PrepviaPrototypeActivity : ComponentActivity() {
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContent {
+            Box(Modifier.fillMaxSize().safeDrawingPadding()) {
+                PrepviaPrototypeApp()
+            }
+        }
+    }
+}
+'@
+
+    $appGradle = Join-Path $preview 'app\build.gradle.kts'
+    $nl = [Environment]::NewLine
+    [IO.File]::AppendAllText($appGradle, ($nl + 'android.buildTypes.getByName("debug").applicationIdSuffix = ".uipreview"' + $nl), [Text.UTF8Encoding]::new($false))
+    Write-PreviewFile 'local.properties' ('sdk.dir=' + $sdk.Replace('\', '/'))
+
+    $priorJava = $env:JAVA_HOME
+    $priorGradle = $env:GRADLE_USER_HOME
+    try {
+        $env:JAVA_HOME = $java
+        $env:GRADLE_USER_HOME = $gradleHome
+        & $gradle -p $preview --offline --no-daemon ':app:assembleDebug'
+        if ($LASTEXITCODE -ne 0) { throw 'Preview build failed. No APK was installed.' }
+    } finally {
+        $env:JAVA_HOME = $priorJava
+        $env:GRADLE_USER_HOME = $priorGradle
+    }
+
+    $apk = Join-Path $preview 'app\build\outputs\apk\debug\app-debug.apk'
+    $previewId = 'com.aistudio.neetteachingengine.kpvztx.uipreview'
+    $badging = & $aapt2 dump badging $apk
+    if ($LASTEXITCODE -ne 0 -or -not ($badging -match "^package: name='$([Regex]::Escape($previewId))'")) {
+        throw 'APK application ID check failed. No APK was installed.'
+    }
+    & $adb -s $serial install -r $apk
+    if ($LASTEXITCODE -ne 0) { throw 'Could not install the UI preview.' }
+    $launch = & $adb -s $serial shell am start -W -n "$previewId/com.example.ui.prototype.PrepviaPrototypeActivity"
+    $launch
+    if ($LASTEXITCODE -ne 0 -or -not ($launch -match '^Status: ok\s*$')) {
+        throw 'Could not verify the UI preview activity opened.'
+    }
+    Write-Host 'PREPVIA UI PREVIEW OPENED'
+}

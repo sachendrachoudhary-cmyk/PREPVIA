@@ -1,0 +1,6 @@
+Path,AllowedChange,Contents,Scope,CurrentExists
+app/src/test/java/com/example/ER6RecoveryAccessIsolationContractTest.kt,ADD_ONLY_AFTER_SEPARATE_CTO_AUTHORIZATION,Only explicitly registered native test cases,DISPOSABLE_CLONE_ONLY,False
+app/src/test/java/com/example/ER6RecoveryCatalogContractTest.kt,ADD_ONLY_AFTER_SEPARATE_CTO_AUTHORIZATION,Only explicitly registered native test cases,DISPOSABLE_CLONE_ONLY,False
+app/src/test/java/com/example/ER6RecoveryEligibilityContractTest.kt,ADD_ONLY_AFTER_SEPARATE_CTO_AUTHORIZATION,Only explicitly registered native test cases,DISPOSABLE_CLONE_ONLY,False
+app/src/test/java/com/example/ER6RecoveryRoomTransactionContractTest.kt,ADD_ONLY_AFTER_SEPARATE_CTO_AUTHORIZATION,Only explicitly registered native test cases,DISPOSABLE_CLONE_ONLY,False
+app/src/test/java/com/example/ER6RecoveryTestSupport.kt,ADD_ONLY_AFTER_SEPARATE_CTO_AUTHORIZATION,Test-only helpers/fixtures; never main/runtime,DISPOSABLE_CLONE_ONLY,False

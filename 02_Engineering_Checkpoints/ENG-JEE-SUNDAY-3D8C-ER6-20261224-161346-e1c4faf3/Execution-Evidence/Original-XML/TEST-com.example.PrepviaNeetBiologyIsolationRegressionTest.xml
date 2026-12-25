@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.PrepviaNeetBiologyIsolationRegressionTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-24T10:17:34.102Z" hostname="NB90178" time="9.073">
+  <properties/>
+  <testcase name="jeeOnlyActivityCannotRaiseNeetBiologyReadiness" classname="com.example.PrepviaNeetBiologyIsolationRegressionTest" time="7.061"/>
+  <testcase name="canonicalBiologyCurriculumExcludesOtherSubjects" classname="com.example.PrepviaNeetBiologyIsolationRegressionTest" time="0.911"/>
+  <testcase name="biologyResultRequiresExactSubjectAndNeetExam" classname="com.example.PrepviaNeetBiologyIsolationRegressionTest" time="0.773"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

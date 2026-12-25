@@ -1,0 +1,21 @@
+{
+  "Purpose": "Blank template only; not an approval or authorization. Keep independent decisions separate.",
+  "DecisionCategory": null,
+  "GateID": null,
+  "EvidenceID": null,
+  "LogicalQuestionID": null,
+  "QuestionFingerprintSHA256": null,
+  "RelatedExceptionIDs": [],
+  "ReviewerName": null,
+  "ReviewerRoleAndIndependence": null,
+  "Decision": null,
+  "Reason": null,
+  "SupportingArtifactPathsAndSHA256": [],
+  "ScopeAndAssessmentIDs": [],
+  "Timestamp": null,
+  "SignedDecisionEvidenceSHA256": null,
+  "ApprovingAuthority": null,
+  "CapacityCredit": 0,
+  "EligibilityAuthorized": false,
+  "Activated": false
+}

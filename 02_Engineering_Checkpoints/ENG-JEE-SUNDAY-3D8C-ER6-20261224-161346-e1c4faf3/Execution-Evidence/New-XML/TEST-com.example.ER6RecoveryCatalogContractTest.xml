@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ER6RecoveryCatalogContractTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-24T10:13:07.540Z" hostname="NB90178" time="6.257">
+  <properties/>
+  <testcase name="catalog_rejects_changed_contract_fields" classname="com.example.ER6RecoveryCatalogContractTest" time="2.622"/>
+  <testcase name="catalog_ignores_unrelated_and_learner_rows" classname="com.example.ER6RecoveryCatalogContractTest" time="3.052"/>
+  <testcase name="catalog_empty_database_is_inert" classname="com.example.ER6RecoveryCatalogContractTest" time="0.082"/>
+  <testcase name="catalog_is_deterministic_without_writes" classname="com.example.ER6RecoveryCatalogContractTest" time="0.065"/>
+  <testcase name="catalog_rejects_missing_and_duplicate_ids" classname="com.example.ER6RecoveryCatalogContractTest" time="0.034"/>
+  <testcase name="catalog_ignores_published_physics" classname="com.example.ER6RecoveryCatalogContractTest" time="0.073"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

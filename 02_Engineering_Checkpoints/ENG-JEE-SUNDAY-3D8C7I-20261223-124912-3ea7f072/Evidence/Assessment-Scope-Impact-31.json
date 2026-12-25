@@ -1,0 +1,698 @@
+[
+  {
+    "AssessmentID": "asmt_adaptive_mastery_recovery",
+    "RequestedCount": 15,
+    "HistoricalScopeCount": 195,
+    "DirectDraftCount": 0,
+    "ScopeRecommendationIDs": [
+      "EX-001",
+      "EX-004",
+      "EX-005",
+      "EX-009",
+      "EX-013",
+      "EX-030",
+      "EX-031",
+      "EX-032",
+      "EX-033",
+      "EX-034",
+      "EX-035",
+      "EX-036",
+      "EX-037",
+      "EX-038",
+      "EX-040",
+      "EX-041",
+      "EX-042"
+    ],
+    "DistinctScopeReviewLineages": [
+      "q_anat_pyq_1",
+      "q_anat_pyq_5",
+      "q_b2_sickle_1",
+      "q_biomol_5",
+      "q_enz_1",
+      "q_enz_2",
+      "q_hh_pyq_graft_rejection_neet2019",
+      "q_lw_aid_1",
+      "q_micro_pyq_1",
+      "q_morph_fam_1",
+      "q_pg_photo_1",
+      "q_pg_plas_1",
+      "q_plant_king_5",
+      "q_so_cock_1",
+      "q_trans_3"
+    ],
+    "ExistingDisposition": "HOLD_PERSONALIZED_MODE",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 0,
+    "MinimumTechnicalShortfallStillOpen": 0,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "asmt_anatomy_core",
+    "RequestedCount": 15,
+    "HistoricalScopeCount": 5,
+    "DirectDraftCount": 10,
+    "ScopeRecommendationIDs": [
+      "EX-001",
+      "EX-004",
+      "EX-005"
+    ],
+    "DistinctScopeReviewLineages": [
+      "q_anat_pyq_1",
+      "q_anat_pyq_5"
+    ],
+    "ExistingDisposition": "HOLD_INSUFFICIENT_TECHNICAL_POOL",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 3,
+    "MinimumTechnicalShortfallStillOpen": 10,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "asmt_biomolecules_core",
+    "RequestedCount": 15,
+    "HistoricalScopeCount": 5,
+    "DirectDraftCount": 10,
+    "ScopeRecommendationIDs": [
+      "EX-013"
+    ],
+    "DistinctScopeReviewLineages": [
+      "q_biomol_5"
+    ],
+    "ExistingDisposition": "HOLD_INSUFFICIENT_TECHNICAL_POOL",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 1,
+    "MinimumTechnicalShortfallStillOpen": 10,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "asmt_biotech_core",
+    "RequestedCount": 15,
+    "HistoricalScopeCount": 25,
+    "DirectDraftCount": 0,
+    "ScopeRecommendationIDs": [],
+    "DistinctScopeReviewLineages": [],
+    "ExistingDisposition": "TECHNICAL_CAPACITY_ONLY",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 0,
+    "MinimumTechnicalShortfallStillOpen": 0,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "asmt_breathing_core",
+    "RequestedCount": 15,
+    "HistoricalScopeCount": 5,
+    "DirectDraftCount": 10,
+    "ScopeRecommendationIDs": [],
+    "DistinctScopeReviewLineages": [],
+    "ExistingDisposition": "HOLD_INSUFFICIENT_TECHNICAL_POOL",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 0,
+    "MinimumTechnicalShortfallStillOpen": 10,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "asmt_cell_cycle_core",
+    "RequestedCount": 15,
+    "HistoricalScopeCount": 5,
+    "DirectDraftCount": 10,
+    "ScopeRecommendationIDs": [],
+    "DistinctScopeReviewLineages": [],
+    "ExistingDisposition": "HOLD_INSUFFICIENT_TECHNICAL_POOL",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 0,
+    "MinimumTechnicalShortfallStillOpen": 10,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "asmt_excretion_core",
+    "RequestedCount": 15,
+    "HistoricalScopeCount": 5,
+    "DirectDraftCount": 10,
+    "ScopeRecommendationIDs": [],
+    "DistinctScopeReviewLineages": [],
+    "ExistingDisposition": "HOLD_INSUFFICIENT_TECHNICAL_POOL",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 0,
+    "MinimumTechnicalShortfallStillOpen": 10,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "asmt_human_health_core",
+    "RequestedCount": 15,
+    "HistoricalScopeCount": 9,
+    "DirectDraftCount": 6,
+    "ScopeRecommendationIDs": [
+      "EX-032",
+      "EX-033"
+    ],
+    "DistinctScopeReviewLineages": [
+      "q_hh_pyq_graft_rejection_neet2019"
+    ],
+    "ExistingDisposition": "HOLD_INSUFFICIENT_TECHNICAL_POOL",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 1,
+    "MinimumTechnicalShortfallStillOpen": 6,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "asmt_microbes_core",
+    "RequestedCount": 15,
+    "HistoricalScopeCount": 5,
+    "DirectDraftCount": 10,
+    "ScopeRecommendationIDs": [
+      "EX-035"
+    ],
+    "DistinctScopeReviewLineages": [
+      "q_micro_pyq_1"
+    ],
+    "ExistingDisposition": "HOLD_INSUFFICIENT_TECHNICAL_POOL",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 1,
+    "MinimumTechnicalShortfallStillOpen": 10,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "asmt_neet_biology_grand_simulation",
+    "RequestedCount": 45,
+    "HistoricalScopeCount": 195,
+    "DirectDraftCount": 0,
+    "ScopeRecommendationIDs": [
+      "EX-001",
+      "EX-004",
+      "EX-005",
+      "EX-009",
+      "EX-013",
+      "EX-030",
+      "EX-031",
+      "EX-032",
+      "EX-033",
+      "EX-034",
+      "EX-035",
+      "EX-036",
+      "EX-037",
+      "EX-038",
+      "EX-040",
+      "EX-041",
+      "EX-042"
+    ],
+    "DistinctScopeReviewLineages": [
+      "q_anat_pyq_1",
+      "q_anat_pyq_5",
+      "q_b2_sickle_1",
+      "q_biomol_5",
+      "q_enz_1",
+      "q_enz_2",
+      "q_hh_pyq_graft_rejection_neet2019",
+      "q_lw_aid_1",
+      "q_micro_pyq_1",
+      "q_morph_fam_1",
+      "q_pg_photo_1",
+      "q_pg_plas_1",
+      "q_plant_king_5",
+      "q_so_cock_1",
+      "q_trans_3"
+    ],
+    "ExistingDisposition": "HOLD_FULL_SYLLABUS_COVERAGE",
+    "ExistingFinding": "30_OF_32_CHAPTERS_NEURAL_AND_BIODIVERSITY_EMPTY",
+    "ConditionalConservativeResidualNotUnique": 0,
+    "MinimumTechnicalShortfallStillOpen": 0,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "asmt_plant_kingdom_core",
+    "RequestedCount": 15,
+    "HistoricalScopeCount": 5,
+    "DirectDraftCount": 10,
+    "ScopeRecommendationIDs": [
+      "EX-040"
+    ],
+    "DistinctScopeReviewLineages": [
+      "q_plant_king_5"
+    ],
+    "ExistingDisposition": "HOLD_INSUFFICIENT_TECHNICAL_POOL",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 1,
+    "MinimumTechnicalShortfallStillOpen": 10,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "asmt_pyq_special_sprint",
+    "RequestedCount": 20,
+    "HistoricalScopeCount": 195,
+    "DirectDraftCount": 0,
+    "ScopeRecommendationIDs": [
+      "EX-001",
+      "EX-004",
+      "EX-005",
+      "EX-009",
+      "EX-013",
+      "EX-030",
+      "EX-031",
+      "EX-032",
+      "EX-033",
+      "EX-034",
+      "EX-035",
+      "EX-036",
+      "EX-037",
+      "EX-038",
+      "EX-040",
+      "EX-041",
+      "EX-042"
+    ],
+    "DistinctScopeReviewLineages": [
+      "q_anat_pyq_1",
+      "q_anat_pyq_5",
+      "q_b2_sickle_1",
+      "q_biomol_5",
+      "q_enz_1",
+      "q_enz_2",
+      "q_hh_pyq_graft_rejection_neet2019",
+      "q_lw_aid_1",
+      "q_micro_pyq_1",
+      "q_morph_fam_1",
+      "q_pg_photo_1",
+      "q_pg_plas_1",
+      "q_plant_king_5",
+      "q_so_cock_1",
+      "q_trans_3"
+    ],
+    "ExistingDisposition": "HOLD_PYQ_PROVENANCE",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 0,
+    "MinimumTechnicalShortfallStillOpen": 0,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "asmt_reproductive_health_core",
+    "RequestedCount": 15,
+    "HistoricalScopeCount": 5,
+    "DirectDraftCount": 10,
+    "ScopeRecommendationIDs": [],
+    "DistinctScopeReviewLineages": [],
+    "ExistingDisposition": "HOLD_INSUFFICIENT_TECHNICAL_POOL",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 0,
+    "MinimumTechnicalShortfallStillOpen": 10,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_atomic_structure_mastery",
+    "RequestedCount": 4,
+    "HistoricalScopeCount": 4,
+    "DirectDraftCount": 0,
+    "ScopeRecommendationIDs": [
+      "EX-017",
+      "EX-018"
+    ],
+    "DistinctScopeReviewLineages": [
+      "q_chem_atom_2",
+      "q_chem_atom_4"
+    ],
+    "ExistingDisposition": "TECHNICAL_CAPACITY_ONLY",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 2,
+    "MinimumTechnicalShortfallStillOpen": 0,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_basic_concepts_mastery",
+    "RequestedCount": 5,
+    "HistoricalScopeCount": 5,
+    "DirectDraftCount": 0,
+    "ScopeRecommendationIDs": [
+      "EX-020",
+      "EX-022"
+    ],
+    "DistinctScopeReviewLineages": [
+      "q_chem_conc_1",
+      "q_chem_emp_1"
+    ],
+    "ExistingDisposition": "TECHNICAL_CAPACITY_ONLY",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 2,
+    "MinimumTechnicalShortfallStillOpen": 0,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_batch1_grand_assessment",
+    "RequestedCount": 20,
+    "HistoricalScopeCount": 20,
+    "DirectDraftCount": 0,
+    "ScopeRecommendationIDs": [
+      "EX-017",
+      "EX-018",
+      "EX-019",
+      "EX-020",
+      "EX-022"
+    ],
+    "DistinctScopeReviewLineages": [
+      "q_chem_atom_2",
+      "q_chem_atom_4",
+      "q_chem_bond_4",
+      "q_chem_conc_1",
+      "q_chem_emp_1"
+    ],
+    "ExistingDisposition": "TECHNICAL_CAPACITY_ONLY",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 5,
+    "MinimumTechnicalShortfallStillOpen": 0,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_batch2_grand_assessment",
+    "RequestedCount": 25,
+    "HistoricalScopeCount": 20,
+    "DirectDraftCount": 5,
+    "ScopeRecommendationIDs": [
+      "EX-023",
+      "EX-024",
+      "EX-025",
+      "EX-026",
+      "EX-027",
+      "EX-028"
+    ],
+    "DistinctScopeReviewLineages": [
+      "q_chem_goc_1",
+      "q_chem_goc_5",
+      "q_chem_hydro_4",
+      "q_chem_hydro_5",
+      "q_chem_redox_2",
+      "q_chem_redox_3"
+    ],
+    "ExistingDisposition": "HOLD_EXACT_BATCH_CAPACITY",
+    "ExistingFinding": "UNRELATED_BATCH_QUESTIONS_EXCLUDED",
+    "ConditionalConservativeResidualNotUnique": 6,
+    "MinimumTechnicalShortfallStillOpen": 5,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_chemical_bonding_mastery",
+    "RequestedCount": 4,
+    "HistoricalScopeCount": 4,
+    "DirectDraftCount": 0,
+    "ScopeRecommendationIDs": [
+      "EX-019"
+    ],
+    "DistinctScopeReviewLineages": [
+      "q_chem_bond_4"
+    ],
+    "ExistingDisposition": "TECHNICAL_CAPACITY_ONLY",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 1,
+    "MinimumTechnicalShortfallStillOpen": 0,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_class12_batch1_grand_diagnostic",
+    "RequestedCount": 16,
+    "HistoricalScopeCount": 16,
+    "DirectDraftCount": 0,
+    "ScopeRecommendationIDs": [
+      "EX-021",
+      "EX-029"
+    ],
+    "DistinctScopeReviewLineages": [
+      "q_chem_ec_03",
+      "q_chem_sol_02"
+    ],
+    "ExistingDisposition": "TECHNICAL_CAPACITY_ONLY",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 2,
+    "MinimumTechnicalShortfallStillOpen": 0,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_coordination_mastery",
+    "RequestedCount": 3,
+    "HistoricalScopeCount": 3,
+    "DirectDraftCount": 0,
+    "ScopeRecommendationIDs": [],
+    "DistinctScopeReviewLineages": [],
+    "ExistingDisposition": "TECHNICAL_CAPACITY_ONLY",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 0,
+    "MinimumTechnicalShortfallStillOpen": 0,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_df_block_mastery",
+    "RequestedCount": 3,
+    "HistoricalScopeCount": 3,
+    "DirectDraftCount": 0,
+    "ScopeRecommendationIDs": [],
+    "DistinctScopeReviewLineages": [],
+    "ExistingDisposition": "TECHNICAL_CAPACITY_ONLY",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 0,
+    "MinimumTechnicalShortfallStillOpen": 0,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_electrochem_mastery",
+    "RequestedCount": 3,
+    "HistoricalScopeCount": 3,
+    "DirectDraftCount": 0,
+    "ScopeRecommendationIDs": [
+      "EX-021"
+    ],
+    "DistinctScopeReviewLineages": [
+      "q_chem_ec_03"
+    ],
+    "ExistingDisposition": "TECHNICAL_CAPACITY_ONLY",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 1,
+    "MinimumTechnicalShortfallStillOpen": 0,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_equilibrium_mastery",
+    "RequestedCount": 5,
+    "HistoricalScopeCount": 5,
+    "DirectDraftCount": 0,
+    "ScopeRecommendationIDs": [],
+    "DistinctScopeReviewLineages": [],
+    "ExistingDisposition": "TECHNICAL_CAPACITY_ONLY",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 0,
+    "MinimumTechnicalShortfallStillOpen": 0,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_goc_mastery",
+    "RequestedCount": 5,
+    "HistoricalScopeCount": 5,
+    "DirectDraftCount": 0,
+    "ScopeRecommendationIDs": [
+      "EX-023",
+      "EX-024"
+    ],
+    "DistinctScopeReviewLineages": [
+      "q_chem_goc_1",
+      "q_chem_goc_5"
+    ],
+    "ExistingDisposition": "TECHNICAL_CAPACITY_ONLY",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 2,
+    "MinimumTechnicalShortfallStillOpen": 0,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_hydrocarbons_mastery",
+    "RequestedCount": 5,
+    "HistoricalScopeCount": 5,
+    "DirectDraftCount": 0,
+    "ScopeRecommendationIDs": [
+      "EX-025",
+      "EX-026"
+    ],
+    "DistinctScopeReviewLineages": [
+      "q_chem_hydro_4",
+      "q_chem_hydro_5"
+    ],
+    "ExistingDisposition": "TECHNICAL_CAPACITY_ONLY",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 2,
+    "MinimumTechnicalShortfallStillOpen": 0,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_kinetics_mastery",
+    "RequestedCount": 3,
+    "HistoricalScopeCount": 3,
+    "DirectDraftCount": 0,
+    "ScopeRecommendationIDs": [],
+    "DistinctScopeReviewLineages": [],
+    "ExistingDisposition": "TECHNICAL_CAPACITY_ONLY",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 0,
+    "MinimumTechnicalShortfallStillOpen": 0,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_periodic_table_mastery",
+    "RequestedCount": 3,
+    "HistoricalScopeCount": 3,
+    "DirectDraftCount": 0,
+    "ScopeRecommendationIDs": [],
+    "DistinctScopeReviewLineages": [],
+    "ExistingDisposition": "TECHNICAL_CAPACITY_ONLY",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 0,
+    "MinimumTechnicalShortfallStillOpen": 0,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_redox_reactions_mastery",
+    "RequestedCount": 5,
+    "HistoricalScopeCount": 5,
+    "DirectDraftCount": 0,
+    "ScopeRecommendationIDs": [
+      "EX-027",
+      "EX-028"
+    ],
+    "DistinctScopeReviewLineages": [
+      "q_chem_redox_2",
+      "q_chem_redox_3"
+    ],
+    "ExistingDisposition": "TECHNICAL_CAPACITY_ONLY",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 2,
+    "MinimumTechnicalShortfallStillOpen": 0,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_solutions_mastery",
+    "RequestedCount": 4,
+    "HistoricalScopeCount": 4,
+    "DirectDraftCount": 0,
+    "ScopeRecommendationIDs": [
+      "EX-029"
+    ],
+    "DistinctScopeReviewLineages": [
+      "q_chem_sol_02"
+    ],
+    "ExistingDisposition": "TECHNICAL_CAPACITY_ONLY",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 1,
+    "MinimumTechnicalShortfallStillOpen": 0,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_states_of_matter_mastery",
+    "RequestedCount": 5,
+    "HistoricalScopeCount": 0,
+    "DirectDraftCount": 0,
+    "ScopeRecommendationIDs": [],
+    "DistinctScopeReviewLineages": [],
+    "ExistingDisposition": "HOLD_ROUTE",
+    "ExistingFinding": "EXCLUDED_BY_CURRENT_CANDIDATE_NEET_ROUTE",
+    "ConditionalConservativeResidualNotUnique": null,
+    "MinimumTechnicalShortfallStillOpen": 0,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  },
+  {
+    "AssessmentID": "test_chem_thermodynamics_mastery",
+    "RequestedCount": 4,
+    "HistoricalScopeCount": 4,
+    "DirectDraftCount": 0,
+    "ScopeRecommendationIDs": [],
+    "DistinctScopeReviewLineages": [],
+    "ExistingDisposition": "TECHNICAL_CAPACITY_ONLY",
+    "ExistingFinding": "NONE",
+    "ConditionalConservativeResidualNotUnique": 0,
+    "MinimumTechnicalShortfallStillOpen": 0,
+    "RequestedCountChanged": false,
+    "EligibilityAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0
+  }
+]

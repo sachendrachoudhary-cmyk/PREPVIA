@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": 1,
+  "status": "draft",
+  "source": "NCERT Class XII Chemistry Part II, reprint 2026-27, Unit 6, sections 6.1.2-6.1.3, printed pp.160-161",
+  "sourceSha256": "faca920f61f7ac668957201f3a8093d204f6364949f4e1ad733af6b01cc4cb17",
+  "subjectId": "subj_chem",
+  "chapterId": "ace_neet_halo",
+  "chapter": "Haloalkanes and Haloarenes",
+  "conceptId": "ace_neet_halo_classification",
+  "concept": "Classification by the carbon bearing halogen",
+  "note": "Look at the carbon directly bonded to the halogen. For an alkyl halide, count the carbon neighbours of the saturated carbon bearing halogen: one, two or three gives primary, secondary or tertiary respectively; methyl halides have none. A halogen on a saturated carbon next to a double bond is allylic; next to an aromatic ring it is benzylic. Direct attachment to an alkene carbon is vinylic, while direct attachment to an aromatic ring carbon is aryl.",
+  "questions": [
+    {
+      "id": "ace_halo_q01",
+      "prompt": "Which description fits CH3CH(Br)CH2CH3?",
+      "options": [
+        "Primary alkyl halide",
+        "Secondary alkyl halide",
+        "Tertiary alkyl halide",
+        "Aryl halide"
+      ],
+      "correct": 1,
+      "explanation": "The carbon bearing bromine is attached to two other carbon atoms, so it is secondary."
+    },
+    {
+      "id": "ace_halo_q02",
+      "prompt": "In CH2=CHCH2Cl, what is the position of the chlorine-bearing carbon?",
+      "options": [
+        "Vinylic",
+        "Aryl",
+        "Allylic",
+        "Benzylic"
+      ],
+      "correct": 2,
+      "explanation": "The chlorine is attached to a saturated carbon adjacent to the double bond, not directly to the double bond."
+    },
+    {
+      "id": "ace_halo_q03",
+      "prompt": "Which compound contains chlorine directly bonded to an aromatic ring carbon?",
+      "options": [
+        "C6H5CH2Cl",
+        "CH3CH2Cl",
+        "CH2=CHCl",
+        "C6H5Cl"
+      ],
+      "correct": 3,
+      "explanation": "Chlorobenzene has chlorine directly attached to a ring carbon; benzyl chloride has an intervening CH2 group."
+    }
+  ]
+}

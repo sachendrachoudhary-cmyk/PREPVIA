@@ -1,0 +1,405 @@
+﻿& {
+    $ErrorActionPreference = 'Stop'
+    $worktree = Join-Path $env:LOCALAPPDATA 'PREPVIA-Student-UI-b577845b'
+    $head = & git.exe -C $worktree rev-parse HEAD
+    if ($LASTEXITCODE -ne 0 -or $head -cne '60fce86a8cbb9f661ee86c446f9016c86245b806') {
+        throw 'The tested PREPVIA UI worktree could not be verified.'
+    }
+    $configPath = Join-Path $worktree 'app\src\debug\google-services.json'
+    $config = Get-Content -LiteralPath $configPath -Raw | ConvertFrom-Json
+    $appId = 'com.aistudio.neetteachingengine.kpvztx'
+    $projectId = $config.project_info.project_id
+    $client = @($config.client | Where-Object { $_.client_info.android_client_info.package_name -ceq $appId })
+    if ($client.Count -ne 1 -or $projectId -notmatch '^[a-z][a-z0-9-]{4,28}[a-z0-9]$' -or $projectId -eq 'prepvia-coupon-test') {
+        throw 'The worktree must have the regular PREPVIA Firebase configuration.'
+    }
+
+    $clientWeb = @($client[0].oauth_client | Where-Object { $_.client_type -eq 3 -and $_.client_id -like '*.apps.googleusercontent.com' })
+    if ($clientWeb.Count -lt 1) {
+        Write-Host 'No Google OAuth web client found in the debug Firebase configuration.'
+        Write-Host 'This run will build the source with Google Sign-In disabled.'
+    }
+    $googleEnabled = if ($clientWeb.Count -gt 0) { 'true' } else { 'false' }
+
+    $sdk = Join-Path $env:LOCALAPPDATA 'Android\Sdk'
+    $java = 'C:\Program Files\Android\Android Studio\jbr'
+    $gradleHome = Join-Path $env:LOCALAPPDATA 'PREPVIA-C8-Restore-8d464dc4d86f\gradle-home'
+    $aapt2 = Join-Path $sdk 'build-tools\36.0.0\aapt2.exe'
+    $gradle = @(
+        foreach ($homePath in @($gradleHome, (Join-Path $env:USERPROFILE '.gradle'))) {
+            $wrapperCache = Join-Path $homePath 'wrapper\dists\gradle-9.3.1-bin'
+            if (Test-Path -LiteralPath $wrapperCache) {
+                Get-ChildItem -LiteralPath $wrapperCache -Directory | ForEach-Object {
+                    $launcher = Join-Path $_.FullName 'gradle-9.3.1\bin\gradle.bat'
+                    if (Test-Path -LiteralPath $launcher -PathType Leaf) { $launcher }
+                }
+            }
+        }
+    ) | Select-Object -First 1
+    if (-not $gradle -or -not (Test-Path -LiteralPath $gradleHome -PathType Container) -or
+        -not (Test-Path -LiteralPath (Join-Path $java 'bin\java.exe') -PathType Leaf) -or
+        -not (Test-Path -LiteralPath $aapt2 -PathType Leaf)) {
+        throw 'One of the existing offline Gradle, Java or Android SDK tools could not be found.'
+    }
+
+    function Get-CanonicalSourceHash([string]$path) {
+        if (-not (Test-Path -LiteralPath $path -PathType Leaf)) { return 'ABSENT' }
+        if ([IO.Path]::GetExtension($path) -ieq '.png') {
+            return (Get-FileHash -LiteralPath $path -Algorithm SHA256).Hash
+        }
+        $text = [IO.File]::ReadAllText($path, [Text.UTF8Encoding]::new($false, $true))
+        $text = $text.Replace([string][char]13 + [char]10, [string][char]10)
+        $sha = [Security.Cryptography.SHA256]::Create()
+        try {
+            $digest = $sha.ComputeHash([Text.Encoding]::UTF8.GetBytes($text))
+            return ([BitConverter]::ToString($digest)).Replace('-', '')
+        } finally { $sha.Dispose() }
+    }
+
+    $sources = @(
+        [pscustomobject]@{ Path='app/build.gradle.kts'; Before='91CBF116B6379645D4436A1A6509AA2F56117A413C6CC51FBD38D175B4DA5A22'; After='E809F7122822925F8285531B0859BD3C4925B20ED77DDD03ACCDF6B9F9585683' }
+        [pscustomobject]@{ Path='app/src/main/java/com/example/MainActivity.kt'; Before='417B9CCB1C6DCA3D0ED2CF8440E54D97933A00B776826BAE63D823EAEB6FACBC'; After='C9270371FC011733D298ECEE081C5E6AB06E1D8444ADC60FA014C56B483A7F17' }
+        [pscustomobject]@{ Path='app/src/main/java/com/example/data/auth/AuthSessionStorage.kt'; Before='6D7647C2EB797B8534B92CC4D485ECF2CC1A8A86F56F36E24187AF0DA3B24B72'; After='0B08E9C895DAD1773FA4AF2CD7E7896C377656ED76802AC12973A2CFB711CB08' }
+        [pscustomobject]@{ Path='app/src/main/java/com/example/data/auth/AuthenticationService.kt'; Before='3A9EE725E3331AB5DE51E7123AC3EF6288D95F1E88B428B72CD94D8D487A7ED6'; After='7EF164674ED67777E8266D42F1EB6DC3A3F04C9502E598758E6428E2500133AE' }
+        [pscustomobject]@{ Path='app/src/main/java/com/example/data/auth/FirebaseAuthAdapter.kt'; Before='098707B1B3C2FC66B96455536A232D23AAF38372025B77592792551F71C78D14'; After='83AFC41E52D9796D89F878526B24782A145CC4F25A9D3EFEC6D1600C44327C79' }
+        [pscustomobject]@{ Path='app/src/main/java/com/example/data/auth/UserIdentity.kt'; Before='59BA89280E36D45E4331CCED49C6783C3771A1BD90ECFA0BA6BD0E5C92422B3D'; After='22E793B515493E3D6DF6F5B492E2380920AFFA05EC2A8BD1FDEB2F54A5CF130F' }
+        [pscustomobject]@{ Path='app/src/main/java/com/example/ui/components/AuthIdentityDialog.kt'; Before='5157AC37BA0D264110A4E736456C7F969791672069886D7ADC1AC63A361E7511'; After='0169FF581D45A98FD38CB00361ACAC51BAD12BDAF1E4873DD39765045BA8BB99' }
+        [pscustomobject]@{ Path='app/src/main/java/com/example/ui/viewmodel/TeachingEngineViewModel.kt'; Before='6A7C1AF0B9DCE6C5B522E0C7B1F1D7EA9A019E6823CCB8E1C623AA1EED7B739E'; After='0D96D814C49A66F9DBD4E95BFD7308E720720AD73C6112662D63312DBDB45E2F' }
+        [pscustomobject]@{ Path='app/src/main/res/drawable/prepvia_google_mark.xml'; Before='ABSENT'; After='49CF0EA6C5EB0030CC55AB637A7382835F8000F26368E52F81FB59243D846AC8' }
+    )
+    $authPath = 'app/src/main/java/com/example/ui/components/AuthIdentityDialog.kt'
+    $hasCoupon = (Get-CanonicalSourceHash (Join-Path $worktree $authPath)) -in @('0B491551E15CB129129C99A30E84C8F624CDF9FCB43811AA819114EBE7F8CB4E', 'BED4815195EFC23CC676A9E0783A965B3BA3FA4C04E18FDCFFE4553CA7F7057E')
+    if ($hasCoupon) {
+        $authFile = $sources | Where-Object { $_.Path -ceq $authPath }
+        $authFile.Before = '0B491551E15CB129129C99A30E84C8F624CDF9FCB43811AA819114EBE7F8CB4E'
+        $authFile.After = 'BED4815195EFC23CC676A9E0783A965B3BA3FA4C04E18FDCFFE4553CA7F7057E'
+    }
+    $pending = @()
+    foreach ($source in $sources) {
+        $actual = Get-CanonicalSourceHash (Join-Path $worktree $source.Path)
+        if ($actual -ceq $source.Before) { $pending += $source }
+        elseif ($actual -cne $source.After) {
+            Write-Host "SOURCE DIFFERS: $($source.Path) SHA256: $actual"
+            throw 'The source differs from the reviewed build. No patch was applied.'
+        }
+    }
+    if ($pending.Count -ne 0 -and $pending.Count -ne $sources.Count) {
+        throw 'The worktree has a partial Google Sign-In patch. No files were changed.'
+    }
+
+    $plainPatch = @'
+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
+bA6f7rFt+NnW/wHPA44yE5sAAA==
+'@
+    $couponPatch = @'
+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
+'@
+    if ($pending.Count -gt 0) {
+        $content = if ($hasCoupon) { $couponPatch } else { $plainPatch }
+        $hash = if ($hasCoupon) { 'AFB629C215CA01EE3FEE10F7BBA2DED08CCA88575F1479D03F03C9C9D37D800A' } else { '9FDCC2F3E6054DD4BABA84D19ECC72016A7C59841140EC9A54D672DFCC77C65D' }
+        $patchFile = Join-Path $env:TEMP ([IO.Path]::GetRandomFileName())
+        $inputStream = [IO.MemoryStream]::new([Convert]::FromBase64String($content))
+        try {
+            $output = [IO.File]::Create($patchFile)
+            try {
+                $decoder = [IO.Compression.GZipStream]::new($inputStream, [IO.Compression.CompressionMode]::Decompress)
+                try { $decoder.CopyTo($output) } finally { $decoder.Dispose() }
+            } finally { $output.Dispose() }
+
+            if ((Get-FileHash -LiteralPath $patchFile -Algorithm SHA256).Hash -cne $hash) {
+                throw 'The Google Sign-In patch integrity check failed.'
+            }
+            $gitOptions = @('-C', $worktree, '-c', 'core.autocrlf=false', '-c', 'core.whitespace=cr-at-eol')
+            & git.exe @gitOptions apply --ignore-space-change --check --whitespace=error $patchFile
+            if ($LASTEXITCODE -ne 0) { throw 'Git patch preflight failed. No files were changed.' }
+            & git.exe @gitOptions apply --ignore-space-change --whitespace=error $patchFile
+            if ($LASTEXITCODE -ne 0) { throw 'Git could not apply the Google Sign-In patch.' }
+        } finally {
+            $inputStream.Dispose()
+            if (Test-Path -LiteralPath $patchFile) { Remove-Item -LiteralPath $patchFile }
+        }
+    }
+    foreach ($source in $sources) {
+        if ((Get-CanonicalSourceHash (Join-Path $worktree $source.Path)) -cne $source.After) {
+            throw "Patched source verification failed for $($source.Path). Build stopped."
+        }
+    }
+    Write-Host 'GOOGLE SIGN-IN SOURCE VERIFIED'
+
+    $priorJava = $env:JAVA_HOME
+    $priorGradle = $env:GRADLE_USER_HOME
+    try {
+        $env:JAVA_HOME = $java
+        $env:GRADLE_USER_HOME = $gradleHome
+        & $gradle -p $worktree --no-daemon "-PPREPVIA_FIREBASE_PROJECT_ID=$projectId" "-PPREPVIA_GOOGLE_SIGN_IN_ENABLED=$googleEnabled" ':app:assembleDebug' ':app:testDebugUnitTest' --tests 'com.example.StudentExamScopeTest' --tests 'com.example.AcademicQualityRegressionTest' --tests 'com.example.AcademicTypesettingPilotTest' --tests 'com.example.AssessmentCoverageRotationTest' --tests 'com.example.PhysicsLessonVisualTest' --tests 'com.example.PhysicsContentReviewTest'
+        if ($LASTEXITCODE -ne 0) { throw 'Build or regression tests failed. Nothing was installed.' }
+
+        $testCounts = [ordered]@{
+            'com.example.StudentExamScopeTest' = 2
+            'com.example.AcademicQualityRegressionTest' = 4
+            'com.example.AcademicTypesettingPilotTest' = 2
+            'com.example.AssessmentCoverageRotationTest' = 5
+            'com.example.PhysicsLessonVisualTest' = 4
+            'com.example.PhysicsContentReviewTest' = 4
+        }
+        foreach ($suite in $testCounts.GetEnumerator()) {
+            $report = Join-Path $worktree ('app\build\test-results\testDebugUnitTest\TEST-' + $suite.Key + '.xml')
+            [xml]$results = Get-Content -LiteralPath $report -Raw
+            if ([int]$results.testsuite.tests -ne $suite.Value -or
+                [int]$results.testsuite.failures -ne 0 -or [int]$results.testsuite.errors -ne 0 -or
+                [int]$results.testsuite.skipped -ne 0) {
+                throw "Unexpected test result for $($suite.Key)."
+            }
+            Write-Host "$($suite.Key) - $($suite.Value) PASSED"
+        }
+
+        $apk = Join-Path $worktree 'app\build\outputs\apk\debug\app-debug.apk'
+        $signer = Join-Path $sdk 'build-tools\36.0.0\apksigner.bat'
+        $keystore = 'D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\debug.keystore'
+        $signedApk = Join-Path $env:LOCALAPPDATA ('PREPVIA-Google-Sign-In-' + [Guid]::NewGuid().ToString('N').Substring(0,8) + '.apk')
+        & $signer sign --ks $keystore --ks-key-alias androiddebugkey --ks-pass pass:android --key-pass pass:android --v4-signing-enabled false --out $signedApk $apk
+        if ($LASTEXITCODE -ne 0) { throw 'Signing failed. Nothing was installed.' }
+        $cert = & $signer verify --print-certs $signedApk
+        if ($LASTEXITCODE -ne 0 -or -not ($cert -match '^Signer #1 certificate SHA-256 digest:\s*7e4c29ad4fc6945f08078d89072b2ccc7214687d48c226eed74d81cdedd3cb56\s*$')) {
+            throw 'The signed APK certificate does not match the installed PREPVIA app.'
+        }
+        $badging = & $aapt2 dump badging $signedApk
+        if ($LASTEXITCODE -ne 0 -or -not ($badging -match "^package: name='$([regex]::Escape($appId))'")) {
+            throw 'The signed APK does not match the regular PREPVIA application ID.'
+        }
+        $resources = & $aapt2 dump resources $signedApk
+        if ($LASTEXITCODE -ne 0) { throw 'Could not read the signed APK resources.' }
+        $firebase = $resources | Select-String '\bstring/google_app_id\s*$' -Context 0,2 | Select-Object -First 1
+        $expectedFirebase = [regex]::Escape($client[0].client_info.mobilesdk_app_id)
+        if (-not $firebase -or -not ($firebase.Context.PostContext -match ('"' + $expectedFirebase + '"'))) {
+            throw 'The signed APK Firebase app ID did not match.'
+        }
+        if ($googleEnabled -eq 'true') {
+            $oauth = $resources | Select-String '\bstring/default_web_client_id\s*$' -Context 0,2 | Select-Object -First 1
+            if (-not $oauth -or -not ($oauth.Context.PostContext -match [regex]::Escape($clientWeb[0].client_id))) {
+                throw 'The Google OAuth client ID was not found in the compiled APK.'
+            }
+        }
+        Write-Host "GOOGLE SIGN-IN ENABLED IN APK: $googleEnabled"
+        Write-Host "SIGNED APK: $signedApk"
+        Write-Host 'PREPVIA GOOGLE SIGN-IN BUILD VERIFIED'
+    } finally {
+        $env:JAVA_HOME = $priorJava
+        $env:GRADLE_USER_HOME = $priorGradle
+    }
+}

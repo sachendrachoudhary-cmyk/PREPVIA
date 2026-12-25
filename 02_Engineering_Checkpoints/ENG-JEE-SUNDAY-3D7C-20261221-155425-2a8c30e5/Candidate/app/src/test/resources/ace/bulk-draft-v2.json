@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 2,
+  "contentVersion": 1,
+  "status": "draft",
+  "packageId": "ace_bulk_pilot",
+  "units": [
+    {
+      "schemaVersion": 1,
+      "contentVersion": 1,
+      "status": "draft",
+      "source": "NCERT Class XII Chemistry Part II, reprint 2026-27, Unit 6, sections 6.1.2-6.1.3, printed pp.160-161",
+      "sourceSha256": "faca920f61f7ac668957201f3a8093d204f6364949f4e1ad733af6b01cc4cb17",
+      "subjectId": "subj_chem",
+      "chapterId": "ace_neet_halo",
+      "chapter": "Haloalkanes and Haloarenes",
+      "conceptId": "ace_neet_halo_classification",
+      "concept": "Classification by the carbon bearing halogen",
+      "note": "Look at the carbon directly bonded to the halogen. For an alkyl halide, count the carbon neighbours of the saturated carbon bearing halogen: one, two or three gives primary, secondary or tertiary respectively; methyl halides have none. A halogen on a saturated carbon next to a double bond is allylic; next to an aromatic ring it is benzylic. Direct attachment to an alkene carbon is vinylic, while direct attachment to an aromatic ring carbon is aryl.",
+      "questions": [
+        {
+          "id": "ace_halo_q01",
+          "prompt": "Which description fits CH3CH(Br)CH2CH3?",
+          "options": [
+            "Primary alkyl halide",
+            "Secondary alkyl halide",
+            "Tertiary alkyl halide",
+            "Aryl halide"
+          ],
+          "correct": 1,
+          "explanation": "The carbon bearing bromine is attached to two other carbon atoms, so it is secondary."
+        },
+        {
+          "id": "ace_halo_q02",
+          "prompt": "In CH2=CHCH2Cl, what is the position of the chlorine-bearing carbon?",
+          "options": [
+            "Vinylic",
+            "Aryl",
+            "Allylic",
+            "Benzylic"
+          ],
+          "correct": 2,
+          "explanation": "The chlorine is attached to a saturated carbon adjacent to the double bond, not directly to the double bond."
+        },
+        {
+          "id": "ace_halo_q03",
+          "prompt": "Which compound contains chlorine directly bonded to an aromatic ring carbon?",
+          "options": [
+            "C6H5CH2Cl",
+            "CH3CH2Cl",
+            "CH2=CHCl",
+            "C6H5Cl"
+          ],
+          "correct": 3,
+          "explanation": "Chlorobenzene has chlorine directly attached to a ring carbon; benzyl chloride has an intervening CH2 group."
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "contentVersion": 1,
+      "status": "draft",
+      "source": "NCERT Class XII Chemistry Part II, reprint 2026-27, Unit 6, sections 6.1.2-6.1.3, printed pp.160-161",
+      "sourceSha256": "faca920f61f7ac668957201f3a8093d204f6364949f4e1ad733af6b01cc4cb17",
+      "subjectId": "subj_chem",
+      "chapterId": "ace_neet_halo",
+      "chapter": "Haloalkanes and Haloarenes",
+      "conceptId": "ace_neet_halo_bond",
+      "concept": "Carbon-halogen bond polarity",
+      "note": "The carbon-halogen bond is polar because halogens are more electronegative than carbon.",
+      "questions": [
+        {
+          "id": "ace_bulk_bond_q1",
+          "prompt": "In a polar C-Cl bond, which atom carries the partial negative charge?",
+          "options": [
+            "Carbon",
+            "Chlorine",
+            "Both equally",
+            "Neither"
+          ],
+          "correct": 1,
+          "explanation": "Chlorine attracts the shared electron density more strongly."
+        }
+      ]
+    },
+    {
+      "schemaVersion": 1,
+      "contentVersion": 1,
+      "status": "draft",
+      "source": "NCERT Class XII Chemistry Part II, reprint 2026-27, Unit 7, sections 7.1-7.2",
+      "sourceSha256": "e7aedb4059f435db596bd76015684fa1186be8d6bee4ee4a6c3f2e81f58585be",
+      "subjectId": "subj_chem",
+      "chapterId": "ace_neet_alcohol",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "conceptId": "ace_neet_alcohol_groups",
+      "concept": "Hydroxyl group classification",
+      "note": "Phenols have a hydroxyl group directly attached to an aromatic ring carbon.",
+      "questions": [
+        {
+          "id": "ace_bulk_alcohol_q1",
+          "prompt": "Which functional group distinguishes phenol from benzene?",
+          "options": [
+            "A ring-bound hydroxyl group",
+            "A carboxyl group",
+            "An amino group",
+            "A carbonyl group"
+          ],
+          "correct": 0,
+          "explanation": "Phenol has OH directly attached to an aromatic carbon."
+        }
+      ]
+    }
+  ]
+}

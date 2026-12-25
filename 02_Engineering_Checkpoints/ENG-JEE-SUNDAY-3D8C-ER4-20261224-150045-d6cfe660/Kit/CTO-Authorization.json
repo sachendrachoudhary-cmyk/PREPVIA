@@ -1,0 +1,12 @@
+{
+  "AcceptedCheckpoint": "ENG-JEE-SUNDAY.3D.8C.ER3",
+  "AcceptedReceiptSHA256": "6A8F81966B8EB9685E255E08E4D291D876691F9B3D22263B33DF6B75867BD4B1",
+  "AcceptedManifestSHA256": "CAF99C38B5D0D1E92CCEA1AADEF6F47BA5E9DF57FC3049B7F8100420CA4019FD",
+  "AuthorizedCheckpoint": "ENG-JEE-SUNDAY.3D.8C.ER4",
+  "Scope": "Controlled candidate-only recovery prototype and contract validation, Option A. Disposable read-only source clone, synthetic in-memory model and evidence only.",
+  "NoPermanentRuntimeImplementation": true,
+  "NoAssessmentActivation": true,
+  "NoHistoricalRegressionWaiver": true,
+  "NoProductionPromotion": true,
+  "Final7QAcceptance": false
+}

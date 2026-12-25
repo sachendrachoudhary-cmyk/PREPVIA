@@ -1,0 +1,226 @@
+﻿& {
+    $ErrorActionPreference = 'Stop'
+    $worktree = Join-Path $env:LOCALAPPDATA 'PREPVIA-Student-UI-b577845b'
+    $head = & git.exe -C $worktree rev-parse HEAD
+    if ($LASTEXITCODE -ne 0 -or $head -cne '60fce86a8cbb9f661ee86c446f9016c86245b806') {
+        throw 'The tested PREPVIA UI worktree could not be verified.'
+    }
+    $configPath = Join-Path $worktree 'app\src\debug\google-services.json'
+    $config = Get-Content -LiteralPath $configPath -Raw | ConvertFrom-Json
+    $appId = 'com.aistudio.neetteachingengine.kpvztx'
+    $projectId = $config.project_info.project_id
+    $client = @($config.client | Where-Object { $_.client_info.android_client_info.package_name -ceq $appId })
+    if ($client.Count -ne 1 -or $projectId -notmatch '^[a-z][a-z0-9-]{4,28}[a-z0-9]$' -or $projectId -eq 'prepvia-coupon-test') {
+        throw 'The worktree must have the regular PREPVIA Firebase configuration.'
+    }
+
+    $sdk = Join-Path $env:LOCALAPPDATA 'Android\Sdk'
+    $java = 'C:\Program Files\Android\Android Studio\jbr'
+    $gradleHome = Join-Path $env:LOCALAPPDATA 'PREPVIA-C8-Restore-8d464dc4d86f\gradle-home'
+    $aapt2 = Join-Path $sdk 'build-tools\36.0.0\aapt2.exe'
+    $gradle = @(
+        foreach ($homePath in @($gradleHome, (Join-Path $env:USERPROFILE '.gradle'))) {
+            $wrapperCache = Join-Path $homePath 'wrapper\dists\gradle-9.3.1-bin'
+            if (Test-Path -LiteralPath $wrapperCache) {
+                Get-ChildItem -LiteralPath $wrapperCache -Directory | ForEach-Object {
+                    $launcher = Join-Path $_.FullName 'gradle-9.3.1\bin\gradle.bat'
+                    if (Test-Path -LiteralPath $launcher -PathType Leaf) { $launcher }
+                }
+            }
+        }
+    ) | Select-Object -First 1
+    if (-not $gradle -or -not (Test-Path -LiteralPath $gradleHome -PathType Container) -or
+        -not (Test-Path -LiteralPath (Join-Path $java 'bin\java.exe') -PathType Leaf) -or
+        -not (Test-Path -LiteralPath $aapt2 -PathType Leaf)) {
+        throw 'One of the existing offline Gradle, Java or Android SDK tools could not be found.'
+    }
+
+    function Get-CanonicalSourceHash([string]$path) {
+        if (-not (Test-Path -LiteralPath $path -PathType Leaf)) { return 'ABSENT' }
+        $text = [IO.File]::ReadAllText($path, [Text.UTF8Encoding]::new($false, $true))
+        $text = $text.Replace([string][char]13 + [char]10, [string][char]10)
+        $sha = [Security.Cryptography.SHA256]::Create()
+        try {
+            $digest = $sha.ComputeHash([Text.Encoding]::UTF8.GetBytes($text))
+            return ([BitConverter]::ToString($digest)).Replace('-', '')
+        } finally { $sha.Dispose() }
+    }
+
+    $sources = @(
+        [pscustomobject]@{ Path = 'app/src/main/java/com/example/ui/components/AcademicPilot.kt'; Before = 'ABSENT'; After = '92842D423F8C1F2BDCFCA1F8C387A9CD06B9A411EB249E4ACD5A101E9E8618A7' }
+        [pscustomobject]@{ Path = 'app/src/main/java/com/example/ui/components/AcademicPilotEquations.kt'; Before = 'ABSENT'; After = '780528CCC7222F805137D6B66361DD614CFF436A8BACC4D073624BBA2616C612' }
+        [pscustomobject]@{ Path = 'app/src/main/java/com/example/ui/screens/LearnerPortalScreen.kt'; Before = '837E75BE4714E9DB87BC1AE00263D6F790BAD2EC12E1128C7B3DD5F848E8D977'; After = 'C1F9806CD3CDF2CE338ED90BE02ED1A8C49BC081D0F38CCA0F663EF7629501AE' }
+        [pscustomobject]@{ Path = 'app/src/test/java/com/example/AcademicTypesettingPilotTest.kt'; Before = 'ABSENT'; After = 'ED59E7C51F4C6216EEB9C3D59D84BFF678C281F9F7BC33A2CCA975F2E5298E6B' }
+    )
+    $beforeCount = 0
+    foreach ($source in $sources) {
+        $actual = Get-CanonicalSourceHash (Join-Path $worktree $source.Path)
+        if ($actual -ceq $source.Before) {
+            $beforeCount++
+        } elseif ($actual -cne $source.After) {
+            throw "Source content differs at $($source.Path). No patch was applied."
+        }
+    }
+    if ($beforeCount -ne 0 -and $beforeCount -ne $sources.Count) {
+        throw 'The source contains a mixture of prior and updated files. No patch was applied.'
+    }
+
+    $encodedPatch = @'
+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
+'@
+    $patchFile = Join-Path $env:TEMP ([IO.Path]::GetRandomFileName())
+    $inputStream = [IO.MemoryStream]::new([Convert]::FromBase64String($encodedPatch))
+    try {
+        $outputStream = [IO.File]::Create($patchFile)
+        try {
+            $decoder = [IO.Compression.GZipStream]::new($inputStream, [IO.Compression.CompressionMode]::Decompress)
+            try { $decoder.CopyTo($outputStream) } finally { $decoder.Dispose() }
+        } finally { $outputStream.Dispose() }
+
+        if ((Get-FileHash -LiteralPath $patchFile -Algorithm SHA256).Hash -cne '9B5D25B5E895E25CF046CE796261870EC10CA06560E0D1415F80DB1F4F31347E') {
+            throw 'The typesetting-pilot patch integrity check failed.'
+        }
+        $gitOptions = @('-C', $worktree, '-c', 'core.autocrlf=false', '-c', 'core.whitespace=cr-at-eol')
+        if ($beforeCount -eq $sources.Count) {
+            & git.exe @gitOptions apply --ignore-space-change --check --index --whitespace=error $patchFile
+            if ($LASTEXITCODE -ne 0) { throw 'The Git patch preflight failed. No patch was applied.' }
+            & git.exe @gitOptions apply --ignore-space-change --index --whitespace=error $patchFile
+            if ($LASTEXITCODE -ne 0) { throw 'The typesetting-pilot patch could not be applied.' }
+        }
+        foreach ($source in $sources) {
+            if ((Get-CanonicalSourceHash (Join-Path $worktree $source.Path)) -cne $source.After) {
+                throw "Patched source verification failed for $($source.Path). Build stopped."
+            }
+        }
+        Write-Host 'TYPESETTING PILOT SOURCE VERIFIED'
+    } finally {
+        $inputStream.Dispose()
+        if (Test-Path -LiteralPath $patchFile) { Remove-Item -LiteralPath $patchFile }
+    }
+
+    $priorJava = $env:JAVA_HOME
+    $priorGradle = $env:GRADLE_USER_HOME
+    try {
+        $env:JAVA_HOME = $java
+        $env:GRADLE_USER_HOME = $gradleHome
+        & $gradle -p $worktree --offline --no-daemon "-PPREPVIA_FIREBASE_PROJECT_ID=$projectId" ':app:assembleDebug' ':app:testDebugUnitTest' --tests 'com.example.StudentExamScopeTest' --tests 'com.example.AcademicQualityRegressionTest' --tests 'com.example.AcademicTypesettingPilotTest'
+        if ($LASTEXITCODE -ne 0) { throw 'Build or exam separation tests failed. Nothing was installed.' }
+
+        $testCounts = [ordered]@{
+            'com.example.StudentExamScopeTest' = 2
+            'com.example.AcademicQualityRegressionTest' = 4
+            'com.example.AcademicTypesettingPilotTest' = 2
+        }
+        foreach ($suite in $testCounts.GetEnumerator()) {
+            $report = Join-Path $worktree ('app\build\test-results\testDebugUnitTest\TEST-' + $suite.Key + '.xml')
+            [xml]$results = Get-Content -LiteralPath $report -Raw
+            if ([int]$results.testsuite.tests -ne $suite.Value -or
+                [int]$results.testsuite.failures -ne 0 -or [int]$results.testsuite.errors -ne 0 -or
+                [int]$results.testsuite.skipped -ne 0) {
+                throw "Unexpected test result for $($suite.Key)."
+            }
+            Write-Host "$($suite.Key) - $($suite.Value) PASSED"
+        }
+
+        $apk = Join-Path $worktree 'app\build\outputs\apk\debug\app-debug.apk'
+        $signer = Join-Path $sdk 'build-tools\36.0.0\apksigner.bat'
+        $keystore = 'D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\debug.keystore'
+        $signedApk = Join-Path $env:LOCALAPPDATA ('PREPVIA-Typesetting-Pilot-' + [Guid]::NewGuid().ToString('N').Substring(0,8) + '.apk')
+        & $signer sign --ks $keystore --ks-key-alias androiddebugkey --ks-pass pass:android --key-pass pass:android --v4-signing-enabled false --out $signedApk $apk
+        if ($LASTEXITCODE -ne 0) { throw 'Signing failed. Nothing was installed.' }
+        $cert = & $signer verify --print-certs $signedApk
+        if ($LASTEXITCODE -ne 0 -or -not ($cert -match '^Signer #1 certificate SHA-256 digest:\s*7e4c29ad4fc6945f08078d89072b2ccc7214687d48c226eed74d81cdedd3cb56\s*$')) {
+            throw 'The signed APK certificate does not match the installed PREPVIA app.'
+        }
+        $badging = & $aapt2 dump badging $signedApk
+        if ($LASTEXITCODE -ne 0 -or -not ($badging -match "^package: name='$([regex]::Escape($appId))'")) {
+            throw 'The signed APK does not match the regular PREPVIA application ID.'
+        }
+        $resources = & $aapt2 dump resources $signedApk
+        if ($LASTEXITCODE -ne 0) { throw 'Could not read the signed APK resources.' }
+        $firebase = $resources | Select-String '\bstring/google_app_id\s*$' -Context 0,2 | Select-Object -First 1
+        $expectedFirebase = [regex]::Escape($client[0].client_info.mobilesdk_app_id)
+        if (-not $firebase -or -not ($firebase.Context.PostContext -match ('"' + $expectedFirebase + '"'))) {
+            throw 'The signed APK Firebase app ID did not match.'
+        }
+        Write-Host "SIGNED APK: $signedApk"
+        Write-Host 'PREPVIA TYPESETTING PILOT BUILD VERIFIED'
+    } finally {
+        $env:JAVA_HOME = $priorJava
+        $env:GRADLE_USER_HOME = $priorGradle
+    }
+}

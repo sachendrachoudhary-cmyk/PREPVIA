@@ -1,0 +1,969 @@
+[
+  {
+    "ExceptionID": "EX-002",
+    "HistoricalRow": {
+      "Type": "ACCEPTED_OBJECTIVE_OVERLAP",
+      "QuestionID": "q_anat_pyq_2",
+      "RelatedQuestionID": "q_anat_pyq_4",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.1",
+      "Evidence": "Near-duplicate with q_anat_pyq_4; retain mechanism here, replace companion item with anatomy comparison.",
+      "Disposition": "HOLD_DIVERSITY_RECONCILIATION",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "AffectedLineages": [
+      "q_anat_pyq_2",
+      "q_anat_pyq_4"
+    ],
+    "EvidencePointers": [
+      {
+        "LogicalQuestionID": "q_anat_pyq_2",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_anat_pyq_2",
+        "OriginalSHA256": "8f8163305b880d081b04871c289aadb38f5f2040154e3b58c880b3ddc098897d",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_anat_pyq_2",
+        "AlternateSHA256": "40d9a97fa50e7f7f372230b90d3f1e95565119805622551eb815fdc637bffc1e"
+      },
+      {
+        "LogicalQuestionID": "q_anat_pyq_4",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_anat_pyq_4",
+        "OriginalSHA256": "3a6d906cda159957bfdca72879f4e7d54cb3c43ba1527f1518e5a4b8926738bc",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_anat_pyq_4",
+        "AlternateSHA256": "103ce32d5191f6ae44389bf34a4c39ff7ee229dc27f809332c66a7856d35ac84"
+      }
+    ],
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_anatomy_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PairedObjectiveTaskKey": "q_anat_pyq_2|q_anat_pyq_4",
+    "RecoveryGate": "DIVERSITY",
+    "ProposedAction": "Compare both original objectives and proposed alternates side by side; independent reviewer must demonstrate distinct reasoning tasks and approved one-version-per-lineage; retain existing overlap hold until documented.",
+    "EvidenceRequired": "Fingerprint-bound independent reviewer record, explicit disposition with reason and authority, impacted definition eligibility review; no silent disposition change.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "HistoricalDispositionUnchanged": true,
+    "CapacityCredit": 0,
+    "ReleaseAuthorized": false
+  },
+  {
+    "ExceptionID": "EX-003",
+    "HistoricalRow": {
+      "Type": "ACCEPTED_OBJECTIVE_OVERLAP",
+      "QuestionID": "q_anat_pyq_4",
+      "RelatedQuestionID": "q_anat_pyq_2",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.1",
+      "Evidence": "Near-duplicate q_anat_pyq_2. Do not count both original forms as diverse practice.",
+      "Disposition": "HOLD_DIVERSITY_RECONCILIATION",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "AffectedLineages": [
+      "q_anat_pyq_4",
+      "q_anat_pyq_2"
+    ],
+    "EvidencePointers": [
+      {
+        "LogicalQuestionID": "q_anat_pyq_4",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_anat_pyq_4",
+        "OriginalSHA256": "3a6d906cda159957bfdca72879f4e7d54cb3c43ba1527f1518e5a4b8926738bc",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_anat_pyq_4",
+        "AlternateSHA256": "103ce32d5191f6ae44389bf34a4c39ff7ee229dc27f809332c66a7856d35ac84"
+      },
+      {
+        "LogicalQuestionID": "q_anat_pyq_2",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_anat_pyq_2",
+        "OriginalSHA256": "8f8163305b880d081b04871c289aadb38f5f2040154e3b58c880b3ddc098897d",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_anat_pyq_2",
+        "AlternateSHA256": "40d9a97fa50e7f7f372230b90d3f1e95565119805622551eb815fdc637bffc1e"
+      }
+    ],
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_anatomy_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PairedObjectiveTaskKey": "q_anat_pyq_2|q_anat_pyq_4",
+    "RecoveryGate": "DIVERSITY",
+    "ProposedAction": "Compare both original objectives and proposed alternates side by side; independent reviewer must demonstrate distinct reasoning tasks and approved one-version-per-lineage; retain existing overlap hold until documented.",
+    "EvidenceRequired": "Fingerprint-bound independent reviewer record, explicit disposition with reason and authority, impacted definition eligibility review; no silent disposition change.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "HistoricalDispositionUnchanged": true,
+    "CapacityCredit": 0,
+    "ReleaseAuthorized": false
+  },
+  {
+    "ExceptionID": "EX-006",
+    "HistoricalRow": {
+      "Type": "ACCEPTED_OBJECTIVE_OVERLAP",
+      "QuestionID": "q_b1_prot_1",
+      "RelatedQuestionID": "q_bc_pro_1",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.1",
+      "Evidence": "Near-duplicate q_bc_pro_1; keep diatom concept here and replace other item with dinoflagellate topic.",
+      "Disposition": "HOLD_DIVERSITY_RECONCILIATION",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "AffectedLineages": [
+      "q_b1_prot_1",
+      "q_bc_pro_1"
+    ],
+    "EvidencePointers": [
+      {
+        "LogicalQuestionID": "q_b1_prot_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_b1_prot_1",
+        "OriginalSHA256": "f3a8d96378d104d8194a174d813cd3dc052624b122fee8bf3cf1eea74445e573",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_b1_prot_1",
+        "AlternateSHA256": "f961678df954065d100fdb5d62d7fbdc6436311280f4e4666918b95719afc679"
+      },
+      {
+        "LogicalQuestionID": "q_bc_pro_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_bc_pro_1",
+        "OriginalSHA256": "016d9556fe5e01557f3d5e4199d0735c6709f905de1fb06d34042a64a1d1bc46",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_bc_pro_1",
+        "AlternateSHA256": "12d24c6b5a3c44121cb3b9241b907f52e4477376d936a8ee6268d5063f60b5d2"
+      }
+    ],
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PairedObjectiveTaskKey": "q_b1_prot_1|q_bc_pro_1",
+    "RecoveryGate": "DIVERSITY",
+    "ProposedAction": "Compare both original objectives and proposed alternates side by side; independent reviewer must demonstrate distinct reasoning tasks and approved one-version-per-lineage; retain existing overlap hold until documented.",
+    "EvidenceRequired": "Fingerprint-bound independent reviewer record, explicit disposition with reason and authority, impacted definition eligibility review; no silent disposition change.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "HistoricalDispositionUnchanged": true,
+    "CapacityCredit": 0,
+    "ReleaseAuthorized": false
+  },
+  {
+    "ExceptionID": "EX-007",
+    "HistoricalRow": {
+      "Type": "ACCEPTED_OBJECTIVE_OVERLAP",
+      "QuestionID": "q_b1_vir_1",
+      "RelatedQuestionID": "q_bc_vir_1",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.1",
+      "Evidence": "Near-duplicate q_bc_vir_1; retain this comparison and replace the second item with different skill.",
+      "Disposition": "HOLD_DIVERSITY_RECONCILIATION",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "AffectedLineages": [
+      "q_b1_vir_1",
+      "q_bc_vir_1"
+    ],
+    "EvidencePointers": [
+      {
+        "LogicalQuestionID": "q_b1_vir_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_b1_vir_1",
+        "OriginalSHA256": "766beeb935c7743290e7a7b084685513e609163fca82592112b78356061d1ae6",
+        "AlternateEvidenceID": null,
+        "AlternateSHA256": null
+      },
+      {
+        "LogicalQuestionID": "q_bc_vir_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_bc_vir_1",
+        "OriginalSHA256": "709b77122035be1d88e66da123f49bb3e2a3d978329c6e10ba496753ca57b929",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_bc_vir_1",
+        "AlternateSHA256": "fc96f7d8af298e5d158acc743a211235aa4dadba90dc867026cd7572d85ef8ef"
+      }
+    ],
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PairedObjectiveTaskKey": "q_b1_vir_1|q_bc_vir_1",
+    "RecoveryGate": "DIVERSITY",
+    "ProposedAction": "Compare both original objectives and proposed alternates side by side; independent reviewer must demonstrate distinct reasoning tasks and approved one-version-per-lineage; retain existing overlap hold until documented.",
+    "EvidenceRequired": "Fingerprint-bound independent reviewer record, explicit disposition with reason and authority, impacted definition eligibility review; no silent disposition change.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "HistoricalDispositionUnchanged": true,
+    "CapacityCredit": 0,
+    "ReleaseAuthorized": false
+  },
+  {
+    "ExceptionID": "EX-008",
+    "HistoricalRow": {
+      "Type": "ACCEPTED_OBJECTIVE_OVERLAP",
+      "QuestionID": "q_b1_whit_1",
+      "RelatedQuestionID": "q_bc_fivek_1",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.1",
+      "Evidence": "Near-duplicate q_bc_fivek_1; retain this one, replace other with application scenario.",
+      "Disposition": "HOLD_DIVERSITY_RECONCILIATION",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "AffectedLineages": [
+      "q_b1_whit_1",
+      "q_bc_fivek_1"
+    ],
+    "EvidencePointers": [
+      {
+        "LogicalQuestionID": "q_b1_whit_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_b1_whit_1",
+        "OriginalSHA256": "76e7bcd11ae1eb205e03daf533e41944073f212356cdc4a176035d8fb06fddc2",
+        "AlternateEvidenceID": null,
+        "AlternateSHA256": null
+      },
+      {
+        "LogicalQuestionID": "q_bc_fivek_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_bc_fivek_1",
+        "OriginalSHA256": "6ed69d218a0d11f2dd05f9b9133734222f00026bb7a25ac184287f8157228214",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_bc_fivek_1",
+        "AlternateSHA256": "0c703aff707ec326988979e76395ff70e76fd98122615311a5152437ceb324ca"
+      }
+    ],
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PairedObjectiveTaskKey": "q_b1_whit_1|q_bc_fivek_1",
+    "RecoveryGate": "DIVERSITY",
+    "ProposedAction": "Compare both original objectives and proposed alternates side by side; independent reviewer must demonstrate distinct reasoning tasks and approved one-version-per-lineage; retain existing overlap hold until documented.",
+    "EvidenceRequired": "Fingerprint-bound independent reviewer record, explicit disposition with reason and authority, impacted definition eligibility review; no silent disposition change.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "HistoricalDispositionUnchanged": true,
+    "CapacityCredit": 0,
+    "ReleaseAuthorized": false
+  },
+  {
+    "ExceptionID": "EX-010",
+    "HistoricalRow": {
+      "Type": "ACCEPTED_OBJECTIVE_OVERLAP",
+      "QuestionID": "q_bc_fivek_1",
+      "RelatedQuestionID": "q_b1_whit_1",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.1",
+      "Evidence": "Near-duplicate q_b1_whit_1.",
+      "Disposition": "HOLD_DIVERSITY_RECONCILIATION",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "AffectedLineages": [
+      "q_bc_fivek_1",
+      "q_b1_whit_1"
+    ],
+    "EvidencePointers": [
+      {
+        "LogicalQuestionID": "q_bc_fivek_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_bc_fivek_1",
+        "OriginalSHA256": "6ed69d218a0d11f2dd05f9b9133734222f00026bb7a25ac184287f8157228214",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_bc_fivek_1",
+        "AlternateSHA256": "0c703aff707ec326988979e76395ff70e76fd98122615311a5152437ceb324ca"
+      },
+      {
+        "LogicalQuestionID": "q_b1_whit_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_b1_whit_1",
+        "OriginalSHA256": "76e7bcd11ae1eb205e03daf533e41944073f212356cdc4a176035d8fb06fddc2",
+        "AlternateEvidenceID": null,
+        "AlternateSHA256": null
+      }
+    ],
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PairedObjectiveTaskKey": "q_b1_whit_1|q_bc_fivek_1",
+    "RecoveryGate": "DIVERSITY",
+    "ProposedAction": "Compare both original objectives and proposed alternates side by side; independent reviewer must demonstrate distinct reasoning tasks and approved one-version-per-lineage; retain existing overlap hold until documented.",
+    "EvidenceRequired": "Fingerprint-bound independent reviewer record, explicit disposition with reason and authority, impacted definition eligibility review; no silent disposition change.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "HistoricalDispositionUnchanged": true,
+    "CapacityCredit": 0,
+    "ReleaseAuthorized": false
+  },
+  {
+    "ExceptionID": "EX-011",
+    "HistoricalRow": {
+      "Type": "ACCEPTED_OBJECTIVE_OVERLAP",
+      "QuestionID": "q_bc_pro_1",
+      "RelatedQuestionID": "q_b1_prot_1",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.1",
+      "Evidence": "Near-duplicate q_b1_prot_1; new scenario tests a different member of the same broad concept.",
+      "Disposition": "HOLD_DIVERSITY_RECONCILIATION",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "AffectedLineages": [
+      "q_bc_pro_1",
+      "q_b1_prot_1"
+    ],
+    "EvidencePointers": [
+      {
+        "LogicalQuestionID": "q_bc_pro_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_bc_pro_1",
+        "OriginalSHA256": "016d9556fe5e01557f3d5e4199d0735c6709f905de1fb06d34042a64a1d1bc46",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_bc_pro_1",
+        "AlternateSHA256": "12d24c6b5a3c44121cb3b9241b907f52e4477376d936a8ee6268d5063f60b5d2"
+      },
+      {
+        "LogicalQuestionID": "q_b1_prot_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_b1_prot_1",
+        "OriginalSHA256": "f3a8d96378d104d8194a174d813cd3dc052624b122fee8bf3cf1eea74445e573",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_b1_prot_1",
+        "AlternateSHA256": "f961678df954065d100fdb5d62d7fbdc6436311280f4e4666918b95719afc679"
+      }
+    ],
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PairedObjectiveTaskKey": "q_b1_prot_1|q_bc_pro_1",
+    "RecoveryGate": "DIVERSITY",
+    "ProposedAction": "Compare both original objectives and proposed alternates side by side; independent reviewer must demonstrate distinct reasoning tasks and approved one-version-per-lineage; retain existing overlap hold until documented.",
+    "EvidenceRequired": "Fingerprint-bound independent reviewer record, explicit disposition with reason and authority, impacted definition eligibility review; no silent disposition change.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "HistoricalDispositionUnchanged": true,
+    "CapacityCredit": 0,
+    "ReleaseAuthorized": false
+  },
+  {
+    "ExceptionID": "EX-012",
+    "HistoricalRow": {
+      "Type": "ACCEPTED_OBJECTIVE_OVERLAP",
+      "QuestionID": "q_bc_vir_1",
+      "RelatedQuestionID": "q_b1_vir_1",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.1",
+      "Evidence": "Near-duplicate q_b1_vir_1.",
+      "Disposition": "HOLD_DIVERSITY_RECONCILIATION",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "AffectedLineages": [
+      "q_bc_vir_1",
+      "q_b1_vir_1"
+    ],
+    "EvidencePointers": [
+      {
+        "LogicalQuestionID": "q_bc_vir_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_bc_vir_1",
+        "OriginalSHA256": "709b77122035be1d88e66da123f49bb3e2a3d978329c6e10ba496753ca57b929",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_bc_vir_1",
+        "AlternateSHA256": "fc96f7d8af298e5d158acc743a211235aa4dadba90dc867026cd7572d85ef8ef"
+      },
+      {
+        "LogicalQuestionID": "q_b1_vir_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_b1_vir_1",
+        "OriginalSHA256": "766beeb935c7743290e7a7b084685513e609163fca82592112b78356061d1ae6",
+        "AlternateEvidenceID": null,
+        "AlternateSHA256": null
+      }
+    ],
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PairedObjectiveTaskKey": "q_b1_vir_1|q_bc_vir_1",
+    "RecoveryGate": "DIVERSITY",
+    "ProposedAction": "Compare both original objectives and proposed alternates side by side; independent reviewer must demonstrate distinct reasoning tasks and approved one-version-per-lineage; retain existing overlap hold until documented.",
+    "EvidenceRequired": "Fingerprint-bound independent reviewer record, explicit disposition with reason and authority, impacted definition eligibility review; no silent disposition change.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "HistoricalDispositionUnchanged": true,
+    "CapacityCredit": 0,
+    "ReleaseAuthorized": false
+  },
+  {
+    "ExceptionID": "EX-014",
+    "HistoricalRow": {
+      "Type": "ACCEPTED_OBJECTIVE_OVERLAP",
+      "QuestionID": "q_biotech_vec_4",
+      "RelatedQuestionID": "q_b2_rnai_1",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.2",
+      "Evidence": "Cross-tranche overlap with q_b2_rnai_1 draft/retained review; replacement evaluates what is transferred rather than selecting organism.",
+      "Disposition": "HOLD_DIVERSITY_RECONCILIATION",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "AffectedLineages": [
+      "q_biotech_vec_4",
+      "q_b2_rnai_1"
+    ],
+    "EvidencePointers": [
+      {
+        "LogicalQuestionID": "q_biotech_vec_4",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_biotech_vec_4",
+        "OriginalSHA256": "cb055530b7664b9fe3a2c94d1d662709a7b953051ec912645aae34c15df6f435",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_biotech_vec_4",
+        "AlternateSHA256": "b788d72479026e857317bb24156ce1eba57e7b84caa423904a19c4edfa505ffc"
+      },
+      {
+        "LogicalQuestionID": "q_b2_rnai_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_b2_rnai_1",
+        "OriginalSHA256": "47e7c148cc37a1219a30a983a1452aebc7b286a27e5e2fd37f2a112719662422",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_b2_rnai_1",
+        "AlternateSHA256": "014aa013c5209a7b01562b31f5227441fde7670a1ac607d53a60c8c3427a3cae"
+      }
+    ],
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_biotech_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PairedObjectiveTaskKey": "q_b2_rnai_1|q_biotech_vec_4",
+    "RecoveryGate": "DIVERSITY",
+    "ProposedAction": "Compare both original objectives and proposed alternates side by side; independent reviewer must demonstrate distinct reasoning tasks and approved one-version-per-lineage; retain existing overlap hold until documented.",
+    "EvidenceRequired": "Fingerprint-bound independent reviewer record, explicit disposition with reason and authority, impacted definition eligibility review; no silent disposition change.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "HistoricalDispositionUnchanged": true,
+    "CapacityCredit": 0,
+    "ReleaseAuthorized": false
+  },
+  {
+    "ExceptionID": "EX-015",
+    "HistoricalRow": {
+      "Type": "ACCEPTED_OBJECTIVE_OVERLAP",
+      "QuestionID": "q_cell_1",
+      "RelatedQuestionID": "q_cell_cyc_3",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.4",
+      "Evidence": "Near-duplicate of 6C3 q_cell_cyc_3, so new scenario tests chromatid products, not stage recall. Distinct from q_b2_dihybrid_1 phenotype probability.",
+      "Disposition": "HOLD_DIVERSITY_RECONCILIATION",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "AffectedLineages": [
+      "q_cell_1",
+      "q_cell_cyc_3"
+    ],
+    "EvidencePointers": [
+      {
+        "LogicalQuestionID": "q_cell_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_cell_1",
+        "OriginalSHA256": "3084d6877159275b9cd41da2f57937cf94fa7728211b0a5747432280c3c922ef",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_cell_1",
+        "AlternateSHA256": "2e6715a276961b64192c59d8a7d99795b072735c9f15ad47c59e251cc6d7e81a"
+      },
+      {
+        "LogicalQuestionID": "q_cell_cyc_3",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_cell_cyc_3",
+        "OriginalSHA256": "82d6ecea58fad068ee620743f408e642f88a7c73a8882a5bd458be31971c7dec",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_cell_cyc_3",
+        "AlternateSHA256": "0b7a1da7bb0109d1400ef2b28b40e6a9a10e39a3e6a010aa86c3524e30a0600a"
+      }
+    ],
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_cell_cycle_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PairedObjectiveTaskKey": "q_cell_1|q_cell_cyc_3",
+    "RecoveryGate": "DIVERSITY",
+    "ProposedAction": "Compare both original objectives and proposed alternates side by side; independent reviewer must demonstrate distinct reasoning tasks and approved one-version-per-lineage; retain existing overlap hold until documented.",
+    "EvidenceRequired": "Fingerprint-bound independent reviewer record, explicit disposition with reason and authority, impacted definition eligibility review; no silent disposition change.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "HistoricalDispositionUnchanged": true,
+    "CapacityCredit": 0,
+    "ReleaseAuthorized": false
+  },
+  {
+    "ExceptionID": "EX-016",
+    "HistoricalRow": {
+      "Type": "ACCEPTED_OBJECTIVE_OVERLAP",
+      "QuestionID": "q_cell_2",
+      "RelatedQuestionID": "q_cell_cyc_1",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.4",
+      "Evidence": "6C3 q_cell_cyc_1 already covers DNA replication in S and C/n changes. New scenario addresses absence of S phase between meiotic divisions.",
+      "Disposition": "HOLD_DIVERSITY_RECONCILIATION",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "AffectedLineages": [
+      "q_cell_2",
+      "q_cell_cyc_1"
+    ],
+    "EvidencePointers": [
+      {
+        "LogicalQuestionID": "q_cell_2",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_cell_2",
+        "OriginalSHA256": "b2c6c73af6558b3e2e9fb6f6b4b8bd3755a9133835a1e1bd6592567c77cec857",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_cell_2",
+        "AlternateSHA256": "dc4194ccdfb11bb4fa4c43e5e7e3a36fd0403fa930f8a3c448cdc6521c3928fd"
+      },
+      {
+        "LogicalQuestionID": "q_cell_cyc_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_cell_cyc_1",
+        "OriginalSHA256": "607a4290423430d25180593819d15c14a3ca4bc9dbb0f5e7c6e4f92a3eca6e4b",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_cell_cyc_1",
+        "AlternateSHA256": "b0a3ad188dcd93dceecfe3907bac36a715f489f95607fdfcdecb1347f4e65e15"
+      }
+    ],
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_cell_cycle_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PairedObjectiveTaskKey": "q_cell_2|q_cell_cyc_1",
+    "RecoveryGate": "DIVERSITY",
+    "ProposedAction": "Compare both original objectives and proposed alternates side by side; independent reviewer must demonstrate distinct reasoning tasks and approved one-version-per-lineage; retain existing overlap hold until documented.",
+    "EvidenceRequired": "Fingerprint-bound independent reviewer record, explicit disposition with reason and authority, impacted definition eligibility review; no silent disposition change.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "HistoricalDispositionUnchanged": true,
+    "CapacityCredit": 0,
+    "ReleaseAuthorized": false
+  },
+  {
+    "ExceptionID": "EX-039",
+    "HistoricalRow": {
+      "Type": "ACCEPTED_OBJECTIVE_OVERLAP",
+      "QuestionID": "q_photo_1",
+      "RelatedQuestionID": "q_b1_zs_1",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.7",
+      "Evidence": "Near-identical learning task and correct answer to q_b1_zs_1, distinct IDs/fingerprints are not sufficient.",
+      "Disposition": "HOLD_DIVERSITY_RECONCILIATION",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "AffectedLineages": [
+      "q_photo_1",
+      "q_b1_zs_1"
+    ],
+    "EvidencePointers": [
+      {
+        "LogicalQuestionID": "q_photo_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_photo_1",
+        "OriginalSHA256": "0f988a256005828c899246b174af702427ff7f4765ec5671aa35e06e097300c6",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_photo_1",
+        "AlternateSHA256": "cf258fea4e70482ea6c6a736c1070480827e98e5f64129841ed8d7957e8df79d"
+      },
+      {
+        "LogicalQuestionID": "q_b1_zs_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_b1_zs_1",
+        "OriginalSHA256": "7d87d2ac1125725d5895b933a11a0035c95ae49bfa369397f3243485c38b5941",
+        "AlternateEvidenceID": null,
+        "AlternateSHA256": null
+      }
+    ],
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PairedObjectiveTaskKey": "q_b1_zs_1|q_photo_1",
+    "RecoveryGate": "DIVERSITY",
+    "ProposedAction": "Compare both original objectives and proposed alternates side by side; independent reviewer must demonstrate distinct reasoning tasks and approved one-version-per-lineage; retain existing overlap hold until documented.",
+    "EvidenceRequired": "Fingerprint-bound independent reviewer record, explicit disposition with reason and authority, impacted definition eligibility review; no silent disposition change.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "HistoricalDispositionUnchanged": true,
+    "CapacityCredit": 0,
+    "ReleaseAuthorized": false
+  },
+  {
+    "ExceptionID": "EX-043",
+    "HistoricalRow": {
+      "Type": "ACCEPTED_OBJECTIVE_PAIR",
+      "QuestionID": "q_anat_pyq_4",
+      "RelatedQuestionID": "q_anat_pyq_2",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.1",
+      "Evidence": "Accepted original objective overlap; draft requires diversity confirmation",
+      "Disposition": "HOLD_DIVERSITY_RECONCILIATION",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "AffectedLineages": [
+      "q_anat_pyq_4",
+      "q_anat_pyq_2"
+    ],
+    "EvidencePointers": [
+      {
+        "LogicalQuestionID": "q_anat_pyq_4",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_anat_pyq_4",
+        "OriginalSHA256": "3a6d906cda159957bfdca72879f4e7d54cb3c43ba1527f1518e5a4b8926738bc",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_anat_pyq_4",
+        "AlternateSHA256": "103ce32d5191f6ae44389bf34a4c39ff7ee229dc27f809332c66a7856d35ac84"
+      },
+      {
+        "LogicalQuestionID": "q_anat_pyq_2",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_anat_pyq_2",
+        "OriginalSHA256": "8f8163305b880d081b04871c289aadb38f5f2040154e3b58c880b3ddc098897d",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_anat_pyq_2",
+        "AlternateSHA256": "40d9a97fa50e7f7f372230b90d3f1e95565119805622551eb815fdc637bffc1e"
+      }
+    ],
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_anatomy_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PairedObjectiveTaskKey": "q_anat_pyq_2|q_anat_pyq_4",
+    "RecoveryGate": "DIVERSITY",
+    "ProposedAction": "Resolve with the corresponding objective-overlap evidence as one paired review task; verify distinct skills for both lineages. Preserve both historical rows, do not double-count pairs or alternate versions.",
+    "EvidenceRequired": "Fingerprint-bound independent reviewer record, explicit disposition with reason and authority, impacted definition eligibility review; no silent disposition change.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "HistoricalDispositionUnchanged": true,
+    "CapacityCredit": 0,
+    "ReleaseAuthorized": false
+  },
+  {
+    "ExceptionID": "EX-044",
+    "HistoricalRow": {
+      "Type": "ACCEPTED_OBJECTIVE_PAIR",
+      "QuestionID": "q_bc_pro_1",
+      "RelatedQuestionID": "q_b1_prot_1",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.1",
+      "Evidence": "Accepted original objective overlap; draft requires diversity confirmation",
+      "Disposition": "HOLD_DIVERSITY_RECONCILIATION",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "AffectedLineages": [
+      "q_bc_pro_1",
+      "q_b1_prot_1"
+    ],
+    "EvidencePointers": [
+      {
+        "LogicalQuestionID": "q_bc_pro_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_bc_pro_1",
+        "OriginalSHA256": "016d9556fe5e01557f3d5e4199d0735c6709f905de1fb06d34042a64a1d1bc46",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_bc_pro_1",
+        "AlternateSHA256": "12d24c6b5a3c44121cb3b9241b907f52e4477376d936a8ee6268d5063f60b5d2"
+      },
+      {
+        "LogicalQuestionID": "q_b1_prot_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_b1_prot_1",
+        "OriginalSHA256": "f3a8d96378d104d8194a174d813cd3dc052624b122fee8bf3cf1eea74445e573",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_b1_prot_1",
+        "AlternateSHA256": "f961678df954065d100fdb5d62d7fbdc6436311280f4e4666918b95719afc679"
+      }
+    ],
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PairedObjectiveTaskKey": "q_b1_prot_1|q_bc_pro_1",
+    "RecoveryGate": "DIVERSITY",
+    "ProposedAction": "Resolve with the corresponding objective-overlap evidence as one paired review task; verify distinct skills for both lineages. Preserve both historical rows, do not double-count pairs or alternate versions.",
+    "EvidenceRequired": "Fingerprint-bound independent reviewer record, explicit disposition with reason and authority, impacted definition eligibility review; no silent disposition change.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "HistoricalDispositionUnchanged": true,
+    "CapacityCredit": 0,
+    "ReleaseAuthorized": false
+  },
+  {
+    "ExceptionID": "EX-045",
+    "HistoricalRow": {
+      "Type": "ACCEPTED_OBJECTIVE_PAIR",
+      "QuestionID": "q_bc_vir_1",
+      "RelatedQuestionID": "q_b1_vir_1",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.1",
+      "Evidence": "Accepted original objective overlap; draft requires diversity confirmation",
+      "Disposition": "HOLD_DIVERSITY_RECONCILIATION",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "AffectedLineages": [
+      "q_bc_vir_1",
+      "q_b1_vir_1"
+    ],
+    "EvidencePointers": [
+      {
+        "LogicalQuestionID": "q_bc_vir_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_bc_vir_1",
+        "OriginalSHA256": "709b77122035be1d88e66da123f49bb3e2a3d978329c6e10ba496753ca57b929",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_bc_vir_1",
+        "AlternateSHA256": "fc96f7d8af298e5d158acc743a211235aa4dadba90dc867026cd7572d85ef8ef"
+      },
+      {
+        "LogicalQuestionID": "q_b1_vir_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_b1_vir_1",
+        "OriginalSHA256": "766beeb935c7743290e7a7b084685513e609163fca82592112b78356061d1ae6",
+        "AlternateEvidenceID": null,
+        "AlternateSHA256": null
+      }
+    ],
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PairedObjectiveTaskKey": "q_b1_vir_1|q_bc_vir_1",
+    "RecoveryGate": "DIVERSITY",
+    "ProposedAction": "Resolve with the corresponding objective-overlap evidence as one paired review task; verify distinct skills for both lineages. Preserve both historical rows, do not double-count pairs or alternate versions.",
+    "EvidenceRequired": "Fingerprint-bound independent reviewer record, explicit disposition with reason and authority, impacted definition eligibility review; no silent disposition change.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "HistoricalDispositionUnchanged": true,
+    "CapacityCredit": 0,
+    "ReleaseAuthorized": false
+  },
+  {
+    "ExceptionID": "EX-046",
+    "HistoricalRow": {
+      "Type": "ACCEPTED_OBJECTIVE_PAIR",
+      "QuestionID": "q_bc_fivek_1",
+      "RelatedQuestionID": "q_b1_whit_1",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.1",
+      "Evidence": "Accepted original objective overlap; draft requires diversity confirmation",
+      "Disposition": "HOLD_DIVERSITY_RECONCILIATION",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "AffectedLineages": [
+      "q_bc_fivek_1",
+      "q_b1_whit_1"
+    ],
+    "EvidencePointers": [
+      {
+        "LogicalQuestionID": "q_bc_fivek_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_bc_fivek_1",
+        "OriginalSHA256": "6ed69d218a0d11f2dd05f9b9133734222f00026bb7a25ac184287f8157228214",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_bc_fivek_1",
+        "AlternateSHA256": "0c703aff707ec326988979e76395ff70e76fd98122615311a5152437ceb324ca"
+      },
+      {
+        "LogicalQuestionID": "q_b1_whit_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_b1_whit_1",
+        "OriginalSHA256": "76e7bcd11ae1eb205e03daf533e41944073f212356cdc4a176035d8fb06fddc2",
+        "AlternateEvidenceID": null,
+        "AlternateSHA256": null
+      }
+    ],
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PairedObjectiveTaskKey": "q_b1_whit_1|q_bc_fivek_1",
+    "RecoveryGate": "DIVERSITY",
+    "ProposedAction": "Resolve with the corresponding objective-overlap evidence as one paired review task; verify distinct skills for both lineages. Preserve both historical rows, do not double-count pairs or alternate versions.",
+    "EvidenceRequired": "Fingerprint-bound independent reviewer record, explicit disposition with reason and authority, impacted definition eligibility review; no silent disposition change.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "HistoricalDispositionUnchanged": true,
+    "CapacityCredit": 0,
+    "ReleaseAuthorized": false
+  },
+  {
+    "ExceptionID": "EX-047",
+    "HistoricalRow": {
+      "Type": "ACCEPTED_OBJECTIVE_PAIR",
+      "QuestionID": "q_biotech_vec_4",
+      "RelatedQuestionID": "q_b2_rnai_1",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.2",
+      "Evidence": "Accepted original objective overlap; draft requires diversity confirmation",
+      "Disposition": "HOLD_DIVERSITY_RECONCILIATION",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "AffectedLineages": [
+      "q_biotech_vec_4",
+      "q_b2_rnai_1"
+    ],
+    "EvidencePointers": [
+      {
+        "LogicalQuestionID": "q_biotech_vec_4",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_biotech_vec_4",
+        "OriginalSHA256": "cb055530b7664b9fe3a2c94d1d662709a7b953051ec912645aae34c15df6f435",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_biotech_vec_4",
+        "AlternateSHA256": "b788d72479026e857317bb24156ce1eba57e7b84caa423904a19c4edfa505ffc"
+      },
+      {
+        "LogicalQuestionID": "q_b2_rnai_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_b2_rnai_1",
+        "OriginalSHA256": "47e7c148cc37a1219a30a983a1452aebc7b286a27e5e2fd37f2a112719662422",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_b2_rnai_1",
+        "AlternateSHA256": "014aa013c5209a7b01562b31f5227441fde7670a1ac607d53a60c8c3427a3cae"
+      }
+    ],
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_biotech_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PairedObjectiveTaskKey": "q_b2_rnai_1|q_biotech_vec_4",
+    "RecoveryGate": "DIVERSITY",
+    "ProposedAction": "Resolve with the corresponding objective-overlap evidence as one paired review task; verify distinct skills for both lineages. Preserve both historical rows, do not double-count pairs or alternate versions.",
+    "EvidenceRequired": "Fingerprint-bound independent reviewer record, explicit disposition with reason and authority, impacted definition eligibility review; no silent disposition change.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "HistoricalDispositionUnchanged": true,
+    "CapacityCredit": 0,
+    "ReleaseAuthorized": false
+  },
+  {
+    "ExceptionID": "EX-048",
+    "HistoricalRow": {
+      "Type": "ACCEPTED_OBJECTIVE_PAIR",
+      "QuestionID": "q_cell_1",
+      "RelatedQuestionID": "q_cell_cyc_3",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.4",
+      "Evidence": "Accepted original objective overlap; draft requires diversity confirmation",
+      "Disposition": "HOLD_DIVERSITY_RECONCILIATION",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "AffectedLineages": [
+      "q_cell_1",
+      "q_cell_cyc_3"
+    ],
+    "EvidencePointers": [
+      {
+        "LogicalQuestionID": "q_cell_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_cell_1",
+        "OriginalSHA256": "3084d6877159275b9cd41da2f57937cf94fa7728211b0a5747432280c3c922ef",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_cell_1",
+        "AlternateSHA256": "2e6715a276961b64192c59d8a7d99795b072735c9f15ad47c59e251cc6d7e81a"
+      },
+      {
+        "LogicalQuestionID": "q_cell_cyc_3",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_cell_cyc_3",
+        "OriginalSHA256": "82d6ecea58fad068ee620743f408e642f88a7c73a8882a5bd458be31971c7dec",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_cell_cyc_3",
+        "AlternateSHA256": "0b7a1da7bb0109d1400ef2b28b40e6a9a10e39a3e6a010aa86c3524e30a0600a"
+      }
+    ],
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_cell_cycle_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PairedObjectiveTaskKey": "q_cell_1|q_cell_cyc_3",
+    "RecoveryGate": "DIVERSITY",
+    "ProposedAction": "Resolve with the corresponding objective-overlap evidence as one paired review task; verify distinct skills for both lineages. Preserve both historical rows, do not double-count pairs or alternate versions.",
+    "EvidenceRequired": "Fingerprint-bound independent reviewer record, explicit disposition with reason and authority, impacted definition eligibility review; no silent disposition change.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "HistoricalDispositionUnchanged": true,
+    "CapacityCredit": 0,
+    "ReleaseAuthorized": false
+  },
+  {
+    "ExceptionID": "EX-049",
+    "HistoricalRow": {
+      "Type": "ACCEPTED_OBJECTIVE_PAIR",
+      "QuestionID": "q_cell_2",
+      "RelatedQuestionID": "q_cell_cyc_1",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.4",
+      "Evidence": "Accepted original objective overlap; draft requires diversity confirmation",
+      "Disposition": "HOLD_DIVERSITY_RECONCILIATION",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "AffectedLineages": [
+      "q_cell_2",
+      "q_cell_cyc_1"
+    ],
+    "EvidencePointers": [
+      {
+        "LogicalQuestionID": "q_cell_2",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_cell_2",
+        "OriginalSHA256": "b2c6c73af6558b3e2e9fb6f6b4b8bd3755a9133835a1e1bd6592567c77cec857",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_cell_2",
+        "AlternateSHA256": "dc4194ccdfb11bb4fa4c43e5e7e3a36fd0403fa930f8a3c448cdc6521c3928fd"
+      },
+      {
+        "LogicalQuestionID": "q_cell_cyc_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_cell_cyc_1",
+        "OriginalSHA256": "607a4290423430d25180593819d15c14a3ca4bc9dbb0f5e7c6e4f92a3eca6e4b",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_cell_cyc_1",
+        "AlternateSHA256": "b0a3ad188dcd93dceecfe3907bac36a715f489f95607fdfcdecb1347f4e65e15"
+      }
+    ],
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_cell_cycle_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PairedObjectiveTaskKey": "q_cell_2|q_cell_cyc_1",
+    "RecoveryGate": "DIVERSITY",
+    "ProposedAction": "Resolve with the corresponding objective-overlap evidence as one paired review task; verify distinct skills for both lineages. Preserve both historical rows, do not double-count pairs or alternate versions.",
+    "EvidenceRequired": "Fingerprint-bound independent reviewer record, explicit disposition with reason and authority, impacted definition eligibility review; no silent disposition change.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "HistoricalDispositionUnchanged": true,
+    "CapacityCredit": 0,
+    "ReleaseAuthorized": false
+  },
+  {
+    "ExceptionID": "EX-050",
+    "HistoricalRow": {
+      "Type": "ACCEPTED_OBJECTIVE_PAIR",
+      "QuestionID": "q_photo_1",
+      "RelatedQuestionID": "q_b1_zs_1",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.7",
+      "Evidence": "Accepted original objective overlap; draft requires diversity confirmation",
+      "Disposition": "HOLD_DIVERSITY_RECONCILIATION",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "AffectedLineages": [
+      "q_photo_1",
+      "q_b1_zs_1"
+    ],
+    "EvidencePointers": [
+      {
+        "LogicalQuestionID": "q_photo_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_photo_1",
+        "OriginalSHA256": "0f988a256005828c899246b174af702427ff7f4765ec5671aa35e06e097300c6",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_photo_1",
+        "AlternateSHA256": "cf258fea4e70482ea6c6a736c1070480827e98e5f64129841ed8d7957e8df79d"
+      },
+      {
+        "LogicalQuestionID": "q_b1_zs_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_b1_zs_1",
+        "OriginalSHA256": "7d87d2ac1125725d5895b933a11a0035c95ae49bfa369397f3243485c38b5941",
+        "AlternateEvidenceID": null,
+        "AlternateSHA256": null
+      }
+    ],
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PairedObjectiveTaskKey": "q_b1_zs_1|q_photo_1",
+    "RecoveryGate": "DIVERSITY",
+    "ProposedAction": "Resolve with the corresponding objective-overlap evidence as one paired review task; verify distinct skills for both lineages. Preserve both historical rows, do not double-count pairs or alternate versions.",
+    "EvidenceRequired": "Fingerprint-bound independent reviewer record, explicit disposition with reason and authority, impacted definition eligibility review; no silent disposition change.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "HistoricalDispositionUnchanged": true,
+    "CapacityCredit": 0,
+    "ReleaseAuthorized": false
+  },
+  {
+    "ExceptionID": "EX-051",
+    "HistoricalRow": {
+      "Type": "ORIGINAL_DUPLICATE_OPTION_TEXT",
+      "QuestionID": "q_lw_nom_1",
+      "RelatedQuestionID": "",
+      "SourceCheckpoint": "ENG-JEE-SUNDAY.3D.8C.6C.5",
+      "Evidence": "Case/whitespace/NFKC-normalized option strings repeat; accepted review/draft retained",
+      "Disposition": "HOLD_DISTRACTOR_VERIFICATION",
+      "EligibilityChangeAuthorized": "False",
+      "CapacityCredit": "0"
+    },
+    "AffectedLineages": [
+      "q_lw_nom_1"
+    ],
+    "EvidencePointers": [
+      {
+        "LogicalQuestionID": "q_lw_nom_1",
+        "OriginalEvidenceID": "HISTORICAL_ORIGINAL:q_lw_nom_1",
+        "OriginalSHA256": "353519eb1254486e509c43440cb6b79cb6b91cfc544e0a74179dc5e50e9bd2bf",
+        "AlternateEvidenceID": "CORRECTION_DRAFT:q_lw_nom_1",
+        "AlternateSHA256": "2009ffab30342d6cac26d78b49c52caef506343eca69d49ee3d5fdfe732b73e9"
+      }
+    ],
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "PairedObjectiveTaskKey": null,
+    "RecoveryGate": "ITEM_QUALITY",
+    "ProposedAction": "Verify original repeated normalized distractor against accepted correction; independent reviewer verifies four genuinely distinct options, one defensible key and rationale. Original is not silently repaired.",
+    "EvidenceRequired": "Fingerprint-bound independent reviewer record, explicit disposition with reason and authority, impacted definition eligibility review; no silent disposition change.",
+    "Decision": "PENDING_NOT_GRANTED",
+    "HistoricalDispositionUnchanged": true,
+    "CapacityCredit": 0,
+    "ReleaseAuthorized": false
+  }
+]

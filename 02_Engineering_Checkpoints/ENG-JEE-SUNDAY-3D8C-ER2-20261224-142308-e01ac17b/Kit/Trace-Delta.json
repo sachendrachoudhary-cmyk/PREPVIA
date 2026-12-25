@@ -1,0 +1,23 @@
+{
+  "Path": "app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt",
+  "PreimageSHA256": "A05B57931ED9E1F1742D7218BE9AD4584EDA1957B6D7897840E6BD195747BF86",
+  "TemporaryPostimageSHA256": "73228D3B025CB3A5A51781155B0C9C879B140F30C97503F77DF527B9A76F6802",
+  "Operations": [
+    {
+      "Before": "        val existingConcepts = db.conceptDao().getAllConcepts().firstOrNull() ?: emptyList()",
+      "After": "        println(\"PREPVIA_ER2|INIT_PUBLISHED_COUNT|${db.assessmentDao().getAllPublishedAssessmentsSync().size}\")\n        val existingConcepts = db.conceptDao().getAllConcepts().firstOrNull() ?: emptyList()"
+    },
+    {
+      "Before": "            // Activate NEET Physics Foundation (Batches 1, 2 and 3)\n            seedPhysicsBatch3OnDemand()",
+      "After": "            // Activate NEET Physics Foundation (Batches 1, 2 and 3)\n            seedPhysicsBatch3OnDemand()\n            println(\"PREPVIA_ER2|PHYSICS_DONE|\" + db.assessmentDao().getAllPublishedAssessmentsSync().sortedBy { it.id }.joinToString(\",\") { \"${it.id}:${it.subjectId}:${it.examType}\" })"
+    },
+    {
+      "Before": "        if (db.assessmentDao().getAllPublishedAssessmentsSync().isNotEmpty()) return",
+      "After": "        val er2Published = db.assessmentDao().getAllPublishedAssessmentsSync()\n        println(\"PREPVIA_ER2|GUARD_ROWS|\" + er2Published.sortedBy { it.id }.joinToString(\",\") { \"${it.id}:${it.subjectId}:${it.examType}\" })\n        if (er2Published.isNotEmpty()) {\n            println(\"PREPVIA_ER2|GUARD_RETURN\")\n            return\n        }\n        println(\"PREPVIA_ER2|GUARD_FALLTHROUGH\")"
+    },
+    {
+      "Before": "        android.util.Log.i(\"PREPVIA_InitTrace\", \"All assessment repair calls completed\")",
+      "After": "        android.util.Log.i(\"PREPVIA_InitTrace\", \"All assessment repair calls completed\")\n        println(\"PREPVIA_ER2|INIT_COMPLETE\")"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "Checkpoint": "ENG-JEE-SUNDAY.3D.8C.ER1",
+  "Status": "STATIC_CAUSAL_PATH_ESTABLISHED_HISTORICAL_NATIVE_CORROBORATION_RETAINED",
+  "TrackedSourceHashesVerifiedBeforeAndAfter": 473,
+  "HistoricalEngineeringInputsVerified": 8,
+  "SourceTraceAnchors": 35,
+  "HistoricalExactTestIDs": 1602,
+  "HistoricalPassed": 1600,
+  "HistoricalFailed": 2,
+  "ExactHistoricalFailureIDs": [
+    "com.example.Phase4AChemistryContentAuditTest::test09_chemistry_assessment_core_integration_audit",
+    "com.example.Phase6A5ProductionAISecurityValidationTest::test14_existingAssessmentEngineUntouched"
+  ],
+  "Historical4BProbePassed": 1,
+  "MissingDefinitionsHistoricallyCorroborated": 31,
+  "ChemistryDefinitions": 18,
+  "BiologyDefinitions": 13,
+  "RootCause": "GLOBAL_ANY_PUBLISHED_ASSESSMENT_GUARD_AFTER_PHYSICS_SEED",
+  "GuardRuntimeBranchInstrumentedFresh": false,
+  "RemediationAuthorized": false,
+  "MinimumTechnicalShortfallStillOpen": 91,
+  "NewCapacityCredited": 0,
+  "ActualReviewerAssignments": 0,
+  "ApprovalGatesClosed": 0,
+  "HistoricalFailuresResolved": 0,
+  "HistoricalFailuresWaived": 0,
+  "FreshRegressionExecuted": false,
+  "ProductionPromotion": false,
+  "RuntimeModified": false,
+  "7QFinalAcceptance": false,
+  "Limits": "Historical native 4B probe passed: all 31 definitions absent after initialization, no change in absence or published IDs during probe. Source control flow explains both historical failures. No fresh app run, production DB inspection, or branch instrumentation. Owner must separately verify raw historical XML and local source, pinned 7P and archived 7Q. No bypass, shrink or release permitted."
+}

@@ -1,0 +1,542 @@
+[
+  {
+    "QuestionID": "q_prepvia_3d8c7b_bio_anat_001",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.172414,
+        "SourceType": "7B_SIBLING",
+        "Locator": "q_prepvia_3d8c7b_bio_anat_007",
+        "Prompt": "Two young roots are examined in transverse section. Root X has three primary xylem poles and a small pith; root Y has numerous primary xylem poles and a conspicuous central pith. Under the usual textbook monocot–dicot comparison, which conclusion is best?"
+      },
+      {
+        "LexicalTokenJaccard": 0.150943,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_anat_pyq_5_replacement_draft_r1",
+        "Prompt": "In a young dicot stem, a vascular bundle has phloem toward the outside and xylem toward the pith. A narrow strip of meristematic cells separates them. Which term best describes that vascular bundle?"
+      },
+      {
+        "LexicalTokenJaccard": 0.150943,
+        "SourceType": "7B_SIBLING",
+        "Locator": "q_prepvia_3d8c7b_bio_anat_008",
+        "Prompt": "A primary vascular section shows xylem patches alternating with phloem patches around the centre, each tissue occupying a different radius. Which descriptive term best fits the arrangement of the conducting tissues?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_anat_pyq_1 (gymnosperm phloem), tests simple permanent tissue diagnosis from structure and function.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7b_bio_anat_002",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.173913,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_anat_pyq_2",
+        "Prompt": "A grass leaf rolls inward in dry air but spreads again after its cells regain water. Which change most directly triggers the rolling phase?"
+      },
+      {
+        "LexicalTokenJaccard": 0.162162,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_b1_endo_1",
+        "Prompt": "Which of the following cellular organelles is NOT considered a component of the endomembrane system?"
+      },
+      {
+        "LexicalTokenJaccard": 0.162162,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_biotech_bio_2",
+        "Prompt": "Which of the following processes is NOT a component of Downstream Processing in biotechnology?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Distinct from q_anat_pyq_2 drought-induced bulliform cell turgor and q_anat_pyq_5 legacy secondary growth.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7b_bio_anat_003",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.234043,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_anat_pyq_1",
+        "Prompt": "An investigator examines the conducting phloem of a typical pine stem. Which pair of cell types would be expected in place of the sieve-tube elements and companion cells of a flowering plant?"
+      },
+      {
+        "LexicalTokenJaccard": 0.163265,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_pg_eth_1",
+        "Prompt": "Which of the following plant growth regulators is a gaseous compound responsible for accelerating fruit ripening via respiratory climacteric and promoting petiole elongation in deep-water rice?"
+      },
+      {
+        "LexicalTokenJaccard": 0.163265,
+        "SourceType": "7B_SIBLING",
+        "Locator": "q_prepvia_3d8c7b_bio_anat_008",
+        "Prompt": "A primary vascular section shows xylem patches alternating with phloem patches around the centre, each tissue occupying a different radius. Which descriptive term best fits the arrangement of the conducting tissues?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Distinct from original q_anat_pyq_1, which tests conducting phloem cell types rather than the living xylem component.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7b_bio_anat_004",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.175,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_anat_pyq_3",
+        "Prompt": "In a typical young dicot root, the layer immediately surrounding the stele restricts apoplastic passage of solutes by means of Casparian bands. Which layer is it?"
+      },
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/PhysicsSemiconductorsChapterData.kt:252",
+        "Prompt": "In electronic power supply circuits, a Zener diode is connected across the load primarily in which operational mode to act as an effective DC voltage regulator?"
+      },
+      {
+        "LexicalTokenJaccard": 0.157895,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_b1_men_1",
+        "Prompt": "In an idealised 28-day ovarian cycle, which hormonal event is the immediate endocrine trigger for ovulation around the middle of the cycle?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Distinct from q_anat_pyq_3 Casparian bands, which test an internal endodermal barrier.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7b_bio_anat_005",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_plant_king_4",
+        "Prompt": "In Pinus, a nutritive tissue develops from the functional megaspore before fertilization. What is its identity and ploidy?"
+      },
+      {
+        "LexicalTokenJaccard": 0.150943,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_srp_pyq_double_fert_neet2019_replacement_draft_r1",
+        "Prompt": "A diploid flowering plant has haploid egg and sperm nuclei. Before fertilization the two haploid polar nuclei have already fused. After normal double fertilization, what are the ploidies of the zygote and primary endosperm nucleus, respectively?"
+      },
+      {
+        "LexicalTokenJaccard": 0.142857,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_biotech_bio_2",
+        "Prompt": "A desired protein has already been made by cells in a bioreactor. Which activity belongs to the biosynthetic stage rather than recovery and purification after biosynthesis?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Different objective from q_anat_pyq_2 and q_anat_pyq_4, which concern bulliform cells and grass-leaf anatomy.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7b_bio_anat_006",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "7B_SIBLING",
+        "Locator": "q_prepvia_3d8c7b_bio_anat_008",
+        "Prompt": "A primary vascular section shows xylem patches alternating with phloem patches around the centre, each tissue occupying a different radius. Which descriptive term best fits the arrangement of the conducting tissues?"
+      },
+      {
+        "LexicalTokenJaccard": 0.155556,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_anat_pyq_3",
+        "Prompt": "In a typical young dicot root, the layer immediately surrounding the stele restricts apoplastic passage of solutes by means of Casparian bands. Which layer is it?"
+      },
+      {
+        "LexicalTokenJaccard": 0.152174,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/PhysicsRotationalMotionChapterData.kt:370",
+        "Prompt": "The ratio of the radius of gyration of a thin uniform circular disc about an axis passing through its centre and perpendicular to its plane to that about its diameter is:"
+      }
+    ],
+    "AcceptedObjectiveContrast": "The q_anat_pyq_3 question identifies endodermis, not the primary xylem maturation pattern.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7b_bio_anat_007",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.235294,
+        "SourceType": "7B_SIBLING",
+        "Locator": "q_prepvia_3d8c7b_bio_anat_009",
+        "Prompt": "A young stem transverse section has many vascular bundles dispersed through the ground tissue, with no regular outer ring of bundles. Which interpretation is most consistent with the usual monocot–dicot stem comparison?"
+      },
+      {
+        "LexicalTokenJaccard": 0.22,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_anat_pyq_5_replacement_draft_r1",
+        "Prompt": "In a young dicot stem, a vascular bundle has phloem toward the outside and xylem toward the pith. A narrow strip of meristematic cells separates them. Which term best describes that vascular bundle?"
+      },
+      {
+        "LexicalTokenJaccard": 0.196429,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_bc_fivek_1_replacement_draft_r1",
+        "Prompt": "Two multicellular eukaryotes are heterotrophic. Organism X digests food externally, absorbs nutrients and has chitin-rich cell walls. Organism Y ingests food and lacks a cell wall. Under the five-kingdom approach, which pairing is most appropriate?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Distinct from q_anat_pyq_3 internal barrier and anat_006 xylem maturation direction.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7b_bio_anat_008",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.2,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_anat_pyq_5_replacement_draft_r1",
+        "Prompt": "In a young dicot stem, a vascular bundle has phloem toward the outside and xylem toward the pith. A narrow strip of meristematic cells separates them. Which term best describes that vascular bundle?"
+      },
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_so_conn_1",
+        "Prompt": "A histological section of a typical tendon shows closely packed, parallel collagen bundles with elongated fibroblasts interspersed between them. Which tissue is represented?"
+      },
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "7B_SIBLING",
+        "Locator": "q_prepvia_3d8c7b_bio_anat_006",
+        "Prompt": "A diagram of a typical young root shows the earliest-formed primary xylem elements closer to the outer edge of the stele and later-formed elements closer to its centre. How should this xylem maturation arrangement be labelled?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "q_anat_pyq_5 proposed stem item tests open cambium within a conjoint bundle; this tests separate radial conducting tissues, not cambium.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7b_bio_anat_009",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.235294,
+        "SourceType": "7B_SIBLING",
+        "Locator": "q_prepvia_3d8c7b_bio_anat_007",
+        "Prompt": "Two young roots are examined in transverse section. Root X has three primary xylem poles and a small pith; root Y has numerous primary xylem poles and a conspicuous central pith. Under the usual textbook monocot–dicot comparison, which conclusion is best?"
+      },
+      {
+        "LexicalTokenJaccard": 0.191489,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_anat_pyq_5_replacement_draft_r1",
+        "Prompt": "In a young dicot stem, a vascular bundle has phloem toward the outside and xylem toward the pith. A narrow strip of meristematic cells separates them. Which term best describes that vascular bundle?"
+      },
+      {
+        "LexicalTokenJaccard": 0.186047,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_so_conn_1",
+        "Prompt": "A histological section of a typical tendon shows closely packed, parallel collagen bundles with elongated fibroblasts interspersed between them. Which tissue is represented?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_anat_pyq_5 replacement, diagnosis relies on bundle distribution, not presence or absence of cambium.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7b_bio_anat_010",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.170213,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_anat_pyq_4_replacement_draft_r1",
+        "Prompt": "A leaf cross-section has stomata on both surfaces and mesophyll that is not clearly separated into palisade and spongy regions. Which interpretation best fits a typical grass leaf?"
+      },
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_anat_pyq_5_replacement_draft_r1",
+        "Prompt": "In a young dicot stem, a vascular bundle has phloem toward the outside and xylem toward the pith. A narrow strip of meristematic cells separates them. Which term best describes that vascular bundle?"
+      },
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_cell_cyc_1",
+        "Prompt": "A typical diploid animal cell with centrioles enters S phase with 2n chromosomes and 2C DNA. Which describes the end of S phase?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "q_anat_pyq_4 proposed draft identifies isobilateral grass leaf from undifferentiated mesophyll; this item connects differentiated spongy mesophyll with its function.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7b_bio_biomol_001",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.171429,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_biomol_3",
+        "Prompt": "How many total carbon atoms are present in Palmitic acid and Arachidonic acid respectively, including the carboxyl carbon?"
+      },
+      {
+        "LexicalTokenJaccard": 0.171429,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/BiomoleculesChapterData.kt:400",
+        "Prompt": "How many total carbon atoms are present in Palmitic acid and Arachidonic acid respectively, including the carboxyl carbon?"
+      },
+      {
+        "LexicalTokenJaccard": 0.153846,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_b1_c3_1",
+        "Prompt": "How many molecules of ATP and NADPH are consumed in total to synthesize ONE molecule of glucose in the Calvin C3 cycle?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "q_trans_2 asks catalyst of peptide bond formation; q_biomol_1 asks haemoglobin subunits. This asks structural link counting without translation.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7b_bio_biomol_002",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.18,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_biomol_1",
+        "Prompt": "A purified sample is identified as HbA, the predominant form of hemoglobin in a healthy adult. Which polypeptide composition represents its quaternary structure?"
+      },
+      {
+        "LexicalTokenJaccard": 0.173913,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_biotech_pcr_1",
+        "Prompt": "What is the correct sequential order of steps involved in a single cycle of Polymerase Chain Reaction (PCR)?"
+      },
+      {
+        "LexicalTokenJaccard": 0.173913,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/BiotechPilotData.kt:754",
+        "Prompt": "What is the correct sequential order of steps involved in a single cycle of Polymerase Chain Reaction (PCR)?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Distinct from q_biomol_1 quaternary structure; no disease or laboratory procedure claim.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7b_bio_biomol_003",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.117647,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_resp_1",
+        "Prompt": "At the end of the aerobic mitochondrial electron transport chain, which substance accepts electrons and is reduced to water?"
+      },
+      {
+        "LexicalTokenJaccard": 0.106061,
+        "SourceType": "7B_SIBLING",
+        "Locator": "q_prepvia_3d8c7b_bio_anat_007",
+        "Prompt": "Two young roots are examined in transverse section. Root X has three primary xylem poles and a small pith; root Y has numerous primary xylem poles and a conspicuous central pith. Under the usual textbook monocot–dicot comparison, which conclusion is best?"
+      },
+      {
+        "LexicalTokenJaccard": 0.103448,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/MathPermutationsCombinationsChapterData.kt:250",
+        "Prompt": "The number of ways in which 7 persons can be seated around a round table such that two particular persons A and B never sit together is:"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Existing q_biomol_2 tests amylose–iodine colour versus cellulose; this asks branching and terminal-site consequences.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7b_bio_biomol_004",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.1875,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_plant_king_1",
+        "Prompt": "Floridean starch has a structural composition and branching very similar to which of the following compounds?"
+      },
+      {
+        "LexicalTokenJaccard": 0.1875,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/PlantKingdomChapterData.kt:366",
+        "Prompt": "Floridean starch has a structural composition and branching very similar to which of the following compounds?"
+      },
+      {
+        "LexicalTokenJaccard": 0.184211,
+        "SourceType": "7B_SIBLING",
+        "Locator": "q_prepvia_3d8c7b_bio_biomol_007",
+        "Prompt": "A molecule contains adenine covalently attached to ribose, with no phosphate group. A single phosphate is then attached to the sugar. Which classification changes across this modification?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "q_bc_fivek_1 uses chitin-rich cell walls for classification. This asks composition of an isolated polymer, not kingdom assignment.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7b_bio_biomol_005",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.155556,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_b2_abo_1",
+        "Prompt": "A man with blood group 'A' marries a woman with blood group 'B'. What are all the possible blood groups of their offspring if both parents are heterozygous?"
+      },
+      {
+        "LexicalTokenJaccard": 0.155556,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/Batch2ExpansionContents.kt:773",
+        "Prompt": "A man with blood group 'A' marries a woman with blood group 'B'. What are all the possible blood groups of their offspring if both parents are heterozygous?"
+      },
+      {
+        "LexicalTokenJaccard": 0.130435,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/JeeChemistryOrganicChapterData.kt:354",
+        "Prompt": "When an equimolar mixture of Benzaldehyde (C6H5CHO) and Formaldehyde (HCHO) is heated with concentrated NaOH solution, the primary products formed are:"
+      }
+    ],
+    "AcceptedObjectiveContrast": "q_biomol_3 asks carbon counts of named fatty acids; this asks triglyceride architecture and hydrolysis stoichiometry.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7b_bio_biomol_006",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.159091,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_b1_fm_2",
+        "Prompt": "In the textbook example of a human erythrocyte plasma membrane, which approximate mass percentages are assigned to protein and lipid, respectively?"
+      },
+      {
+        "LexicalTokenJaccard": 0.145833,
+        "SourceType": "7B_SIBLING",
+        "Locator": "q_prepvia_3d8c7b_bio_biomol_010",
+        "Prompt": "An enzyme cleaves a glycosidic bond in a disaccharide by using a water molecule in the bond-breaking reaction. Which broad class of enzymes is defined by this kind of catalysis?"
+      },
+      {
+        "LexicalTokenJaccard": 0.14,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_ak_chord_1",
+        "Prompt": "A marine filter feeder has a notochord that extends into its anterior region and is retained as an adult, as in lancelets. To which group does this combination point?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Distinct from q_biomol_3 fatty-acid carbon count and q_b1_fm_2 membrane mass-composition percentages; assesses constituent molecule structure.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7b_bio_biomol_007",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.193548,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/MathematicsExpandedQuestionLibrary.kt:215",
+        "Prompt": "If A is a 3x3 matrix with determinant |A| = 4, then the determinant |adj(2A)| is equal to:"
+      },
+      {
+        "LexicalTokenJaccard": 0.184211,
+        "SourceType": "7B_SIBLING",
+        "Locator": "q_prepvia_3d8c7b_bio_biomol_004",
+        "Prompt": "A structural polysaccharide is fully broken down to its constituent sugar derivatives; the repeating unit is N-acetylglucosamine. Which polymer fits this composition?"
+      },
+      {
+        "LexicalTokenJaccard": 0.175,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_bc_pro_1_replacement_draft_r1",
+        "Prompt": "A coastal bloom contains motile unicellular protists with two flagella in grooves and rigid plates that contain cellulose. Which group is the best identification?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "q_biomol_4 tests double-helix pitch; q_trans_3 proposed item tests 5′ cap processing. This tests monomer chemical composition.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7b_bio_biomol_008",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.205128,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_b2_nucl_1",
+        "Prompt": "A typical nucleosome core particle contains how many base pairs of DNA wrapped around the histone octamer?"
+      },
+      {
+        "LexicalTokenJaccard": 0.205128,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/Batch2ExpansionContents.kt:833",
+        "Prompt": "A typical nucleosome core particle contains how many base pairs of DNA wrapped around the histone octamer?"
+      },
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_biomol_4",
+        "Prompt": "In a typical B-DNA double helix, the pitch of the helix and the distance between two successive base pairs are respectively:"
+      }
+    ],
+    "AcceptedObjectiveContrast": "q_biomol_4 tests geometric pitch and q_b2_nucl_1 linker DNA length; this tests complementary-base stoichiometry, not physical dimensions.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7b_bio_biomol_009",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.159091,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_biomol_1",
+        "Prompt": "A purified sample is identified as HbA, the predominant form of hemoglobin in a healthy adult. Which polypeptide composition represents its quaternary structure?"
+      },
+      {
+        "LexicalTokenJaccard": 0.142857,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_anat_pyq_5_replacement_draft_r1",
+        "Prompt": "In a young dicot stem, a vascular bundle has phloem toward the outside and xylem toward the pith. A narrow strip of meristematic cells separates them. Which term best describes that vascular bundle?"
+      },
+      {
+        "LexicalTokenJaccard": 0.142857,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_biomol_5",
+        "Prompt": "An enzyme reaches the same maximum reaction rate with and without a reversible inhibitor, but a higher substrate concentration is needed to reach half that rate when the inhibitor is present. Under simple Michaelis-Menten kinetics, which mechanism is most consistent?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "q_biomol_5 and q_enz_1 test inhibition kinetics; q_biotech_pcr_5 tests a particular inorganic cofactor. This concerns an organic required helper, not inhibitor kinetics or metal identification.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7b_bio_biomol_010",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.216216,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_repro_4",
+        "Prompt": "An embryo produced by in-vitro fertilization is transferred into the uterine cavity. Which term identifies the site of this transfer?"
+      },
+      {
+        "LexicalTokenJaccard": 0.1875,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_biotech_bio_2",
+        "Prompt": "Which of the following processes is NOT a component of Downstream Processing in biotechnology?"
+      },
+      {
+        "LexicalTokenJaccard": 0.1875,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/BiotechPilotData.kt:858",
+        "Prompt": "Which of the following processes is NOT a component of Downstream Processing in biotechnology?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "q_enz_2 asks activation-energy lowering, and q_biomol_5 concerns competitive inhibition; this tests classification by reaction type.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  }
+]

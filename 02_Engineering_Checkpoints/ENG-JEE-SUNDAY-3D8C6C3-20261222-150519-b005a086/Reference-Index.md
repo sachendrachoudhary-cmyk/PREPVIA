@@ -1,0 +1,19 @@
+# Reference index — academic verification only
+These sources were consulted for scientific substance or scope; none authorizes republishing exact questions. Secondary paper references are item-level leads, not authenticated official exact paper/key evidence. Original corpus preserves recorded claims unchanged.
+- SYL — NTA official NEET UG 2026 syllabus (provisional mapping for 2027): https://www.nta.ac.in/Download/Notice/Notice_20260108180635.pdf ; units 3 Cell Structure and Function, 5 Human Physiology, 10 Ecology and Environment.
+- BREATH — NCERT Class XI, Breathing and Exchange of Gases (textbook mirror): https://philoid.com/ncert/chapter/kebo114 ; representative volumes and partial pressure table, oxygen and carbon dioxide transport and disorders. Mirror PDF: https://files.supercop.in/ncert-books/2025/class11/kebo114.pdf#page=10 ; NCERT exemplar https://www.ncert.nic.in/pdf/publication/exemplarproblem/classXI/biology/keep417.pdf .
+- SPIRO — Merck Manual Professional, Airflow, Lung Volumes, and Flow-Volume Loop: https://www.merckmanuals.com/professional/pulmonary-disorders/tests-of-pulmonary-function-pft/airflow%2C-lung-volumes%2C-and-flow-volume-loop ; RV/FRC measurement limits.
+- OXY_CURVE — OpenStax Biology 2e, Transport of Gases in Human Bodily Fluids: https://openstax.org/books/biology-2e/pages/39-4-transport-of-gases-in-human-bodily-fluids ; affinity, pH, CO2 and temperature.
+- CELL_CYCLE — NCERT Class XI Cell Cycle and Cell Division: https://ncert.nic.in/textbook/pdf/kebo110.pdf ; S-phase, metaphase, prophase I and anaphase I/II, cytokinesis.
+- CYTOKINESIS — review of consequences of cytokinesis failure and tetraploidy: https://pmc.ncbi.nlm.nih.gov/articles/PMC5372005/ ; binucleation vs subsequent whole-genome doubling.
+- CELL — NCERT Class XI Cell: The Unit of Life: https://ncert.gov.in/textbook/pdf/kebo108.pdf ; membrane, endomembrane system, lysosomes, ribosomes and cilia.
+- CILIA — Signaling through the Primary Cilium: https://pmc.ncbi.nlm.nih.gov/articles/PMC5809511/ ; typical motile and primary cilia microtubule arrangements; https://pmc.ncbi.nlm.nih.gov/articles/PMC3388784/ ; basal body and triplets.
+- LYSOSOME — Mindell, Lysosomal acidification mechanisms: https://pubmed.ncbi.nlm.nih.gov/22335796/ ; acidic lumen; https://pmc.ncbi.nlm.nih.gov/articles/PMC4524569/ ; V-ATPase.
+- ENDOCRINE — NCERT Class XI Chemical Coordination and Integration: https://ncert.nic.in/textbook/pdf/kebo119.pdf ; gland location, disorders, mechanisms, PTH, ANF.
+- ADDISON — NIDDK, Definition & Facts of Adrenal Insufficiency & Addison's Disease: https://www.niddk.nih.gov/health-information/endocrine-diseases/adrenal-insufficiency-addisons-disease/definition-facts ; deficient cortisol and sometimes aldosterone in primary adrenal insufficiency.
+- RECEPTORS — OpenStax Biology 2e, How Hormones Work: https://openstax.org/books/biology-2e/pages/37-2-how-hormones-work ; intracellular vs membrane receptors.
+- ANP — StatPearls Atrial Natriuretic Peptide: https://www.ncbi.nlm.nih.gov/books/NBK562257/ ; atrial stretch. JCI review https://pmc.ncbi.nlm.nih.gov/articles/PMC1137012/ ; salt excretion and vasodilation.
+- PTH — NCBI Bookshelf, Parathyroid Function in the Elderly and Its Disorders: https://www.ncbi.nlm.nih.gov/sites/books/NBK621186/ ; indirect osteoclast regulation through RANKL.
+- ECOSYSTEM — NCERT Class XII Ecosystem: https://ncert.gov.in/textbook/pdf/lebo112.pdf ; energy flow and pyramids.
+- ENERGY — OpenStax Biology 2e, Energy Flow through Ecosystems: https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems ; trophic transfer, biomass/energy pyramids.
+- Secondary PYQ leads: exact URLs in Biology-24-Provenance-and-Rights.csv, cross-referenced by ID; no confirmed official exact match. Recorded years are not silently corrected.

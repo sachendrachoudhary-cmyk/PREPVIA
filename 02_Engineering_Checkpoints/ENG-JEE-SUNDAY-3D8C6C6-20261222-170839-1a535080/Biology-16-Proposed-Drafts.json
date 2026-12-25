@@ -1,0 +1,674 @@
+[
+  {
+    "QuestionID": "q_b2_nucl_1_replacement_draft_r1",
+    "OriginalQuestionID": "q_b2_nucl_1",
+    "ConceptID": "c_dna_packaging_nucleosome",
+    "OriginalConceptID": "c_dna_packaging_nucleosome",
+    "ChapterID": "chap_molecular",
+    "QuestionType": "mcq",
+    "Prompt": "In an idealized chromatin segment, the distance between successive nucleosome cores is 200 bp of DNA. Each histone octamer wraps 147 bp. Ignoring variation, approximately how many base pairs per repeat are linker DNA?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "147 bp",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "53 bp",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "200 bp",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "347 bp",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Subtract the wrapped core length from the repeat length: 200 − 147 = 53 bp of linker DNA. The octamer contains two copies each of H2A, H2B, H3 and H4; the repeat includes both core and linker DNA.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "4128f1397b507189b019a6a55007ba075141019cca21f566e0d52c2a547d1d5b",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "4ed527146a7830f968da8032165c3cc05415ac9c075b1180417eab79a0ac654f"
+  },
+  {
+    "QuestionID": "q_b2_poly_1",
+    "OriginalQuestionID": "q_b2_poly_1",
+    "ConceptID": "c_transcription_prokaryote_eukaryote",
+    "OriginalConceptID": "c_transcription_prokaryote_eukaryote",
+    "ChapterID": "chap_molecular",
+    "QuestionType": "mcq",
+    "Prompt": "A eukaryotic nuclear gene encoding a protein is transcribed to a primary RNA that will be processed into mature mRNA. Which polymerase produces the primary transcript?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "RNA polymerase I",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "RNA polymerase III",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "RNA polymerase II",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "DNA polymerase I",
+        "Correct": false
+      }
+    ],
+    "Explanation": "RNA polymerase II transcribes protein-coding genes into pre-mRNA. Pol I makes the major rRNA precursor; Pol III makes tRNAs, 5S rRNA and some small RNAs (including U6). Other small nuclear RNAs can be Pol II products.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "efeef8c2aeedceeab2fbf1d8ad4db57c9e3477001eda70c546051078e6984fad",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "f0297d6d138f9a01f414e10691c6ee666cbd2f5be8e5e9775069da968a0cf956"
+  },
+  {
+    "QuestionID": "q_dna_1",
+    "OriginalQuestionID": "q_dna_1",
+    "ConceptID": "c_dna_replication",
+    "OriginalConceptID": "c_dna_replication",
+    "ChapterID": "chap_molecular",
+    "QuestionType": "mcq",
+    "Prompt": "At an E. coli replication fork, why must the daughter strand synthesized away from the advancing fork be assembled from many short fragments?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "The helix is unwound only on one of the two templates.",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "DNA polymerase extends DNA in the 3′ to 5′ direction on that template.",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "DNA ligase repeatedly cuts the newly synthesized daughter strand.",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Antiparallel templates and 5′ to 3′ DNA synthesis require repeated priming as more template is exposed.",
+        "Correct": true
+      }
+    ],
+    "Explanation": "DNA polymerase extends from a 3′ end and synthesizes 5′ to 3′. The two template strands are antiparallel; on the lagging template, successive primers permit Okazaki fragments to be extended away from the fork, and ligase ultimately joins them.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "b3f8c5e6c6744ec99b4d51d8a7d486980ff2c569e225912fc42a3995e529bed5",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "6dec5c0b888ee31b612519aadddef34e3a0e16360fe75d4ec8f21bb41ec26abe"
+  },
+  {
+    "QuestionID": "q_dna_2",
+    "OriginalQuestionID": "q_dna_2",
+    "ConceptID": "c_dna_replication",
+    "OriginalConceptID": "c_dna_replication",
+    "ChapterID": "chap_molecular",
+    "QuestionType": "mcq",
+    "Prompt": "During standard Okazaki-fragment maturation in E. coli, which enzyme uses 5′ to 3′ exonuclease activity to remove an RNA primer while replacing it with DNA?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "DNA polymerase III",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "DNA polymerase I",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "DNA ligase",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "DNA gyrase",
+        "Correct": false
+      }
+    ],
+    "Explanation": "In E. coli, DNA polymerase I removes RNA primer nucleotides with its 5′ to 3′ exonuclease activity while replacing the removed segment with DNA. Ligase subsequently seals the remaining nick.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "48e73324559717c1ea806bbfe9e73c7590807811b96458505db72acc40af889b",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "61773e5bd6d4c9b1ce8f6f97afd9692da70d8adcec8e5343a79fde567f3af2d4"
+  },
+  {
+    "QuestionID": "q_trans_1_replacement_draft_r1",
+    "OriginalQuestionID": "q_trans_1",
+    "ConceptID": "c_protein_synthesis",
+    "OriginalConceptID": "c_protein_synthesis",
+    "ChapterID": "chap_molecular",
+    "QuestionType": "mcq",
+    "Prompt": "A standard nuclear mRNA is translated from a specified AUG start site, without recoding. Its first three codons are AUG–GCU–UAA. How many amino-acid residues are incorporated before termination (ignore later peptide processing)?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Zero",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Three",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Two",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "One",
+        "Correct": false
+      }
+    ],
+    "Explanation": "AUG initiates translation with methionine, and GCU specifies alanine. UAA is a termination signal in the standard code, not a residue. The newly synthesized peptide contains two residues.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "e70ed295b9d0fd012b82751c918f8b77092aaf18a07d8f4725cc73800bd2f067",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "8857803492faf5869d5f125d7240191924bb2e0ff94cf59d4ddf2beee88a0369"
+  },
+  {
+    "QuestionID": "q_trans_3_replacement_draft_r1",
+    "OriginalQuestionID": "q_trans_3",
+    "ConceptID": "c_transcription_prokaryote_eukaryote",
+    "OriginalConceptID": "c_protein_synthesis",
+    "ChapterID": "chap_molecular",
+    "QuestionType": "mcq",
+    "Prompt": "A researcher detects a methylated guanosine connected to the first nucleotide of a newly made eukaryotic Pol II transcript by an unusual 5′–5′ triphosphate linkage. What modification has occurred?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Polyadenylation of the 3′ end",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Removal of an intron",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Charging of an initiator tRNA",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Addition of the 5′ mRNA cap",
+        "Correct": true
+      }
+    ],
+    "Explanation": "A typical pre-mRNA receives a 7-methylguanosine cap attached through a 5′–5′ triphosphate bridge. This is distinct from intron splicing, 3′ polyadenylation and charging a tRNA.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "9307bee59e64e98ad1423053a245f994e6db947f99cae589f2a42f258c4ac857",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "7da1f6bdfc87102baab02579e02f7323903a8d674f7296f087d128c55da83151"
+  },
+  {
+    "QuestionID": "q_morph_fam_1_replacement_draft_r1",
+    "OriginalQuestionID": "q_morph_fam_1",
+    "ConceptID": "c_floral_families_solanaceae_fabaceae_liliaceae",
+    "OriginalConceptID": "c_floral_families_solanaceae_fabaceae_liliaceae",
+    "ChapterID": "chap_morphology",
+    "QuestionType": "mcq",
+    "Prompt": "A plant has a pea-type butterfly-shaped corolla with one standard, two wings and two keel petals, nine staminal filaments fused and one free, and a single superior carpel. Which family is represented by this combination?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Poaceae (Gramineae)",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Fabaceae (Leguminosae), papilionoid group",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Brassicaceae (Cruciferae)",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Asteraceae (Compositae)",
+        "Correct": false
+      }
+    ],
+    "Explanation": "A typical papilionoid legume such as pea has a papilionaceous corolla, diadelphous (9+1) stamens and a monocarpellary superior ovary. The listed combination distinguishes it from the other families.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "cf93fa08de547441d78e29ac117eadf475defcdf5919443ec55f90b7d1735daf",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "dde9d32c65bb60f6f9112432d2959eb8e2648c4fffdfa64bd3c718b5e2850d82"
+  },
+  {
+    "QuestionID": "q_morph_flow_1_replacement_draft_r1",
+    "OriginalQuestionID": "q_morph_flow_1",
+    "ConceptID": "c_inflorescence_flower_symmetry",
+    "OriginalConceptID": "c_inflorescence_flower_symmetry",
+    "ChapterID": "chap_morphology",
+    "QuestionType": "mcq",
+    "Prompt": "A longitudinal section through a fertile central disc floret of sunflower shows the corolla and stamens inserted above the ovary. What is the ovary position in this floret?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Superior",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Half-inferior",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Inferior",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Absent from every central disc floret",
+        "Correct": false
+      }
+    ],
+    "Explanation": "In the epigynous fertile disc floret, the other floral whorls arise above the ovary, so it is inferior. Do not infer that every peripheral sterile ray floret has a fully functional ovary.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "94aac4e76053cad10ae1ac0caa202b557bc90e5e3c6f866059db75d0187d1de0",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "92e7ab5329977c33e1e511519e68f4e146aa0eaac67dc4b8c72be764a895eeff"
+  },
+  {
+    "QuestionID": "q_morph_root_1_replacement_draft_r1",
+    "OriginalQuestionID": "q_morph_root_1",
+    "ConceptID": "c_root_stem_modifications",
+    "OriginalConceptID": "c_root_stem_modifications",
+    "ChapterID": "chap_morphology",
+    "QuestionType": "mcq",
+    "Prompt": "On waterlogged tidal mud beneath an Avicennia mangrove, a student observes many narrow root projections growing upward above the sediment. What is their main adaptive role?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Support the stem by hanging as prop roots from branches",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Collect dissolved mineral salts from the air",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Store starch in swollen underground tubers",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Permit gas exchange with the air in oxygen-poor sediments",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Pneumatophores are upward-growing aerating roots. Air exchange through exposed surfaces helps supply oxygen to roots in waterlogged sediment. Arching prop roots in Rhizophora have a different morphology and can also assist aeration.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "00bfbf8d4215890d9eab40c45fba842726c782f11072166ba692512b7115c1d2",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "68e8d96c1b4c483287da6ce437ed5cda8c7fb87b38e4a4406cbe0ba53ad9e8f4"
+  },
+  {
+    "QuestionID": "q_b1_c3_1",
+    "OriginalQuestionID": "q_b1_c3_1",
+    "ConceptID": "c_calvin_c3_cycle",
+    "OriginalConceptID": "c_calvin_c3_cycle",
+    "ChapterID": "chap_photosynthesis",
+    "QuestionType": "mcq",
+    "Prompt": "A Calvin–Benson cycle fixes six CO2 molecules to yield enough net triose phosphate for one hexose equivalent. Considering only the standard cycle reactions, what ATP and NADPH inputs are required?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "12 ATP and 12 NADPH",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "18 ATP and 18 NADPH",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "18 ATP and 12 NADPH",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "30 ATP and 12 NADPH",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Each fixed CO2 entails three ATP (two for reduction and one for RuBP regeneration) and two NADPH. Multiplying by six gives 18 ATP and 12 NADPH. The immediate net product is triose phosphate; two such molecules can provide a hexose equivalent.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "8559f022144be49693134812b5b1c97eb0a3265100ce2213619f0a62968e75c9",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "abd3aa75fe965c35b89ce306163f61910d90141c13a50960d200e7295de7512b"
+  },
+  {
+    "QuestionID": "q_b1_c4_1",
+    "OriginalQuestionID": "q_b1_c4_1",
+    "ConceptID": "c_c4_hatch_slack_pathway",
+    "OriginalConceptID": "c_c4_hatch_slack_pathway",
+    "ChapterID": "chap_photosynthesis",
+    "QuestionType": "mcq",
+    "Prompt": "In a typical Kranz-anatomy C4 leaf, carbonic anhydrase supplies bicarbonate for the initial carbon-fixation step. In which cell and by which enzyme is it incorporated into oxaloacetate?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Bundle sheath; Rubisco",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Bundle sheath; ATP synthase",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Mesophyll; Rubisco",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Mesophyll; phosphoenolpyruvate carboxylase",
+        "Correct": true
+      }
+    ],
+    "Explanation": "In the usual two-cell C4 pathway, mesophyll PEPC combines bicarbonate with PEP to produce oxaloacetate. C4 acids later supply CO2 to Rubisco in bundle-sheath cells.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "40030389a786625ad3830b44cc346ea86786bf149ae4959dec86dc29f165e9ad",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "e50d4c367922deab50c3f3ede2470b8fae1717bd78090a6ec709e9481d245c14"
+  },
+  {
+    "QuestionID": "q_b1_pigm_1",
+    "OriginalQuestionID": "q_b1_pigm_1",
+    "ConceptID": "c_photosynthetic_pigments_spectra",
+    "OriginalConceptID": "c_photosynthetic_pigments_spectra",
+    "ChapterID": "chap_photosynthesis",
+    "QuestionType": "mcq",
+    "Prompt": "In a typical higher-plant chloroplast, which pigment is the principal chlorophyll of the reaction-center complexes where light-driven charge separation begins?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Chlorophyll b",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Chlorophyll a",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Beta-carotene",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Lutein",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Reaction centers of PSI and PSII use chlorophyll a in their charge-separation machinery. Chlorophyll b, beta-carotene and lutein perform accessory light-harvesting and/or photoprotective roles rather than serving as the principal reaction-center chlorophyll.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "663a0d346d814aabf582c53ab32385dd0ce1580990c4d78de01110955e34e4a3",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "b37eb53d251d65407cdcb17d8ce4dbedeb808f3fe1ff06f3f33b9887498cec99"
+  },
+  {
+    "QuestionID": "q_b2_pgr_1",
+    "OriginalQuestionID": "q_b2_pgr_1",
+    "ConceptID": "c_plant_growth_regulators",
+    "OriginalConceptID": "c_plant_growth_regulators",
+    "ChapterID": "chap_plant_growth",
+    "QuestionType": "mcq",
+    "Prompt": "A classroom plant-growth experiment compares untreated sugarcane stems with plants exposed to a growth regulator known for promoting marked internode elongation and bolting in many species. Which regulator best fits this characteristic action?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Abscisic acid",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Gibberellin",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Zeatin",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Ethylene",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Gibberellins promote stem and internode elongation, including bolting in many rosette plants. Effects on crop yield depend on conditions and should not be treated as a fixed increase.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "6c1eceeb3dda41f721ec10aca794106c2ee1ead2135a478b2f963e28a464a213",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "d7c3aeb28849aec72d53622fba4be19285fcb5cafedb7931a1acc1ba9a345605"
+  },
+  {
+    "QuestionID": "q_pg_eth_1",
+    "OriginalQuestionID": "q_pg_eth_1",
+    "ConceptID": "c_pgr_inhibitors_ethylene_aba",
+    "OriginalConceptID": "c_pgr_inhibitors_ethylene_aba",
+    "ChapterID": "chap_plant_growth",
+    "QuestionType": "mcq",
+    "Prompt": "Which gaseous plant signal is associated with ripening of climacteric fruit and also contributes to flooding-induced stem internode elongation in deepwater rice?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Abscisic acid",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Zeatin",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Ethylene",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Gibberellic acid",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Ethylene promotes ripening in climacteric fruits and can trigger signaling that increases gibberellin-mediated internode elongation in deepwater rice. Gibberellins contribute to elongation but are not the gaseous signal.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "3c20b980644466210e7e9fc80efc53b8a48442bd45a3a49903c9db19bd85e149",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "5d604fa654ba69d4721d1c51ee8033fd3d837dfab761cb124d2e277dd0406316"
+  },
+  {
+    "QuestionID": "q_pg_kin_1",
+    "OriginalQuestionID": "q_pg_kin_1",
+    "ConceptID": "c_plant_growth_kinetics_phases",
+    "OriginalConceptID": "c_plant_growth_kinetics_phases",
+    "ChapterID": "chap_plant_growth",
+    "QuestionType": "mcq",
+    "Prompt": "During an ideal exponential phase, an organ's dry mass follows W(t)=W0 e^(rt). When W=10 g, its instantaneous growth rate is 2 g/day. What is r at this time?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "5 per day",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "20 per day",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "2 per day",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "0.2 per day",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Differentiation gives dW/dt=rW. Substitute 2 g/day divided by 10 g to obtain 0.2 per day. A constant-r exponential describes the exponential phase, not the entire sigmoid trajectory.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "369d4ab3a74db00cfa26ade75aa46d397645aa781091d49fd9d681b4c9715eb7",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "b5ca99d7b8b699840a709170d0d77ef3de1c1f185f6bb55df5a56958b2f776ea"
+  },
+  {
+    "QuestionID": "q_pg_plas_1",
+    "OriginalQuestionID": "q_pg_plas_1",
+    "ConceptID": "c_differentiation_plasticity",
+    "OriginalConceptID": "c_differentiation_plasticity",
+    "ChapterID": "chap_plant_growth",
+    "QuestionType": "mcq",
+    "Prompt": "Clonal plants of amphibious Ranunculus trichophyllus produce contrasting leaf shapes when some shoots develop submerged and others in air, with developmental stage matched. Which interpretation is best supported?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "The leaf-form difference must result from a new mutation in every submerged shoot.",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "The two groups necessarily belong to separate species.",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Leaf shape is completely independent of the growth environment.",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "The same genotype shows environmentally responsive developmental plasticity.",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Under the matched-stage, genetically clonal comparison, the systematic response to air versus water supports environment-dependent heterophylly. This is phenotypic plasticity; the observation alone does not establish heritable mutation or speciation.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "192a51b371900c2a09327c5117ee40e6209c6e7d214bc92fda8aec1eb4d0390e",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "7597979e51e4492c5ddeb5b2df36d2bf8e2e03eb72f16b71df72cff0abf36131"
+  }
+]

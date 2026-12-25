@@ -1,0 +1,122 @@
+[
+  {
+    "AssessmentID": "asmt_anatomy_core",
+    "Subject": "subj_bio",
+    "Requested": 15,
+    "ScopeAdjustedOriginalCount": 5,
+    "AcceptedMinimumTechnicalShortfall": 10,
+    "HypotheticalNotApprovedShortfall": 13,
+    "Disposition": "HOLD_INSUFFICIENT_TECHNICAL_POOL",
+    "DraftedIn7A": 0,
+    "CapacityCredit": 0,
+    "TechnicalShortfallAfterDraftingNoCredit": 10
+  },
+  {
+    "AssessmentID": "asmt_biomolecules_core",
+    "Subject": "subj_bio",
+    "Requested": 15,
+    "ScopeAdjustedOriginalCount": 5,
+    "AcceptedMinimumTechnicalShortfall": 10,
+    "HypotheticalNotApprovedShortfall": 11,
+    "Disposition": "HOLD_INSUFFICIENT_TECHNICAL_POOL",
+    "DraftedIn7A": 0,
+    "CapacityCredit": 0,
+    "TechnicalShortfallAfterDraftingNoCredit": 10
+  },
+  {
+    "AssessmentID": "asmt_breathing_core",
+    "Subject": "subj_bio",
+    "Requested": 15,
+    "ScopeAdjustedOriginalCount": 5,
+    "AcceptedMinimumTechnicalShortfall": 10,
+    "HypotheticalNotApprovedShortfall": 10,
+    "Disposition": "HOLD_INSUFFICIENT_TECHNICAL_POOL",
+    "DraftedIn7A": 0,
+    "CapacityCredit": 0,
+    "TechnicalShortfallAfterDraftingNoCredit": 10
+  },
+  {
+    "AssessmentID": "asmt_cell_cycle_core",
+    "Subject": "subj_bio",
+    "Requested": 15,
+    "ScopeAdjustedOriginalCount": 5,
+    "AcceptedMinimumTechnicalShortfall": 10,
+    "HypotheticalNotApprovedShortfall": 10,
+    "Disposition": "HOLD_INSUFFICIENT_TECHNICAL_POOL",
+    "DraftedIn7A": 0,
+    "CapacityCredit": 0,
+    "TechnicalShortfallAfterDraftingNoCredit": 10
+  },
+  {
+    "AssessmentID": "asmt_excretion_core",
+    "Subject": "subj_bio",
+    "Requested": 15,
+    "ScopeAdjustedOriginalCount": 5,
+    "AcceptedMinimumTechnicalShortfall": 10,
+    "HypotheticalNotApprovedShortfall": 10,
+    "Disposition": "HOLD_INSUFFICIENT_TECHNICAL_POOL",
+    "DraftedIn7A": 0,
+    "CapacityCredit": 0,
+    "TechnicalShortfallAfterDraftingNoCredit": 10
+  },
+  {
+    "AssessmentID": "asmt_human_health_core",
+    "Subject": "subj_bio",
+    "Requested": 15,
+    "ScopeAdjustedOriginalCount": 9,
+    "AcceptedMinimumTechnicalShortfall": 6,
+    "HypotheticalNotApprovedShortfall": 7,
+    "Disposition": "HOLD_INSUFFICIENT_TECHNICAL_POOL",
+    "DraftedIn7A": 0,
+    "CapacityCredit": 0,
+    "TechnicalShortfallAfterDraftingNoCredit": 6
+  },
+  {
+    "AssessmentID": "asmt_microbes_core",
+    "Subject": "subj_bio",
+    "Requested": 15,
+    "ScopeAdjustedOriginalCount": 5,
+    "AcceptedMinimumTechnicalShortfall": 10,
+    "HypotheticalNotApprovedShortfall": 11,
+    "Disposition": "HOLD_INSUFFICIENT_TECHNICAL_POOL",
+    "DraftedIn7A": 0,
+    "CapacityCredit": 0,
+    "TechnicalShortfallAfterDraftingNoCredit": 10
+  },
+  {
+    "AssessmentID": "asmt_plant_kingdom_core",
+    "Subject": "subj_bio",
+    "Requested": 15,
+    "ScopeAdjustedOriginalCount": 5,
+    "AcceptedMinimumTechnicalShortfall": 10,
+    "HypotheticalNotApprovedShortfall": 11,
+    "Disposition": "HOLD_INSUFFICIENT_TECHNICAL_POOL",
+    "DraftedIn7A": 0,
+    "CapacityCredit": 0,
+    "TechnicalShortfallAfterDraftingNoCredit": 10
+  },
+  {
+    "AssessmentID": "asmt_reproductive_health_core",
+    "Subject": "subj_bio",
+    "Requested": 15,
+    "ScopeAdjustedOriginalCount": 5,
+    "AcceptedMinimumTechnicalShortfall": 10,
+    "HypotheticalNotApprovedShortfall": 10,
+    "Disposition": "HOLD_INSUFFICIENT_TECHNICAL_POOL",
+    "DraftedIn7A": 0,
+    "CapacityCredit": 0,
+    "TechnicalShortfallAfterDraftingNoCredit": 10
+  },
+  {
+    "AssessmentID": "test_chem_batch2_grand_assessment",
+    "Subject": "subj_chem",
+    "Requested": 25,
+    "ScopeAdjustedOriginalCount": 20,
+    "AcceptedMinimumTechnicalShortfall": 5,
+    "HypotheticalNotApprovedShortfall": 11,
+    "Disposition": "HOLD_EXACT_BATCH_CAPACITY",
+    "DraftedIn7A": 5,
+    "CapacityCredit": 0,
+    "TechnicalShortfallAfterDraftingNoCredit": 5
+  }
+]

@@ -1,0 +1,213 @@
+package com.example.data.auth
+
+import android.content.Context
+import com.google.firebase.auth.FirebaseAuth
+import com.google.firebase.auth.GoogleAuthProvider
+import kotlinx.coroutines.CancellationException
+import com.google.firebase.auth.FirebaseAuthInvalidCredentialsException
+import com.google.firebase.auth.FirebaseAuthInvalidUserException
+import com.google.firebase.auth.FirebaseAuthUserCollisionException
+import com.google.firebase.auth.UserProfileChangeRequest
+import kotlinx.coroutines.suspendCancellableCoroutine
+import com.google.android.gms.tasks.Task
+import kotlin.coroutines.resume
+import kotlin.coroutines.resumeWithException
+import java.util.UUID
+
+/**
+ * Firebase email/password authentication adapter.
+ * Firebase ID tokens are short-lived and are refreshed through FirebaseAuth.
+ */
+class FirebaseAuthAdapter(
+    private val context: Context
+) : AuthenticationProvider {
+
+    private val auth: FirebaseAuth
+        get() = FirebaseAuth.getInstance()
+
+    override val providerType: AuthProviderType = AuthProviderType.FIREBASE_AUTH
+
+    fun isProviderConfigured(): Boolean = try {
+        auth.app != null
+    } catch (_: Exception) {
+        false
+    }
+
+    suspend fun registerWithEmailPassword(
+        email: String,
+        password: String,
+        displayName: String
+    ): AuthResult {
+        return try {
+        val result = awaitTask(auth.createUserWithEmailAndPassword(email.trim(), password))
+        val user = result.user ?: return providerError(
+            AuthErrorType.MALFORMED_PROVIDER_RESPONSE,
+            "Firebase did not return a student account."
+        )
+        val cleanName = displayName.trim()
+        if (cleanName.isNotEmpty()) {
+            awaitTask(user.updateProfile(
+                UserProfileChangeRequest.Builder().setDisplayName(cleanName).build()
+            ))
+        }
+        buildSuccess(user.uid, user.email, user.displayName ?: cleanName)
+        } catch (e: Exception) {
+            mapError(e, registration = true)
+        }
+    }
+
+    suspend fun signInWithEmailPassword(email: String, password: String): AuthResult {
+        return try {
+        val result = awaitTask(auth.signInWithEmailAndPassword(email.trim(), password))
+        val user = result.user ?: return providerError(
+            AuthErrorType.MALFORMED_PROVIDER_RESPONSE,
+            "Firebase did not return a student account."
+        )
+        buildSuccess(user.uid, user.email, user.displayName)
+        } catch (e: Exception) {
+            mapError(e, registration = false)
+        }
+    }
+
+    suspend fun signInWithGoogle(idToken: String): AuthResult = try {
+        val result = awaitTask(auth.signInWithCredential(GoogleAuthProvider.getCredential(idToken, null)))
+        val user = result.user
+        if (user == null) {
+            providerError(AuthErrorType.MALFORMED_PROVIDER_RESPONSE, "Firebase did not return a student account.")
+        } else {
+            buildSuccess(user.uid, user.email, user.displayName)
+        }
+    } catch (e: CancellationException) {
+        throw e
+    } catch (_: FirebaseAuthUserCollisionException) {
+        providerError(
+            AuthErrorType.ACCOUNT_UNAVAILABLE,
+            "Sign in with your existing PREPVIA password, then use Link Google account in Profile."
+        )
+    } catch (e: Exception) {
+        mapError(e, registration = false)
+    }
+
+    suspend fun linkGoogleAccount(idToken: String, expectedUid: String): Boolean {
+        val user = auth.currentUser ?: return false
+        if (user.uid != expectedUid) return false
+        val result = awaitTask(user.linkWithCredential(GoogleAuthProvider.getCredential(idToken, null)))
+        return result.user?.uid == expectedUid
+    }
+
+    private suspend fun buildSuccess(uid: String, email: String?, displayName: String?): AuthResult {
+        val user = auth.currentUser
+            ?: return providerError(AuthErrorType.MALFORMED_PROVIDER_RESPONSE, "The Firebase account is unavailable.")
+        val tokenResult = awaitTask(user.getIdToken(true))
+        val token = tokenResult.token
+            ?: return providerError(AuthErrorType.MALFORMED_PROVIDER_RESPONSE, "Firebase did not return a sign-in token.")
+        val now = System.currentTimeMillis()
+        val identity = UserIdentity(
+            userId = uid,
+            provider = AuthProviderType.FIREBASE_AUTH,
+            email = email,
+            displayName = displayName,
+            lastAuthenticatedAt = now,
+            signedInWithGoogle = tokenResult.signInProvider == GoogleAuthProvider.PROVIDER_ID
+        )
+        val session = UserSession(
+            sessionId = UUID.randomUUID().toString(),
+            userId = uid,
+            accessToken = token,
+            tokenExpiresAt = now + 55L * 60L * 1000L,
+            refreshToken = null,
+            issuedAt = now
+        )
+        return AuthResult.Success(identity, session)
+    }
+
+    suspend fun sendPasswordResetEmail(email: String): Result<Unit> {
+        return try {
+            awaitTask(auth.sendPasswordResetEmail(email.trim()))
+            Result.success(Unit)
+        } catch (e: FirebaseAuthInvalidUserException) {
+            // Avoid revealing whether an account exists.
+            Result.success(Unit)
+        } catch (e: Exception) {
+            Result.failure(e)
+        }
+    }
+
+    override suspend fun signInWithToken(token: String): AuthResult =
+        providerError(AuthErrorType.PROVIDER_UNAVAILABLE, "Use your PREPVIA email and password to sign in.")
+
+    override suspend fun signInDevelopment(
+        userId: String,
+        displayName: String,
+        email: String?
+    ): AuthResult = providerError(
+        AuthErrorType.PROVIDER_UNAVAILABLE,
+        "Development sign-in is disabled. Register or sign in with a Firebase account."
+    )
+
+    override suspend fun refreshSession(currentSession: UserSession): AuthResult {
+        return try {
+        val user = auth.currentUser
+            ?: return providerError(AuthErrorType.SESSION_EXPIRED, "Please sign in again.")
+        if (user.uid != currentSession.userId) {
+            return providerError(AuthErrorType.SESSION_REVOKED, "The active account has changed. Please sign in again.")
+        }
+        buildSuccess(user.uid, user.email, user.displayName)
+        } catch (e: Exception) {
+            mapError(e, registration = false)
+        }
+    }
+
+    override suspend fun validateSession(session: UserSession): Boolean {
+        val user = try { auth.currentUser } catch (_: Exception) { null }
+        return user != null && user.uid == session.userId && !session.isExpired
+    }
+
+    override suspend fun signOut(session: UserSession) {
+        try { auth.signOut() } catch (_: Exception) { /* local service clears its saved session */ }
+    }
+
+    private fun providerError(type: AuthErrorType, message: String) =
+        AuthResult.Error(AuthError(type = type, userMessage = message))
+
+    private fun mapError(error: Exception, registration: Boolean): AuthResult {
+        val root = generateSequence(error as Throwable?) { it.cause }.last()
+        val type = when {
+            error is FirebaseAuthUserCollisionException ->
+                AuthErrorType.ACCOUNT_UNAVAILABLE
+            error is FirebaseAuthInvalidCredentialsException ||
+                error is FirebaseAuthInvalidUserException ->
+                AuthErrorType.INVALID_CREDENTIALS
+            error.message?.contains("network", ignoreCase = true) == true ->
+                AuthErrorType.NETWORK_UNAVAILABLE
+            error.message?.contains("too many", ignoreCase = true) == true ->
+                AuthErrorType.RATE_LIMITED
+            else -> AuthErrorType.UNKNOWN
+        }
+        val message = when (type) {
+            AuthErrorType.ACCOUNT_UNAVAILABLE -> "An account already exists with this email. Please sign in instead."
+            AuthErrorType.INVALID_CREDENTIALS -> if (registration)
+                "The email or password is invalid. Use a valid email and a password of at least 6 characters."
+                else "Email or password is incorrect."
+            AuthErrorType.NETWORK_UNAVAILABLE -> "Network unavailable. Check your internet connection and try again."
+            AuthErrorType.RATE_LIMITED -> "Too many attempts. Please wait and try again later."
+            else -> "Authentication could not be completed. Please check your details and try again."
+        }
+        return AuthResult.Error(AuthError(type = type, userMessage = message, cause = root))
+    }
+
+    private suspend fun <T> awaitTask(task: Task<T>): T =
+        suspendCancellableCoroutine { continuation ->
+            task.addOnCompleteListener { completed ->
+                if (!continuation.isActive) return@addOnCompleteListener
+                if (completed.isSuccessful) {
+                    @Suppress("UNCHECKED_CAST")
+                    continuation.resume(completed.result as T)
+                } else {
+                    continuation.resumeWithException(
+                        completed.exception ?: IllegalStateException("Firebase task failed.")
+                    )
+                }
+            }
+        }
+}

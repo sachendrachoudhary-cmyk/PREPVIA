@@ -1,0 +1,11 @@
+﻿AssessmentID,Subject,Requested,ScopeAdjustedOriginalCount,AcceptedMinimumTechnicalShortfall,Prior7ADrafted,Prior7BDrafted,Prior7CDrafted,Prior7DDrafted,CumulativeDrafted,BaselineDraftSlotsNotYetAuthored,TechnicalShortfallStillOpenNoCredit,DraftCapacityCredited,RefinedDisposition,PriorHypotheticalShortfallNotApproved,Prior7EDrafted,New7FDrafted
+asmt_anatomy_core,subj_bio,15,5,10,0,10,0,0,10,0,10,0,HOLD_INSUFFICIENT_TECHNICAL_POOL,13,0,0
+asmt_biomolecules_core,subj_bio,15,5,10,0,10,0,0,10,0,10,0,HOLD_INSUFFICIENT_TECHNICAL_POOL,11,0,0
+asmt_breathing_core,subj_bio,15,5,10,0,0,10,0,10,0,10,0,HOLD_INSUFFICIENT_TECHNICAL_POOL,10,0,0
+asmt_cell_cycle_core,subj_bio,15,5,10,0,0,10,0,10,0,10,0,HOLD_INSUFFICIENT_TECHNICAL_POOL,10,0,0
+asmt_excretion_core,subj_bio,15,5,10,0,0,0,10,10,0,10,0,HOLD_INSUFFICIENT_TECHNICAL_POOL,10,0,0
+asmt_human_health_core,subj_bio,15,9,6,0,0,0,6,6,0,6,0,HOLD_INSUFFICIENT_TECHNICAL_POOL,7,0,0
+asmt_microbes_core,subj_bio,15,5,10,0,0,0,0,10,0,10,0,HOLD_INSUFFICIENT_TECHNICAL_POOL,11,10,0
+asmt_plant_kingdom_core,subj_bio,15,5,10,0,0,0,0,10,0,10,0,HOLD_INSUFFICIENT_TECHNICAL_POOL,11,10,0
+asmt_reproductive_health_core,subj_bio,15,5,10,0,0,0,0,10,0,10,0,HOLD_INSUFFICIENT_TECHNICAL_POOL,10,0,10
+test_chem_batch2_grand_assessment,subj_chem,25,20,5,5,0,0,0,5,0,5,0,HOLD_EXACT_BATCH_CAPACITY,11,0,0

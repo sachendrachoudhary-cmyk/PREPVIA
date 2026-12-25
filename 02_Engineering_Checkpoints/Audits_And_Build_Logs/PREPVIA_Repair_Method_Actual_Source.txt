@@ -1,0 +1,125 @@
+ 237:     private suspend fun ensureAssessmentQuestionLinks(
+ 238:         definitions: List<AssessmentDefinitionEntity>
+ 239:     ) {
+ 240:         for (definition in definitions) {
+ 241:             val existingDefinition =
+ 242:                 db.assessmentDao().getAssessmentById(definition.id)
+ 243: 
+ 244:             val effectiveDefinition = existingDefinition ?: definition
+ 245: 
+ 246:             if (existingDefinition == null) {
+ 247:                 db.assessmentDao().insertAssessment(definition)
+ 248:             }
+ 249: 
+ 250:             // Preserve existing links and learner data.
+ 251:             val linksBeforeRepair =
+ 252:                 db.assessmentDao().getQuestionsForAssessment(effectiveDefinition.id)
+ 253:             if (effectiveDefinition.id == "asmt_jee_math_algebra_diagnostic") {
+ 254:                 android.util.Log.i(
+ 255:                     "PREPVIA_InitTrace",
+ 256:                     "Target assessment found; existingLinks=${linksBeforeRepair.size}, " +
+ 257:                         "storedQuestionCount=${effectiveDefinition.questionCount}, " +
+ 258:                         "chapter=${effectiveDefinition.chapterId}"
+ 259:                 )
+ 260:             }
+ 261:             if (linksBeforeRepair.isNotEmpty()) {
+ 262:                 continue
+ 263:             }
+ 264: 
+ 265:             val selectionMode = runCatching {
+ 266:                 AssessmentSelectionMode.valueOf(effectiveDefinition.selectionMode)
+ 267:             }.getOrDefault(AssessmentSelectionMode.CURRICULUM)
+ 268: 
+ 269:             var selected = assessmentQuestionSelectionService.selectQuestions(
+ 270:                 selectionMode = selectionMode,
+ 271:                 subjectId = effectiveDefinition.subjectId,
+ 272:                 chapterId = effectiveDefinition.chapterId,
+ 273:                 conceptId = effectiveDefinition.conceptId,
+ 274:                 targetCount = effectiveDefinition.questionCount
+ 275:             )
+ 276:             if (effectiveDefinition.id == "asmt_jee_math_algebra_diagnostic") {
+ 277:                 android.util.Log.i(
+ 278:                     "PREPVIA_InitTrace",
+ 279:                     "Target selector result: count=${selected.size}, mode=$selectionMode"
+ 280:                 )
+ 281:             }
+ 282: 
+ 283:             // Fallback: select published questions from the assessment's chapter
+ 284:             // if the normal selector returns no questions.
+ 285:             if (
+ 286:                 selected.isEmpty() &&
+ 287:                 selectionMode == AssessmentSelectionMode.CURRICULUM &&
+ 288:                 !effectiveDefinition.chapterId.isNullOrBlank()
+ 289:             ) {
+ 290:                 val chapterConceptIds = db.conceptDao()
+ 291:                     .getAllConceptsSync()
+ 292:                     .filter { it.chapterId == effectiveDefinition.chapterId }
+ 293:                     .map { it.id }
+ 294:                     .toSet()
+ 295: 
+ 296:                 selected = db.questionDao()
+ 297:                     .getAllQuestionsSync()
+ 298:                     .filter { question ->
+ 299:                         question.conceptId in chapterConceptIds &&
+ 300:                             question.status.equals("published", ignoreCase = true) &&
+ 301:                             (
+ 302:                                 effectiveDefinition.conceptId.isNullOrBlank() ||
+ 303:                                     question.conceptId == effectiveDefinition.conceptId
+ 304:                             )
+ 305:                     }
+ 306:                     .distinctBy { it.id }
+ 307:                     .take(effectiveDefinition.questionCount)
+ 308:             }
+ 309: 
+ 310:             if (selected.isEmpty()) {
+ 311:                 android.util.Log.w(
+ 312:                     "PREPVIA_AssessmentRepair",
+ 313:                     "No eligible questions found for assessment ${effectiveDefinition.id}, " +
+ 314:                         "chapter=${effectiveDefinition.chapterId}, " +
+ 315:                         "subject=${effectiveDefinition.subjectId}"
+ 316:                 )
+ 317:                 continue
+ 318:             }
+ 319: 
+ 320:             val links = selected.mapIndexed { index, question ->
+ 321:                 AssessmentQuestionEntity(
+ 322:                     assessmentId = effectiveDefinition.id,
+ 323:                     questionId = question.id,
+ 324:                     orderIndex = index + 1,
+ 325:                     marks = effectiveDefinition.marksPerQuestion,
+ 326:                     negativeMarks = effectiveDefinition.negativeMarks,
+ 327:                     conceptId = question.conceptId
+ 328:                 )
+ 329:             }
+ 330: 	
+ 331: 
+ 332:             val count = links.size
+ 333: 
+ 334:             // Update the parent definition before creating its child links.
+ 335:             // REPLACE can delete the existing parent row and cascade-delete child links.
+ 336:             db.assessmentDao().insertAssessment(
+ 337:                 effectiveDefinition.copy(
+ 338:                     questionCount = count,
+ 339:                     maximumMarks = count * effectiveDefinition.marksPerQuestion
+ 340:                 )
+ 341:             )
+ 342: 
+ 343:             if (effectiveDefinition.id == "asmt_jee_math_algebra_diagnostic") {
+ 344:                 android.util.Log.i(
+ 345:                     "PREPVIA_InitTrace",
+ 346:                     "Inserting target assessment links: count=${links.size}, " +
+ 347:                         "questionIds=${links.joinToString { it.questionId }}"
+ 348:                 )
+ 349:             }
+ 350: 
+ 351:             db.assessmentDao().insertAssessmentQuestions(links)
+ 352: 
+ 353:             if (effectiveDefinition.id == "asmt_jee_math_algebra_diagnostic") {
+ 354:                 val persistedCount =
+ 355:                     db.assessmentDao().getQuestionsForAssessment(effectiveDefinition.id).size
+ 356:                 android.util.Log.i(
+ 357:                     "PREPVIA_InitTrace",
+ 358:                     "Target assessment links verified after insertion; persistedLinks=$persistedCount"
+ 359:                 )
+ 360:             }
+ 361:         }

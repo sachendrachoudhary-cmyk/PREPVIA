@@ -1,0 +1,272 @@
+[
+  {
+    "QuestionID": "q_prepvia_3d8c7f_bio_rh_001",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.181818,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_biotech_bio_2",
+        "Prompt": "Which of the following processes is NOT a component of Downstream Processing in biotechnology?"
+      },
+      {
+        "LexicalTokenJaccard": 0.181818,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/BiotechPilotData.kt:858",
+        "Prompt": "Which of the following processes is NOT a component of Downstream Processing in biotechnology?"
+      },
+      {
+        "LexicalTokenJaccard": 0.179487,
+        "SourceType": "7C_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7c_bio_breath_009",
+        "Prompt": "In a simplified account of neural breathing control, a signal from the pneumotaxic centre limits the duration of inspiration. Where is this centre located?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_repro_1 copper ion action, assesses mechanical separation.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7f_bio_rh_002",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.190476,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_morph_flow_1_replacement_draft_r1",
+        "Prompt": "A longitudinal section through a fertile central disc floret of sunflower shows the corolla and stamens inserted above the ovary. What is the ovary position in this floret?"
+      },
+      {
+        "LexicalTokenJaccard": 0.18,
+        "SourceType": "7D_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7d_bio_excr_008",
+        "Prompt": "A model of the inner renal medulla retains normal salt transport but reduces the contribution of urea to its interstitial solute pool. Other factors are kept equal. Which property is expected to decrease most directly?"
+      },
+      {
+        "LexicalTokenJaccard": 0.177778,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_biotech_vec_5",
+        "Prompt": "A diagram shows a plasmid that contains a selectable marker and a transcription promoter but lacks a compatible replication-origin region. Which ability is directly affected by absence of the origin?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_repro_1 chemical sperm inhibition and rh_001 reversible barrier, evaluates duct transport without procedural instructions.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7f_bio_rh_003",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.211538,
+        "SourceType": "7D_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7d_bio_excr_009",
+        "Prompt": "In two idealised models of the same kidney, the medullary gradient and filtered load are identical. In model P, the collecting duct responds normally to increased ADH; model Q lacks that increase in ADH action. Which change is expected in P relative to Q?"
+      },
+      {
+        "LexicalTokenJaccard": 0.145833,
+        "SourceType": "7F_SIBLING",
+        "Locator": "q_prepvia_3d8c7f_bio_rh_001",
+        "Prompt": "In a classroom model of birth control, a thin physical partition prevents sperm from reaching the ovum while ovarian activity is unchanged. Which contraceptive principle does the model illustrate?"
+      },
+      {
+        "LexicalTokenJaccard": 0.137931,
+        "SourceType": "7A_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7a_chem_goc_001",
+        "Prompt": "In an idealised electron-accounting model, a C−Br bond in bromoethane is broken and both electrons of that bonding pair are assigned to bromine. Immediately after cleavage, before any further reaction, which fragments and cleavage type does the model represent?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike rh_001 mechanical barrier, rh_002 duct interruption and q_repro_1 copper action, evaluates endocrine feedback.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7f_bio_rh_004",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.191489,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_b2_rnai_1",
+        "Prompt": "A team wants tobacco root cells to express complementary RNAs derived from a nematode target sequence. Which DNA-delivery method is appropriate for the plant transformation step in the textbook RNAi example?"
+      },
+      {
+        "LexicalTokenJaccard": 0.181818,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_biotech_bio_2",
+        "Prompt": "Which of the following processes is NOT a component of Downstream Processing in biotechnology?"
+      },
+      {
+        "LexicalTokenJaccard": 0.181818,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/BiotechPilotData.kt:858",
+        "Prompt": "Which of the following processes is NOT a component of Downstream Processing in biotechnology?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_repro_2 MTP definition and legal-hold issue, tests biological sample identity; no legal or procedural recommendation.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7f_bio_rh_005",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.222222,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_repro_3",
+        "Prompt": "Which of the following sets of Sexually Transmitted Infections are completely INCURABLE?"
+      },
+      {
+        "LexicalTokenJaccard": 0.222222,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/ReproductiveHealthChapterData.kt:421",
+        "Prompt": "Which of the following sets of Sexually Transmitted Infections are completely INCURABLE?"
+      },
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "7F_SIBLING",
+        "Locator": "q_prepvia_3d8c7f_bio_rh_006",
+        "Prompt": "A hypothetical textbook model shows an infection-related inflammatory process damaging reproductive tissues over time. Which possible consequence best explains why reproductive health programmes address sexually transmitted infections?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_repro_3 viral persistence or other pathogen-identification items, assesses asymptomatic infection.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7f_bio_rh_006",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "7F_SIBLING",
+        "Locator": "q_prepvia_3d8c7f_bio_rh_005",
+        "Prompt": "An educational poster claims that every sexually transmitted infection produces immediately noticeable symptoms. Which correction best reflects the biology of these infections?"
+      },
+      {
+        "LexicalTokenJaccard": 0.122449,
+        "SourceType": "7E_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7e_bio_micro_004",
+        "Prompt": "An archived classroom illustration shows a colony of Penicillium surrounded by an area in which nearby bacterial growth is inhibited. Which category of microbial product best explains the inhibition in the classic example?"
+      },
+      {
+        "LexicalTokenJaccard": 0.117647,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_repro_3",
+        "Prompt": "Which of the following sets of Sexually Transmitted Infections are completely INCURABLE?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike rh_005 symptom visibility and q_repro_3 persistence, tests downstream reproductive consequences.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7f_bio_rh_007",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.234043,
+        "SourceType": "7F_SIBLING",
+        "Locator": "q_prepvia_3d8c7f_bio_rh_008",
+        "Prompt": "A diagram comparing two textbook assisted-reproduction concepts shows a donor ovum transferred before fertilisation and a laboratory-formed zygote transferred after fertilisation. Which pair of labels correctly identifies the two transfers in that order?"
+      },
+      {
+        "LexicalTokenJaccard": 0.176471,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_srp_embryo_sac_filiform",
+        "Prompt": "What is the function of the filiform apparatus in an angiospermic embryo sac?"
+      },
+      {
+        "LexicalTokenJaccard": 0.176471,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/BenchmarkChapterData.kt:398",
+        "Prompt": "What is the function of the filiform apparatus in an angiospermic embryo sac?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_repro_4 embryo placement in uterus, tests location of fertilisation rather than transfer destination.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7f_bio_rh_008",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.234043,
+        "SourceType": "7F_SIBLING",
+        "Locator": "q_prepvia_3d8c7f_bio_rh_007",
+        "Prompt": "An assisted-reproduction flowchart has separate boxes for collection of gametes, formation of the zygote in a laboratory environment and later embryo transfer. What identifies the fertilisation step as IVF?"
+      },
+      {
+        "LexicalTokenJaccard": 0.177778,
+        "SourceType": "7E_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7e_bio_plant_007",
+        "Prompt": "A diagram of a typical homosporous fern shows a small independent green gametophyte bearing sex organs after the spore germinates. Which term identifies this structure?"
+      },
+      {
+        "LexicalTokenJaccard": 0.175439,
+        "SourceType": "7A_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7a_chem_goc_001",
+        "Prompt": "In an idealised electron-accounting model, a C−Br bond in bromoethane is broken and both electrons of that bonding pair are assigned to bromine. Immediately after cleavage, before any further reaction, which fragments and cleavage type does the model represent?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_repro_4 transfer destination and rh_007 fertilisation location, tests the transferred material, with no embryo cell-number cut-offs or procedure guidance.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7f_bio_rh_009",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.162791,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_breath_5",
+        "Prompt": "Which respiratory disorder is characterized by damage and breakdown of alveolar walls leading to a significant reduction in respiratory surface area, primarily caused by cigarette smoking?"
+      },
+      {
+        "LexicalTokenJaccard": 0.162791,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/BreathingChapterData.kt:421",
+        "Prompt": "Which respiratory disorder is characterized by damage and breakdown of alveolar walls leading to a significant reduction in respiratory surface area, primarily caused by cigarette smoking?"
+      },
+      {
+        "LexicalTokenJaccard": 0.16,
+        "SourceType": "7F_SIBLING",
+        "Locator": "q_prepvia_3d8c7f_bio_rh_010",
+        "Prompt": "A community reproductive-health programme is being represented in a classroom chart. One column lists accurate age-appropriate education and counselling, and another lists access to qualified health services. What is the best interpretation of the combined columns?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_repro_4 transfer terminology and rh_007/rh_008 ART mechanics, assesses diversity of infertility factors.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7f_bio_rh_010",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_chem_hydro_1",
+        "Prompt": "In the nitration of benzene using a mixture of concentrated HNO3 and concentrated H2SO4, what is the role of Nitric Acid (HNO3)?"
+      },
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/ChemistryHydrocarbonsChapterData.kt:388",
+        "Prompt": "In the nitration of benzene using a mixture of concentrated HNO3 and concentrated H2SO4, what is the role of Nitric Acid (HNO3)?"
+      },
+      {
+        "LexicalTokenJaccard": 0.16,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_hh_malaria_hemozoin_paroxysm_replacement_draft_r1",
+        "Prompt": "In a classroom model of the malaria life cycle, synchronized rupture of infected red blood cells releases merozoites and parasite products. What best explains associated fever and chills?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_repro_5 demographic-rate change, tests the educational and service objectives of reproductive health programmes.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "PreparationOnly": true,
+  "PythonSyntaxChecked": 2,
+  "IndependentStaticEvidenceRegenerationByteIdentical": 6,
+  "ManifestPositiveCheck": true,
+  "ManifestNegativeCasesRejected": [
+    "tampered_artifact",
+    "unexpected_extra_file",
+    "wrong_manifest_hash"
+  ],
+  "SourceHashesBeforeAndAfter": 473,
+  "OwnerWindowsVerificationExecuted": false,
+  "InstalledER2RawXMLReparsedInPreparation": false,
+  "AndroidTestsExecuted": 0,
+  "PermanentRuntimeImplementation": false,
+  "Limit": "Windows PowerShell and owner-local receipt/ER2 raw evidence chain must be verified by owner; manifest tests are tooling checks only, not the 45 proposed engineering tests."
+}

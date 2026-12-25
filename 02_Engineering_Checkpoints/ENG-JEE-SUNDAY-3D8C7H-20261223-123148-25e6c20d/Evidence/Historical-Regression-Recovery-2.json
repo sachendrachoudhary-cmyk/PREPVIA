@@ -1,0 +1,42 @@
+[
+  {
+    "FailureID": "com.example.Phase4AChemistryContentAuditTest::test09_chemistry_assessment_core_integration_audit",
+    "HistoricalStatus": "FAIL_UNRESOLVED_NOT_WAIVED",
+    "HistoricalReceiptSHA256": "0891B3FE76FDD3E7F8197F75E293D0B8912A7B02A6418F7E0F11CC95BEC2FBF3",
+    "HistoricalCSV_SHA256": "87BA5A46C33291B5455FA650F1DE08F1946C08101AE7500969935EADA0CDB873",
+    "LocalHistoricalXMLPath": "ENG-JEE-SUNDAY-3D8C2-20261221-181157-796f0646/Candidate/app/build/test-results/testDebugUnitTest/TEST-com.example.Phase4AChemistryContentAuditTest.xml",
+    "LocalHistoricalXML_SHA256": "BD869EFA027812D03161DFB269FB931EB970ED0B8938BE8446BD14565D1977A7",
+    "XMLBindingLimit": "Pinned local readback, not a new accepted regressor receipt or fresh run",
+    "AssertionAtFailure": "Must contain 18 pre-configured Chemistry assessments (15 Chapter Tests + 3 Grand Subject Tests) expected:<18> but was:<0>",
+    "TestSourcePath": "app/src/test/java/com/example/Phase4AChemistryContentAuditTest.kt",
+    "TestSourceSHA256": "F4476E3F92BF782AEFE3FDA8B3EA80ACD39DC3F10F175F4D5CE708C30A1F3E58",
+    "AssertionLine": 380,
+    "AssertionSourceText": "assertEquals(\"Must contain 18 pre-configured Chemistry assessments (15 Chapter Tests + 3 Grand Subject Tests)\", 18, assessments.size)",
+    "RecoveryInvestigation": "Trace NEET Chemistry seed/publication filters, chapter route exclusion, DAO and fixture setup separately; compare all 18 static definitions to authorized eligible pool and published fixture state. Inspect exact links/counts/marks, exam and publication conditions. Do not publish held definitions to satisfy the count. States of Matter route hold requires explicit disposition.",
+    "ClosureEvidence": "Separate authorization; reproduce failure on clean disposable candidate, isolate root cause, approve contract-preserving delta, run unchanged named assertion and full suite with all expected IDs, zero unexpected failures/skips, retain mapping/rights/eligibility holds until separately cleared.",
+    "RootCauseConfirmed": false,
+    "FreshTestExecuted": false,
+    "Waived": false,
+    "Resolved": false
+  },
+  {
+    "FailureID": "com.example.Phase6A5ProductionAISecurityValidationTest::test14_existingAssessmentEngineUntouched",
+    "HistoricalStatus": "FAIL_UNRESOLVED_NOT_WAIVED",
+    "HistoricalReceiptSHA256": "0891B3FE76FDD3E7F8197F75E293D0B8912A7B02A6418F7E0F11CC95BEC2FBF3",
+    "HistoricalCSV_SHA256": "87BA5A46C33291B5455FA650F1DE08F1946C08101AE7500969935EADA0CDB873",
+    "LocalHistoricalXMLPath": "ENG-JEE-SUNDAY-3D8C2-20261221-181157-796f0646/Candidate/app/build/test-results/testDebugUnitTest/TEST-com.example.Phase6A5ProductionAISecurityValidationTest.xml",
+    "LocalHistoricalXML_SHA256": "B78E7555B7278FC5AE793DBB5FAAC6F082C1C93FC2B9D894AEFC6F8BF8F6F935",
+    "XMLBindingLimit": "Pinned local readback, not a new accepted regressor receipt or fresh run",
+    "AssertionAtFailure": "Biology assessments must be present",
+    "TestSourcePath": "app/src/test/java/com/example/Phase6A5ProductionAISecurityValidationTest.kt",
+    "TestSourceSHA256": "34C53847DA998E5FB8A85DA27C24630A4ADC93C556BB2FEC1441D534589736B9",
+    "AssertionLine": 440,
+    "AssertionSourceText": "assertTrue(\"Biology assessments must be present\", biologyExams.isNotEmpty())",
+    "RecoveryInvestigation": "Trace Biology subject ID, mapping, seed and publication filter versus DAO readiness contract. Compare pristine and isolated authorized fixture; verify real eligible Biology definitions and NEET-only isolation. Do not create artificial live published rows or weaken the assertion.",
+    "ClosureEvidence": "Separate authorization; reproduce failure on clean disposable candidate, isolate root cause, approve contract-preserving delta, run unchanged named assertion and full suite with all expected IDs, zero unexpected failures/skips, retain mapping/rights/eligibility holds until separately cleared.",
+    "RootCauseConfirmed": false,
+    "FreshTestExecuted": false,
+    "Waived": false,
+    "Resolved": false
+  }
+]

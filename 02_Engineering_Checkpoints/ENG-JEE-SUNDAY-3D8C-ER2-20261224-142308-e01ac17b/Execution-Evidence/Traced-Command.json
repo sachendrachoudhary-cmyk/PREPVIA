@@ -1,0 +1,29 @@
+{
+  "Gradle": "C:\\Users\\S.Choudhary\\AppData\\Local\\PREPVIA-C8-Restore-8d464dc4d86f\\gradle-home\\wrapper\\dists\\gradle-9.3.1-bin\\23ovyewtku6u96viwx3xl3oks\\gradle-9.3.1\\bin\\gradle.bat",
+  "Arguments": [
+    ":app:testDebugUnitTest",
+    "--offline",
+    "--rerun-tasks",
+    "--console=plain",
+    "--no-configuration-cache",
+    "--no-build-cache",
+    "--no-daemon",
+    "-Porg.gradle.java.installations.auto-download=false",
+    "-PPREPVIA_DEV_BUILD=false",
+    "-PPREPVIA_GOOGLE_SIGN_IN_ENABLED=false",
+    "-PPREPVIA_COUPON_TEST_PUBLIC_KEY=",
+    "-PPREPVIA_FIREBASE_PROJECT_ID=",
+    "-PPREPVIA_GATEWAY_DEVELOPMENT_URL=http://10.0.2.2:8080/v1/ai",
+    "-PPREPVIA_GATEWAY_STAGING_URL=",
+    "-PPREPVIA_GATEWAY_PRODUCTION_URL=",
+    "--init-script",
+    "C:\\Users\\S.Choudhary\\Downloads\\PREPVIA-ER2-VERIFY-20261224-135457-815878f4\\ER2-test.init.gradle",
+    "--tests",
+    "com.example.Phase4AChemistryContentAuditTest.test09_chemistry_assessment_core_integration_audit",
+    "--tests",
+    "com.example.Phase6A5ProductionAISecurityValidationTest.test14_existingAssessmentEngineUntouched",
+    "--tests",
+    "com.example.ER2RuntimeCausalProbeTest.observeMissingDefinitionsAfterOrdinaryInitialization"
+  ],
+  "WorkingDirectory": "C:\\Users\\SDA80~1.CHO\\AppData\\Local\\Temp\\PREPVIA-ER2-Run-ataiew28\\Traced"
+}

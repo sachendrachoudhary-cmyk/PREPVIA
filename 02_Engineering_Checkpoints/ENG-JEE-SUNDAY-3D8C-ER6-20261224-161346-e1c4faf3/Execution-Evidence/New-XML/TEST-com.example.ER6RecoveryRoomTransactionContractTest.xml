@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.ER6RecoveryRoomTransactionContractTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-12-24T10:13:26.786Z" hostname="NB90178" time="6.549">
+  <properties/>
+  <testcase name="exact_synthetic_plan_commits_atomically" classname="com.example.ER6RecoveryRoomTransactionContractTest" time="5.572"/>
+  <testcase name="link_error_or_ignored_link_rolls_back" classname="com.example.ER6RecoveryRoomTransactionContractTest" time="0.149"/>
+  <testcase name="stale_plan_aborts_inside_transaction" classname="com.example.ER6RecoveryRoomTransactionContractTest" time="0.081"/>
+  <testcase name="divergent_existing_id_conflicts" classname="com.example.ER6RecoveryRoomTransactionContractTest" time="0.141"/>
+  <testcase name="concurrent_divergent_commit_conflicts" classname="com.example.ER6RecoveryRoomTransactionContractTest" time="0.108"/>
+  <testcase name="snapshot_or_authorization_error_rolls_back" classname="com.example.ER6RecoveryRoomTransactionContractTest" time="0.091"/>
+  <testcase name="concurrent_identical_commits_once" classname="com.example.ER6RecoveryRoomTransactionContractTest" time="0.074"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

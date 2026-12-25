@@ -1,0 +1,15 @@
+{
+ "RetrievalDateIST": "2026-12-23",
+ "PrimaryAuthority": "NMC UGMEB public notice dated 22 December 2025, file U-14023/19/NEET (UG Exam)/UGMEB, updated NEET UG 2026 syllabus for 2026-27 academic session; NMC notice index published 23 December 2025.",
+ "NmcURL": "https://nmc.org.in/whats-new/download/920",
+ "NmcIndexURL": "https://nmc.org.in/whats-new?page=1&search=neet",
+ "NtaLandingURL": "https://neet.nta.nic.in/document/syllabus-for-neet-ug-2026-examination/",
+ "NtaMirrorURL": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf",
+ "NtaHomeURL": "https://neet.nta.nic.in/",
+ "NmcLatestURL": "https://nmc.org.in/whats-new?page=1",
+ "Searches": ["site:nmc.org.in NEET UG 2027 syllabus December 2026 official NMC UGMEB", "site:neet.nta.nic.in syllabus NEET UG 2027 2026 official December", "site:nmc.org.in NEET 2027 syllabus", "site:neet.nta.nic.in 2027 syllabus NEET"],
+ "Result": "Official 2026 notice and NTA mirror verified; no applicable official 2027 syllabus located in checked official search results and latest notices. NMC site query endpoint with search=NEET 2027 was inaccessible; absence is not proof of nonpublication. No blanket claim that the 2027 syllabus equals 2026.",
+ "SourceByteAcquisition": "Both official URLs supplied to owner; owner confirmed downloaded both. Read exact downloaded files and matched their text to official web PDF; files archived unchanged. NMC URL/browser download also observed. No cryptographic publisher-signature validation performed.",
+ "ProvisionalBasis": "NEET UG 2026 remains provisional for 2027 pending an applicable official 2027 notice and separate scope change approval.",
+ "SourceRightsNote": "Public official syllabus PDFs retained as private evidence only; no rights clearance of questions or permission to republish exam content inferred."
+}

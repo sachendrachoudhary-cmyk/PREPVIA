@@ -1,0 +1,159 @@
+﻿& {
+    $ErrorActionPreference = 'Stop'
+    $pkg = 'com.aistudio.neetteachingengine.kpvztx'
+    $source = Join-Path $env:LOCALAPPDATA 'PREPVIA-Student-UI-b577845b'
+    $downloads = Join-Path $env:USERPROFILE 'Downloads'
+    $sdk = Join-Path $env:LOCALAPPDATA 'Android\Sdk'
+    $java = 'C:\Program Files\Android\Android Studio\jbr'
+    $gradleHome = Join-Path $env:LOCALAPPDATA 'PREPVIA-C8-Restore-8d464dc4d86f\gradle-home'
+    $keytool = Join-Path $java 'bin\keytool.exe'
+    $jarsigner = Join-Path $java 'bin\jarsigner.exe'
+    $gradle = @(
+        foreach ($cache in @($gradleHome, (Join-Path $env:USERPROFILE '.gradle'))) {
+            $wrappers = Join-Path $cache 'wrapper\dists\gradle-9.3.1-bin'
+            if (Test-Path -LiteralPath $wrappers) {
+                Get-ChildItem -LiteralPath $wrappers -Directory | ForEach-Object {
+                    $candidate = Join-Path $_.FullName 'gradle-9.3.1\bin\gradle.bat'
+                    if (Test-Path -LiteralPath $candidate -PathType Leaf) { $candidate }
+                }
+            }
+        }
+    ) | Select-Object -First 1
+    if (-not $gradle -or -not (Test-Path -LiteralPath $source -PathType Container) -or
+        -not (Test-Path -LiteralPath $keytool -PathType Leaf) -or -not (Test-Path -LiteralPath $jarsigner -PathType Leaf)) {
+        throw 'The usual PREPVIA Windows build tools or project folder were not found.'
+    }
+
+    $highest = Read-Host 'Highest version code in Play Console (Enter for 2)'
+    if (-not $highest) { $highest = '2' }
+    if ($highest -notmatch '^[0-9]{1,10}$' -or [long]$highest -ge 2100000000) {
+        throw 'Enter the numeric Play Console version code.'
+    }
+    $versionCode = [Math]::Max(3, ([long]$highest + 1))
+    $versionName = Read-Host 'Visible version name (Enter for 1.1.1)'
+    if (-not $versionName) { $versionName = '1.1.1' }
+    if ($versionName -notmatch '^[0-9]+\.[0-9]+\.[0-9]+$') { throw 'Use a version name such as 1.1.1.' }
+
+    function NormalizeFingerprint([string]$value) {
+        return ($value -replace '[:\s]', '').ToUpperInvariant()
+    }
+    $playSha1 = NormalizeFingerprint 'B6:A2:AD:86:69:53:E9:0F:42:FC:65:A7:E6:48:36:55:C1:62:0A:8D'
+    Write-Host "Using the confirmed PREPVIA Play app-signing SHA-1."
+    $uploadSha1 = NormalizeFingerprint (Read-Host 'Paste SHA-1 from the Upload key section in Play Console')
+    if ($uploadSha1 -notmatch '^[0-9A-F]{40}$') {
+        throw 'Paste the full 40-digit SHA-1 fingerprint from the Upload key section.'
+    }
+    if ($uploadSha1 -ceq $playSha1) {
+        throw 'This is the confirmed Play app-signing fingerprint. Copy the separate SHA-1 under Upload key.'
+    }
+
+    $debugConfig = Join-Path $source 'app\src\debug\google-services.json'
+    $old = Get-Content -Raw -LiteralPath $debugConfig | ConvertFrom-Json
+    $oldClient = @($old.client | Where-Object { $_.client_info.android_client_info.package_name -ceq $pkg })
+    if ($old.project_info.project_id -cne 'prepvia-9f238' -or $oldClient.Count -ne 1) {
+        throw 'The validated PREPVIA debug Firebase configuration was not found.'
+    }
+    $config = Get-ChildItem -LiteralPath $downloads -File -Filter 'google-services*.json' |
+        Sort-Object LastWriteTime -Descending | Where-Object {
+            try {
+                $json = Get-Content -Raw -LiteralPath $_.FullName | ConvertFrom-Json
+                $clients = @($json.client | Where-Object { $_.client_info.android_client_info.package_name -ceq $pkg })
+                $android = @($clients[0].oauth_client | Where-Object {
+                    $_.client_type -eq 1 -and $_.android_info.package_name -ceq $pkg -and
+                    (NormalizeFingerprint $_.android_info.certificate_hash) -ceq $playSha1
+                })
+                $web = @($clients[0].oauth_client | Where-Object {
+                    $_.client_type -eq 3 -and $_.client_id -like '*.apps.googleusercontent.com'
+                })
+                $json.project_info.project_id -ceq $old.project_info.project_id -and $clients.Count -eq 1 -and
+                    $clients[0].client_info.mobilesdk_app_id -ceq $oldClient[0].client_info.mobilesdk_app_id -and
+                    $android.Count -gt 0 -and $web.Count -gt 0
+            } catch { $false }
+        } | Select-Object -First 1
+    if (-not $config) {
+        throw 'Add the Play app signing SHA-1 to PREPVIA Android in Firebase, then download the refreshed google-services.json to Downloads.'
+    }
+
+    Write-Host "Using Firebase configuration: $($config.Name)"
+    Write-Host "Building PREPVIA $versionName (version code $versionCode)."
+
+    $keystore = (Read-Host 'Full path to the existing Play upload keystore').Trim('"')
+    $alias = Read-Host 'Upload key alias'
+    if (-not [IO.Path]::IsPathRooted($keystore) -or -not (Test-Path -LiteralPath $keystore -PathType Leaf) -or
+        [string]::IsNullOrWhiteSpace($alias)) {
+        throw 'The existing upload keystore and its alias are required.'
+    }
+    $storePassword = Read-Host 'Keystore password (hidden)' -AsSecureString
+    $keyPassword = Read-Host 'Key password (hidden, Enter if same)' -AsSecureString
+
+    function Convert-ReleasePassword([Security.SecureString]$secret) {
+        $ptr = [Runtime.InteropServices.Marshal]::SecureStringToBSTR($secret)
+        try { [Runtime.InteropServices.Marshal]::PtrToStringBSTR($ptr) }
+        finally { [Runtime.InteropServices.Marshal]::ZeroFreeBSTR($ptr) }
+    }
+
+    $vars = @('JAVA_HOME','GRADLE_USER_HOME','ANDROID_HOME','KEYSTORE_PATH','STORE_PASSWORD','KEY_ALIAS','KEY_PASSWORD')
+    $saved = @{}
+    foreach ($name in $vars) { $saved[$name] = [Environment]::GetEnvironmentVariable($name) }
+    try {
+        $env:JAVA_HOME = $java
+        $env:GRADLE_USER_HOME = $gradleHome
+        $env:ANDROID_HOME = $sdk
+        $env:KEYSTORE_PATH = $keystore
+        $env:KEY_ALIAS = $alias
+        $env:STORE_PASSWORD = Convert-ReleasePassword $storePassword
+        $env:KEY_PASSWORD = if ($keyPassword.Length -eq 0) { $env:STORE_PASSWORD } else { Convert-ReleasePassword $keyPassword }
+        $certificate = & $keytool '-J-Duser.language=en' -list -v -keystore $keystore -alias $alias -storepass:env STORE_PASSWORD
+        if ($LASTEXITCODE -ne 0) { throw 'Could not read the upload certificate with the supplied credentials.' }
+        $shaLine = $certificate | Select-String '^\s*SHA1:\s*([0-9a-fA-F:]+)\s*$' | Select-Object -First 1
+        if (-not $shaLine -or (NormalizeFingerprint $shaLine.Matches[0].Groups[1].Value) -cne $uploadSha1) {
+            throw 'This keystore alias does not match the Play upload key certificate.'
+        }
+
+        $reviewed = Join-Path $source 'app\build.gradle.kts'
+        $build = [IO.File]::ReadAllText($reviewed).Replace("`r`n", "`n")
+        $sha = [Security.Cryptography.SHA256]::Create()
+        try { $gradleHash = [BitConverter]::ToString($sha.ComputeHash([Text.Encoding]::UTF8.GetBytes($build))).Replace('-', '') }
+        finally { $sha.Dispose() }
+        if ($gradleHash -cne '9BF29F6832FF7201DBB8C717C413FC138D0A64E2703161E5E63A27F833155704') {
+            throw 'The release build file differs from the Google Sign-In version tested on the Motorola.'
+        }
+
+        $staging = Join-Path $env:LOCALAPPDATA ('PREPVIA-Play-Internal-' + [Guid]::NewGuid().ToString('N').Substring(0,8))
+        & robocopy.exe $source $staging /E /XJ /NFL /NDL /NJH /NJS /NP /XD .git .gradle .kotlin .idea build /XF .git '*.apk' '*.aab' '*.jks' '*.keystore' 'google-services.json*' '.env'
+        if ($LASTEXITCODE -ge 8) { throw 'Could not create the isolated release worktree.' }
+        $build = $build -replace '(?m)^    versionCode = 2$', "    versionCode = $versionCode"
+        $build = $build -replace '(?m)^    versionName = "1\.1\.0"$', ('    versionName = "' + $versionName + '"')
+        [IO.File]::WriteAllText((Join-Path $staging 'app\build.gradle.kts'), $build, [Text.UTF8Encoding]::new($false))
+        $releaseSource = Join-Path $staging 'app\src\release'
+        New-Item -ItemType Directory -Path $releaseSource -Force | Out-Null
+        Copy-Item -LiteralPath $config.FullName -Destination (Join-Path $releaseSource 'google-services.json')
+
+        & $gradle -p $staging --no-daemon -PPREPVIA_FIREBASE_PROJECT_ID=prepvia-9f238 -PPREPVIA_GOOGLE_SIGN_IN_ENABLED=true ':app:bundleRelease'
+        if ($LASTEXITCODE -ne 0) { throw 'The Android release bundle build failed.' }
+
+        $bundle = Join-Path $staging 'app\build\outputs\bundle\release\app-release.aab'
+        if (-not (Test-Path -LiteralPath $bundle -PathType Leaf)) { throw 'The signed release bundle was not found.' }
+        $verification = & $jarsigner '-J-Duser.language=en' -verify $bundle
+        if ($LASTEXITCODE -ne 0 -or -not ($verification -match 'jar verified')) {
+            throw 'The release bundle signature did not verify.'
+        }
+        $signedCertificate = & $keytool '-J-Duser.language=en' -printcert -jarfile $bundle
+        if ($LASTEXITCODE -ne 0) { throw 'Could not read the signed bundle certificate.' }
+        $signedShaLine = $signedCertificate | Select-String '^\s*SHA1:\s*([0-9a-fA-F:]+)\s*$' | Select-Object -First 1
+        if (-not $signedShaLine -or (NormalizeFingerprint $signedShaLine.Matches[0].Groups[1].Value) -cne $uploadSha1) {
+            throw 'The signed bundle certificate does not match the Play upload key.'
+        }
+
+        $output = Join-Path $downloads ("PREPVIA-Internal-$versionName-$versionCode.aab")
+        if (Test-Path -LiteralPath $output) { throw "The output file already exists. Verified bundle: $bundle" }
+        Copy-Item -LiteralPath $bundle -Destination $output
+        Write-Host "VERIFIED INTERNAL TEST BUNDLE: $output"
+        Write-Host "VERSION CODE: $versionCode"
+        Write-Host "BUNDLE SHA256: $((Get-FileHash -LiteralPath $output -Algorithm SHA256).Hash)"
+    } finally {
+        foreach ($name in $vars) { [Environment]::SetEnvironmentVariable($name, $saved[$name]) }
+        $storePassword.Dispose()
+        $keyPassword.Dispose()
+    }
+}

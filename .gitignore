@@ -1,0 +1,28 @@
+# Android / Gradle / Kotlin build caches & generated outputs
+**/build/
+**/.gradle/
+**/.kotlin/
+**/.cxx/
+**/.externalNativeBuild/
+*.iml
+**/.idea/caches/
+**/.idea/libraries/
+**/.idea/workspace.xml
+**/.idea/navEditor.xml
+**/.idea/assetWizardSettings.xml
+
+# Signing keys, credentials, and local configuration secrets
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+google-services.json
+local.properties
+.env
+.env.local
+.env.*.local
+
+# Files exceeding GitHub's 100 MB single-file limit
+01_Full_Project_Backups/PREPVIA-Post-C6.3-Encrypted-Recovery-20261125-151757-8441a048.7z

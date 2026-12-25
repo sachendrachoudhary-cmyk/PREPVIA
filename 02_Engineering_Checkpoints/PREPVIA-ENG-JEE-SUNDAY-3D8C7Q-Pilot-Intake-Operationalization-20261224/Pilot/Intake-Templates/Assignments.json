@@ -1,0 +1,42 @@
+[
+  {
+    "AssignmentID": "PILOT-ORIGIN",
+    "Role": "ORIGIN",
+    "ReviewerIdentity": null,
+    "QualificationOrAuthorityArtifact": null,
+    "SignedAssignmentArtifact": null,
+    "ConflictDisclosureArtifact": null,
+    "AcceptedAt": null,
+    "IndependentOfDraftAuthoringAttested": null
+  },
+  {
+    "AssignmentID": "PILOT-RIGHTS",
+    "Role": "RIGHTS",
+    "ReviewerIdentity": null,
+    "QualificationOrAuthorityArtifact": null,
+    "SignedAssignmentArtifact": null,
+    "ConflictDisclosureArtifact": null,
+    "AcceptedAt": null,
+    "IndependentOfDraftAuthoringAttested": null
+  },
+  {
+    "AssignmentID": "PILOT-SCOPE",
+    "Role": "SCOPE",
+    "ReviewerIdentity": null,
+    "QualificationOrAuthorityArtifact": null,
+    "SignedAssignmentArtifact": null,
+    "ConflictDisclosureArtifact": null,
+    "AcceptedAt": null,
+    "IndependentOfDraftAuthoringAttested": null
+  },
+  {
+    "AssignmentID": "PILOT-INDEPENDENT_ACADEMIC",
+    "Role": "INDEPENDENT_ACADEMIC",
+    "ReviewerIdentity": null,
+    "QualificationOrAuthorityArtifact": null,
+    "SignedAssignmentArtifact": null,
+    "ConflictDisclosureArtifact": null,
+    "AcceptedAt": null,
+    "IndependentOfDraftAuthoringAttested": null
+  }
+]

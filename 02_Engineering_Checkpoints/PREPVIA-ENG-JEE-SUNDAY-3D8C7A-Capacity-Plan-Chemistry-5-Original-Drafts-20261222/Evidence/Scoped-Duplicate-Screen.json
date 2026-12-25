@@ -1,0 +1,137 @@
+[
+  {
+    "QuestionID": "q_prepvia_3d8c7a_chem_eq_001",
+    "ExactPromptMatches": 0,
+    "ExactOriginalOrProposedContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.244898,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/JeeChemistryPhysicalChapterData.kt:489",
+        "Prompt": "For a reaction at 300 K, Delta H = -10.0 kJ/mol and Delta S = -50.0 J/(K mol). The Gibbs free energy change Delta G and spontaneity of the reaction at this temperature are:"
+      },
+      {
+        "LexicalTokenJaccard": 0.173077,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_chem_thermo_4",
+        "Prompt": "Assume the nonzero reaction enthalpy ΔH and entropy change ΔS are independent of temperature over the range considered. Which sign combination guarantees ΔG<0 at every positive absolute temperature?"
+      },
+      {
+        "LexicalTokenJaccard": 0.170213,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_biotech_pcr_4_replacement_draft_r1",
+        "Prompt": "A short DNA primer has already paired with a matching region of a longer DNA template. Which statement correctly describes the next synthesis event?"
+      }
+    ],
+    "ManualObjectiveComparison": "The existing q_chem_equil_3 tests the Kp/Kc relationship; q_chem_equil_5 tests a pressure/operation perturbation. This draft calculates Qc from a composition and compares it to Kc without changing conditions.",
+    "Limitation": "Token overlap is not proof of semantic equivalence or global originality; source scan is literal Kotlin prompt assignments only."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7a_chem_eq_002",
+    "ExactPromptMatches": 0,
+    "ExactOriginalOrProposedContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.295455,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_chem_equil_4",
+        "Prompt": "What is the pH of a 1.0 × 10⁻⁸ M aqueous solution of Hydrochloric Acid (HCl) at 25 °C?"
+      },
+      {
+        "LexicalTokenJaccard": 0.295455,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_chem_equil_4",
+        "Prompt": "What is the pH of a 1.0 × 10⁻⁸ M aqueous solution of Hydrochloric Acid (HCl) at 25 °C?"
+      },
+      {
+        "LexicalTokenJaccard": 0.295455,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/ChemistryEquilibriumChapterData.kt:413",
+        "Prompt": "What is the pH of a 1.0 × 10⁻⁸ M aqueous solution of Hydrochloric Acid (HCl) at 25 °C?"
+      }
+    ],
+    "ManualObjectiveComparison": "q_chem_equil_1 tests Ksp stoichiometry; q_chem_equil_2 tests a prepared buffer; q_chem_equil_4 tests extreme dilution of a strong acid. This is a weak-acid salt with conjugate-base hydrolysis and no added buffer pair.",
+    "Limitation": "Token overlap is not proof of semantic equivalence or global originality; source scan is literal Kotlin prompt assignments only."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7a_chem_redox_001",
+    "ExactPromptMatches": 0,
+    "ExactOriginalOrProposedContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_chem_coord_01",
+        "Prompt": "When 0.1 mol of CoCl3·5NH3 is treated with excess of AgNO3 solution, how many moles of AgCl precipitate will be formed?"
+      },
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/ChemistryCoordinationCompoundsChapterData.kt:328",
+        "Prompt": "When 0.1 mol of CoCl3·5NH3 is treated with excess of AgNO3 solution, how many moles of AgCl precipitate will be formed?"
+      },
+      {
+        "LexicalTokenJaccard": 0.163636,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_chem_redox_2",
+        "Prompt": "When Ferrous Oxalate (FeC2O4) is completely oxidized by Potassium Permanganate (KMnO4) in acidic medium, what is the n-factor of FeC2O4 and how many moles of KMnO4 are required to oxidize 1 mole of FeC2O4?"
+      }
+    ],
+    "ManualObjectiveComparison": "q_chem_redox_5 balances the permanganate–oxalate equation; q_chem_redox_2 tests ferrous oxalate n-factor and oxidant quantity. This asks product-ion production using a different balanced couple and atom count.",
+    "Limitation": "Token overlap is not proof of semantic equivalence or global originality; source scan is literal Kotlin prompt assignments only."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7a_chem_goc_001",
+    "ExactPromptMatches": 0,
+    "ExactOriginalOrProposedContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.192308,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_b2_ins_1",
+        "Prompt": "In the early recombinant method that produced human insulin as separate A and B polypeptides in bacteria, which step is needed after both chains are isolated?"
+      },
+      {
+        "LexicalTokenJaccard": 0.183673,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_b1_fm_2",
+        "Prompt": "In the textbook example of a human erythrocyte plasma membrane, which approximate mass percentages are assigned to protein and lipid, respectively?"
+      },
+      {
+        "LexicalTokenJaccard": 0.183673,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/JeePhysicsExpandedQuestionLibrary.kt:906",
+        "Prompt": "According to the Bohr model of the hydrogen atom, the ratio of the de Broglie wavelength of an electron in the n = 2 orbit to that in the n = 1 orbit is:"
+      }
+    ],
+    "ManualObjectiveComparison": "The previously accepted q_chem_goc_3 replacement asks resonance stabilisation of a carbocation. This task instead tracks the bonding electrons to classify cleavage and predict charge. The canonical reaction-intermediates concept exists in source, even though it has no slot in the exact 20-item scope-adjusted Batch 2 corpus.",
+    "Limitation": "Token overlap is not proof of semantic equivalence or global originality; source scan is literal Kotlin prompt assignments only."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7a_chem_hydro_001",
+    "ExactPromptMatches": 0,
+    "ExactOriginalOrProposedContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.16,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_chem_df_02",
+        "Prompt": "In neutral or faintly alkaline solution, iodide is oxidised by sufficient permanganate to which product in the standard textbook reaction?"
+      },
+      {
+        "LexicalTokenJaccard": 0.14,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/JeeChemistryExpandedQuestionLibrary.kt:780",
+        "Prompt": "In Friedel-Crafts alkylation of benzene with 1-chloropropane in the presence of anhydrous AlCl3, the major mono-alkylated product is:"
+      },
+      {
+        "LexicalTokenJaccard": 0.133333,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_chem_goc_2",
+        "Prompt": "What is the correct IUPAC name of the compound: HC≡C-CH2-CH=CH2?"
+      }
+    ],
+    "ManualObjectiveComparison": "The q_chem_hydro_3 item compares cis/trans partial hydrogenation of but-2-yne. q_chem_hydro_2 asks reductive ozonolysis reconstruction. This draft traces site of water addition and enol-to-carbonyl atom identity; the relevant concept is shared but the answer task differs.",
+    "Limitation": "Token overlap is not proof of semantic equivalence or global originality; source scan is literal Kotlin prompt assignments only."
+  }
+]

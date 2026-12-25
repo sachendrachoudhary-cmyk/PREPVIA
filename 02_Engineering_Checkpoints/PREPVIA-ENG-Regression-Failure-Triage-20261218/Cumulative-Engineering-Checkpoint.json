@@ -1,0 +1,32 @@
+{
+  "milestone": "ENG-RESUME-PREFLIGHT.1A",
+  "status": "FULL_REGRESSION_FAILED_TRIAGE_REQUIRED",
+  "source_manifest_verified": 396,
+  "previous_academic_subset_matches": 144,
+  "room_source_version": 15,
+  "historical_selected_regression_passed": 88,
+  "fresh_full_test_records": 1084,
+  "fresh_pass": 1039,
+  "fresh_fail": 45,
+  "fresh_errors": 0,
+  "fresh_skipped": 0,
+  "gradle_exit_code": 1,
+  "ace_named_tests": 65,
+  "ace_named_pass": 60,
+  "ace_named_fail": 5,
+  "failure_groups": {
+    "Academic evidence / provenance": 10,
+    "Assessment / scheduling / eligibility": 4,
+    "Test initialization": 2,
+    "Historical scope / inventory": 6,
+    "Learning priority / readiness / command center": 15,
+    "AI Tutor scope": 1,
+    "Historical database expectations": 2,
+    "Fixture-dependent migration": 5
+  },
+  "held_files": 2,
+  "production_source_modified": false,
+  "new_approved_mcqs": 0,
+  "new_published_mcqs": 0,
+  "next": "Collect existing JUnit XML failure messages and fixture availability (no rerun) then reconcile tests; no implementation or release while failing baseline."
+}

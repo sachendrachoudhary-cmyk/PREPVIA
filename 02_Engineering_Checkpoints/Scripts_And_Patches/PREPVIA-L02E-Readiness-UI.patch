@@ -1,0 +1,109 @@
+diff --git a/app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt b/app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt
+index 859cce6..1bf0e3f 100644
+--- a/app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt
++++ b/app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt
+@@ -322,40 +322,55 @@ fun BiologyProgressSummaryCard(
+         Column(modifier = Modifier.padding(14.dp)) {
+             Row(
+                 modifier = Modifier.fillMaxWidth(),
+-                horizontalArrangement = Arrangement.SpaceBetween,
+-                verticalAlignment = Alignment.CenterVertically
++                verticalAlignment = Alignment.CenterVertically,
++                horizontalArrangement = Arrangement.spacedBy(8.dp)
+             ) {
+-                Row(verticalAlignment = Alignment.CenterVertically) {
+-                    Icon(
+-                        imageVector = Icons.Default.TrendingUp,
+-                        contentDescription = null,
+-                        tint = MaterialTheme.colorScheme.primary,
+-                        modifier = Modifier.size(20.dp)
++                Icon(
++                    imageVector = Icons.Default.TrendingUp,
++                    contentDescription = null,
++                    tint = MaterialTheme.colorScheme.primary,
++                    modifier = Modifier.size(20.dp)
++                )
++                Text(
++                    text = "NEET Assessment Readiness",
++                    modifier = Modifier.weight(1f),
++                    style = MaterialTheme.typography.titleMedium,
++                    fontWeight = FontWeight.Bold,
++                    color = MaterialTheme.colorScheme.onPrimaryContainer
++                )
++            }
++
++            Spacer(modifier = Modifier.height(12.dp))
++
++            val hasAttempts = (progress?.totalAttempts ?: 0) > 0
++            Surface(
++                modifier = Modifier.fillMaxWidth().testTag("assessment_accuracy_summary"),
++                shape = RoundedCornerShape(12.dp),
++                color = MaterialTheme.colorScheme.primary,
++                contentColor = MaterialTheme.colorScheme.onPrimary
++            ) {
++                Column(
++                    modifier = Modifier.padding(16.dp),
++                    verticalArrangement = Arrangement.spacedBy(4.dp)
++                ) {
++                    Text(
++                        text = "Practice accuracy",
++                        style = MaterialTheme.typography.labelLarge
+                     )
+-                    Spacer(modifier = Modifier.width(8.dp))
+                     Text(
+-                        text = "NEET Biology Assessment Readiness",
+-                        style = MaterialTheme.typography.titleSmall,
+-                        fontWeight = FontWeight.Bold,
+-                        color = MaterialTheme.colorScheme.onPrimaryContainer
++                        text = if (hasAttempts) "${progress?.overallAccuracyPct}%" else "Not measured",
++                        style = if (hasAttempts) MaterialTheme.typography.headlineMedium else MaterialTheme.typography.titleMedium,
++                        fontWeight = FontWeight.Bold
+                     )
+-                }
+-
+-                Surface(
+-                    shape = RoundedCornerShape(12.dp),
+-                    color = MaterialTheme.colorScheme.primary
+-                ) {
+                     Text(
+-                        text = "${progress?.overallAccuracyPct ?: 78}% Accuracy",
+-                        fontSize = 11.sp,
+-                        fontWeight = FontWeight.Bold,
+-                        color = MaterialTheme.colorScheme.onPrimary,
+-                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
++                        text = if (hasAttempts) "Based on ${progress?.totalAttempts} recorded attempts"
++                            else "Answer practice questions to see your accuracy.",
++                        style = MaterialTheme.typography.bodySmall
+                     )
+                 }
+             }
+ 
+-            Spacer(modifier = Modifier.height(10.dp))
++            Spacer(modifier = Modifier.height(12.dp))
+ 
+             // Metrics Grid
+             Row(
+@@ -364,20 +379,20 @@ fun BiologyProgressSummaryCard(
+             ) {
+                 CompactMetricPill(
+                     label = "Syllabus",
+-                    value = "${progress?.allConceptsRanked?.size ?: 107}/107",
++                    value = progress?.allConceptsRanked?.size?.toString() ?: "—",
+                     sub = "Concepts",
+                     modifier = Modifier.weight(1f)
+                 )
+                 CompactMetricPill(
+                     label = "Mastered",
+-                    value = "${progress?.conceptsMasteredCount ?: 21}",
++                    value = progress?.conceptsMasteredCount?.toString() ?: "—",
+                     sub = "High Retention",
+                     color = MasteryHigh,
+                     modifier = Modifier.weight(1f)
+                 )
+                 CompactMetricPill(
+                     label = "Revisions Due",
+-                    value = "${progress?.revisionsDueList?.size ?: 4}",
++                    value = progress?.revisionsDueList?.size?.toString() ?: "—",
+                     sub = "Spaced Recall",
+                     color = if ((progress?.revisionsDueList?.size ?: 0) > 0) MasteryMed else MaterialTheme.colorScheme.primary,
+                     modifier = Modifier.weight(1f)

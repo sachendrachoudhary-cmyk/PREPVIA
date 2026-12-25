@@ -1,0 +1,20 @@
+{
+  "Status": "STATIC_PACKAGE_PREPARATION_VALIDATED_OWNER_NATIVE_EXECUTION_REQUIRED",
+  "OriginalReadOnlySourceHashesVerified": 473,
+  "DisposablePreparationCopyHashesVerified": 480,
+  "EightReplacements": 8,
+  "SevenAdditions": 7,
+  "UnchangedER6ReferenceTests": 41,
+  "ER7IntegrationTests": 12,
+  "OriginalCharacterizationTests": 22,
+  "TotalPlannedTests": 75,
+  "NewNativeTestsExecuted": 0,
+  "NewGradleExecuted": false,
+  "SQLitePredicateSyntheticValidation": true,
+  "CatalogIdentityAndCountStaticValidation": true,
+  "OwnerInstalledER6EvidenceAvailableOnlyOnOwner": true,
+  "HistoricalFailuresUnresolved": 2,
+  "AdditionalLegacyConflictAnticipatedNotYetObserved": 1,
+  "NoApprovalOrCapacityCredit": true,
+  "ProductionPromotion": false
+}

@@ -1,0 +1,8 @@
+PASS exact additive v16->17 DDL preserves all synthetic legacy and typed table schemas and rows
+PASS one exact primary-key result row, duplicate insert aborted
+PASS paper and pair parent FKs
+PASS uniqueness of both ordered pair roles
+PASS RESTRICT retention of session and result parents
+PASS failed pair can roll back its newly inserted result
+PASS foreign-key integrity and original rows unchanged
+TOTAL 7/7 PASS (SQL rehearsal only)

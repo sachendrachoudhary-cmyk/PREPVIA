@@ -1,0 +1,1250 @@
+[
+  {
+    "QuestionID": "q_chem_atom_2_replacement_draft_r1",
+    "OriginalQuestionID": "q_chem_atom_2",
+    "ConceptID": "c_chem_quantum_dual_nature",
+    "ChapterID": "chap_chem_atomic_structure",
+    "QuestionType": "mcq",
+    "Prompt": "A particle of mass m has a position uncertainty of d (in metres) along one axis. For a nonrelativistic particle, what is the minimum uncertainty in its velocity along that axis according to the Heisenberg relation?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "h/(2πmd)",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "h/(8πmd)",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "0",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "h/(4πmd)",
+        "Correct": true
+      }
+    ],
+    "Explanation": "The uncertainty relation is Δx Δp ≥ h/(4π). With Δx=d and Δp=mΔv, the lower bound is Δv ≥ h/(4πmd). Thus the minimum is h/(4πmd), which has units m/s.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "1e3f6593b9ff8a26d071e01e1f27a2b8037887a9d6312c10e2d2cb5733e01861",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "9b9ff7e243f7fbee046747c8ed252d3c8a00e53df5aa18ce1cb01c795bd83ac3"
+  },
+  {
+    "QuestionID": "q_chem_stoisch_1",
+    "OriginalQuestionID": "q_chem_stoisch_1",
+    "ConceptID": "c_chem_stoichiometry_limiting",
+    "ChapterID": "chap_chem_basic_concepts",
+    "QuestionType": "mcq",
+    "Prompt": "When 20.0 g of CaCO3 is treated with 20.0 g of HCl, the volume of CO2 gas liberated at STP (1 bar, 273.15 K, V_m = 22.7 L/mol) is: (Ca=40, C=12, O=16, H=1, Cl=35.5)",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "4.54 L",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "6.14 L",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "2.24 L",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "8.96 L",
+        "Correct": false
+      }
+    ],
+    "Explanation": "CaCO3 + 2HCl → CaCl2 + CO2 + H2O. 20.0/100=0.200 mol CaCO3; 20.0/36.5=0.548 mol HCl, enough for 0.274 mol CaCO3. CaCO3 limits the reaction, giving 0.200 mol CO2. At the stated 1 bar and 273.15 K, V=0.200 × 22.7 L=4.54 L.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "53b7d1194afc471fc9aaf0e583a852c01e9871cabd6a480fc4ff75d666339610",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "64cfdfad9668a9d6755e2c3f9980065e4e258c59b86b777f6b5d03a3603b1717"
+  },
+  {
+    "QuestionID": "q_chem_bond_3_replacement_draft_r1",
+    "OriginalQuestionID": "q_chem_bond_3",
+    "ConceptID": "c_chem_mot_hydrogen_bonding",
+    "ChapterID": "chap_chem_chemical_bonding",
+    "QuestionType": "mcq",
+    "Prompt": "Using molecular orbital theory, which oxygen species has all its electrons paired and a bond order of 1?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "O2+",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "O2",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "O2−",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "O2²−",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Neutral O2 has two unpaired electrons in antibonding π* orbitals and bond order 2. Removing one electron gives O2+ with one unpaired electron and BO 2.5; adding one gives O2− with one unpaired electron and BO 1.5. Adding two fills both π* orbitals in O2²−, giving diamagnetism and BO 1. It does not have the shortest bond among these ions.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "594ec01b40aa3ea6584e1536a7d701aff21908b857cc4c8162de0b1694e550e7",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "3097645b934eb9dcb1afcb1137dd77ea6c3416166d93116b474c2a9a60b0dc35"
+  },
+  {
+    "QuestionID": "q_chem_bond_4",
+    "OriginalQuestionID": "q_chem_bond_4",
+    "ConceptID": "c_chem_mot_hydrogen_bonding",
+    "ChapterID": "chap_chem_chemical_bonding",
+    "QuestionType": "mcq",
+    "Prompt": "Why is o-nitrophenol more steam-volatile than p-nitrophenol under comparable conditions?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Intramolecular hydrogen bonding in o-nitrophenol vs intermolecular hydrogen bonding in p-nitrophenol",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Intermolecular hydrogen bonding in o-nitrophenol",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Higher molecular mass of p-nitrophenol",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Stronger van der Waals forces in o-nitrophenol",
+        "Correct": false
+      }
+    ],
+    "Explanation": "In the ortho isomer the adjacent OH and NO2 groups can form an intramolecular hydrogen bond. In the para isomer intermolecular hydrogen bonding favours association between molecules. The relatively reduced intermolecular association of the ortho isomer accounts for its greater steam volatility.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "851642b5d3381d992871e8e9eabb1a129b0d263a34e95c2a846e30ac1b8a18c6",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "1ef0095e7533ddb1fe9bf9f7655c8c9f2588a49aeffb079fbc81829ffcd0c61f"
+  },
+  {
+    "QuestionID": "q_chem_kin_01",
+    "OriginalQuestionID": "q_chem_kin_01",
+    "ConceptID": "c_chem_integrated_rate_laws",
+    "ChapterID": "chap_chem_chemical_kinetics",
+    "QuestionType": "mcq",
+    "Prompt": "At constant volume, a first-order reaction has rate constant k = 1.15 × 10⁻³ s⁻¹. How long is required for the mass of reactant remaining to decrease from 5.0 g to 3.0 g? (log₁₀(5/3) = 0.2219.)",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "222 s",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "444 s",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "667 s",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "888 s",
+        "Correct": false
+      }
+    ],
+    "Explanation": "For a first-order process, remaining mass is proportional to concentration at constant volume. t=(2.303/k) log₁₀(m0/m)=(2.303/0.00115)×0.2219 s≈444 s.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "b5c24b0d260666a212d22af5318e81ff04e960846dc17349f930e88216871e4f",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "f852518dbad21175ab487be66402d62f4bae2e10a6451fe2a01b6494e907e231"
+  },
+  {
+    "QuestionID": "q_chem_kin_03",
+    "OriginalQuestionID": "q_chem_kin_03",
+    "ConceptID": "c_chem_arrhenius_activation_energy",
+    "ChapterID": "chap_chem_chemical_kinetics",
+    "QuestionType": "mcq",
+    "Prompt": "The rate constant of a reaction quadruples when temperature rises from 293 K to 313 K. Assuming constant activation energy and pre-exponential factor over this range, what is Ea? (R=8.314 J mol⁻¹ K⁻¹, log₁₀4=0.6020.)",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "26.4 kJ/mol",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "52.9 kJ/mol",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "105.6 kJ/mol",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "12.2 kJ/mol",
+        "Correct": false
+      }
+    ],
+    "Explanation": "ln(k2/k1)=(Ea/R)(1/T1−1/T2). Ea=R ln4/(1/293−1/313)≈52.85 kJ/mol, or 52.9 kJ/mol to one decimal using the supplied logarithm.",
+    "Difficulty": "Hard",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "bfecb4bcbe7ac54dd7311f61144534413cce3bae5c2025177d7853f287b053fc",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "75d93d5e975abc63641d4b1d4e59648c02567bc5223b2a1a6d4c4c71fc06a8b6"
+  },
+  {
+    "QuestionID": "q_chem_coord_02",
+    "OriginalQuestionID": "q_chem_coord_02",
+    "ConceptID": "c_chem_coordination_isomerism",
+    "ChapterID": "chap_chem_coordination_compounds",
+    "QuestionType": "mcq",
+    "Prompt": "Which of the following coordination complexes is chiral and exhibits optical isomerism (enantiomerism)?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "trans-[Co(en)2Cl2]⁺",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "cis-[Co(en)2Cl2]⁺",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "trans-[Pt(NH3)2Cl2]",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "[Co(NH3)4Cl2]⁺",
+        "Correct": false
+      }
+    ],
+    "Explanation": "cis-[Co(en)2Cl2]+ has two bidentate ethylenediamine ligands and admits a pair of non-superimposable mirror-image arrangements (Δ and Λ). The trans chelate arrangement is achiral. The specified trans-[Pt(NH3)2Cl2] has a square-planar coordination arrangement with a plane of symmetry. Both cis and trans forms of the simple octahedral [Co(NH3)4Cl2]+ are achiral.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "cc6e455785e8e469120ff143b70acad2b3bcb6034a33583c06ea323b69c5cf9a",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "a8735a94202c52a45027342b0e35ed8fea34f9983156aaefbbec661de5c7a9eb"
+  },
+  {
+    "QuestionID": "q_chem_df_02",
+    "OriginalQuestionID": "q_chem_df_02",
+    "ConceptID": "c_chem_kmno4_k2cr2o7",
+    "ChapterID": "chap_chem_df_block",
+    "QuestionType": "mcq",
+    "Prompt": "In neutral or faintly alkaline solution, iodide is oxidised by sufficient permanganate to which product in the standard textbook reaction?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "I2",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "IO3⁻",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "IO4⁻",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "I3⁻",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Iodide loses six electrons to form iodate (I oxidation number +5). Each MnO4− accepts three electrons and forms MnO2 in this medium. The balanced reaction is 2 MnO4− + I− + H2O → 2 MnO2 + IO3− + 2 OH−. Therefore IO3− is formed in the specified reaction.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "f01cdf1dd2d5ec1dbca516346434ddaf79ed98d7cb6c7988aa0a7554ccc0ca52",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "2a88ff9a74fde61f243880b03946b84ad15699ba8ead25839e6e307c918b4429"
+  },
+  {
+    "QuestionID": "q_chem_df_03",
+    "OriginalQuestionID": "q_chem_df_03",
+    "ConceptID": "c_chem_lanthanoids_contraction",
+    "ChapterID": "chap_chem_df_block",
+    "QuestionType": "mcq",
+    "Prompt": "Which pair of elements has almost identical atomic radii due to the consequence of lanthanoid contraction?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Ti and Zr",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Zr and Hf",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Fe and Ni",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Sc and La",
+        "Correct": false
+      }
+    ],
+    "Explanation": "The increasing nuclear charge across the lanthanoid series is incompletely shielded by the 4f electrons. The resulting lanthanoid contraction makes the 5d element Hf very similar in radius to its 4d homologue Zr. The precise numerical radius depends on the definition and measurement convention.",
+    "Difficulty": "Easy",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "3fcf0b9336104814151be0521111cc29063841a9bd1dbed1c4ce2082e3e807e3",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "471ecdd7cc6ab3077fc03687844a444cd2d4930e001b088d0815aa7338cac83c"
+  },
+  {
+    "QuestionID": "q_chem_ec_01",
+    "OriginalQuestionID": "q_chem_ec_01",
+    "ConceptID": "c_chem_nernst_equation",
+    "ChapterID": "chap_chem_electrochemistry",
+    "QuestionType": "mcq",
+    "Prompt": "For Mg(s) + 2Ag⁺(0.0001 M) → Mg²⁺(0.100 M) + 2Ag(s), E°(Mg²⁺/Mg) = −2.37 V and E°(Ag⁺/Ag) = +0.80 V. Estimate the cell EMF at 298 K by approximating ionic activities by concentrations relative to 1 M.",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "3.38 V",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "2.96 V",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "3.17 V",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "2.68 V",
+        "Correct": false
+      }
+    ],
+    "Explanation": "E°cell=3.17 V. Two electrons transfer. Q=[Mg²⁺]/[Ag⁺]²≈0.100/(10⁻⁴)²=10⁷. Ecell=3.17−(0.05916/2)log₁₀(10⁷)=2.963 V≈2.96 V.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "49ac4d0c526461cc2437444d294ea94634b4172b5f35302568c6f2d44062c174",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "f2a94b99e5ae706536d3e4dbaf6762ecadd88a31eda6e361bf92dcc84a9e7cee"
+  },
+  {
+    "QuestionID": "q_chem_ec_03",
+    "OriginalQuestionID": "q_chem_ec_03",
+    "ConceptID": "c_chem_faradays_laws_electrolysis",
+    "ChapterID": "chap_chem_electrochemistry",
+    "QuestionType": "mcq",
+    "Prompt": "A current of 2.0 A passes through aqueous CuSO4 for 16 min 5 s. Assuming all cathodic current deposits copper from Cu²⁺, calculate the deposited mass. (M(Cu)=63.5 g mol⁻¹; F=96500 C mol⁻¹.)",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "1.27 g",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "0.635 g",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "0.317 g",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "2.54 g",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Time=965 s. Charge=2.0×965=1930 C, or 0.0200 mol electrons. From Cu²⁺+2e⁻→Cu, copper amount=0.0100 mol. Deposited mass=0.0100×63.5=0.635 g.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "05d9c27caa6f0f3eaa0cbf19cbfa5b86e93263fd6da39e3faa36afed9938c875",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "e1400b07bbf7c229710f5a5f2c54e340745d6b7318cea1240b5001d6ad8d3bf7"
+  },
+  {
+    "QuestionID": "q_chem_equil_1",
+    "OriginalQuestionID": "q_chem_equil_1",
+    "ConceptID": "c_chem_solubility_product_ksp_salt_hydrolysis",
+    "ChapterID": "chap_chem_equilibrium",
+    "QuestionType": "mcq",
+    "Prompt": "For the idealised dissolution Zr3(PO4)4(s) ⇌ 3Zr⁴⁺(aq) + 4PO4³⁻(aq), neglect hydrolysis, protonation, complexation and nonideal activity effects. Express the formal molar solubility S in terms of Ksp.",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "S = (K_sp / 6912)^(1/7)",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "S = (K_sp / 108)^(1/5)",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "S = (K_sp / 27)^(1/7)",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "S = (K_sp / 256)^(1/4)",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Under the stated model [Zr⁴⁺]=3S and [PO4³⁻]=4S. Thus Ksp=(3S)³(4S)⁴=6912 S⁷. S=(Ksp/6912)^(1/7). This is a formal solubility model, not a claim that zirconium/phosphate speciation in real water is this simple.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "db8f6a95a91cf4dbc85b6ea334bedf9f6395f622cac93b320d8bde82a89d546f",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "a86d77277efa1eab48cf02432e860b1a3bcd77559fe1e2f00e8437718b8f798a"
+  },
+  {
+    "QuestionID": "q_chem_equil_4",
+    "OriginalQuestionID": "q_chem_equil_4",
+    "ConceptID": "c_chem_acid_base_ph_ostwald",
+    "ChapterID": "chap_chem_equilibrium",
+    "QuestionType": "mcq",
+    "Prompt": "What is the pH of a 1.0 × 10⁻⁸ M aqueous solution of Hydrochloric Acid (HCl) at 25 °C?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "6.98",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "8.00",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "7.00",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "6.00",
+        "Correct": false
+      }
+    ],
+    "Explanation": "At 25 °C, let H=[H⁺] and C=1.0×10⁻⁸ M from HCl. Electroneutrality gives H=C+[OH⁻]; Kw=H[OH⁻]=1.0×10⁻¹⁴. Hence H²−CH−Kw=0. The positive root is (C+√(C²+4Kw))/2=1.05125×10⁻⁷ M. pH=−log₁₀(H)=6.9783≈6.98.",
+    "Difficulty": "Hard",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "50c0a5b66e4ea4c1eb0a66dcb6429faee1cc6d64e35beb1fc436a4810e250d01",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "e747389efbfeee4c7d34ec831fcccce1cb388429f6a5561cbc07403cdf2f7dd0"
+  },
+  {
+    "QuestionID": "q_chem_equil_5",
+    "OriginalQuestionID": "q_chem_equil_5",
+    "ConceptID": "c_chem_le_chatelier_principle",
+    "ChapterID": "chap_chem_equilibrium",
+    "QuestionType": "mcq",
+    "Prompt": "For PCl5(g) ⇌ PCl3(g) + Cl2(g), which operation shifts equilibrium forward at constant temperature, assuming ideal gases?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Increase the container volume",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Decrease the container volume",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Add Cl2 at constant volume",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Add an inert gas at constant volume",
+        "Correct": false
+      }
+    ],
+    "Explanation": "There are two product gas moles for each reactant gas mole. Increasing volume lowers partial pressures; Qp becomes smaller than Kp, favouring dissociation. Compression favours PCl5. Adding Cl2 increases Qp and shifts left. Inert gas at fixed volume and temperature leaves reacting-gas partial pressures unchanged, so it does not shift equilibrium.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "5b51ddd97bb7a20a92597215bb2765f95263826ba41da84cc95be3b963e10720",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "995b8ea26075258998c7c05d28e3ef7dfff7e479b068a8fff9279cfd6671b2d5"
+  },
+  {
+    "QuestionID": "q_chem_hydro_1",
+    "OriginalQuestionID": "q_chem_hydro_1",
+    "ConceptID": "c_chem_benzene_electrophilic_substitution",
+    "ChapterID": "chap_chem_hydrocarbons",
+    "QuestionType": "mcq",
+    "Prompt": "In the initial Brønsted–Lowry acid–base step of benzene nitration with concentrated HNO3 and H2SO4, what role does HNO3 play?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "It acts as a Base (proton acceptor)",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "It acts as an Acid (proton donor)",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "It acts as a Reducing agent",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "It acts as a Catalyst",
+        "Correct": false
+      }
+    ],
+    "Explanation": "H2SO4 transfers a proton to HNO3, so nitric acid is the proton acceptor in this specific step: HNO3 + H2SO4 ⇌ H2NO3⁺ + HSO4⁻. Protonated nitric acid loses water to generate the electrophile NO2⁺. Therefore HNO3 acts as a base in the initial step.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "fe47ed3caba7ab3d699cb8ce90b9d9d22b3170cad5a7a25baa737f0dcf886dc4",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "75aae457ff3b52e28e7f496646b33621ee8264b2a67c20653a8211d1be013c43"
+  },
+  {
+    "QuestionID": "q_chem_hydro_2",
+    "OriginalQuestionID": "q_chem_hydro_2",
+    "ConceptID": "c_chem_alkenes_markovnikov_anti_ozonolysis",
+    "ChapterID": "chap_chem_hydrocarbons",
+    "QuestionType": "mcq",
+    "Prompt": "An alkene X (C6H12) yields equimolar propan-2-one and propanal on reductive ozonolysis. Which IUPAC name identifies X?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "2-Methylpent-2-ene",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Hex-2-ene",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "3-Methylpent-2-ene",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "2,3-Dimethylbut-2-ene",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Reconstruct the C=C bond by joining the carbonyl carbon of (CH3)2CO with that of CH3CH2CHO and removing the oxygen atoms. The resulting alkene is (CH3)2C=CHCH2CH3. The longest chain containing the double bond has five carbons; the double bond and methyl group are at C2: 2-methylpent-2-ene.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "f32c3a43a668db1d4eb8d337fbe54ddc9d2a1c366d5ebce63823ddc1b47d5ef3",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "01ea20f3270ce0687ad445779cc56bed983fc8b3e66046b6a38321abbded73b0"
+  },
+  {
+    "QuestionID": "q_chem_hydro_3",
+    "OriginalQuestionID": "q_chem_hydro_3",
+    "ConceptID": "c_chem_alkynes_acidity_polymerization",
+    "ChapterID": "chap_chem_hydrocarbons",
+    "QuestionType": "mcq",
+    "Prompt": "Which of the following reaction sequences correctly converts But-2-yne into trans-But-2-ene and cis-But-2-ene, respectively?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Na / liq. NH3 for trans-isomer; H2 / Pd-CaCO3 (Lindlar catalyst) for cis-isomer",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "H2 / Lindlar catalyst for trans-isomer; Na / liq. NH3 for cis-isomer",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "H2 / Pt for trans-isomer; H2 / Ni at 200 °C for cis-isomer",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Zn / HCl for trans-isomer; LiAlH4 for cis-isomer",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Sodium in liquid ammonia effects dissolving-metal reduction of an internal alkyne, giving predominantly the trans alkene. Hydrogen with the poisoned palladium Lindlar catalyst adds hydrogen syn to the triple bond, stopping mainly at the cis alkene. Hence but-2-yne gives trans-but-2-ene with the first reagent and cis-but-2-ene with the second.",
+    "Difficulty": "Hard",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "6a94817493c4c3be591a18a54a90f436038ec9026123f3d8014bcaca699c32e2",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "de9ed52bb60be26e88097551c9ec349535fbe2000cd40dcdbce873e0a95e6401"
+  },
+  {
+    "QuestionID": "q_chem_hydro_4_replacement_draft_r1",
+    "OriginalQuestionID": "q_chem_hydro_4",
+    "ConceptID": "c_chem_aromaticity_huckel_rule",
+    "ChapterID": "chap_chem_hydrocarbons",
+    "QuestionType": "mcq",
+    "Prompt": "Which description accounts for the aromatic character of benzene?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Three isolated π bonds without overlap around the ring",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "A nonplanar ring of six sp³ carbons",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "A planar ring with eight π electrons",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "A planar ring of sp² carbons with six delocalised π electrons",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Each of the six sp² carbons contributes one electron in a perpendicular p orbital. Continuous overlap around the planar ring gives six delocalised π electrons, satisfying 4n+2 for n=1. This explains benzene's aromatic stability.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "c5074ef1ab9b515d11c2de7a67edf474f44a3eb805d42c7da2bdb43939e5c2cc",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "1e80d9fb4614ddbc9e4d653161ce7d03c3b9c5920f2879b9438badb61805f7aa"
+  },
+  {
+    "QuestionID": "q_chem_hydro_5_replacement_draft_r1",
+    "OriginalQuestionID": "q_chem_hydro_5",
+    "ConceptID": "c_chem_alkanes_conformations_reactions",
+    "ChapterID": "chap_chem_hydrocarbons",
+    "QuestionType": "mcq",
+    "Prompt": "Looking along the C–C bond of ethane in a Newman projection, which relative arrangement of the front and rear C–H bonds has the lowest torsional energy?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Eclipsed, with a dihedral angle of 0°",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Staggered, with a dihedral angle of 60°",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Exactly intermediate, with a dihedral angle of 30°",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "All arrangements have equal torsional energy",
+        "Correct": false
+      }
+    ],
+    "Explanation": "The staggered conformation separates front and rear C–H bond directions by 60° and minimises torsional energy. The eclipsed conformation has maximum torsional energy. A 30° intermediate is not an energy minimum.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "5632dc989b53bfb830e1e9458a3dda52b51a21a79de02bf48d36a6c4cdc28d97",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "cc27cbf8b47c0c639a870805af4fd65a069dde900139286bef044fbe97a665e9"
+  },
+  {
+    "QuestionID": "q_chem_goc_1",
+    "OriginalQuestionID": "q_chem_goc_1",
+    "ConceptID": "c_chem_purification_qualitative_quantitative_analysis",
+    "ChapterID": "chap_chem_organic_basic_principles",
+    "QuestionType": "mcq",
+    "Prompt": "For which group of compounds is the conventional Kjeldahl method not suitable for quantitative nitrogen estimation without special modification?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Nitrobenzene, Pyridine, and Azobenzene",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Aniline and Acetamide",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Urea and Methylamine",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Glycine and Alanine",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Conventional Kjeldahl digestion does not quantitatively convert nitrogen in nitro groups, azo groups or certain heterocyclic ring nitrogens into ammonium salts; nitrobenzene, azobenzene and pyridine exemplify these limitations. Amines such as aniline and methylamine, amides and ordinary amino acids are suitable in the conventional textbook treatment.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "8245ff148a4a5c313a20ac9981cb73bfc623ccddba4fc52ee230afd1489ebd61",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "ef1e83ea3383109e0ee76dacd5dd0cc69049cf8f86ae2f7c0ca64a8ad08ab830"
+  },
+  {
+    "QuestionID": "q_chem_goc_2",
+    "OriginalQuestionID": "q_chem_goc_2",
+    "ConceptID": "c_chem_iupac_nomenclature_rules",
+    "ChapterID": "chap_chem_organic_basic_principles",
+    "QuestionType": "mcq",
+    "Prompt": "What is the correct IUPAC name of the compound: HC≡C-CH2-CH=CH2?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Pent-1-en-4-yne",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Pent-4-en-1-yne",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Pent-1-yn-4-ene",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Pent-4-yn-1-ene",
+        "Correct": false
+      }
+    ],
+    "Explanation": "The parent chain contains five carbons and both a double and triple bond. Numbering in either direction gives the set {1,4}; in this tie the double bond receives the lower locant. The prescribed ending order is en before yne, so the name is pent-1-en-4-yne.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "dd0dccf5608dd0fa8a74c57fe8d2c0fd68f44635bb6e35e6f18ed94198104825",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "09a6c2dfdf500c07b722f6499dbe5da2dc58e76f16046aacd2501d3b85500473"
+  },
+  {
+    "QuestionID": "q_chem_goc_3_replacement_draft_r1",
+    "OriginalQuestionID": "q_chem_goc_3",
+    "ConceptID": "c_chem_electronic_displacement_effects",
+    "ChapterID": "chap_chem_organic_basic_principles",
+    "QuestionType": "mcq",
+    "Prompt": "Which carbocation has a major stabilising contribution from resonance with an adjacent carbon–carbon double bond?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "CH3CH2+",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "(CH3)3C+",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "(CH3)2CH+",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "CH2=CH–CH2+",
+        "Correct": true
+      }
+    ],
+    "Explanation": "The allyl carbocation CH2=CH–CH2+ has adjacent p orbitals over three carbons. Its two principal resonance contributors are CH2=CH–CH2+ and +CH2–CH=CH2, delocalising positive charge. The other three are saturated alkyl carbocations, stabilised mainly by inductive effects and hyperconjugation rather than this π resonance.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "69910f5f0821b950c1089c7b61536fcd040df709856350ac0c7f78572d566edf",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "1f297af6c41d9510e0a28a8587136af15310928d9cb1b46b6c6ac2ae15c431f5"
+  },
+  {
+    "QuestionID": "q_chem_goc_4",
+    "OriginalQuestionID": "q_chem_goc_4",
+    "ConceptID": "c_chem_isomerism_structural_stereoisomerism",
+    "ChapterID": "chap_chem_organic_basic_principles",
+    "QuestionType": "mcq",
+    "Prompt": "Why is meso-tartaric acid optically inactive, whereas an equimolar mixture of d-tartaric acid and l-tartaric acid is also optically inactive?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "meso-Tartaric acid is inactive due to internal compensation; the racemic mixture is inactive due to external compensation",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Both are inactive due to internal compensation",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "meso-Tartaric acid is inactive due to external compensation; the racemic mixture is inactive due to internal compensation",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Both are inactive due to absence of chiral centers",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Meso-tartaric acid is a single achiral stereoisomer: despite having stereogenic centres, its symmetry permits a superimposable mirror image. This is conventionally called internal compensation. An equimolar racemate contains opposite enantiomers with equal and opposite optical rotations, giving zero net rotation in the bulk (external compensation).",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "ec37a554f5151400c93c675e335aaf90813de0adb8bd85f297a8a54aafb833a6",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "2dfab6077525bd2b17ff9a00538dfb2c70cc0d0f856278c4d9faa1d75f46c461"
+  },
+  {
+    "QuestionID": "q_chem_goc_5",
+    "OriginalQuestionID": "q_chem_goc_5",
+    "ConceptID": "c_chem_purification_qualitative_quantitative_analysis",
+    "ChapterID": "chap_chem_organic_basic_principles",
+    "QuestionType": "mcq",
+    "Prompt": "In a suitable sodium-fusion extract, addition of Fe³⁺ produces a blood-red thiocyanate complex. Which extra elements in the original organic compound does this observation indicate?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Both nitrogen and sulfur",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Nitrogen alone",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Sulfur alone",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Halogens alone",
+        "Correct": false
+      }
+    ],
+    "Explanation": "When nitrogen and sulfur are both present, suitable sodium fusion may produce SCN−. Fe³⁺ reacts with SCN− to form red iron(III) thiocyanate species, represented by Fe³⁺ + SCN− ⇌ [FeSCN]²⁺. Excess sodium can instead decompose thiocyanate into cyanide and sulfide, so absence of red is not by itself conclusive. The observed characteristic red complex supports both N and S in the stated test.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "e5c4d3ed17214ece229ae52be599333540addb5c0bf67cd7f5273616d37978d9",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "ebf5b30323615ecaa69a527b1665815747c73af182488d898feb69677a48b6b2"
+  },
+  {
+    "QuestionID": "q_chem_period_3",
+    "OriginalQuestionID": "q_chem_period_3",
+    "ConceptID": "c_chem_electron_gain_electronegativity",
+    "ChapterID": "chap_chem_periodic_table",
+    "QuestionType": "mcq",
+    "Prompt": "Which orders correctly compare the positive magnitude of energy released when gaseous atoms accept one electron (equivalently, the magnitude of negative first electron gain enthalpy)?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Cl > F > Br > I  and  S > Se > Te > O",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "F > Cl > Br > I  and  O > S > Se > Te",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Cl > F > I > Br  and  S > O > Se > Te",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "F > Cl > I > Br  and  O > S > Te > Se",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Chlorine releases more energy on accepting an electron than fluorine because fluorine has a compact 2p shell with substantial electron repulsion. The group 17 magnitude trend is Cl > F > Br > I. The analogous small oxygen exception gives S > Se > Te > O in group 16. These are positive magnitudes, not the numerical order of signed negative enthalpies.",
+    "Difficulty": "Hard",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "5655f1801dacc51ef82236884a21e62375eb3783893f72fb99e9ebc59750ab4b",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "b5593fb99cf44423b422a315f61fe79999de6c8b2f7b86bbf9cdbf672e745e81"
+  },
+  {
+    "QuestionID": "q_chem_redox_3",
+    "OriginalQuestionID": "q_chem_redox_3",
+    "ConceptID": "c_chem_types_of_redox_reactions",
+    "ChapterID": "chap_chem_redox_reactions",
+    "QuestionType": "mcq",
+    "Prompt": "Which of the following halogen species CANNOT undergo a disproportionation reaction in aqueous alkaline medium?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "F2 (Fluorine)",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Cl2 (Chlorine)",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Br2 (Bromine)",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "I2 (Iodine)",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Disproportionation requires an element in one oxidation state to be both oxidised and reduced. Fluorine is the most electronegative element and is assigned oxidation number −1 in its compounds, while elemental F2 is 0. Fluorine cannot be oxidised to a positive oxidation number in such a reaction. Cl2, Br2 and I2 can form both halides and oxygen-containing products with positive halogen oxidation numbers in alkaline media.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "fd4b84537ef95382e6709fd87e77f605b455b93e5ca30efc339de5017ad5af75",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "11537195d0a9eb1b34d30e4e9c535332139ea7d0126a85c9b1df3eb56b92433b"
+  },
+  {
+    "QuestionID": "q_chem_redox_5",
+    "OriginalQuestionID": "q_chem_redox_5",
+    "ConceptID": "c_chem_balancing_redox_reactions",
+    "ChapterID": "chap_chem_redox_reactions",
+    "QuestionType": "mcq",
+    "Prompt": "In a balanced acidic aqueous reaction a MnO4− + b C2O4²− + c H⁺ → d Mn²⁺ + e CO2 + f H2O, what are a, b and c when the coefficients are the smallest positive integers?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "a = 2, b = 5, c = 16",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "a = 1, b = 2, c = 8",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "a = 2, b = 5, c = 8",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "a = 5, b = 2, c = 16",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Oxalate loses two electrons: C2O4²− → 2CO2 + 2e−. Permanganate gains five: MnO4− + 8H⁺ + 5e− → Mn²⁺ + 4H2O. Multiply the first by 5 and second by 2. The resulting equation has a=2, b=5, c=16, d=2, e=10, f=8. Both atoms and total charge are conserved.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "11eb1e8c6a2f26bab730465886eb728633e458b14c34a614e081780d289db9e4",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "5352a6bedbf0136c4e65bee03734bbfb3af9f6b55fc38d398c7b03468d0159a7"
+  },
+  {
+    "QuestionID": "q_chem_sol_02",
+    "OriginalQuestionID": "q_chem_sol_02",
+    "ConceptID": "c_chem_henrys_law",
+    "ChapterID": "chap_chem_solutions",
+    "QuestionType": "mcq",
+    "Prompt": "At fixed temperature, use the pressure-over-mole-fraction form of Henry's law, p=KH x. At the same gas partial pressure p, what does a larger KH imply?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Higher dissolved gas mole fraction",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "The dissolved gas mole fraction is independent of KH",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Lower dissolved gas mole fraction",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "No relation between KH and dissolved gas mole fraction",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Rearranging the specified convention gives x=p/KH. At identical p and fixed temperature, larger KH means smaller x and hence lower gas solubility on the mole-fraction scale. Other Henry-constant conventions can use the reciprocal, so the definition matters.",
+    "Difficulty": "Easy",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "5b265434be51196430a0531267c0403a7498f630eb9aea61e3de761fee0119a6",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "aeb6a7e8cb9523d72926acd9971dd97e966d76b9cf32adddc1e9f03cb6235050"
+  },
+  {
+    "QuestionID": "q_chem_sol_03",
+    "OriginalQuestionID": "q_chem_sol_03",
+    "ConceptID": "c_chem_raoults_law_ideal",
+    "ChapterID": "chap_chem_solutions",
+    "QuestionType": "mcq",
+    "Prompt": "At a fixed temperature, hypothetical volatile liquids A and B have pure vapour pressures of 80 kPa and 30 kPa. An equimolar ideal liquid mixture is prepared. What is the equilibrium vapour-phase mole fraction of A?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "0.50",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "0.60",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "0.73",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "0.27",
+        "Correct": false
+      }
+    ],
+    "Explanation": "By Raoult's law the partial pressures are pA=0.5×80=40 kPa and pB=0.5×30=15 kPa. Dalton's law gives yA=40/(40+15)=0.7273≈0.73.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "01b94cb8a7968050f96b847cab0447b503584c00f8f505ec67bd009b10e1d785",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "5a0065396b4caaa7d311556f942a53914e6a3b70b95f492f9caf21aebaf054ce"
+  },
+  {
+    "QuestionID": "q_chem_thermo_1",
+    "OriginalQuestionID": "q_chem_thermo_1",
+    "ConceptID": "c_chem_thermo_first_law_work",
+    "ChapterID": "chap_chem_thermodynamics",
+    "QuestionType": "mcq",
+    "Prompt": "An ideal gas expands isothermally from a volume of 10^-3 m^3 to 10^-2 m^3 at 300 K against a constant external pressure of 10^5 N/m^2. The work done on the gas (according to IUPAC sign convention) is:",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "−900 J",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "+900 J",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "−2700 J",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "−90 J",
+        "Correct": false
+      }
+    ],
+    "Explanation": "At constant external pressure, w=−Pext(V2−V1)=−(10⁵ Pa)(10⁻²−10⁻³)m³=−900 J. The negative sign means work is done by the expanding system on its surroundings, under the chemistry sign convention.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "fd1853069ce2165ea77b74c9398c67f97d10d7f8ff7b41a15b84daab9490a7dd",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "e816444f8b99fe88e4c892752d257a350e79136b6c137ab33fd767126af1a9fc"
+  },
+  {
+    "QuestionID": "q_chem_thermo_3_replacement_draft_r1",
+    "OriginalQuestionID": "q_chem_thermo_3",
+    "ConceptID": "c_chem_entropy_second_law",
+    "ChapterID": "chap_chem_thermodynamics",
+    "QuestionType": "mcq",
+    "Prompt": "One mole of a pure solid melts reversibly at its melting temperature of 300 K. Its molar enthalpy of fusion is +6.0 kJ/mol. What is the molar entropy change of the solid-to-liquid transition?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "−20 J mol⁻¹ K⁻¹",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "0 J mol⁻¹ K⁻¹",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "+1800 J mol⁻¹ K⁻¹",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "+20 J mol⁻¹ K⁻¹",
+        "Correct": true
+      }
+    ],
+    "Explanation": "At reversible phase coexistence, ΔSfus=ΔHfus/T. Convert 6.0 kJ/mol to 6000 J/mol and divide by 300 K: +20 J mol⁻¹ K⁻¹. The system absorbs heat and its entropy increases. The surroundings undergo the opposite entropy change in this reversible limiting process.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "6d225fce231b9d4396ee15c4d175306af2949fee732637b3df827b15c5ebda77",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "cec5ac839b91fd7faefa6f32927b0e8494329cc21f2eab5643d4c5ee89b76d38"
+  },
+  {
+    "QuestionID": "q_chem_thermo_4",
+    "OriginalQuestionID": "q_chem_thermo_4",
+    "ConceptID": "c_chem_gibbs_energy_equilibrium",
+    "ChapterID": "chap_chem_thermodynamics",
+    "QuestionType": "mcq",
+    "Prompt": "Assume the nonzero reaction enthalpy ΔH and entropy change ΔS are independent of temperature over the range considered. Which sign combination guarantees ΔG<0 at every positive absolute temperature?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "ΔH < 0 and ΔS > 0",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "ΔH > 0 and ΔS < 0",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "ΔH > 0 and ΔS > 0",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "ΔH < 0 and ΔS < 0",
+        "Correct": false
+      }
+    ],
+    "Explanation": "With ΔG=ΔH−TΔS, ΔH<0 and ΔS>0 make both terms negative for all T>0. If ΔH and ΔS are both positive, spontaneity requires sufficiently high T; if both are negative, sufficiently low T; if ΔH>0 and ΔS<0, ΔG is positive.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISE_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "56e0f4cfdd76d3537553a6563ee3ce1a9c90b03a6ccdacc865db0248f0c11aa8",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "ProposedFingerprintSHA256": "51b32a1cf7fa08eab0bea9189e13e09e89a46a0be6fe5863d997b48ffd67a2c2"
+  }
+]

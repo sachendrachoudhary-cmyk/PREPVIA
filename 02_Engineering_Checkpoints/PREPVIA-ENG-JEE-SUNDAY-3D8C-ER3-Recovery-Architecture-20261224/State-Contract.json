@@ -1,0 +1,21 @@
+{
+  "Contract": "ER3_DESIGN_ONLY_V1",
+  "CurrentRealTargetState": "HELD",
+  "RealTargetCount": 31,
+  "CurrentAuthorizedWriteOperations": [],
+  "States": [
+    {"State":"CATALOG_ONLY","Meaning":"Immutable registered descriptor, no room rows","NewSession":false,"RealWrites":false},
+    {"State":"HELD","Meaning":"One or more unmet prerequisites; emit all reasons","NewSession":false,"RealWrites":false},
+    {"State":"CONFLICT_HOLD","Meaning":"Existing identity, partial state, or authority conflict; preserve data","NewSession":false,"RealWrites":false},
+    {"State":"FUTURE_PUBLICATION_CANDIDATE","Meaning":"Nonmutating strict plan, not approval","NewSession":false,"RealWrites":false},
+    {"State":"FUTURE_PUBLISHED","Meaning":"Separate authorization, all prerequisites and atomic verified commit; not authorized in ER3","NewSession":"Subject to approved version, scope, access and valid snapshot","RealWrites":"Future separately authorized transaction only"}
+  ],
+  "ReasonCodes":["UNKNOWN_DESCRIPTOR","DUPLICATE_ID","AUTHORITY_MISSING_OR_STALE","EXAM_ROUTE_HOLD","MAPPING_HOLD","SCOPE_HOLD","UNRESOLVED_EXCEPTION","ORIGIN_RIGHTS_HOLD","TEACHER_APPROVAL_HOLD","ACADEMIC_RELEASE_HOLD","VERSION_FINGERPRINT_MISMATCH","DUPLICATE_LINEAGE","INVALID_OPTIONS_OR_KEY","COUNT_OR_MARKS_MISMATCH","EXACT_BATCH_SCOPE_HOLD","PERSONALIZED_MODE_HOLD","PYQ_EXACT_AUTHENTICATION_HOLD","GRAND_COVERAGE_HOLD","IDENTITY_OR_HISTORY_CONFLICT","SNAPSHOT_INVALID","REGRESSION_OR_ISOLATION_HOLD","PUBLICATION_NOT_AUTHORIZED"],
+  "Invariant":"No held real target in live definitions, links, snapshots, sessions or results created by recovery; if existing conflict, preserve and block new starts, investigate separately.",
+  "GateOrder":"Original 7P dependency records retained unaltered. No closure granted.",
+  "HistoricalTestsUnchanged":true,
+  "Final7QAcceptance":false,
+  "PermanentImplementationAuthorized":false,
+  "ActivationAuthorized":false,
+  "ProductionPromotionAuthorized":false
+}

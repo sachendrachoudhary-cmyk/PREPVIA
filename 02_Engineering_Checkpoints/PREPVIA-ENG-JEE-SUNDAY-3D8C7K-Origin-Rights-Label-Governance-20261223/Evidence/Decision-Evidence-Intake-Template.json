@@ -1,0 +1,51 @@
+{
+  "Status": "BLANK_TEMPLATE_NOT_A_DECISION",
+  "MandatoryFields": [
+    "DecisionID",
+    "EvidenceID",
+    "FingerprintSHA256",
+    "LogicalQuestionID",
+    "ProposedOriginClass",
+    "SourceExam",
+    "SourceYear",
+    "Session",
+    "Language",
+    "BookletOrCBTQuestionID",
+    "OfficialPaperSHA256",
+    "OfficialKeySHA256",
+    "ExactComparisonArtifactSHA256",
+    "ConflictDispositionArtifactSHA256",
+    "CreatorOrSourceIdentity",
+    "RightsHolderOrAuthority",
+    "PermissionBasisArtifactSHA256",
+    "UseScope",
+    "ModificationScope",
+    "AttributionObligations",
+    "Territory",
+    "TermAndExpiry",
+    "RevocationStatus",
+    "OriginReviewer",
+    "RightsReviewer",
+    "DecisionTimestamp",
+    "SignedDecisionArtifactSHA256",
+    "IndependentAcademicReviewArtifactSHA256",
+    "ScopeDecisionArtifactSHA256",
+    "SeparateReleaseAuthorizationArtifactSHA256"
+  ],
+  "DecisionOptions": [
+    "HOLD_MORE_EVIDENCE",
+    "REJECT_CLAIM_KEEP_HISTORY",
+    "PROPOSE_EXACT_PYQ",
+    "PROPOSE_SOURCE_DERIVED",
+    "PROPOSE_ORIGINAL",
+    "REJECT_VERSION_KEEP_HISTORY"
+  ],
+  "RightsDecisionOptions": [
+    "HOLD",
+    "DENY",
+    "REQUEST_QUALIFIED_REVIEW",
+    "APPROVE_EXACT_VERSION_DEFINED_SCOPE_ONLY"
+  ],
+  "DefaultDecision": "HOLD_MORE_EVIDENCE",
+  "NoSignatureOrRealDecisionProvided": true
+}

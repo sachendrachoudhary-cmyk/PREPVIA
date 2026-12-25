@@ -1,0 +1,19 @@
+{
+  "Checkpoint": "ENG-JEE-SUNDAY.3D.8C.ER6",
+  "PriorAccepted": "ENG-JEE-SUNDAY.3D.8C.ER5",
+  "PriorAcceptedReceiptSHA256": "713B5863982757448F72E8175A520FB48E94DBD07132247E1151446637677322",
+  "PriorOwnerManifestSHA256": "FA774B4075810C482FB1BF7CDEF64F7A8236F8E21C8844E81CC76EC5AB4AF953",
+  "Option": "A",
+  "Authorization": "Controlled Native Test-Only Integration Harness and Contract Execution in verified disposable candidate clone",
+  "AuthorizedNewTestFiles": 5,
+  "AuthorizedNewNativeMethods": 41,
+  "OriginalCharacterizationMethods": 22,
+  "RuntimeSourceChangesAuthorized": false,
+  "ProductionDatabaseWritesAuthorized": false,
+  "AssessmentActivationAuthorized": false,
+  "HistoricalRegressionWaiverAuthorized": false,
+  "ProductionPromotionAuthorized": false,
+  "Final7QAcceptance": false,
+  "FullRegressionExecutionAtER6": false,
+  "EvidenceInstallAuthorizedByThisPackage": false
+}

@@ -1,0 +1,4 @@
+3D.1 prior delta comparison: 44/44 exact SHA-256 unchanged.
+Five new paths only, no overlap with 403 expected source members.
+No changes to navigation, library, Room schema/DAO, entitlement, authentication or production runtime.
+Host Java compile succeeded at --release 17. 152/152 cumulative checks. Kotlin/Compose and Room native acceptance pending.

@@ -1,0 +1,716 @@
+[
+  {
+    "QuestionID": "q_cardiac_2",
+    "OriginalQuestionID": "q_cardiac_2",
+    "ConceptID": "c_cardiac_cycle",
+    "OriginalConceptID": "c_cardiac_cycle",
+    "ChapterID": "chap_human_phys",
+    "QuestionType": "mcq",
+    "Prompt": "A resting adult has a steady heart rate of 75 beats per minute. What is the time for one cardiac cycle?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "0.30 s",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "1.20 s",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "0.80 s",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "0.10 s",
+        "Correct": false
+      }
+    ],
+    "Explanation": "One cycle occurs per beat. Convert one minute to 60 s: 60/75 = 0.80 s.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "e3410d314d5ae2857bea3c508a640ac4f46fa7085f36b95db3408e5f033b51c3",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "da72f90dca365e4512ede84e58cb26fef295772c2c2e352d9716210e8a78e544"
+  },
+  {
+    "QuestionID": "q_cardiac_3",
+    "OriginalQuestionID": "q_cardiac_3",
+    "ConceptID": "c_cardiac_cycle",
+    "OriginalConceptID": "c_cardiac_cycle",
+    "ChapterID": "chap_human_phys",
+    "QuestionType": "mcq",
+    "Prompt": "A ventricle ejects 70 mL per beat when the heart rate is 72 beats/min. Calculate cardiac output in litres per minute.",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "7.20 L/min",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "5.04 L/min",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "2.50 L/min",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "10.00 L/min",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Multiply stroke volume by heart rate: 70 × 72 = 5040 mL/min. Divide by 1000 mL/L to get 5.04 L/min.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "6815d9d4d5aaf2add9a541ba5b7b3f2a3ff5e8425ea99454b060d209b5341c17",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "08f0ef81b64080c34ef62b10e1de9e9a3b610dca419444c9f7b9949f29d56513"
+  },
+  {
+    "QuestionID": "q_nerve_2",
+    "OriginalQuestionID": "q_nerve_2",
+    "ConceptID": "c_action_potential",
+    "OriginalConceptID": "c_action_potential",
+    "ChapterID": "chap_human_phys",
+    "QuestionType": "mcq",
+    "Prompt": "During one ATP-driven transport cycle, how does the sodium-potassium pump in a neuron help maintain ionic gradients?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Exports 2 Na+ and imports 3 K+",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Exports 3 K+ and imports 2 Na+",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Exports and imports equal numbers of both ions",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Exports 3 Na+ and imports 2 K+",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Na+/K+-ATPase moves three Na+ out and two K+ in per ATP. The gradients support resting voltage, which also depends strongly on membrane permeability, notably K+ leak channels.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "0bb29091e8b1f93435e4abbf2cc212ee3a79bca10d0b26c89a1528c2911c8888",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "07f5b9c311873e5a9a86b362b4674d701b360bc8bfb5e67fcc9e0d5660ccfd41"
+  },
+  {
+    "QuestionID": "q_b1_emb_1_replacement_draft_r1",
+    "OriginalQuestionID": "q_b1_emb_1",
+    "ConceptID": "c_embryonic_development_parturition",
+    "OriginalConceptID": "c_embryonic_development_parturition",
+    "ChapterID": "chap_human_repro",
+    "QuestionType": "mcq",
+    "Prompt": "During early pregnancy, trophoblast cells release a hormone that helps the corpus luteum continue secreting progesterone. Which hormone performs this role?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Oxytocin",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Follicle-stimulating hormone",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Human chorionic gonadotropin (hCG)",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Prolactin",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Trophoblast-derived hCG supports the corpus luteum in early pregnancy, maintaining progesterone secretion until placental steroid production is sufficient. This concerns its pregnancy role, not exclusive production in pregnancy.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "78a24220bdda96a4a97f68791d30be06fc1ea8e81b2c6c265cc2d58911fcd18a",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "470742049987f12db2972ae87f025d47ec7c3716544ef01fb96fabaab80e95e8"
+  },
+  {
+    "QuestionID": "q_b1_fert_1",
+    "OriginalQuestionID": "q_b1_fert_1",
+    "ConceptID": "c_fertilization_cortical_reaction",
+    "OriginalConceptID": "c_fertilization_cortical_reaction",
+    "ChapterID": "chap_human_repro",
+    "QuestionType": "mcq",
+    "Prompt": "What response after sperm-oocyte membrane fusion helps prevent additional sperm from penetrating the zona pellucida?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Degeneration of the maternal pronucleus",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Release of cortical granule contents that modify the zona pellucida",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Dissolution of the entire zona pellucida",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Cessation of all calcium signalling in the oocyte",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Fusion triggers a rise in intracellular calcium, inducing cortical granule exocytosis. The granule contents modify the zona pellucida and help block additional sperm binding or penetration.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "665f37fa54c09da80ee7b14dcef0314acec0a78a3c3aaad3e2f049bab1ffd0ee",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "de502f1e733fddd714e5c5707769cfb6ccf5e3b2d75f75474fac31eeaae4d0cf"
+  },
+  {
+    "QuestionID": "q_b1_gam_1",
+    "OriginalQuestionID": "q_b1_gam_1",
+    "ConceptID": "c_spermatogenesis_vs_oogenesis",
+    "OriginalConceptID": "c_spermatogenesis_vs_oogenesis",
+    "ChapterID": "chap_human_repro",
+    "QuestionType": "mcq",
+    "Prompt": "A human primary oocyte in an ovarian follicle has entered meiosis before birth but has not yet completed meiosis I. In which stage is it normally arrested?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Telophase II",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Metaphase II",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Anaphase I",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Diplotene of prophase I",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Primary oocytes arrest in diplotene (dictyate) of prophase I before birth. Selected oocytes resume meiosis I in later menstrual cycles; the ovulated secondary oocyte is usually arrested in metaphase II.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "0d9a07367c1959f7654d68bd6fbcd4eb67b10e2c5aceed903ac807b186962b65",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "7b89573e2c9dac30133ce41f43655c045c3bbe5e019e2d690ffe282347afb20b"
+  },
+  {
+    "QuestionID": "q_b1_gam_2",
+    "OriginalQuestionID": "q_b1_gam_2",
+    "ConceptID": "c_spermatogenesis_vs_oogenesis",
+    "OriginalConceptID": "c_spermatogenesis_vs_oogenesis",
+    "ChapterID": "chap_human_repro",
+    "QuestionType": "mcq",
+    "Prompt": "In an idealised comparison, assume 100 primary spermatocytes and 100 primary oocytes each complete their respective meiotic and maturation processes, with no cell loss and fertilisation-induced completion of meiosis II where needed. How many sperm and ova result, respectively?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "100 and 100",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "400 and 100",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "400 and 400",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "200 and 50",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Each primary spermatocyte forms four spermatids that can mature into sperm. Each primary oocyte gives one ovum after asymmetric divisions; polar bodies are not functional ova. Thus 400 sperm and 100 ova in this ideal model.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "75dc01874c821a986256f2da8bc8ce917bc3a44a86bbdafe5bd4928c2b944871",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "f92ba54c1a074d82ce46c5c5fc0b54623c59e83f069d5f9e35274819556c56e9"
+  },
+  {
+    "QuestionID": "q_b1_men_1",
+    "OriginalQuestionID": "q_b1_men_1",
+    "ConceptID": "c_menstrual_cycle_hormones",
+    "OriginalConceptID": "c_menstrual_cycle_hormones",
+    "ChapterID": "chap_human_repro",
+    "QuestionType": "mcq",
+    "Prompt": "In an idealised 28-day ovarian cycle, which hormonal event is the immediate endocrine trigger for ovulation around the middle of the cycle?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "A midcycle fall in all gonadotropins",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "A sustained rise in oxytocin",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "A rapid surge of luteinizing hormone (LH)",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Progesterone release from the corpus albicans",
+        "Correct": false
+      }
+    ],
+    "Explanation": "High estradiol near midcycle promotes positive feedback on LH secretion. The LH surge promotes follicular rupture and release of the secondary oocyte. Actual ovulation timing varies.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "b320b819ee2c4fff64d2dc5930072aaf3babe8f5be49bb208820ca366f049047",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "00845111d56c8934d3cf34c29e783293a27a376268f1f5877501d14778ff997b"
+  },
+  {
+    "QuestionID": "q_lw_aid_1_replacement_draft_r1",
+    "OriginalQuestionID": "q_lw_aid_1",
+    "ConceptID": "c_taxonomical_aids_herbarium_keys",
+    "OriginalConceptID": "c_taxonomical_aids_herbarium_keys",
+    "ChapterID": "chap_living_world",
+    "QuestionType": "mcq",
+    "Prompt": "Two students identify a field-collected flowering plant differently. Which material would best enable a taxonomist to re-examine their identification later?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "A written list of unrelated species observed that day",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Only a memory of the flower colour",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Only the height of the plant, without a specimen record",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "A labelled preserved voucher specimen with collection locality and diagnostic features",
+        "Correct": true
+      }
+    ],
+    "Explanation": "A preserved voucher linked to collection details allows the specialist to inspect diagnostic structures and reassess the identification. Other observations can supplement, but do not replace, this evidence.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "06aa430e1aaeb2bbf282556bd326547516d49045af1cabc581f5ddae6a694fff",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "dd9521a969e8c8340005336c4320158d5b7ec0765907371d7f38efcf8e198d25"
+  },
+  {
+    "QuestionID": "q_lw_def_1_replacement_draft_r1",
+    "OriginalQuestionID": "q_lw_def_1",
+    "ConceptID": "c_living_world_defining_features",
+    "OriginalConceptID": "c_living_world_defining_features",
+    "ChapterID": "chap_living_world",
+    "QuestionType": "mcq",
+    "Prompt": "A healthy adult worker bee is sterile but obtains energy from food, maintains cellular organisation, and reacts to its surroundings. Which conclusion is justified?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Reproduction by every individual is necessary for life.",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "An individual can be living even if it cannot reproduce.",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Lack of reproduction means its cells cannot metabolise.",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Reaction to stimuli proves that it can produce offspring.",
+        "Correct": false
+      }
+    ],
+    "Explanation": "A living individual can maintain cellular functions and respond to surroundings without being able to reproduce. Reproduction is important for continuity of populations, not a necessary property of every individual.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "343e08d78a2f9210d36ee30c75369632a82ba48b40d15013c1542fd515ee32e4",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "54e4394aaf08455a70c6abb0019102723c1d58a8b1540e9162dc223d9282eee5"
+  },
+  {
+    "QuestionID": "q_lw_nom_1",
+    "OriginalQuestionID": "q_lw_nom_1",
+    "ConceptID": "c_binomial_nomenclature_rules",
+    "OriginalConceptID": "c_binomial_nomenclature_rules",
+    "ChapterID": "chap_living_world",
+    "QuestionType": "mcq",
+    "Prompt": "A student must enter the genus and specific epithet of mango in a plain-text field (author citation omitted). Which entry has correct capitalization?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Indica mangifera",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "mangifera-indica",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Mangifera indica",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Mangifera Indicus",
+        "Correct": false
+      }
+    ],
+    "Explanation": "The genus starts with an uppercase letter and the specific epithet with a lowercase letter. In typeset text both words are italicised; the standardized author citation L. is written separately in roman type when included.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "353519eb1254486e509c43440cb6b79cb6b91cfc544e0a74179dc5e50e9bd2bf",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "2009ffab30342d6cac26d78b49c52caef506343eca69d49ee3d5fdfe732b73e9"
+  },
+  {
+    "QuestionID": "q_loco_dis_1",
+    "OriginalQuestionID": "q_loco_dis_1",
+    "ConceptID": "c_muscular_skeletal_disorders",
+    "OriginalConceptID": "c_muscular_skeletal_disorders",
+    "ChapterID": "chap_locomotion",
+    "QuestionType": "mcq",
+    "Prompt": "Reduced levels of which hormone after menopause are associated with increased bone resorption and increased risk of osteoporosis?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Aldosterone",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Thyroxine",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Progesterone",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Estrogen",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Declining estrogen after menopause can increase osteoclast-mediated resorption. This contributes to osteoporosis risk alongside other factors; it is not a sufficient diagnosis or the sole cause.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "2863744d371a1745db87cc1f3da20c6d11973bad4cf1d3474520c925b476c8ca",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "060cd4e214dd0d552ab606c93e832a552dbbf91b8ab02ed449f2eeeab477401f"
+  },
+  {
+    "QuestionID": "q_micro_pyq_1_replacement_draft_r1",
+    "OriginalQuestionID": "q_micro_pyq_1",
+    "ConceptID": "c_microbes_industrial_bioactive",
+    "OriginalConceptID": "c_microbes_household_products",
+    "ChapterID": "chap_microbes",
+    "QuestionType": "mcq",
+    "Prompt": "A microbial fermentation product inhibits HMG-CoA reductase in a laboratory enzyme assay. Which class of bioactive compounds has that characteristic mechanism?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Plasminogen activators",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Statins",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Calcineurin-inhibiting immunosuppressants",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Digestive lipases",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Statins competitively inhibit HMG-CoA reductase, an enzyme in cholesterol synthesis. Monascus is a filamentous fungus that can produce monacolin K, a statin. This tests a biochemical mechanism, not individual treatment.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "2e8b8cc983705721f932bc0377b95a508ef2a84aa4c1077000ac507d48f7162e",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "13f327f4d3d299f1ed73b44caf67baf36c1cf23eb68c5c67db98c8707efaae62"
+  },
+  {
+    "QuestionID": "q_micro_pyq_2_replacement_draft_r1",
+    "OriginalQuestionID": "q_micro_pyq_2",
+    "ConceptID": "c_microbes_industrial_bioactive",
+    "OriginalConceptID": "c_microbes_industrial_bioactive",
+    "ChapterID": "chap_microbes",
+    "QuestionType": "mcq",
+    "Prompt": "Four fermentation cultures are used in a textbook industrial microbiology exercise: (a) Saccharomyces cerevisiae, (b) Aspergillus niger, (c) Acetobacter aceti, and (d) Clostridium butylicum. Match them to characteristic products (i) acetic acid, (ii) ethanol, (iii) butyric acid, (iv) citric acid.",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "a–iv, b–ii, c–iii, d–i",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "a–i, b–iii, c–ii, d–iv",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "a–ii, b–iv, c–i, d–iii",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "a–iii, b–i, c–iv, d–ii",
+        "Correct": false
+      }
+    ],
+    "Explanation": "The characteristic examples are S. cerevisiae–ethanol, A. niger–citric acid, A. aceti–acetic acid and C. butylicum–butyric acid. All four target products are present, so a–ii, b–iv, c–i, d–iii.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "d62055647b65ef660926e44818e3106d8f9a9511801853f2a6ed332f6f2eb3b2",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "ce0d8dd5a5201d2d7a928851f10fd9408c11c72a04e472a1e6d7fc2d30a4bed6"
+  },
+  {
+    "QuestionID": "q_micro_pyq_3",
+    "OriginalQuestionID": "q_micro_pyq_3",
+    "ConceptID": "c_sewage_treatment_bod",
+    "OriginalConceptID": "c_sewage_treatment_bod",
+    "ChapterID": "chap_microbes",
+    "QuestionType": "mcq",
+    "Prompt": "In a conventional activated-sludge plant, primary effluent is aerated with microbial flocs. Which process chiefly decreases its biodegradable organic load and biochemical oxygen demand (BOD)?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Mechanical screening of large solids",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Biological oxidation by microorganisms",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Chlorination alone",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Addition of inert sand",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Aerated microbial flocs consume biodegradable organic matter, reducing the oxygen demand of the effluent. This is biological secondary treatment; screening and disinfection serve different purposes.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "ac4b4dd7e57ad1767ec5dd61e7524336c7abde94042dfe82ec1ebd607dfcc6f9",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "f4d735df4b05d3009d8df7c56805ec4a8482c916d2ed3ca59024dabb099a7138"
+  },
+  {
+    "QuestionID": "q_micro_pyq_4_replacement_draft_r1",
+    "OriginalQuestionID": "q_micro_pyq_4",
+    "ConceptID": "c_biogas_production_methanogens",
+    "OriginalConceptID": "c_biogas_production_methanogens",
+    "ChapterID": "chap_microbes",
+    "QuestionType": "mcq",
+    "Prompt": "In a biogas plant, which reactor condition best supports sustained methane formation by methanogenic archaea?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Continuous oxygen bubbling throughout the reactor",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Exposure to ultraviolet disinfection",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Complete removal of the biodegradable feed",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "An oxygen-free digester with suitable anaerobic substrates",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Methanogens are anaerobic archaea; an oxygen-free digester with available substrates supports methane formation. Their presence in other settings is not ruled out merely by bulk aeration.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "0a5a6923a3707a7ed9971ba1f27f581e1ffc2312f9770841a9b57aa37f52030d",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "4212d4a8ac3c4be4d8d41a03e45708e7373e68701dcc9edaaef37ef0dfcb30ac"
+  },
+  {
+    "QuestionID": "q_micro_pyq_5_replacement_draft_r1",
+    "OriginalQuestionID": "q_micro_pyq_5",
+    "ConceptID": "c_biocontrol_biofertilizers",
+    "OriginalConceptID": "c_biocontrol_biofertilizers",
+    "ChapterID": "chap_microbes",
+    "QuestionType": "mcq",
+    "Prompt": "In a classroom comparison of biological insect-control agents, why can a baculovirus with a demonstrated narrow host range be useful in integrated pest management?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "It may target susceptible pests while limiting disruption of many non-target species.",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "It infects every insect species equally.",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "It is guaranteed to have no ecological effects in every setting.",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "It directly increases soil nitrogen by fixing atmospheric nitrogen.",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Many baculoviruses infect a restricted set of susceptible insect hosts, which can make them useful targeted biocontrol agents. Host range and possible non-target effects still require evaluation; they are not universal nitrogen fixers.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "a0396228b2e809f47774b33679038101ec71b89472dc8abf47e50c1174086270",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "130e60b70b519bacb5b55912af000f0df131151a9e7d88ea838292446edacd66"
+  }
+]

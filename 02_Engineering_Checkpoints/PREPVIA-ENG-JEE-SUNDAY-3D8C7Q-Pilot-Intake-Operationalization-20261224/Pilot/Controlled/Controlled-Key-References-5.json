@@ -1,0 +1,112 @@
+[
+  {
+    "PacketID": "VP:NEW_ORIGINAL_DRAFT:q_prepvia_3d8c7a_chem_eq_001",
+    "EvidenceID": "NEW_ORIGINAL_DRAFT:q_prepvia_3d8c7a_chem_eq_001",
+    "LogicalQuestionID": "q_prepvia_3d8c7a_chem_eq_001",
+    "FingerprintSHA256": "b7b7474d817e9b03790a0f2a48c30bedb98eee39380b4c0d65a9b309098bda00",
+    "RecordedCorrectKeyLabels": [
+      "B"
+    ],
+    "RecordedExplanation": "The reaction quotient equals [HI]^2/([H2][I2]) = 0.36/0.020 = 18. Since Qc < Kc (18 < 49), the net reaction proceeds toward products, HI, until equilibrium is reached at the stated temperature. Only B has both the correct quotient and direction.",
+    "RecordedConceptID": "c_chem_law_mass_action_kp_kc",
+    "RecordedChapterID": "chap_chem_equilibrium",
+    "RecordedDifficulty": "Medium",
+    "PriorReviewContext": {
+      "IsolationEvidence": "NEET_PROPOSED_DEFINITION_STATIC_ONLY",
+      "ProposedAssessmentSubject": "subj_chem",
+      "ExplicitExamScope": null,
+      "ExistingJeeSundayEligibleFlag": null,
+      "ScopeNotExpanded": true
+    },
+    "ReferenceOnlyNotNewApproval": true,
+    "OpenOnlyAfterBlindResponseRecorded": true
+  },
+  {
+    "PacketID": "VP:NEW_ORIGINAL_DRAFT:q_prepvia_3d8c7a_chem_eq_002",
+    "EvidenceID": "NEW_ORIGINAL_DRAFT:q_prepvia_3d8c7a_chem_eq_002",
+    "LogicalQuestionID": "q_prepvia_3d8c7a_chem_eq_002",
+    "FingerprintSHA256": "fc32a8a68ff330fb84b012e690ac35b3f16c5d904f17a555d91e951667eb575c",
+    "RecordedCorrectKeyLabels": [
+      "D"
+    ],
+    "RecordedExplanation": "A⁻ hydrolyses in water as A⁻ + H2O ⇌ HA + OH⁻. Kb = Kw/Ka = 4.0 × 10^-9. Thus [OH⁻] ≈ sqrt(Kb × 0.025) = sqrt(1.0 × 10^-10) = 1.0 × 10^-5 mol/L. pOH = 5.00 and pH = 14.00 − 5.00 = 9.00. Hydrolysis consumes about 0.04% of A⁻, so the approximation is self-consistent.",
+    "RecordedConceptID": "c_chem_solubility_product_ksp_salt_hydrolysis",
+    "RecordedChapterID": "chap_chem_equilibrium",
+    "RecordedDifficulty": "Medium",
+    "PriorReviewContext": {
+      "IsolationEvidence": "NEET_PROPOSED_DEFINITION_STATIC_ONLY",
+      "ProposedAssessmentSubject": "subj_chem",
+      "ExplicitExamScope": null,
+      "ExistingJeeSundayEligibleFlag": null,
+      "ScopeNotExpanded": true
+    },
+    "ReferenceOnlyNotNewApproval": true,
+    "OpenOnlyAfterBlindResponseRecorded": true
+  },
+  {
+    "PacketID": "VP:NEW_ORIGINAL_DRAFT:q_prepvia_3d8c7a_chem_goc_001",
+    "EvidenceID": "NEW_ORIGINAL_DRAFT:q_prepvia_3d8c7a_chem_goc_001",
+    "LogicalQuestionID": "q_prepvia_3d8c7a_chem_goc_001",
+    "FingerprintSHA256": "bd43b9809379e64386bc80a5193ccc782d00232deb7fbaade67297da90721a60",
+    "RecordedCorrectKeyLabels": [
+      "A"
+    ],
+    "RecordedExplanation": "Heterolytic bond cleavage assigns both bonding electrons to one fragment. With both electrons assigned to bromine, bromine becomes Br⁻ and the ethyl fragment formally becomes CH3CH2⁺. This is an electron-accounting model, not a claim that a free primary carbocation is necessarily a stable intermediate in an actual bromoethane reaction.",
+    "RecordedConceptID": "c_chem_reaction_intermediates_stability",
+    "RecordedChapterID": "chap_chem_organic_basic_principles",
+    "RecordedDifficulty": "Easy",
+    "PriorReviewContext": {
+      "IsolationEvidence": "NEET_PROPOSED_DEFINITION_STATIC_ONLY",
+      "ProposedAssessmentSubject": "subj_chem",
+      "ExplicitExamScope": null,
+      "ExistingJeeSundayEligibleFlag": null,
+      "ScopeNotExpanded": true
+    },
+    "ReferenceOnlyNotNewApproval": true,
+    "OpenOnlyAfterBlindResponseRecorded": true
+  },
+  {
+    "PacketID": "VP:NEW_ORIGINAL_DRAFT:q_prepvia_3d8c7a_chem_hydro_001",
+    "EvidenceID": "NEW_ORIGINAL_DRAFT:q_prepvia_3d8c7a_chem_hydro_001",
+    "LogicalQuestionID": "q_prepvia_3d8c7a_chem_hydro_001",
+    "FingerprintSHA256": "a3e4edd245def1f89b45d0f4526f94a9c39f148a0c1ef895cbef2885479478de",
+    "RecordedCorrectKeyLabels": [
+      "B"
+    ],
+    "RecordedExplanation": "The textbook hydration of a terminal alkyne under these conditions gives Markovnikov addition; OH is placed on C2 and H on the terminal carbon C1, forming the enol CH2=C(OH)−CH2−CH2−CH3. Tautomerism converts the enol into pentan-2-one, CH3−CO−CH2−CH2−CH3. The original carbon bearing OH (C2) becomes the carbonyl carbon; the carbon skeleton is retained.",
+    "RecordedConceptID": "c_chem_alkynes_acidity_polymerization",
+    "RecordedChapterID": "chap_chem_hydrocarbons",
+    "RecordedDifficulty": "Medium",
+    "PriorReviewContext": {
+      "IsolationEvidence": "NEET_PROPOSED_DEFINITION_STATIC_ONLY",
+      "ProposedAssessmentSubject": "subj_chem",
+      "ExplicitExamScope": null,
+      "ExistingJeeSundayEligibleFlag": null,
+      "ScopeNotExpanded": true
+    },
+    "ReferenceOnlyNotNewApproval": true,
+    "OpenOnlyAfterBlindResponseRecorded": true
+  },
+  {
+    "PacketID": "VP:NEW_ORIGINAL_DRAFT:q_prepvia_3d8c7a_chem_redox_001",
+    "EvidenceID": "NEW_ORIGINAL_DRAFT:q_prepvia_3d8c7a_chem_redox_001",
+    "LogicalQuestionID": "q_prepvia_3d8c7a_chem_redox_001",
+    "FingerprintSHA256": "92b64f1f70e7e21243e29320aa4b2b89fc43b27213e2fff22960dc94f9138f5c",
+    "RecordedCorrectKeyLabels": [
+      "C"
+    ],
+    "RecordedExplanation": "Sulfur rises from oxidation state +4 in sulfite to +6 in sulfate, losing 2 electrons per sulfite ion. I2 + 2e⁻ → 2I⁻. Each sulfite therefore supplies the electrons for one I2 to form two I⁻. The iodide amount is 2 × 0.030 = 0.060 mol. The balanced formal acidic equation is SO3^2− + I2 + H2O → SO4^2− + 2I− + 2H⁺.",
+    "RecordedConceptID": "c_chem_balancing_redox_reactions",
+    "RecordedChapterID": "chap_chem_redox_reactions",
+    "RecordedDifficulty": "Medium",
+    "PriorReviewContext": {
+      "IsolationEvidence": "NEET_PROPOSED_DEFINITION_STATIC_ONLY",
+      "ProposedAssessmentSubject": "subj_chem",
+      "ExplicitExamScope": null,
+      "ExistingJeeSundayEligibleFlag": null,
+      "ScopeNotExpanded": true
+    },
+    "ReferenceOnlyNotNewApproval": true,
+    "OpenOnlyAfterBlindResponseRecorded": true
+  }
+]

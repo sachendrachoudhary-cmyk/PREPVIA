@@ -1,0 +1,229 @@
+diff --git a/app/src/main/java/com/example/data/repository/AssessmentEngineService.kt b/app/src/main/java/com/example/data/repository/AssessmentEngineService.kt
+index f751da809ca98b40555b77ce8594b22af52b7968..535c6857dd423aabf6364ab17c65604574b868e6 100644
+--- a/app/src/main/java/com/example/data/repository/AssessmentEngineService.kt
++++ b/app/src/main/java/com/example/data/repository/AssessmentEngineService.kt
+@@ -154,7 +154,8 @@ class AssessmentEngineService(
+      */
+     suspend fun startOrResumeSession(
+         assessmentId: String,
+-        studentId: String = "default_learner"
++        studentId: String = "default_learner",
++        currentTime: Long? = null
+     ): AssessmentSessionState = withContext(Dispatchers.IO) {
+         if (assessmentId.startsWith("learner_paper_") && !assessmentId.startsWith(learnerAssessmentPrefix(studentId))) {
+             throw IllegalArgumentException("This practice paper belongs to a different learner.")
+@@ -162,6 +163,11 @@ class AssessmentEngineService(
+         val definition = db.assessmentDao().getAssessmentById(assessmentId)
+             ?: throw IllegalArgumentException("Assessment $assessmentId not found")
+ 
++        val requestedAt = currentTime ?: System.currentTimeMillis()
++        val opensAt = definition.startTime
++        val closesAt = definition.endTime
++        require(opensAt == null || requestedAt >= opensAt) { "This exam has not opened yet." }
++
+         // Fail before creating a session or starting its timer if the assessment has no linked questions.
+         val linkedQuestions = db.assessmentDao().getQuestionsForAssessment(assessmentId)
+         if (linkedQuestions.isEmpty()) {
+@@ -175,14 +181,15 @@ class AssessmentEngineService(
+             if (latestSession == null || latestSession.status == AssessmentStatus.SUBMITTED.name ||
+                 latestSession.status == AssessmentStatus.AUTO_SUBMITTED.name
+             ) {
+-                val now = System.currentTimeMillis()
++                val now = currentTime ?: System.currentTimeMillis()
++                require(closesAt == null || now < closesAt) { "This exam has closed." }
+                 val newSession = AssessmentSessionEntity(
+                     id = sessionIdGenerator(),
+                     assessmentId = assessmentId,
+                     studentId = studentId,
+                     startedAt = now,
+                     durationSeconds = definition.durationSeconds,
+-                    expiresAt = now + (definition.durationSeconds * 1000L),
++                    expiresAt = minOf(now + (definition.durationSeconds * 1000L), closesAt ?: Long.MAX_VALUE),
+                     status = AssessmentStatus.IN_PROGRESS.name,
+                     maximumMarks = definition.maximumMarks
+                 )
+@@ -192,10 +199,15 @@ class AssessmentEngineService(
+                 latestSession
+             }
+         }
+-        val now = System.currentTimeMillis()
+-
+-        // Check if session has expired while in progress
+-        val remainingSeconds = ((session.expiresAt - now) / 1000L).coerceAtLeast(0L)
++        val now = currentTime ?: System.currentTimeMillis()
++
++        // A scheduled paper stays open until the official close, including its last second.
++        val remainingMillis = (session.expiresAt - now).coerceAtLeast(0L)
++        val remainingSeconds = if (closesAt == null) {
++            remainingMillis / 1000L
++        } else {
++            remainingMillis / 1000L + if (remainingMillis % 1000L == 0L) 0L else 1L
++        }
+         if (session.status == AssessmentStatus.IN_PROGRESS.name && remainingSeconds <= 0L) {
+             // Auto submit
+             submitAssessment(session.id, isAutoSubmit = true)
+@@ -280,6 +292,12 @@ class AssessmentEngineService(
+                 ?: AssessmentAttemptEntity(sessionId = sessionId, questionId = questionId)
+         }
+ 
++        val scheduledClose = db.assessmentDao().getAssessmentById(session.assessmentId)?.endTime
++        if (scheduledClose != null && System.currentTimeMillis() >= scheduledClose) {
++            return@withContext db.assessmentDao().getAttempt(sessionId, questionId)
++                ?: AssessmentAttemptEntity(sessionId = sessionId, questionId = questionId)
++        }
++
+         val question = db.questionDao().getQuestionByIdSync(questionId)
+         val conceptId = question?.conceptId ?: ""
+         val options = db.questionOptionDao().getOptionsForQuestionSync(questionId)
+diff --git a/app/src/main/java/com/example/data/repository/SundayExamService.kt b/app/src/main/java/com/example/data/repository/SundayExamService.kt
+index 65d4f1f8dc023fb4c6ff03095957d950de169140..63479777ed4d79467ecb25c943be471ceaca1b56 100644
+--- a/app/src/main/java/com/example/data/repository/SundayExamService.kt
++++ b/app/src/main/java/com/example/data/repository/SundayExamService.kt
+@@ -351,7 +351,9 @@ class SundayExamService(
+         }
+ 
+         // 4. Start or Resume session in AssessmentEngine
+-        val sessionState = assessmentEngineService.startOrResumeSession(asmtDefId, studentId)
++        val sessionState = assessmentEngineService.startOrResumeSession(
++            asmtDefId, studentId, currentTime = currentTime.takeIf { exam.subjectId == "subj_combined" }
++        )
+ 
+         // 5. Update participation state in SundayExamDao
+         val participation = existingParticipation?.copy(
+diff --git a/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt b/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt
+index fb2926371d059128d14d4b152f5ed99ed5a3f3a7..d4f6dbbf0c730b1c67b391096b854181b14e5081 100644
+--- a/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt
++++ b/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt
+@@ -1869,6 +1869,53 @@ fun getStudentSundayParticipations(
+         return sundayExamService.getOrCreateUpcomingSundayExam(currentTime)
+     }
+ 
++    /**
++     * Prepare one local full NEET paper for a Sunday development test.
++     * This paper is excluded from the ordinary practice library.
++     */
++    suspend fun prepareFullNeetSundayExam(
++        dateInIndia: java.time.LocalDate,
++        currentTime: Long = System.currentTimeMillis()
++    ): com.example.data.model.SundayExamDefinitionEntity {
++        val durationMinutes = 180
++        val schedule = SundayExamSchedule.fullPaper(
++            dateInIndia, java.time.Duration.ofMinutes(durationMinutes.toLong())
++        )
++        val startsAt = schedule.opensAt().toEpochMilli()
++        val examId = "sunday_neet_full_$startsAt"
++
++        return db.withTransaction {
++            val dao = db.sundayExamDao()
++            dao.getExamById(examId)?.let { return@withTransaction it }
++
++            require(currentTime < startsAt) { "Prepare the full NEET Sunday paper before it opens." }
++            val paper = unifiedLearningPriorityService.createNeet720Assessment(
++                title = "Full NEET Sunday Test",
++                description = "A timed NEET paper with Biology, Chemistry and Physics.",
++                durationMinutes = durationMinutes,
++                sundaySchedule = schedule
++            )
++            val exam = com.example.data.model.SundayExamDefinitionEntity(
++                id = examId,
++                title = paper.title,
++                description = paper.description,
++                subjectId = paper.subjectId,
++                examType = paper.examType,
++                scheduledStartTime = startsAt,
++                durationSeconds = paper.durationSeconds,
++                questionCount = paper.questionCount,
++                marksPerQuestion = paper.marksPerQuestion,
++                negativeMarks = paper.negativeMarks,
++                resultReleaseTime = schedule.resultsAt().toEpochMilli(),
++                assessmentDefinitionId = paper.id,
++                createdAt = currentTime,
++                updatedAt = currentTime
++            )
++            dao.insertExam(exam)
++            exam
++        }
++    }
++
+     suspend fun startSundayExam(
+         examId: String,
+         studentId: String = "default_learner",
+diff --git a/app/src/main/java/com/example/data/repository/UnifiedLearningPriorityService.kt b/app/src/main/java/com/example/data/repository/UnifiedLearningPriorityService.kt
+index 9a30a5bb628edf36f9ddbda6ee709071fea83e9a..a9ff82c91b9e7766ff7ce0daec8c9134c174b70d 100644
+--- a/app/src/main/java/com/example/data/repository/UnifiedLearningPriorityService.kt
++++ b/app/src/main/java/com/example/data/repository/UnifiedLearningPriorityService.kt
+@@ -1562,9 +1562,17 @@ class UnifiedLearningPriorityService(
+         description: String = "Authoritative 3-Subject NEET 720 Assessment covering Biology, Chemistry, and Physics.",
+         requestedQuestionCount: Int = 180, // 180 for full, or 12, 20, 40, 80 for diagnostic
+         durationMinutes: Int = 200,
+-        studentId: String = "default_learner"
++        studentId: String = "default_learner",
++        sundaySchedule: SundayExamSchedule? = null
+     ): AssessmentDefinitionEntity = withContext(Dispatchers.IO) {
+-        val allQuestions = db.questionDao().getAllQuestionsSync()
++        require(sundaySchedule == null || (
++            requestedQuestionCount == 180 &&
++                sundaySchedule.closesAt() == sundaySchedule.opensAt().plusSeconds(durationMinutes * 60L)
++            )) { "The scheduled NEET paper must have 180 questions and the scheduled duration." }
++
++        val allQuestions = db.questionDao().getAllQuestionsSync().filter { question ->
++            sundaySchedule == null || question.status in setOf("published", "verified")
++        }
+         val bioQuestions = allQuestions.filter { isBiologyQuestion(it) && !it.id.startsWith("q_jee_") && !it.conceptId.contains("jee", ignoreCase = true) }.distinctBy { it.id }
+         val chemQuestions = allQuestions.filter { isChemistryQuestion(it) && !it.id.startsWith("q_jee_") && !it.conceptId.contains("jee", ignoreCase = true) }.distinctBy { it.id }
+         val physQuestions = allQuestions.filter { isPhysicsQuestion(it) && !it.id.startsWith("q_jee_") && !it.conceptId.contains("jee", ignoreCase = true) }.distinctBy { it.id }
+@@ -1610,7 +1618,10 @@ class UnifiedLearningPriorityService(
+             maximumMarks = actualCount * 4,
+             marksPerQuestion = 4,
+             negativeMarks = 1,
+-            isPublished = true
++            startTime = sundaySchedule?.opensAt()?.toEpochMilli(),
++            endTime = sundaySchedule?.closesAt()?.toEpochMilli(),
++            resultReleaseTime = sundaySchedule?.resultsAt()?.toEpochMilli(),
++            isPublished = sundaySchedule == null
+         )
+         val questionEntities = totalSelected.mapIndexed { idx, q ->
+             AssessmentQuestionEntity(
+diff --git a/app/src/test/java/com/example/Phase3ESundayExamValidationTest.kt b/app/src/test/java/com/example/Phase3ESundayExamValidationTest.kt
+index 5d5fca6faffc65834a3a8a83e575640e3c08d3d2..7c83b23171f90b2bd3877871095e871a508cbc5d 100644
+--- a/app/src/test/java/com/example/Phase3ESundayExamValidationTest.kt
++++ b/app/src/test/java/com/example/Phase3ESundayExamValidationTest.kt
+@@ -333,4 +333,38 @@ class Phase3ESundayExamValidationTest {
+         assertEquals(1, published.participation.rank)
+         assertEquals(160, published.exam.topScore)
+     }
++
++    @Test
++    fun preparesOneFullNeetPaperAndCapsLateStartsAtOfficialClose() = runBlocking {
++        val date = java.time.LocalDate.parse("2026-12-13")
++        val opensAt = java.time.Instant.parse("2026-12-13T05:30:00Z").toEpochMilli()
++        val closesAt = opensAt + 10_800_000L
++        val releaseAt = closesAt + 1_800_000L
++        repository.seedPhysicsBatch1OnDemand()
++
++        val exam = repository.prepareFullNeetSundayExam(date, currentTime = opensAt - 1L)
++        val repeated = repository.prepareFullNeetSundayExam(date, currentTime = opensAt - 1L)
++        assertEquals(exam, repeated)
++        assertEquals("NEET", exam.examType)
++        assertEquals(180, exam.questionCount)
++        assertEquals(releaseAt, exam.resultReleaseTime)
++
++        val paperId = requireNotNull(exam.assessmentDefinitionId)
++        val paper = requireNotNull(db.assessmentDao().getAssessmentById(paperId))
++        assertEquals(720, paper.maximumMarks)
++        assertEquals(closesAt, requireNotNull(paper.endTime))
++        assertFalse(paper.isPublished)
++        val links = db.assessmentDao().getQuestionsForAssessment(paperId)
++        assertEquals(180, links.map { it.questionId }.distinct().size)
++        assertFalse(runCatching {
++            repository.startSundayExam(exam.id, "early", currentTime = opensAt - 1L)
++        }.isSuccess)
++
++        val late = repository.startSundayExam(exam.id, "late", currentTime = closesAt - 60_000L)
++        assertEquals(closesAt, late.session.expiresAt)
++        assertEquals(60L, late.remainingTimeSeconds)
++        assertFalse(runCatching {
++            repository.startSundayExam(exam.id, "closed", currentTime = closesAt)
++        }.isSuccess)
++    }
+ }

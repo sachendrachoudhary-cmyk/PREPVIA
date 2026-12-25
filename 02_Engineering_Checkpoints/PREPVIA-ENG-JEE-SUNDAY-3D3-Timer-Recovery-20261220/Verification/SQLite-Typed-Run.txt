@@ -1,0 +1,11 @@
+PASS exact additive migration DDL leaves synthetic V1 and legacy rows unchanged
+PASS exact synthetic V2 blob stored byte-for-byte
+PASS unique frozen slot constraint
+PASS one typed session per learner and assessment
+PASS session and response parent foreign keys
+PASS exact touch SQL rejects cross-owner/hash/time rollback/expiry
+PASS typed replacement query preserves canonical cleared response and rejects stale write
+PASS idempotent finalize and no subsequent authorized touch
+PASS retention foreign keys prevent cascading deletion
+PASS rollback, foreign-key check and original legacy rows retained
+TOTAL 10/10 PASS (SQL rehearsal, not Room)

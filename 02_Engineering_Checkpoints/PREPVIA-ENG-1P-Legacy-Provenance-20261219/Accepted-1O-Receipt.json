@@ -1,0 +1,23 @@
+﻿{
+    "Checkpoint":  "ENG-RESUME-PREFLIGHT.1O",
+    "Status":  "VERIFIED_SOURCE_ONLY_SEAL",
+    "Baseline":  "ENG-RESUME-1N-20261219-203635-082c875e/Candidate",
+    "TrackedPaths":  398,
+    "TestProbes":  5,
+    "ArchiveMembers":  403,
+    "ArchiveName":  "PREPVIA-ENG-1N-Verified-SourceOnly-20261219-210732-69f563cf.zip",
+    "ArchiveBytes":  2170100,
+    "ArchiveSHA256":  "FB69E7E61B721540B1BAB7786CCE1075E405B4F07C8B4E2D956E08DE831A89D3",
+    "SealedInventorySHA256":  "D10AF104300B47FFEFF74FFA797196CD1173828CABF3007C124CFCB40C9880EE",
+    "OriginalChanged":  [
+
+                        ],
+    "BaselineCloneChanged":  [
+
+                             ],
+    "StagingChanged":  [
+
+                       ],
+    "NoProductionPromotion":  true,
+    "Notes":  "Source-only local recovery seal. No APK, credentials, databases, fixtures, signing, Gradle tasks, publication, or assessment activation. Archive not a full project backup. Retain locally."
+}

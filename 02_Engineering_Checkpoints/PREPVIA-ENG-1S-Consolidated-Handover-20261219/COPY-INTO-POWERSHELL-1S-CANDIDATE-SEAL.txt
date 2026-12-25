@@ -1,0 +1,116 @@
+& {
+$ErrorActionPreference='Stop'
+$Kit=(Get-Location).Path
+$Root='D:\PREPVIA\02_Engineering_Checkpoints'
+$Project=Join-Path $env:USERPROFILE 'Downloads\PREPVIA-Sunday-Dev-20261208-175609'
+$Baseline=Join-Path $Root 'ENG-RESUME-1R1-20261219-221117-b94dd231\Candidate'
+function Hash([string]$p) { (Get-FileHash -LiteralPath $p -Algorithm SHA256).Hash }
+function Rel([string]$p) {
+    if ($p -notmatch '^[A-Za-z0-9._/-]+$' -or $p -match '(^|/)\.\.(/|$)' -or $p.StartsWith('/')) {throw 'Unsafe manifest path'}
+    $p.Replace('/','\')
+}
+foreach($p in @($Root,$Project,$Baseline)) {
+    if (!(Test-Path -LiteralPath $p -PathType Container)) {throw "Missing required directory: $p"}
+}
+foreach($r in Import-Csv -LiteralPath (Join-Path $Kit 'Artifact-Inventory-SHA256.csv')) {
+    if ((Hash (Join-Path $Kit (Rel $r.Path))) -ne $r.SHA256) {throw "Kit hash mismatch: $($r.Path)"}
+}
+$src=@(Import-Csv -LiteralPath (Join-Path $Kit 'Source-Preimage.csv'))
+$extra=@(Import-Csv -LiteralPath (Join-Path $Kit 'Probe-Manifest.csv'))
+if ($src.Count -ne 398 -or $extra.Count -ne 5) {throw 'Manifest count mismatch'}
+$expected=@{}
+foreach($r in $src) {
+    $rel=Rel $r.Path
+    if ($expected.ContainsKey($r.Path)) {throw 'Duplicate tracked path'}
+    if ((Hash (Join-Path $Project $rel)) -ne $r.SHA256 -or (Hash (Join-Path $Baseline $rel)) -ne $r.CloneSHA256) {throw "Tracked preimage mismatch: $($r.Path)"}
+    $expected[$r.Path]=$r.CloneSHA256
+}
+foreach($r in $extra) {
+    $rel=Rel $r.Path
+    if ($expected.ContainsKey($r.Path) -or (Hash (Join-Path $Baseline $rel)) -ne $r.SHA256) {throw "Probe mismatch: $($r.Path)"}
+    $expected[$r.Path]=$r.SHA256
+}
+if($expected.Count -ne 403){throw 'Unexpected path count'}
+$delta=@(Import-Csv -LiteralPath (Join-Path $Kit 'Consolidated-Delta-Inventory.csv'))
+if($delta.Count -ne 37){throw 'Unexpected consolidated delta count'}
+$deltaSeen=@{}
+foreach($r in $delta) {
+    if(!$expected.ContainsKey($r.Path) -or $deltaSeen.ContainsKey($r.Path) -or $r.SHA256 -ne $expected[$r.Path] -or (Hash (Join-Path (Join-Path $Kit 'Candidate-Delta') (Rel $r.Path))) -ne $r.SHA256){throw 'Consolidated delta integrity mismatch'}
+    $deltaSeen[$r.Path]=$true
+}
+foreach($r in $src){if($r.SHA256 -ne $r.CloneSHA256 -and !$deltaSeen.ContainsKey($r.Path)){throw 'Missing changed candidate path'}}
+foreach($r in $extra){if(!$deltaSeen.ContainsKey($r.Path)){throw 'Missing extra probe path'}}
+$stamp=(Get-Date -Format 'yyyyMMdd-HHmmss')+'-'+([guid]::NewGuid().ToString('N').Substring(0,8))
+$work=Join-Path $Root "ENG-RESUME-1S-$stamp"
+$stage=Join-Path $work 'SourceOnly'
+$archive=Join-Path $work "PREPVIA-ENG-1R1-Verified-SourceOnly-$stamp.zip"
+New-Item -ItemType Directory -Path $stage | Out-Null
+foreach($path in ($expected.Keys | Sort-Object)) {
+    $rel=Rel $path
+    $dest=Join-Path $stage $rel
+    New-Item -ItemType Directory -Path (Split-Path -Parent $dest) -Force | Out-Null
+    Copy-Item -LiteralPath (Join-Path $Baseline $rel) -Destination $dest
+    if((Hash $dest) -ne $expected[$path]) {throw "Copied file mismatch: $path"}
+}
+# Only explicit allowlisted tracked files and probes are staged. No .env, fixtures or logs.
+if (@(Get-ChildItem -LiteralPath $stage -Recurse -File -Force).Count -ne 403) {throw 'Unexpected staged file count'}
+Add-Type -AssemblyName System.IO.Compression
+Add-Type -AssemblyName System.IO.Compression.FileSystem
+[IO.Compression.ZipFile]::CreateFromDirectory($stage,$archive,[IO.Compression.CompressionLevel]::Optimal,$false)
+$zip=[IO.Compression.ZipFile]::OpenRead($archive)
+$seen=@{}
+try {
+    foreach($entry in $zip.Entries) {
+        $name=$entry.FullName.Replace('\','/')
+        if($name.EndsWith('/')) {throw 'Unexpected directory entry'}
+        if(!$expected.ContainsKey($name) -or $seen.ContainsKey($name)) {throw "Unexpected ZIP member: $name"}
+        $stream=$entry.Open()
+        try {$digest=(Get-FileHash -InputStream $stream -Algorithm SHA256).Hash}
+        finally {$stream.Dispose()}
+        if($digest -ne $expected[$name]) {throw "Archive member hash mismatch: $name"}
+        $seen[$name]=$digest
+    }
+}
+finally {$zip.Dispose()}
+if($seen.Count -ne 403){throw 'Missing ZIP members'}
+$originalChanged=@();$candidateChanged=@();$stageChanged=@()
+foreach($r in $src) {
+    if ((Hash (Join-Path $Project (Rel $r.Path))) -ne $r.SHA256) {$originalChanged += $r.Path}
+}
+foreach($path in $expected.Keys) {
+    $rel=Rel $path
+    if((Hash (Join-Path $Baseline $rel)) -ne $expected[$path]) {$candidateChanged += $path}
+    if((Hash (Join-Path $stage $rel)) -ne $expected[$path]) {$stageChanged += $path}
+}
+$sealedInventory=Join-Path $work 'Sealed-Source-SHA256.csv'
+@($seen.Keys | Sort-Object | ForEach-Object {[pscustomobject]@{Path=$_;SHA256=$seen[$_]}}) | Export-Csv -LiteralPath $sealedInventory -NoTypeInformation -Encoding UTF8
+foreach($name in @('Source-Preimage.csv','Probe-Manifest.csv','Cumulative-Engineering-Checkpoint.json','Release-Gate-Register.csv','Residual-Failure-Ledger.csv','Missing-Assessment-Disposition.csv','Consolidated-Delta-Inventory.csv','Candidate-Delta-Ledger.csv','Verified-Full-Test-IDs.csv')) {
+    $from=Join-Path $Kit $name
+    $to=Join-Path $work $name
+    Copy-Item -LiteralPath $from -Destination $to
+    if((Hash $from) -ne (Hash $to)) {throw "Sidecar copy mismatch: $name"}
+}
+$accepted=($originalChanged.Count -eq 0 -and $candidateChanged.Count -eq 0 -and $stageChanged.Count -eq 0 -and $seen.Count -eq 403)
+$receipt=Join-Path $work "PREPVIA-ENG-1S-CandidateSeal-$stamp.json"
+[ordered]@{
+    Checkpoint='ENG-RESUME-PREFLIGHT.1S'
+    Status=if($accepted){'VERIFIED_SOURCE_ONLY_SEAL'}else{'NOT_ACCEPTED'}
+    Baseline='ENG-RESUME-1R1-20261219-221117-b94dd231/Candidate'
+    TrackedPaths=$src.Count
+    TestProbes=$extra.Count
+    ArchiveMembers=$seen.Count
+    ConsolidatedDeltaFiles=$deltaSeen.Count
+    ArchiveName=(Split-Path -Leaf $archive)
+    ArchiveBytes=(Get-Item -LiteralPath $archive).Length
+    ArchiveSHA256=(Hash $archive)
+    SealedInventorySHA256=(Hash $sealedInventory)
+    OriginalChanged=$originalChanged
+    BaselineCloneChanged=$candidateChanged
+    StagingChanged=$stageChanged
+    NoProductionPromotion=$true
+    Notes='Source-only local recovery seal. No APK, credentials, databases, fixtures, signing, Gradle tasks, publication, or assessment activation. Archive not a full project backup. Retain locally.'
+} | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath $receipt -Encoding UTF8
+[pscustomobject]@{Accepted=$accepted;ArchiveMembers=$seen.Count;Archive=$archive;ArchiveSHA256=(Hash $archive);Receipt=$receipt}|Format-List
+if(!$accepted){Write-Host 'Seal not accepted; do not use for promotion.' -ForegroundColor Red}
+Write-Host 'Retain source archive and manifests locally. Upload ONLY the reviewed receipt JSON.' -ForegroundColor Green
+}

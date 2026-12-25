@@ -1,0 +1,531 @@
+diff --git a/app/src/main/java/com/example/ui/components/AuthIdentityDialog.kt b/app/src/main/java/com/example/ui/components/AuthIdentityDialog.kt
+index cf1e008..a6a781e 100644
+--- a/app/src/main/java/com/example/ui/components/AuthIdentityDialog.kt
++++ b/app/src/main/java/com/example/ui/components/AuthIdentityDialog.kt
+@@ -193,6 +193,7 @@ internal fun StudentAuthScreen(
+                     OutlinedTextField(
+                         value = mobile, onValueChange = { mobile = it.filter { char -> char in '0'..'9' }.take(10) },
+                         label = { Text("Mobile number") }, prefix = { Text("+91 ") },
++                        supportingText = { Text(if (mobile.length < 10) "Enter all 10 digits of your mobile number" else "10-digit mobile number entered") },
+                         modifier = Modifier.fillMaxWidth().testTag("auth_mobile_input"),
+                         enabled = !busy, singleLine = true, keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Phone)
+                     )
+diff --git a/app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt b/app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt
+index 859cce6..73c79e7 100644
+--- a/app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt
++++ b/app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt
+@@ -189,7 +189,7 @@ fun BiologyTestLibraryView(
+         item {
+             ScrollableTabRow(
+                 selectedTabIndex = activeTab,
+-                edgePadding = 0.dp,
++                edgePadding = 12.dp,
+                 modifier = Modifier
+                     .fillMaxWidth()
+                     .clip(RoundedCornerShape(12.dp))
+@@ -220,6 +220,11 @@ fun BiologyTestLibraryView(
+             }
+         }
+ 
++        item {
++            Text("Swipe the tabs to explore more test types", style = MaterialTheme.typography.bodySmall,
++                color = MaterialTheme.colorScheme.onSurfaceVariant)
++        }
++
+         // 3. Category Content Sections
+         when (activeTab) {
+             0 -> {
+@@ -322,40 +327,55 @@ fun BiologyProgressSummaryCard(
+         Column(modifier = Modifier.padding(14.dp)) {
+             Row(
+                 modifier = Modifier.fillMaxWidth(),
+-                horizontalArrangement = Arrangement.SpaceBetween,
+-                verticalAlignment = Alignment.CenterVertically
++                verticalAlignment = Alignment.CenterVertically,
++                horizontalArrangement = Arrangement.spacedBy(8.dp)
+             ) {
+-                Row(verticalAlignment = Alignment.CenterVertically) {
+-                    Icon(
+-                        imageVector = Icons.Default.TrendingUp,
+-                        contentDescription = null,
+-                        tint = MaterialTheme.colorScheme.primary,
+-                        modifier = Modifier.size(20.dp)
++                Icon(
++                    imageVector = Icons.Default.TrendingUp,
++                    contentDescription = null,
++                    tint = MaterialTheme.colorScheme.primary,
++                    modifier = Modifier.size(20.dp)
++                )
++                Text(
++                    text = "Assessment readiness",
++                    modifier = Modifier.weight(1f),
++                    style = MaterialTheme.typography.titleMedium,
++                    fontWeight = FontWeight.Bold,
++                    color = MaterialTheme.colorScheme.onPrimaryContainer
++                )
++            }
++
++            Spacer(modifier = Modifier.height(12.dp))
++
++            val hasAttempts = (progress?.totalAttempts ?: 0) > 0
++            Surface(
++                modifier = Modifier.fillMaxWidth().testTag("assessment_accuracy_summary"),
++                shape = RoundedCornerShape(12.dp),
++                color = MaterialTheme.colorScheme.primary,
++                contentColor = MaterialTheme.colorScheme.onPrimary
++            ) {
++                Column(
++                    modifier = Modifier.padding(16.dp),
++                    verticalArrangement = Arrangement.spacedBy(4.dp)
++                ) {
++                    Text(
++                        text = "Recorded answer accuracy",
++                        style = MaterialTheme.typography.labelLarge
+                     )
+-                    Spacer(modifier = Modifier.width(8.dp))
+                     Text(
+-                        text = "NEET Biology Assessment Readiness",
+-                        style = MaterialTheme.typography.titleSmall,
+-                        fontWeight = FontWeight.Bold,
+-                        color = MaterialTheme.colorScheme.onPrimaryContainer
++                        text = if (hasAttempts) "${progress?.overallAccuracyPct}%" else "Not measured",
++                        style = if (hasAttempts) MaterialTheme.typography.headlineMedium else MaterialTheme.typography.titleMedium,
++                        fontWeight = FontWeight.Bold
+                     )
+-                }
+-
+-                Surface(
+-                    shape = RoundedCornerShape(12.dp),
+-                    color = MaterialTheme.colorScheme.primary
+-                ) {
+                     Text(
+-                        text = "${progress?.overallAccuracyPct ?: 78}% Accuracy",
+-                        fontSize = 11.sp,
+-                        fontWeight = FontWeight.Bold,
+-                        color = MaterialTheme.colorScheme.onPrimary,
+-                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 3.dp)
++                        text = if (hasAttempts) "Based on ${progress?.totalAttempts} recorded attempts"
++                            else "Answer practice questions to see your accuracy.",
++                        style = MaterialTheme.typography.bodySmall
+                     )
+                 }
+             }
+ 
+-            Spacer(modifier = Modifier.height(10.dp))
++            Spacer(modifier = Modifier.height(12.dp))
+ 
+             // Metrics Grid
+             Row(
+@@ -363,21 +383,21 @@ fun BiologyProgressSummaryCard(
+                 horizontalArrangement = Arrangement.spacedBy(8.dp)
+             ) {
+                 CompactMetricPill(
+-                    label = "Syllabus",
+-                    value = "${progress?.allConceptsRanked?.size ?: 107}/107",
++                    label = "Available",
++                    value = progress?.allConceptsRanked?.size?.toString() ?: "—",
+                     sub = "Concepts",
+                     modifier = Modifier.weight(1f)
+                 )
+                 CompactMetricPill(
+                     label = "Mastered",
+-                    value = "${progress?.conceptsMasteredCount ?: 21}",
++                    value = progress?.conceptsMasteredCount?.toString() ?: "—",
+                     sub = "High Retention",
+                     color = MasteryHigh,
+                     modifier = Modifier.weight(1f)
+                 )
+                 CompactMetricPill(
+                     label = "Revisions Due",
+-                    value = "${progress?.revisionsDueList?.size ?: 4}",
++                    value = progress?.revisionsDueList?.size?.toString() ?: "—",
+                     sub = "Spaced Recall",
+                     color = if ((progress?.revisionsDueList?.size ?: 0) > 0) MasteryMed else MaterialTheme.colorScheme.primary,
+                     modifier = Modifier.weight(1f)
+diff --git a/app/src/main/java/com/example/ui/components/SundayExamComponents.kt b/app/src/main/java/com/example/ui/components/SundayExamComponents.kt
+index ff41dc9..a4f4bdc 100644
+--- a/app/src/main/java/com/example/ui/components/SundayExamComponents.kt
++++ b/app/src/main/java/com/example/ui/components/SundayExamComponents.kt
+@@ -76,7 +76,7 @@ import java.time.ZoneId
+ import java.time.format.DateTimeFormatter
+ 
+ /**
+- * Phase 3E â€” Sunday Common NEET Biology Exam UI Components
++ * Phase 3E — Sunday Common NEET Biology Exam UI Components
+  */
+ 
+ @Composable
+@@ -122,240 +122,126 @@ fun SundayExamBannerCard(
+         else -> MaterialTheme.colorScheme.onSurfaceVariant
+     }
+ 
+-    val startTimeFormatted = remember(exam.scheduledStartTime) {
+-        val zdt = Instant.ofEpochMilli(exam.scheduledStartTime).atZone(ZoneId.of("Asia/Kolkata"))
+-        zdt.format(DateTimeFormatter.ofPattern("EEE, dd MMM")) + " • 11:00 AM IST"
++    val india = ZoneId.of("Asia/Kolkata")
++    val dateLabel = Instant.ofEpochMilli(exam.scheduledStartTime).atZone(india)
++        .format(DateTimeFormatter.ofPattern("EEEE, dd MMM yyyy", java.util.Locale.ENGLISH))
++    val startLabel = Instant.ofEpochMilli(exam.scheduledStartTime).atZone(india)
++        .format(DateTimeFormatter.ofPattern("h:mm a", java.util.Locale.ENGLISH))
++    val hasSubmitted = participation?.status in listOf(
++        StudentExamState.SUBMITTED.name,
++        StudentExamState.AUTO_SUBMITTED.name,
++        StudentExamState.RESULT_PUBLISHED.name
++    )
++    val countdownTarget = when {
++        currentTime < exam.scheduledStartTime -> exam.scheduledStartTime
++        hasSubmitted && !isResultReleased -> exam.resultReleaseTime
++        isExamLive -> closeTime
++        isAfterClose && !isResultReleased -> exam.resultReleaseTime
++        else -> null
+     }
+-
+     Card(
+-        modifier = modifier
+-            .fillMaxWidth()
+-            .testTag("sunday_exam_banner_card"),
+-        shape = RoundedCornerShape(16.dp),
+-        colors = CardDefaults.cardColors(
+-            containerColor = MaterialTheme.colorScheme.surface
+-        ),
+-        border = BorderStroke(
+-            1.5.dp,
+-            if (isExamLive) Color(0xFF4CAF50) else MaterialTheme.colorScheme.primary.copy(alpha = 0.4f)
+-        )
++        modifier = modifier.fillMaxWidth().testTag("sunday_exam_banner_card"),
++        shape = RoundedCornerShape(20.dp),
++        colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface),
++        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)
+     ) {
+-        Column(modifier = Modifier.padding(16.dp)) {
+-            // Header Row
+-            Row(
+-                modifier = Modifier.fillMaxWidth(),
+-                horizontalArrangement = Arrangement.SpaceBetween,
+-                verticalAlignment = Alignment.CenterVertically
+-            ) {
+-                Row(verticalAlignment = Alignment.CenterVertically) {
+-                    Box(
+-                        modifier = Modifier
+-                            .size(36.dp)
+-                            .clip(CircleShape)
+-                            .background(MaterialTheme.colorScheme.primaryContainer),
+-                        contentAlignment = Alignment.Center
+-                    ) {
+-                        Icon(
+-                            imageVector = Icons.Default.Star,
+-                            contentDescription = null,
+-                            tint = MaterialTheme.colorScheme.primary,
+-                            modifier = Modifier.size(20.dp)
+-                        )
+-                    }
+-                    Spacer(modifier = Modifier.width(10.dp))
+-                    Column {
+-                        Text(
+-                            text = exam.title,
+-                            style = MaterialTheme.typography.titleMedium,
+-                            fontWeight = FontWeight.Bold,
+-                            color = MaterialTheme.colorScheme.onSurface
+-                        )
+-                        Text(
+-                            text = if (exam.questionCount == 180) "Biology, Chemistry and Physics" else "Weekly NEET Biology Mock Test",
+-                            style = MaterialTheme.typography.bodySmall,
+-                            fontSize = 11.sp,
+-                            color = MaterialTheme.colorScheme.onSurfaceVariant
+-                        )
+-                    }
+-                }
+-
+-                Surface(
+-                    shape = RoundedCornerShape(8.dp),
+-                    color = statusBg
++        Column(
++            modifier = Modifier.padding(16.dp),
++            verticalArrangement = Arrangement.spacedBy(12.dp)
++        ) {
++            Row(horizontalArrangement = Arrangement.spacedBy(10.dp), verticalAlignment = Alignment.CenterVertically) {
++                Box(
++                    modifier = Modifier.size(36.dp).clip(CircleShape)
++                        .background(MaterialTheme.colorScheme.primaryContainer),
++                    contentAlignment = Alignment.Center
+                 ) {
+-                    Text(
+-                        text = statusText,
+-                        style = MaterialTheme.typography.labelSmall,
+-                        fontWeight = FontWeight.Bold,
+-                        color = statusColor,
+-                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
+-                    )
++                    Icon(Icons.Default.Star, null, tint = MaterialTheme.colorScheme.primary)
+                 }
+-            }
+-
+-            Spacer(modifier = Modifier.height(12.dp))
+-
+-            // Specs Chips Row
+-            Row(
+-                modifier = Modifier.fillMaxWidth(),
+-                horizontalArrangement = Arrangement.SpaceBetween
+-            ) {
+-                Column {
+-                    Text("SCHEDULE", style = MaterialTheme.typography.labelSmall, fontSize = 10.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+-                    Text(startTimeFormatted, style = MaterialTheme.typography.bodySmall, fontWeight = FontWeight.SemiBold)
++                Column(modifier = Modifier.weight(1f)) {
++                    Text(exam.title, style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
++                    Text(exam.description, style = MaterialTheme.typography.bodySmall,
++                        color = MaterialTheme.colorScheme.onSurfaceVariant)
+                 }
+-                Column {
+-                    Text("FORMAT", style = MaterialTheme.typography.labelSmall, fontSize = 10.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+-                    Text("${exam.questionCount} MCQs â€¢ ${exam.durationSeconds / 60} Mins", style = MaterialTheme.typography.bodySmall, fontWeight = FontWeight.SemiBold)
++            }
++            Surface(shape = RoundedCornerShape(8.dp), color = statusBg) {
++                Text(statusText, style = MaterialTheme.typography.labelMedium,
++                    fontWeight = FontWeight.Bold, color = statusColor,
++                    modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp))
++            }
++            Text(dateLabel, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.SemiBold)
++            Text("$startLabel – $closeLabel IST", style = MaterialTheme.typography.bodyMedium)
++            Surface(shape = RoundedCornerShape(12.dp), color = MaterialTheme.colorScheme.surfaceVariant) {
++                Column(Modifier.fillMaxWidth().padding(12.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
++                    SundayDetailRow("Questions", "${exam.questionCount}")
++                    SundayDetailRow("Duration", "${exam.durationSeconds / 60} min")
++                    SundayDetailRow("Maximum marks", "${exam.questionCount * exam.marksPerQuestion}")
++                    SundayDetailRow("Marking (correct / wrong / blank)", "+${exam.marksPerQuestion} / -${exam.negativeMarks} / 0")
+                 }
+-                Column {
+-                    Text("SCORING", style = MaterialTheme.typography.labelSmall, fontSize = 10.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+-                    Text("+4 / -1 / 0 NEET", style = MaterialTheme.typography.bodySmall, fontWeight = FontWeight.SemiBold, color = MaterialTheme.colorScheme.primary)
++            }
++            Text("Results: ${Instant.ofEpochMilli(exam.resultReleaseTime).atZone(india).format(DateTimeFormatter.ofPattern("EEE, dd MMM", java.util.Locale.ENGLISH))}, $resultLabel IST",
++                style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold)
++            if (countdownTarget != null) {
++                val seconds = ((countdownTarget - currentTime).coerceAtLeast(0L) + 999L) / 1000L
++                val countdown = String.format(java.util.Locale.ROOT, "%02d:%02d:%02d", seconds / 3600, (seconds / 60) % 60, seconds % 60)
++                Surface(modifier = Modifier.fillMaxWidth().testTag("sunday_exam_countdown"),
++                    shape = RoundedCornerShape(12.dp), color = MaterialTheme.colorScheme.primary,
++                    contentColor = MaterialTheme.colorScheme.onPrimary) {
++                    Column(Modifier.padding(16.dp), horizontalAlignment = Alignment.CenterHorizontally,
++                        verticalArrangement = Arrangement.spacedBy(4.dp)) {
++                        Text(when {
++                            currentTime < exam.scheduledStartTime -> "EXAM OPENS IN"
++                            hasSubmitted || isAfterClose -> "RESULTS RELEASE IN"
++                            else -> "EXAM CLOSES IN"
++                        }, style = MaterialTheme.typography.labelMedium)
++                        Text(countdown, style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold)
++                    }
+                 }
+             }
+-
+-            Spacer(modifier = Modifier.height(14.dp))
+             Divider()
+-            Spacer(modifier = Modifier.height(12.dp))
+-
+-            // Action / Status Area
+-            val hasSubmitted = participation?.status in listOf(
+-                StudentExamState.SUBMITTED.name,
+-                StudentExamState.AUTO_SUBMITTED.name,
+-                StudentExamState.RESULT_PUBLISHED.name
+-            )
+-
+-            if (hasSubmitted) {
+-                Row(
+-                    modifier = Modifier.fillMaxWidth(),
+-                    horizontalArrangement = Arrangement.SpaceBetween,
+-                    verticalAlignment = Alignment.CenterVertically
+-                ) {
+-                    Column {
+-                        Text(
+-                            text = if (isResultReleased) "Exam Completed â€¢ Rank #${participation?.rank ?: "-"}" else "Exam Submitted â€¢ Answers Frozen",
+-                            style = MaterialTheme.typography.titleSmall,
+-                            fontWeight = FontWeight.Bold,
+-                            color = if (isResultReleased) MaterialTheme.colorScheme.primary else Color(0xFFE65100)
+-                        )
+-                        Text(
+-                            text = if (isResultReleased) "Score: ${participation?.score ?: 0}/${participation?.maximumMarks ?: 200} (${participation?.accuracyPct ?: 0.0}% Accuracy)"
+-                            else "Results release at $resultLabel IST",
+-                            style = MaterialTheme.typography.bodySmall,
+-                            color = MaterialTheme.colorScheme.onSurfaceVariant
+-                        )
++            when {
++                hasSubmitted -> {
++                    Text(if (isResultReleased) "Exam completed" else "Answers submitted and frozen",
++                        style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
++                    if (isResultReleased && participation != null) {
++                        Text("Score: ${participation.score}/${participation.maximumMarks}", style = MaterialTheme.typography.bodyMedium)
+                     }
+-
+-                    Button(
+-                        onClick = { onViewResult(exam.id) },
+-                        colors = ButtonDefaults.buttonColors(
+-                            containerColor = MaterialTheme.colorScheme.primary
+-                        ),
+-                        shape = RoundedCornerShape(8.dp),
+-                        modifier = Modifier.testTag("btn_view_sunday_result")
+-                    ) {
+-                        Icon(Icons.Default.Info, contentDescription = null, modifier = Modifier.size(16.dp))
+-                        Spacer(modifier = Modifier.width(6.dp))
+-                        Text(if (isResultReleased) "View Analytics" else "Pending Result", fontSize = 12.sp)
++                    Button(onClick = { onViewResult(exam.id) },
++                        modifier = Modifier.fillMaxWidth().testTag("btn_view_sunday_result")) {
++                        Text(if (isResultReleased) "View Analytics" else "Pending Result")
+                     }
+                 }
+-            } else if (isExamLive) {
+-                Row(
+-                    modifier = Modifier.fillMaxWidth(),
+-                    horizontalArrangement = Arrangement.SpaceBetween,
+-                    verticalAlignment = Alignment.CenterVertically
+-                ) {
+-                    Column {
+-                        Text(
+-                            text = "Exam Window is Open!",
+-                            style = MaterialTheme.typography.titleSmall,
+-                            fontWeight = FontWeight.Bold,
+-                            color = Color(0xFF2E7D32)
+-                        )
+-                        Text(
+-                            text = "Ends strictly at $closeLabel IST",
+-                            style = MaterialTheme.typography.bodySmall,
+-                            color = MaterialTheme.colorScheme.onSurfaceVariant
+-                        )
+-                    }
+-
+-                    Button(
+-                        onClick = { onStartExam(exam.id) },
+-                        colors = ButtonDefaults.buttonColors(
+-                            containerColor = Color(0xFF2E7D32)
+-                        ),
+-                        shape = RoundedCornerShape(8.dp),
+-                        modifier = Modifier.testTag("btn_start_sunday_exam")
+-                    ) {
+-                        Icon(Icons.Default.PlayArrow, contentDescription = null, modifier = Modifier.size(18.dp))
+-                        Spacer(modifier = Modifier.width(6.dp))
+-                        Text(if (participation?.status == StudentExamState.STARTED.name) "Resume Sunday Exam" else "Start Sunday Exam", fontWeight = FontWeight.Bold)
++                isExamLive -> {
++                    Text("Late entry: only the remaining exam time is available.", style = MaterialTheme.typography.bodySmall)
++                    Button(onClick = { onStartExam(exam.id) },
++                        modifier = Modifier.fillMaxWidth().testTag("btn_start_sunday_exam")) {
++                        Text(if (participation?.status == StudentExamState.STARTED.name) "Resume Sunday Exam" else "Start Sunday Exam")
+                     }
+                 }
+-            } else if (isAfterClose) {
+-                Row(
+-                    modifier = Modifier.fillMaxWidth(),
+-                    horizontalArrangement = Arrangement.SpaceBetween,
+-                    verticalAlignment = Alignment.CenterVertically
+-                ) {
+-                    Column {
+-                        Text(
+-                            text = "Exam Closed â€¢ Processing Ranks",
+-                            style = MaterialTheme.typography.titleSmall,
+-                            fontWeight = FontWeight.Bold,
+-                            color = Color(0xFFE65100)
+-                        )
+-                        Text(
+-                            text = "Official results release at $resultLabel IST",
+-                            style = MaterialTheme.typography.bodySmall,
+-                            color = MaterialTheme.colorScheme.onSurfaceVariant
+-                        )
+-                    }
+-
+-                    OutlinedButton(
+-                        onClick = { onViewResult(exam.id) },
+-                        shape = RoundedCornerShape(8.dp)
+-                    ) {
+-                        Text("Check Status", fontSize = 12.sp)
+-                    }
++                isAfterClose -> {
++                    Text(if (isResultReleased) "Exam closed. Results available for submitted attempts." else "Exam closed. Results pending.",
++                        style = MaterialTheme.typography.bodyMedium)
++                    OutlinedButton(onClick = { onViewResult(exam.id) }, modifier = Modifier.fillMaxWidth()) { Text("Check Status") }
+                 }
+-            } else {
+-                // Upcoming
+-                Row(
+-                    modifier = Modifier.fillMaxWidth(),
+-                    horizontalArrangement = Arrangement.SpaceBetween,
+-                    verticalAlignment = Alignment.CenterVertically
+-                ) {
+-                    Row(verticalAlignment = Alignment.CenterVertically) {
+-                        Icon(
+-                            imageVector = Icons.Default.Info,
+-                            contentDescription = null,
+-                            tint = MaterialTheme.colorScheme.onSurfaceVariant,
+-                            modifier = Modifier.size(16.dp)
+-                        )
+-                        Spacer(modifier = Modifier.width(6.dp))
+-                        Text(
+-                            text = "Exam opens Sunday at 11:00 AM IST",
+-                            style = MaterialTheme.typography.bodySmall,
+-                            color = MaterialTheme.colorScheme.onSurfaceVariant
+-                        )
+-                    }
+-
+-                    OutlinedButton(
+-                        onClick = {},
+-                        enabled = false,
+-                        shape = RoundedCornerShape(8.dp)
+-                    ) {
+-                        Text("Opens at 11:00 AM", fontSize = 11.sp)
+-                    }
++                else -> OutlinedButton(onClick = {}, enabled = false, modifier = Modifier.fillMaxWidth()) {
++                    Text("Opens at $startLabel IST")
+                 }
+             }
+         }
+     }
+ }
+ 
++@Composable
++private fun SundayDetailRow(label: String, value: String) {
++    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
++        Text(label, Modifier.weight(1f), style = MaterialTheme.typography.bodySmall,
++            color = MaterialTheme.colorScheme.onSurfaceVariant)
++        Text(value, Modifier.weight(1f), style = MaterialTheme.typography.bodyMedium,
++            fontWeight = FontWeight.SemiBold, textAlign = androidx.compose.ui.text.style.TextAlign.End)
++    }
++}
++
+ /**
+- * Phase 3E â€” Sunday Exam Section in Biology Test Library
++ * Phase 3E — Sunday Exam Section in Biology Test Library
+  */
+ @Composable
+ fun SundayExamSection(
+@@ -511,7 +397,7 @@ fun SundayExamSection(
+                                 fontWeight = FontWeight.SemiBold
+                             )
+                             Text(
+-                                text = "Accuracy: ${part.accuracyPct}% â€¢ Percentile: ${part.percentile}%",
++                                text = "Accuracy: ${part.accuracyPct}% • Percentile: ${part.percentile}%",
+                                 style = MaterialTheme.typography.bodySmall,
+                                 color = MaterialTheme.colorScheme.onSurfaceVariant
+                             )
+@@ -549,7 +435,7 @@ fun SundayExamSection(
+ }
+ 
+ /**
+- * Phase 3E â€” Full Sunday Exam Student Result View
++ * Phase 3E — Full Sunday Exam Student Result View
+  */
+ @Composable
+ fun SundayExamResultView(
+@@ -811,7 +697,7 @@ fun SundayExamResultView(
+                                 }
+                             }
+                             Text(
+-                                text = "Correct: ${ch.correct} â€¢ Wrong: ${ch.incorrect} â€¢ Total: ${ch.questionsTotal}",
++                                text = "Correct: ${ch.correct} • Wrong: ${ch.incorrect} • Total: ${ch.questionsTotal}",
+                                 style = MaterialTheme.typography.bodySmall,
+                                 fontSize = 11.sp,
+                                 color = MaterialTheme.colorScheme.onSurfaceVariant
+@@ -861,7 +747,7 @@ fun SundayExamResultView(
+                                 fontWeight = FontWeight.Bold
+                             )
+                             Text(
+-                                text = "${concept.incorrect} mistake${if (concept.incorrect > 1) "s" else ""} â€¢ Accuracy: ${concept.accuracyPct.toInt()}%",
++                                text = "${concept.incorrect} mistake${if (concept.incorrect > 1) "s" else ""} • Accuracy: ${concept.accuracyPct.toInt()}%",
+                                 style = MaterialTheme.typography.bodySmall,
+                                 fontSize = 11.sp,
+                                 color = MaterialTheme.colorScheme.onSurfaceVariant

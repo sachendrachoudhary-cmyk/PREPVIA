@@ -1,0 +1,105 @@
+{
+  "receipt_sha256": "0b88ba622a95e1add3eb390a912c05466150ede51978b90d57230d7ef4f45ea3",
+  "receipt_library_id": "libfile_16944d1a850481919fb1fb08828b942b",
+  "uploaded_json_semantically_equal_to_local_receipt": true,
+  "candidate_kit_sha256": "1d15e0fbc20e161f30b7787cb19b585eb55a8f228ad6c099861f1342220a1cf7",
+  "candidate_kit_verified_entries": 107,
+  "expected_exact_test_ids": 182,
+  "actual_exact_test_ids": 182,
+  "raw_junit_exact_ids": 182,
+  "passed": 182,
+  "failed": 0,
+  "skipped": 0,
+  "missing": 0,
+  "unexpected": 0,
+  "duplicate": 0,
+  "owner_receipt_integrity_gate": "PASS",
+  "owner_local_source_seal_members": 403,
+  "accepted_candidate_tracked_members": 438,
+  "candidate_tracked_hashes_verified": 438,
+  "delta_entries_verified": 49,
+  "fixture_copies_verified": 5,
+  "synthetic_paper_unchanged": true,
+  "synthetic_template_unchanged": true,
+  "counts_by_class": [
+    {
+      "class": "com.example.data.repository.JeeFrozenPaperV2Test",
+      "cases": 30
+    },
+    {
+      "class": "com.example.data.repository.JeeSundayAdmissionTest",
+      "cases": 30
+    },
+    {
+      "class": "com.example.data.repository.JeeSundayIdentityProjectionTest",
+      "cases": 6
+    },
+    {
+      "class": "com.example.data.repository.JeeSundayPaperContractTest",
+      "cases": 20
+    },
+    {
+      "class": "com.example.data.repository.JeeSundayResultReleaseTest",
+      "cases": 14
+    },
+    {
+      "class": "com.example.data.repository.JeeSundayScoringTest",
+      "cases": 21
+    },
+    {
+      "class": "com.example.data.repository.JeeSundayStudentPresentationComposeTest",
+      "cases": 4
+    },
+    {
+      "class": "com.example.data.repository.JeeSundayStudentPresentationTest",
+      "cases": 12
+    },
+    {
+      "class": "com.example.Phase6CInfrastructureValidationTest",
+      "cases": 1
+    },
+    {
+      "class": "com.example.Phase6DProductionDatabaseMigrationValidationTest",
+      "cases": 1
+    },
+    {
+      "class": "com.example.PrepviaAceAssessmentSnapshotTest",
+      "cases": 2
+    },
+    {
+      "class": "com.example.PrepviaAceSnapshotScoringTest",
+      "cases": 2
+    },
+    {
+      "class": "com.example.PrepviaHistoricalFixtureSafetyTest",
+      "cases": 1
+    },
+    {
+      "class": "com.example.PrepviaJeeResultPersistenceTest",
+      "cases": 7
+    },
+    {
+      "class": "com.example.PrepviaJeeScoringPreviewTest",
+      "cases": 6
+    },
+    {
+      "class": "com.example.PrepviaJeeTypedPersistenceTest",
+      "cases": 6
+    },
+    {
+      "class": "com.example.StudentExamScopeTest",
+      "cases": 2
+    },
+    {
+      "class": "com.example.ui.components.JeeSundayLibraryComposeTest",
+      "cases": 4
+    },
+    {
+      "class": "com.example.ui.components.JeeSundayLibraryPolicyTest",
+      "cases": 13
+    }
+  ],
+  "full_regression_executed": false,
+  "physical_device_verified": false,
+  "production_promoted": false
+}

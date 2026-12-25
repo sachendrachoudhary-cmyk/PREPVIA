@@ -1,0 +1,12 @@
+﻿[
+    {
+        "Path":  "app/src/test/java/com/example/data/auth/DevelopmentSafeAuthProvider.kt",
+        "Reason":  "Possible embedded credential; retained only on owner PC; never bypass automatically",
+        "SHA256":  "95B718886CFBDCE35ADC06FE140BFAE4AC447DD35C46C824A0F2CF7E73E77AA8"
+    },
+    {
+        "Path":  "app/src/test/java/com/example/Phase7AAuthenticationSecurityValidationTest.kt",
+        "Reason":  "Possible embedded credential; retained only on owner PC; never bypass automatically",
+        "SHA256":  "AC8C7FCD425B8AE9730F644B92C3ECEE67A7EFEF92F0C1643D5F98FCF47C7B57"
+    }
+]

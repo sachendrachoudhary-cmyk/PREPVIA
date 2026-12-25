@@ -1,0 +1,17 @@
+{
+  "ReceiptSHA256": "6D6F27C5B260B7DCA0B2AE51D11837CFE8D73D486A5A39F6D0D14063A582D577",
+  "PackageSHA256": "7A734881A774B3CF9F8D90EC2FC4A3B42DA152D72A88FC657CCCE3D254C3F25E",
+  "KitArtifactsVerified": 168,
+  "ZipMembersVerified": 169,
+  "ExactNativeIDs": 363,
+  "RawJUnitXMLIDs": 363,
+  "CandidateTrackedHashesVerified": 463,
+  "BaselineSealVerified": true,
+  "DeltaEntriesVerified": 74,
+  "PriorDeltaEntriesPreserved": 69,
+  "FixtureCopiesVerified": 5,
+  "SyntheticBlobVerified": true,
+  "SyntheticTemplateVerified": true,
+  "Status": "ACCEPTED",
+  "CloudReceiptMatchesLocal": true
+}

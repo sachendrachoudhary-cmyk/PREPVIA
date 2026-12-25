@@ -1,0 +1,64 @@
+{
+  "Checkpoint": "ENG-JEE-SUNDAY.3D.8C.7K",
+  "Status": "PROPOSED_NOT_IMPLEMENTED_NOT_AUTHORIZED",
+  "CurrentPolicyOutputForAll508Versions": "WITHHELD_INTERNAL",
+  "InternalRecordsRetainOriginalClaimAndAllObservations": true,
+  "Labels": [
+    {
+      "Label": "WITHHELD_INTERNAL",
+      "Meaning": "Do not expose as verified PYQ, source-derived or original; internal provenance metadata remains immutable."
+    },
+    {
+      "Label": "VERIFIED_EXACT_PYQ",
+      "Meaning": "Future only: exact version, official primary evidence and key, same variant, unchanged stem and ordered options, correct-option identity, signed attribution, rights and all approvals."
+    },
+    {
+      "Label": "SOURCE_DERIVED_PRACTICE",
+      "Meaning": "Future only: verified source relationship, transformation evidence and permission, disclosed attribution; never exact PYQ or PYQ sprint."
+    },
+    {
+      "Label": "PREPVIA_ORIGINAL_PRACTICE",
+      "Meaning": "Future only: documented independent creation and origin review, no unresolved source dependence or historical claim; approved rights and academic gates. AI-assisted drafting alone insufficient."
+    }
+  ],
+  "CommonRequiredFlags": [
+    "VersionFingerprintBound",
+    "OriginDeterminationSigned",
+    "RightsDecisionSigned",
+    "RightsScopeCoversUse",
+    "RightsUnexpiredAndUnrevoked",
+    "TeacherApproved",
+    "ScopeApproved",
+    "AcademicReleaseApproved",
+    "ExplicitEligibilityAuthorized",
+    "ExamRouteAuthorized"
+  ],
+  "ExactRequiredFlags": [
+    "OfficialPaperHashBound",
+    "OfficialKeyHashBound",
+    "SessionCodeVariantItemVerified",
+    "StemExact",
+    "OptionsExactInOrder",
+    "KeyAndCorrectOptionVerified",
+    "AttributionVerified",
+    "AllConflictsResolved"
+  ],
+  "DerivedRequiredFlags": [
+    "SourceRelationshipDisclosed",
+    "SourceEvidenceBound",
+    "TransformationRightsCovered"
+  ],
+  "OriginalRequiredFlags": [
+    "CreationRecordBound",
+    "IndependentOriginReview",
+    "NoUnresolvedSourceDependence"
+  ],
+  "LabelIsNotEligibilityOrActivation": true,
+  "SameExamExactPYQSprintRule": "All common/exact checks and source exam equals target exam; JEE PCM only. NEET Biology not JEE; unrelated labels never satisfy PYQ-only selection.",
+  "Revisions": "Any change to stem, ordered options, answer or version reopens exact-label determination; no implicit inheritance. Strict policy intentionally treats reordering as not exact until separate policy decision.",
+  "OriginDecisionSeparateFromRights": true,
+  "RightsClearanceSeparateFromIndependentAcademicApproval": true,
+  "Revocation": "On expiry, evidence conflict, fingerprint change or rights revocation, withhold pending re-review. Preserve historical log.",
+  "NoProductionMutation": true,
+  "NoRealApprovalGranted": true
+}

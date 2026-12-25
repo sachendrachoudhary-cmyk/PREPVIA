@@ -1,0 +1,2489 @@
+[
+  {
+    "QuestionID": "q_breath_1",
+    "ChapterID": "chap_breathing",
+    "ConceptID": "c_respiratory_volumes_capacities",
+    "QuestionType": "mcq",
+    "SourceLocation": "BreathingChapterData.kt:341",
+    "OriginalHistoricalReviewSHA256": "a356cc2b9e29e0c2dc0e3d51a76c282f46cc3aab99472cfa34b7c76a7f501a62",
+    "OriginalRuntimeFingerprintSHA256": "6c85447abc7dcd0233dc61501127142cefd1e6db5aa0165ec9fd7520a4e8661c",
+    "ProposedFingerprintSHA256": "e11623d1110e891069a0bc3ed10341abb8c3780ae76122c1dd61a7d0d6d3461e",
+    "OriginalPrompt": "Which of the following lung volumes or capacities CANNOT be measured by a standard clinical spirometer?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Residual Volume (RV) and Functional Residual Capacity (FRC)",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Tidal Volume (TV) and Inspiratory Reserve Volume (IRV)",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Vital Capacity (VC) and Inspiratory Capacity (IC)",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Expiratory Reserve Volume (ERV) and Expiratory Capacity (EC)",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Residual Volume (RV) is the volume of air remaining in the lungs even after a maximum forced expiration and never leaves the respiratory system. Therefore, RV, Functional Residual Capacity (FRC = ERV + RV), and Total Lung Capacity (TLC = VC + RV) cannot be measured by simple spirometry.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "RV is the gas left after maximal expiration; simple spirometry records gas displaced through the mouth. FRC=ERV+RV, so both require an additional lung-volume method.",
+    "DistractorAssessment": "B: TV and IRV are displaced air; C: VC and IC calculable/measurable from displaced air; D: ERV and EC similarly do not include RV.",
+    "ExplanationFinding": "The key is correct, but the claim that residual air never leaves the respiratory system confuses residual volume with individual gas molecules.",
+    "NEET2026UnitAndScope": "Unit 5 Human Physiology — breathing, respiratory volumes and capacities",
+    "DifficultyAssessment": "Medium: apply additive capacity formula, not just naming.",
+    "DuplicationAssessment": "Distinct from gas exchange, unloading, CO2 and disease items.",
+    "RevisionRationale": "Clarify direct measurement by simple spirometry; preserve original concept.",
+    "ReferenceIDs": "SYL; BREATH; SPIRO",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2020"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2020 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "BreathingChapterData.kt:476"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "Secondary 2020 Phase 2 paper Q74 concerns lung capacity components; it is not a demonstrated exact stem/options match.",
+    "ProvenanceReference": "https://www.zigyan.com/free-resources/previous-year-paper/neet/2020/neet-2020-phase-2-question-paper-103.pdf#page=14",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_breathing_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_breath_1",
+      "OriginalQuestionID": "q_breath_1",
+      "ConceptID": "c_respiratory_volumes_capacities",
+      "OriginalConceptID": "c_respiratory_volumes_capacities",
+      "ChapterID": "chap_breathing",
+      "QuestionType": "mcq",
+      "Prompt": "A student records gas moving in and out of the mouth during lung-volume manoeuvres using simple spirometry. Which pair cannot be directly determined by that method alone?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Tidal volume and vital capacity",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Residual volume and functional residual capacity",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "Inspiratory reserve volume and expiratory reserve volume",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Inspiratory capacity and vital capacity",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Even after maximal expiration, residual volume (RV) remains in the lungs. Functional residual capacity is expiratory reserve volume plus RV, so it also cannot be measured by simple spirometry alone. Other methods are needed for capacities containing RV.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "6c85447abc7dcd0233dc61501127142cefd1e6db5aa0165ec9fd7520a4e8661c",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "e11623d1110e891069a0bc3ed10341abb8c3780ae76122c1dd61a7d0d6d3461e"
+    }
+  },
+  {
+    "QuestionID": "q_breath_2",
+    "ChapterID": "chap_breathing",
+    "ConceptID": "c_gas_exchange_alveoli_tissues",
+    "QuestionType": "mcq",
+    "SourceLocation": "BreathingChapterData.kt:360",
+    "OriginalHistoricalReviewSHA256": "f28ab85efc97e56a2b29f53af4e17c729b90557a473e2ff6ec50c98b7f2fba28",
+    "OriginalRuntimeFingerprintSHA256": "35181ab49bde67698522aea43bef0b697e276f754a6034354ec6edac079384d6",
+    "ProposedFingerprintSHA256": "9686ecab3807788e52e7ba43b335b88dd2011d6a9fcc997c9c9afa05a7326d87",
+    "OriginalPrompt": "What are the partial pressures of Oxygen (pO2) and Carbon Dioxide (pCO2) in the alveoli of human lungs?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "pO2 = 104 mm Hg and pCO2 = 40 mm Hg",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "pO2 = 40 mm Hg and pCO2 = 45 mm Hg",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "pO2 = 95 mm Hg and pCO2 = 40 mm Hg",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "pO2 = 159 mm Hg and pCO2 = 0.3 mm Hg",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "According to NCERT Class XI Chapter 17 Table 17.1: In the alveoli, pO2 is 104 mm Hg and pCO2 is 40 mm Hg.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "The standard reference table uses alveolar PO2 about 104 mm Hg and PCO2 about 40 mm Hg; O2 diffuses from alveoli to incoming venous blood, CO2 in reverse.",
+    "DistractorAssessment": "B represents mixed venous blood; C approximates systemic arterial values; D represents outside air in the textbook table.",
+    "ExplanationFinding": "Answer consistent with the reference values; a fixed chapter number is edition-dependent and physiological pressures vary.",
+    "NEET2026UnitAndScope": "Unit 5 Human Physiology — exchange of gases",
+    "DifficultyAssessment": "Medium: discriminate among reference compartments.",
+    "DuplicationAssessment": "Distinct from oxygen dissociation and respiration volumes.",
+    "RevisionRationale": "Use representative approximate resting values and add directional explanation.",
+    "ReferenceIDs": "SYL; BREATH",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2021"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2021 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "BreathingChapterData.kt:484"
+      }
+    ],
+    "ProvenanceDisposition": "PAPER_CORROBORATION_UNVERIFIED",
+    "ProvenanceEvidence": "Secondary 2021 paper compilation lists closely matching alveolar-pressure question and permuted options; no official exact paper/key authenticated.",
+    "ProvenanceReference": "https://www.zigyan.com/free-resources/previous-year-paper/neet/2021/neet-2021-question-paper-with-solutions-106.pdf#page=72",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_breathing_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_breath_2",
+      "OriginalQuestionID": "q_breath_2",
+      "ConceptID": "c_gas_exchange_alveoli_tissues",
+      "OriginalConceptID": "c_gas_exchange_alveoli_tissues",
+      "ChapterID": "chap_breathing",
+      "QuestionType": "mcq",
+      "Prompt": "Which pair approximates the typical oxygen and carbon dioxide partial pressures in alveolar air in the NCERT reference table (mm Hg, respectively)?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "40 and 45",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "159 and 0.3",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "104 and 40",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "95 and 40",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Typical alveolar values are about 104 mm Hg for oxygen and 40 mm Hg for carbon dioxide. Incoming mixed venous blood has lower oxygen and higher carbon dioxide partial pressure, driving exchange in opposite directions. These are representative values, not universal constants.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "35181ab49bde67698522aea43bef0b697e276f754a6034354ec6edac079384d6",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "9686ecab3807788e52e7ba43b335b88dd2011d6a9fcc997c9c9afa05a7326d87"
+    }
+  },
+  {
+    "QuestionID": "q_breath_3",
+    "ChapterID": "chap_breathing",
+    "ConceptID": "c_oxygen_transport_dissociation_curve",
+    "QuestionType": "mcq",
+    "SourceLocation": "BreathingChapterData.kt:379",
+    "OriginalHistoricalReviewSHA256": "9647635cf6518aebe16afd0f5dce44397d83800c749aeaa784da22d12a2faa70",
+    "OriginalRuntimeFingerprintSHA256": "083ca06c47c5ea3179966ac7f5e9715e12ee2cf8499b02ff3d995bae91f05807",
+    "ProposedFingerprintSHA256": "fd5386584dc901b90549291deaf228ea70dddcc6ba2b98270e0db2a3cfbe4675",
+    "OriginalPrompt": "Which of the following sets of conditions will cause a shift of the Oxygen-Hemoglobin Dissociation Curve to the RIGHT (promoting oxygen dissociation)?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Low pO2, High pCO2, High H+ concentration, and High temperature",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "High pO2, Low pCO2, Low H+ concentration, and Low temperature",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "High pO2, High pCO2, Low H+ concentration, and Low temperature",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Low pO2, Low pCO2, High pH, and Low temperature",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "In active metabolic tissues, low pO2, high pCO2, high H+ concentration (acidic pH / low pH), and high temperature favor the dissociation of oxygen from oxyhemoglobin, shifting the sigmoid curve to the right (Bohr effect).",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "D",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "At a fixed PO2, elevated CO2, increased H+ (lower pH), and increased temperature reduce Hb affinity for oxygen. Lower PO2 alone changes the operating point along the curve rather than shifting the curve.",
+    "DistractorAssessment": "B combines left-shifting conditions; C mixes opposing factors; D has low CO2/high pH/low temperature promoting affinity despite low PO2.",
+    "ExplanationFinding": "Original key includes conditions favouring unloading but conflates movement on the curve with shift; temperature effect is not identical to the Bohr effect.",
+    "NEET2026UnitAndScope": "Unit 5 Human Physiology — oxygen transport and Hb dissociation",
+    "DifficultyAssessment": "Hard: distinguish shift from movement at fixed PO2.",
+    "DuplicationAssessment": "Different from physiological partial pressure recall.",
+    "RevisionRationale": "Correct mechanism with controlled PO2 and explicit change in affinity.",
+    "ReferenceIDs": "SYL; BREATH; OXY_CURVE",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2019"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2019 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "BreathingChapterData.kt:492"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "A secondary 2020 solution paper includes related oxygen dissociation material; neither the recorded 2019 reference nor exact question is verified.",
+    "ProvenanceReference": "https://cdn1.byjus.com/wp-content/uploads/2020/09/neet-2020-question-paper-biology.pdf#page=8",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_breathing_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_breath_3",
+      "OriginalQuestionID": "q_breath_3",
+      "ConceptID": "c_oxygen_transport_dissociation_curve",
+      "OriginalConceptID": "c_oxygen_transport_dissociation_curve",
+      "ChapterID": "chap_breathing",
+      "QuestionType": "mcq",
+      "Prompt": "At the same oxygen partial pressure, which combination reduces haemoglobin's affinity for oxygen and shifts its oxygen dissociation curve to the right?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Lower CO2, higher pH and lower temperature",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Lower CO2, higher pH and unchanged temperature",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Unchanged CO2 and pH with lower temperature",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Higher CO2, lower pH and higher temperature",
+          "Correct": true
+        }
+      ],
+      "Explanation": "Higher CO2 and lower pH favour oxygen unloading (Bohr effect); increased temperature also reduces oxygen affinity. A decrease in PO2 alone moves the operating point along an unchanged curve rather than causing a shift.",
+      "Difficulty": "Hard",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "083ca06c47c5ea3179966ac7f5e9715e12ee2cf8499b02ff3d995bae91f05807",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "fd5386584dc901b90549291deaf228ea70dddcc6ba2b98270e0db2a3cfbe4675"
+    }
+  },
+  {
+    "QuestionID": "q_breath_4",
+    "ChapterID": "chap_breathing",
+    "ConceptID": "c_carbon_dioxide_transport",
+    "QuestionType": "mcq",
+    "SourceLocation": "BreathingChapterData.kt:398",
+    "OriginalHistoricalReviewSHA256": "f90c05feb91e9f1ed6434dddca127e68410375f7fb3b04ff12da5d82e8fc0a3c",
+    "OriginalRuntimeFingerprintSHA256": "47c89f473ce77de343471e9ed28b89cccfbeee986b676bc0ecc90f65d211c04e",
+    "ProposedFingerprintSHA256": "8cf5c835cd332c83281af99e83e4325f32e2cb223032116d7de823203f180da4",
+    "OriginalPrompt": "Under normal resting physiological conditions, what volume of CO2 is delivered to the alveoli by every 100 mL of deoxygenated blood?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "4 mL of CO2",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "5 mL of CO2",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "20 mL of CO2",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "1.34 mL of CO2",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "According to NCERT Class XI Chapter 17: Every 100 mL of deoxygenated blood delivers approximately 4 mL of CO2 to the alveoli (while every 100 mL of oxygenated blood delivers approximately 5 mL of O2 to tissues).",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Normal resting textbook approximation: 4 mL carbon dioxide released by 100 mL deoxygenated blood, compared with about 5 mL oxygen delivered by 100 mL oxygenated blood to tissues.",
+    "DistractorAssessment": "5 mL confuses oxygen extraction; 20 mL resembles approximate oxygen content of arterial blood; 1.34 relates to mL oxygen bound per gram Hb, not CO2 delivery.",
+    "ExplanationFinding": "Explanation gives correct approximate value; stem should explicitly say approximate.",
+    "NEET2026UnitAndScope": "Unit 5 Human Physiology — transport of gases",
+    "DifficultyAssessment": "Medium: differentiate O2 and CO2 volume estimates.",
+    "DuplicationAssessment": "Not a duplicate of alveolar partial pressures; different quantity.",
+    "RevisionRationale": "Clarify condition and approximation; remove implausible units distractor.",
+    "ReferenceIDs": "SYL; BREATH",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2022"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2022 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "BreathingChapterData.kt:500"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "Secondary 2022 Set Q6 Q155 concerns oxygen delivered to tissues, a related but distinct quantity; exact CO2 item not established.",
+    "ProvenanceReference": "https://www.mbbsadmissionabroad.in/uploads/pdfsetq22/NEET%202022%20Question%20Paper%20Set%20Q6.pdf#page=56",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_breathing_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_breath_4",
+      "OriginalQuestionID": "q_breath_4",
+      "ConceptID": "c_carbon_dioxide_transport",
+      "OriginalConceptID": "c_carbon_dioxide_transport",
+      "ChapterID": "chap_breathing",
+      "QuestionType": "mcq",
+      "Prompt": "Using the textbook approximation for normal resting gas exchange, how much CO2 is released into the alveoli per 100 mL of deoxygenated blood?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "About 4 mL",
+          "Correct": true
+        },
+        {
+          "Label": "B",
+          "Text": "About 5 mL",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "About 10 mL",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "About 20 mL",
+          "Correct": false
+        }
+      ],
+      "Explanation": "About 4 mL CO2 is released per 100 mL of deoxygenated blood under normal resting conditions. Do not confuse this with the approximate 5 mL O2 delivered to tissues per 100 mL oxygenated blood.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "47c89f473ce77de343471e9ed28b89cccfbeee986b676bc0ecc90f65d211c04e",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "8cf5c835cd332c83281af99e83e4325f32e2cb223032116d7de823203f180da4"
+    }
+  },
+  {
+    "QuestionID": "q_breath_5",
+    "ChapterID": "chap_breathing",
+    "ConceptID": "c_respiratory_regulation_disorders",
+    "QuestionType": "mcq",
+    "SourceLocation": "BreathingChapterData.kt:417",
+    "OriginalHistoricalReviewSHA256": "c6b14797792a1c7046a8446e2ab5fb7b62fa6ac80ad69bfbbc38ec97a925d29a",
+    "OriginalRuntimeFingerprintSHA256": "a8d2c028d951ebb700bd016e314c76a69f490305eab3090a814f13571781ed29",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "Which respiratory disorder is characterized by damage and breakdown of alveolar walls leading to a significant reduction in respiratory surface area, primarily caused by cigarette smoking?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Emphysema",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Asthma",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Silicosis",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Pleurisy",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Emphysema is a chronic respiratory disorder in which alveolar walls are damaged, resulting in a decreased surface area for gas exchange. One of the major causes of this condition is cigarette smoking.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Emphysema involves destruction of alveolar walls, reduction of exchange surface and reduced elastic recoil; smoking is a major risk factor.",
+    "DistractorAssessment": "Asthma involves variable airway obstruction; silicosis is dust-associated lung fibrosis; pleurisy affects pleural membranes rather than alveolar wall destruction.",
+    "ExplanationFinding": "Original key and explanation are accurate for classroom identification; smoking is a major cause, not the only one.",
+    "NEET2026UnitAndScope": "Unit 5 Human Physiology — respiratory disorders",
+    "DifficultyAssessment": "Medium: clinical feature to disorder recognition, not diagnosis.",
+    "DuplicationAssessment": "Distinct from physical gas-exchange mechanisms.",
+    "RevisionRationale": "No material academic correction needed; retain only pending attribution and rights clearance.",
+    "ReferenceIDs": "SYL; BREATH",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2021"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2021 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "BreathingChapterData.kt:508"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "Recorded NEET 2021 claim not substantiated by an authenticated exact paper/key match.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_breathing_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_cell_cyc_1",
+    "ChapterID": "chap_cell_cycle",
+    "ConceptID": "c_interphase_cell_cycle_phases",
+    "QuestionType": "mcq",
+    "SourceLocation": "CellCycleChapterData.kt:368",
+    "OriginalHistoricalReviewSHA256": "eac2faba1eb0a186fe98a379298d2a13ad2e8dcf8cfb5957d38a323f66fcb1c9",
+    "OriginalRuntimeFingerprintSHA256": "607a4290423430d25180593819d15c14a3ca4bc9dbb0f5e7c6e4f92a3eca6e4b",
+    "ProposedFingerprintSHA256": "b0a3ad188dcd93dceecfe3907bac36a715f489f95607fdfcdecb1347f4e65e15",
+    "OriginalPrompt": "During the S phase of the cell cycle in an animal cell, which of the following events occur?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "DNA amount per cell doubles (2C to 4C) and centrioles duplicate in cytoplasm",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Chromosome number doubles from 2n to 4n while DNA content remains 2C",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Proteins for spindle fibers are synthesized while DNA replication is halted",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Nuclear envelope dissolves and centrosomes migrate to poles",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "During S phase (Synthesis phase), DNA replication takes place in the nucleus such that DNA content per cell doubles (2C to 4C) while chromosome number remains unchanged (2n), and the centriole duplicates in the cytoplasm.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "For a typical diploid cycling animal cell, replication raises DNA content from 2C to 4C while homolog/chromosome number remains 2n; centrioles duplicate during S phase.",
+    "DistractorAssessment": "B reverses chromosome/DNA changes; C describes post-replication preparation; D belongs to mitotic prophase/prometaphase.",
+    "ExplanationFinding": "Correct key but the starting ploidy and cell type are implicit; not every animal cell contains centrioles.",
+    "NEET2026UnitAndScope": "Unit 3 Cell Structure and Function — cell cycle and division",
+    "DifficultyAssessment": "Medium: distinguish C-value and n-value.",
+    "DuplicationAssessment": "Distinct from metaphase identification, meiotic segregation and cytokinesis.",
+    "RevisionRationale": "State diploid cell with centrosome, clarify counting by centromere.",
+    "ReferenceIDs": "SYL; CELL_CYCLE",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2020"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2020 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "CellCycleChapterData.kt:503"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "Secondary 2021 N6 paper lists related chromosome count and centriole duplication questions, not a confirmed 2020 match.",
+    "ProvenanceReference": "https://kgs-v2.akamaized.net/kgs/pyq-pdfs/815962ee-38c1-4f35-8d5f-2021f18187f9.pdf#page=41",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_cell_cycle_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_cell_cyc_1",
+      "OriginalQuestionID": "q_cell_cyc_1",
+      "ConceptID": "c_interphase_cell_cycle_phases",
+      "OriginalConceptID": "c_interphase_cell_cycle_phases",
+      "ChapterID": "chap_cell_cycle",
+      "QuestionType": "mcq",
+      "Prompt": "A typical diploid animal cell with centrioles enters S phase with 2n chromosomes and 2C DNA. Which describes the end of S phase?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "4n chromosomes, 2C DNA; loss of centrioles",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "2n chromosomes, 4C DNA; centriole duplication",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "4n chromosomes, 4C DNA; separation of sister chromatids",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "2n chromosomes, 2C DNA; disassembly of the nuclear envelope",
+          "Correct": false
+        }
+      ],
+      "Explanation": "DNA replication doubles the amount of DNA, not the chromosome count, because sister chromatids remain joined at their centromeric regions. Centrioles duplicate during S phase in a typical cycling animal cell.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "607a4290423430d25180593819d15c14a3ca4bc9dbb0f5e7c6e4f92a3eca6e4b",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "b0a3ad188dcd93dceecfe3907bac36a715f489f95607fdfcdecb1347f4e65e15"
+    }
+  },
+  {
+    "QuestionID": "q_cell_cyc_2",
+    "ChapterID": "chap_cell_cycle",
+    "ConceptID": "c_mitosis_karyokinesis_cytokinesis",
+    "QuestionType": "mcq",
+    "SourceLocation": "CellCycleChapterData.kt:387",
+    "OriginalHistoricalReviewSHA256": "11287809b24d7bdc733b20769aa28323d80db3867add4c98555b1671cd911e58",
+    "OriginalRuntimeFingerprintSHA256": "f8fc3c1a4a3db54f1db94734a47a24ad2387e8663f13db2813821a9ebf882970",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "Which stage of mitosis is considered the best stage to study the morphology, size, and number of chromosomes?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Metaphase",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Prophase",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Anaphase",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Telophase",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "According to NCERT Class XI Chapter 10: At Metaphase, chromosomes are shortest, thickest, and clearly aligned at the equatorial metaphase plate with distinct kinetochores, making it the ideal stage to study chromosome morphology.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Metaphase chromosomes are highly condensed, individually recognizable and align at the equatorial plane; metaphase preparations support karyotyping.",
+    "DistractorAssessment": "Prophase condensation is in progress; anaphase chromatids separate; telophase chromatin decondenses.",
+    "ExplanationFinding": "Correct for conventional cytological staging; the maximum-condensation phrasing is a school-level generalization.",
+    "NEET2026UnitAndScope": "Unit 3 Cell Structure and Function — mitosis",
+    "DifficultyAssessment": "Medium: infer stage from cytological suitability.",
+    "DuplicationAssessment": "Distinct from interphase and meiotic items.",
+    "RevisionRationale": "No material correction; retain the classroom distinction and hold claim.",
+    "ReferenceIDs": "SYL; CELL_CYCLE",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2021"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2021 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "CellCycleChapterData.kt:511"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "No authenticated exact NEET 2021 paper and answer-key match established.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_cell_cycle_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_cell_cyc_3",
+    "ChapterID": "chap_cell_cycle",
+    "ConceptID": "c_meiosis_1_prophase_substages",
+    "QuestionType": "mcq",
+    "SourceLocation": "CellCycleChapterData.kt:406",
+    "OriginalHistoricalReviewSHA256": "c0c331ce334d45edafff88007a27f54256db51f384a86e42a74a7ddc61a2a1fc",
+    "OriginalRuntimeFingerprintSHA256": "82d6ecea58fad068ee620743f408e642f88a7c73a8882a5bd458be31971c7dec",
+    "ProposedFingerprintSHA256": "0b7a1da7bb0109d1400ef2b28b40e6a9a10e39a3e6a010aa86c3524e30a0600a",
+    "OriginalPrompt": "Crossing over during Meiosis I occurs during which sub-stage of Prophase I and is mediated by which enzyme?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Pachytene stage, mediated by Recombinase enzyme",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Zygotene stage, mediated by DNA Polymerase",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Diplotene stage, mediated by RNA Polymerase",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Diakinesis stage, mediated by Peptidyl transferase",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Crossing over occurs during the Pachytene stage of Prophase I between non-sister chromatids of homologous chromosomes and is an enzyme-mediated process catalyzed by Recombinase.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "The classical visible exchange stage is pachytene, with recombination nodules on synapsed homologues. Recombination involves multiple proteins; molecular initiation can precede pachytene.",
+    "DistractorAssessment": "Zygotene is synapsis; diplotene reveals chiasmata as synaptonemal complex dissolves; diakinesis terminalization and spindle preparation. Other listed enzymes are not the characteristic recombinase.",
+    "ExplanationFinding": "Key matches textbook description, but one-enzyme wording obscures multistep recombination and timing.",
+    "NEET2026UnitAndScope": "Unit 3 Cell Structure and Function — meiosis, prophase I",
+    "DifficultyAssessment": "Hard: discriminate between closely spaced stages.",
+    "DuplicationAssessment": "Different from meiosis anaphase segregation.",
+    "RevisionRationale": "Focus on recombination nodules/exchange rather than a single-enzyme claim.",
+    "ReferenceIDs": "SYL; CELL_CYCLE",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2019"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2019 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "CellCycleChapterData.kt:519"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "Secondary NEET 2016 Phase 1 compilation includes a related recombination question; this does not establish the claimed 2019 exact item.",
+    "ProvenanceReference": "https://www.zigyan.com/free-resources/previous-year-paper/neet/2016/neet-2016-phase-1-question-paper-with-solutions-94.pdf#page=40",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_cell_cycle_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_cell_cyc_3",
+      "OriginalQuestionID": "q_cell_cyc_3",
+      "ConceptID": "c_meiosis_1_prophase_substages",
+      "OriginalConceptID": "c_meiosis_1_prophase_substages",
+      "ChapterID": "chap_cell_cycle",
+      "QuestionType": "mcq",
+      "Prompt": "In the standard textbook description of prophase I, recombination nodules associated with exchange between non-sister chromatids of paired homologues characterize which stage?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Leptotene",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Zygotene",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Pachytene",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "Diakinesis",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Pachytene is the characteristic stage of crossing over between non-sister chromatids of synapsed homologous chromosomes. Synapsis occurs during zygotene; chiasmata become conspicuous in diplotene. The molecular recombination process is multistep.",
+      "Difficulty": "Hard",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "82d6ecea58fad068ee620743f408e642f88a7c73a8882a5bd458be31971c7dec",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "0b7a1da7bb0109d1400ef2b28b40e6a9a10e39a3e6a010aa86c3524e30a0600a"
+    }
+  },
+  {
+    "QuestionID": "q_cell_cyc_4",
+    "ChapterID": "chap_cell_cycle",
+    "ConceptID": "c_meiosis_stages_significance",
+    "QuestionType": "mcq",
+    "SourceLocation": "CellCycleChapterData.kt:425",
+    "OriginalHistoricalReviewSHA256": "dce9522bc7621451fe79a31f622356087008ca57b4a55f491c3dfda415f1fca4",
+    "OriginalRuntimeFingerprintSHA256": "255cb9b3468b446f79e00f6c6727cac022eb6d06f36545a8611fa49a293234c2",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "A key difference between Anaphase I and Anaphase II of meiosis is that in Anaphase I:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Homologous chromosomes separate without splitting of centromeres",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Centromeres split simultaneously separating sister chromatids",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Chromosomes decondense and nuclear envelopes reform",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "DNA replication occurs before chromosome movement",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "In Anaphase I, homologous chromosomes separate while sister chromatids remain attached at their centromeres (no centromere split). In contrast, in Anaphase II, centromeres split simultaneously, separating sister chromatids.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Meiosis I separates homologues while sister chromatids remain attached. Meiosis II separates sister chromatids after centromeric cohesion is released.",
+    "DistractorAssessment": "B describes anaphase II; C describes telophase; D replication is in premeiotic S phase, not prior to movement during anaphase.",
+    "ExplanationFinding": "Explanation correctly contrasts reductional and equational segregation.",
+    "NEET2026UnitAndScope": "Unit 3 Cell Structure and Function — meiosis and its significance",
+    "DifficultyAssessment": "Medium to hard: compare two divisions.",
+    "DuplicationAssessment": "Distinct from crossing-over and cytokinesis.",
+    "RevisionRationale": "No scientific revision necessary; attribution remains held.",
+    "ReferenceIDs": "SYL; CELL_CYCLE",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2022"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2022 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "CellCycleChapterData.kt:527"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "No authenticated exact NEET 2022 paper and answer-key match established.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_cell_cycle_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_cell_cyc_5",
+    "ChapterID": "chap_cell_cycle",
+    "ConceptID": "c_cell_cycle_checkpoints_regulation",
+    "QuestionType": "mcq",
+    "SourceLocation": "CellCycleChapterData.kt:444",
+    "OriginalHistoricalReviewSHA256": "13b197a2e251bd239efd882eb7dc7ec8c1c813e5da987d2621560eb30f0dea16",
+    "OriginalRuntimeFingerprintSHA256": "be7aef76214e9c1861afb15c5475fd0a16be7fa87c85c3c1d65191e849a2aaee",
+    "ProposedFingerprintSHA256": "924e6f28187ff116c590c1fe367b276ea0a67ff8b0fe1d0ad88e39c553070532",
+    "OriginalPrompt": "Failure of cytokinesis after telophase stage of cell division results in which of the following cellular conditions?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Polyploidy (increase in a whole set of chromosomes)",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Aneuploidy (gain or loss of a single chromosome)",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Monosomy (loss of one chromosome from a pair)",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Trisomy (addition of an extra chromosome)",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "According to NCERT Class XI Chapter 10 and Class XII Genetics: Failure of cytokinesis after telophase stage of cell division results in an increase in a whole set of chromosomes in an organism, a phenomenon known as Polyploidy.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "D",
+    "ReviewDisposition": "REPLACEMENT_DRAFT",
+    "IndependentSolution": "After successful diploid mitotic nuclear division with failed cytokinesis, two diploid nuclei remain within one cell; whole-cell DNA content is 4C but each nucleus is diploid. Such failure may lead to genome doubling, not automatically a polyploid organism.",
+    "DistractorAssessment": "B, C and D describe gain or loss of individual chromosomes rather than failed cytoplasmic separation; A is a textbook route to polyploidy but overstates the immediate outcome.",
+    "ExplanationFinding": "Original unconditional organism-level conclusion fails to distinguish binucleation, whole-cell complement, and nuclear ploidy.",
+    "NEET2026UnitAndScope": "Unit 3 Cell Structure and Function — mitosis, cytokinesis; related Unit 7 genetics",
+    "DifficultyAssessment": "Medium: apply chromosome counts to a defined cell.",
+    "DuplicationAssessment": "Different from S-phase content: nuclear partition succeeds but cytoplasmic division fails.",
+    "RevisionRationale": "Replace with original scenario that distinguishes the immediate cellular state from later polyploidization.",
+    "ReferenceIDs": "SYL; CELL_CYCLE; CYTOKINESIS",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2018"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2018 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "CellCycleChapterData.kt:535"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "Secondary NEET 2024 re-exam C1 includes a related cytokinesis/polyploidy statement; exact 2018 paper item not authenticated.",
+    "ProvenanceReference": "https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/target_solutions/Ques%26Ans_Re-Examniation%20NEET-2024_%28Code-C1%29_Revised.pdf#page=30",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_cell_cycle_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_cell_cyc_5_replacement_draft_r1",
+      "OriginalQuestionID": "q_cell_cyc_5",
+      "ConceptID": "c_cell_cycle_checkpoints_regulation",
+      "OriginalConceptID": "c_cell_cycle_checkpoints_regulation",
+      "ChapterID": "chap_cell_cycle",
+      "QuestionType": "mcq",
+      "Prompt": "A somatic cell with 2n = 6 completes normal mitotic chromosome segregation and re-forms its two nuclei, but its cytoplasm fails to divide. What is its immediate condition?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Two independent cells each with six chromosomes",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "One cell with one nucleus containing twelve chromosomes",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "One cell with two nuclei each containing three chromosomes",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "One cell with two nuclei each containing six chromosomes",
+          "Correct": true
+        }
+      ],
+      "Explanation": "Normal mitosis produces two diploid nuclei, each containing six chromosomes. Without cytokinesis they remain in one cell. Its combined DNA content is doubled relative to the original G1 cell, but each nucleus remains diploid; later whole-genome duplication is possible, not inevitable.",
+      "Difficulty": "Medium",
+      "DraftKind": "REPLACEMENT_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "be7aef76214e9c1861afb15c5475fd0a16be7fa87c85c3c1d65191e849a2aaee",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "924e6f28187ff116c590c1fe367b276ea0a67ff8b0fe1d0ad88e39c553070532"
+    }
+  },
+  {
+    "QuestionID": "q_b1_cil_1",
+    "ChapterID": "chap_cell_unit",
+    "ConceptID": "c_cilia_flagella_centrosome",
+    "QuestionType": "mcq",
+    "SourceLocation": "Batch1ExpansionData.kt:1270",
+    "OriginalHistoricalReviewSHA256": "10c1fc33ddcc904eba9678dd3e7a2f0d66625c340feb0492e54a86fdddeaf312",
+    "OriginalRuntimeFingerprintSHA256": "82f6915f77bb2aa8a185f1bffb4b0a0fd04f40a25fbd010ae8b0ab185fa15dd9",
+    "ProposedFingerprintSHA256": "4d98b7007bdc3c5939656d50bbdd1c22d8ba10d43de52f0f393560f5805c270d",
+    "OriginalPrompt": "The internal axoneme of a eukaryotic cilium differs from a centriole in possessing:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "9 peripheral doublets and 2 central singlet microtubules (9+2)",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "9 peripheral triplets and no central microtubule (9+0)",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Solid actin microfilaments",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Flagellin protein rings",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Eukaryotic cilia axoneme possesses a 9+2 arrangement (9 peripheral doublets + 2 central singlets), whereas centrioles and basal bodies possess a 9+0 arrangement of peripheral triplets with no central tubules.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "A typical motile axoneme comprises nine outer microtubule doublets plus a central pair; a conventional centriole has nine peripheral triplets and lacks the central pair. Most nonmotile primary cilia instead have 9+0 doublets.",
+    "DistractorAssessment": "B describes centriole structure; C actin is not the axonemal framework; D flagellin relates to bacterial flagella, not eukaryotic cilia.",
+    "ExplanationFinding": "Key is correct for typical motile cilia but original generalizes to all eukaryotic cilia.",
+    "NEET2026UnitAndScope": "Unit 3 Cell Structure and Function — cilia, flagella, centrioles",
+    "DifficultyAssessment": "Hard: identify both type of tubule and array.",
+    "DuplicationAssessment": "Distinct from membrane and other organelles.",
+    "RevisionRationale": "Specify typical motile cilium and distinguish primary cilia.",
+    "ReferenceIDs": "SYL; CELL; CILIA",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM_ORIGIN_UNVERIFIED",
+    "ProvenanceEvidence": "No recorded exam claim in exact recovery corpus; absence of claim does not establish originality or rights.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_b1_cil_1",
+      "OriginalQuestionID": "q_b1_cil_1",
+      "ConceptID": "c_cilia_flagella_centrosome",
+      "OriginalConceptID": "c_cilia_flagella_centrosome",
+      "ChapterID": "chap_cell_unit",
+      "QuestionType": "mcq",
+      "Prompt": "Which structural feature distinguishes a typical motile eukaryotic ciliary axoneme from a typical centriole?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Nine peripheral triplets and no central pair",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Nine peripheral doublets surrounding two central singlets",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "A central bundle of actin filaments",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "A ring of flagellin monomers",
+          "Correct": false
+        }
+      ],
+      "Explanation": "The typical motile axoneme has nine microtubule doublets plus a central pair (9+2). A centriole has nine triplets without a central pair. Most nonmotile primary cilia have nine doublets without a central pair, so not every cilium is 9+2.",
+      "Difficulty": "Hard",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "82f6915f77bb2aa8a185f1bffb4b0a0fd04f40a25fbd010ae8b0ab185fa15dd9",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "4d98b7007bdc3c5939656d50bbdd1c22d8ba10d43de52f0f393560f5805c270d"
+    }
+  },
+  {
+    "QuestionID": "q_b1_endo_1",
+    "ChapterID": "chap_cell_unit",
+    "ConceptID": "c_endomembrane_system",
+    "QuestionType": "mcq",
+    "SourceLocation": "Batch1ExpansionData.kt:1232",
+    "OriginalHistoricalReviewSHA256": "07d102880cdaf7c5dd3078f245b2144e1b1db72aab221529e6d42222883bdb90",
+    "OriginalRuntimeFingerprintSHA256": "d5f9cf217e1ac832a713d25945c20cc12463cdccb3c08d5a6a1803e59cc431b4",
+    "ProposedFingerprintSHA256": "2cde181e3e3c79f8249cf16a5b6a3065e06869c4ff220af72a3b7a8e3078db1d",
+    "OriginalPrompt": "Which of the following cellular organelles is NOT considered a component of the endomembrane system?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Peroxisomes and Mitochondria",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Endoplasmic Reticulum",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Golgi Complex",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Lysosomes and Vacuoles",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "The endomembrane system includes ER, Golgi apparatus, Lysosomes, and Vacuoles. Mitochondria, chloroplasts, and peroxisomes are excluded because their functions are not coordinated with these organelles.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "ER, Golgi, lysosomes, and vacuoles belong to the conventional textbook endomembrane system; mitochondria and peroxisomes are excluded as distinct organelles.",
+    "DistractorAssessment": "B, C, D are textbook components; A uniquely contains excluded organelles.",
+    "ExplanationFinding": "Correct classification but lack of coordination is overbroad: organelles can interact and coordinate metabolism without being classified within this system.",
+    "NEET2026UnitAndScope": "Unit 3 Cell Structure and Function — endomembrane system",
+    "DifficultyAssessment": "Medium: organelle group classification.",
+    "DuplicationAssessment": "Distinct from lysosomal pH item; membership vs function.",
+    "RevisionRationale": "Use conventional textbook classification; no claim of complete functional isolation.",
+    "ReferenceIDs": "SYL; CELL",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM_ORIGIN_UNVERIFIED",
+    "ProvenanceEvidence": "No recorded exam claim; rights and origin review remain pending.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_b1_endo_1",
+      "OriginalQuestionID": "q_b1_endo_1",
+      "ConceptID": "c_endomembrane_system",
+      "OriginalConceptID": "c_endomembrane_system",
+      "ChapterID": "chap_cell_unit",
+      "QuestionType": "mcq",
+      "Prompt": "Which pair is excluded from the conventional textbook classification of the eukaryotic endomembrane system?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Endoplasmic reticulum and Golgi apparatus",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Golgi apparatus and lysosomes",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Mitochondria and peroxisomes",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "Lysosomes and vacuoles",
+          "Correct": false
+        }
+      ],
+      "Explanation": "The conventional endomembrane system includes ER, Golgi apparatus, lysosomes and vacuoles. Mitochondria and peroxisomes are classified separately, even though they can interact with other cellular compartments.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "d5f9cf217e1ac832a713d25945c20cc12463cdccb3c08d5a6a1803e59cc431b4",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "2cde181e3e3c79f8249cf16a5b6a3065e06869c4ff220af72a3b7a8e3078db1d"
+    }
+  },
+  {
+    "QuestionID": "q_b1_endo_2",
+    "ChapterID": "chap_cell_unit",
+    "ConceptID": "c_endomembrane_system",
+    "QuestionType": "mcq",
+    "SourceLocation": "Batch1ExpansionData.kt:1568",
+    "OriginalHistoricalReviewSHA256": "50b31838e27ce7cd60f86da69e48feea187dcd79f925d9efaef3faea208ac9df",
+    "OriginalRuntimeFingerprintSHA256": "e97521e025cfdd51363477b650fa2eaf1f555ca4e50ce970a7c87783eda68c4e",
+    "ProposedFingerprintSHA256": "a3b9e1a7a48f74b509dfcfcea6b5f25426d5f410c21237128991fc78eb1059cf",
+    "OriginalPrompt": "The hydrolytic enzymes in lysosomes (acid hydrolases) function optimally at which pH environment?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Acidic pH (~4.5 - 5.0)",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Alkaline pH (~8.5)",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Neutral pH (7.0)",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Strongly basic pH (12.0)",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Lysosomal hydrolytic enzymes (lipases, proteases, carbohydrases) are maximally active at an acidic pH (~4.5 to 5.0) maintained by H+ pumps.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "D",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "The lysosomal lumen is maintained near pH 4.5–5 by proton pumping; that acidic setting enables acid hydrolase activity.",
+    "DistractorAssessment": "B alkaline, C near neutral, D strongly alkaline conflict with normal acidic lumen.",
+    "ExplanationFinding": "Correct value and mechanism, but different lysosomal enzymes can have different precise pH optima; do not assign identical maxima to all.",
+    "NEET2026UnitAndScope": "Unit 3 Cell Structure and Function — lysosomes",
+    "DifficultyAssessment": "Medium: apply name acid hydrolase to organelle environment.",
+    "DuplicationAssessment": "Distinct from endomembrane membership.",
+    "RevisionRationale": "Ask representative lumen pH instead of universal enzyme maximum.",
+    "ReferenceIDs": "SYL; CELL; LYSOSOME",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM_ORIGIN_UNVERIFIED",
+    "ProvenanceEvidence": "No recorded exam claim; origin and rights remain unverified.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_b1_endo_2",
+      "OriginalQuestionID": "q_b1_endo_2",
+      "ConceptID": "c_endomembrane_system",
+      "OriginalConceptID": "c_endomembrane_system",
+      "ChapterID": "chap_cell_unit",
+      "QuestionType": "mcq",
+      "Prompt": "Which pH range best represents the lumen of a typical functional lysosome?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "7.2–7.4",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "8.0–8.5",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "10.0–12.0",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "4.5–5.0",
+          "Correct": true
+        }
+      ],
+      "Explanation": "Proton pumps maintain a characteristic acidic lysosomal lumen, approximately pH 4.5–5. That environment supports acid hydrolases, although individual enzymes have different precise activity optima.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "e97521e025cfdd51363477b650fa2eaf1f555ca4e50ce970a7c87783eda68c4e",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "a3b9e1a7a48f74b509dfcfcea6b5f25426d5f410c21237128991fc78eb1059cf"
+    }
+  },
+  {
+    "QuestionID": "q_b1_fm_1",
+    "ChapterID": "chap_cell_unit",
+    "ConceptID": "c_fluid_mosaic_model",
+    "QuestionType": "mcq",
+    "SourceLocation": "Batch1ExpansionData.kt:1196",
+    "OriginalHistoricalReviewSHA256": "8ea2aca354bc55682766a82c9796f76e85bb90a1a1ae8f07b89a81f326361828",
+    "OriginalRuntimeFingerprintSHA256": "590ce8cfc5eb7a831645ba7dbd973f8ebea337c17a8628bbc68833e237ae0ada",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "According to the Fluid Mosaic Model proposed by Singer and Nicolson, the quasi-fluid nature of the membrane is primarily due to:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Phospholipid bilayer fluidity",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Rigid carbohydrate chains",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Covalent bonding between proteins",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Cholesterol crystallization",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "The quasi-fluid nature of biological membranes is imparted by the phospholipid bilayer, enabling lateral diffusion of proteins across the plane of the membrane.",
+    "OriginalDifficulty": "Easy",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Lateral mobility of membrane lipids underlies the fluid bilayer; many embedded proteins exhibit lateral diffusion within constraints.",
+    "DistractorAssessment": "Rigid carbohydrates, protein covalent linkage and cholesterol crystallization are not the primary explanation; cholesterol can modulate fluidity.",
+    "ExplanationFinding": "Key and basic explanation appropriate; membrane protein mobility is not universally unrestricted.",
+    "NEET2026UnitAndScope": "Unit 3 Cell Structure and Function — plasma membrane fluid mosaic model",
+    "DifficultyAssessment": "Easy: fundamental concept recognition.",
+    "DuplicationAssessment": "Different from composition percentage item.",
+    "RevisionRationale": "No material correction necessary; rights not established.",
+    "ReferenceIDs": "SYL; CELL",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM_ORIGIN_UNVERIFIED",
+    "ProvenanceEvidence": "No recorded exam attribution; cannot infer ownership or original authorship.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_b1_fm_2",
+    "ChapterID": "chap_cell_unit",
+    "ConceptID": "c_fluid_mosaic_model",
+    "QuestionType": "mcq",
+    "SourceLocation": "Batch1ExpansionData.kt:1213",
+    "OriginalHistoricalReviewSHA256": "a713b3dcbcb9058f600654f829cb7b870870ae15274e0f7d7022fab8fe14b917",
+    "OriginalRuntimeFingerprintSHA256": "6e07bda36a0699048e82f3b5aa88c4d632007caecad75d4de1f709f7ca4c74fa",
+    "ProposedFingerprintSHA256": "237d9ed25e37d79db84cb703dfe279be1b443364109f79795dbd1b5b301c3085",
+    "OriginalPrompt": "In the human erythrocyte membrane, what is the approximate percentage ratio of proteins to lipids?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "52% Protein and 40% Lipid",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "40% Protein and 52% Lipid",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "50% Protein and 50% Lipid",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "60% Protein and 20% Lipid",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "NCERT explicitly states that human red blood cell (erythrocyte) membranes contain approximately 52% protein and 40% lipids.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "NCERT human erythrocyte membrane composition example is about 52% protein and 40% lipid by mass; remaining mass includes carbohydrates.",
+    "DistractorAssessment": "B swaps protein/lipid; C assumes equal fractions; D unsupported values.",
+    "ExplanationFinding": "Key is correct but percentages are mass fractions, not a mathematical ratio; should not generalize to other cell types.",
+    "NEET2026UnitAndScope": "Unit 3 Cell Structure and Function — cell membrane composition",
+    "DifficultyAssessment": "Medium: recall named textbook example.",
+    "DuplicationAssessment": "Distinct from fluid mosaic mechanism.",
+    "RevisionRationale": "Clarify approximate mass fractions and context.",
+    "ReferenceIDs": "SYL; CELL",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2023"
+      },
+      {
+        "Field": "Source location",
+        "Value": "Batch1ExpansionData.kt:1607"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "The NEET 2023 year tag is recorded without an official paper reference, and exact item/key not authenticated.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_b1_fm_2",
+      "OriginalQuestionID": "q_b1_fm_2",
+      "ConceptID": "c_fluid_mosaic_model",
+      "OriginalConceptID": "c_fluid_mosaic_model",
+      "ChapterID": "chap_cell_unit",
+      "QuestionType": "mcq",
+      "Prompt": "In the textbook example of a human erythrocyte plasma membrane, which approximate mass percentages are assigned to protein and lipid, respectively?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "52% and 40%",
+          "Correct": true
+        },
+        {
+          "Label": "B",
+          "Text": "40% and 52%",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "50% and 50%",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "60% and 20%",
+          "Correct": false
+        }
+      ],
+      "Explanation": "NCERT gives approximate mass fractions of 52% protein and 40% lipid for the red blood cell membrane. The remaining fraction includes carbohydrate. Membrane composition varies among cells.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "6e07bda36a0699048e82f3b5aa88c4d632007caecad75d4de1f709f7ca4c74fa",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "237d9ed25e37d79db84cb703dfe279be1b443364109f79795dbd1b5b301c3085"
+    }
+  },
+  {
+    "QuestionID": "q_b1_rib_1",
+    "ChapterID": "chap_cell_unit",
+    "ConceptID": "c_ribosomes_inclusion_bodies",
+    "QuestionType": "mcq",
+    "SourceLocation": "Batch1ExpansionData.kt:1251",
+    "OriginalHistoricalReviewSHA256": "bbf6c346cfb2e0a9ae7cd4a4f8dc28604808903b0153deec68b11b849c722807",
+    "OriginalRuntimeFingerprintSHA256": "cf5f0ff6e00cadf8c263c3153ef478a2edec062e0d15270d086d8ba447e402f9",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "In prokaryotic 70S ribosomes, what are the respective sedimentation coefficients of the two constituent subunits?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "50S and 30S",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "60S and 40S",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "40S and 30S",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "50S and 20S",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Prokaryotic 70S ribosomes are composed of a large 50S subunit and a small 30S subunit.",
+    "OriginalDifficulty": "Easy",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "A typical bacterial 70S ribosome contains 50S large and 30S small subunits. S refers to sedimentation coefficient; it is not arithmetically additive.",
+    "DistractorAssessment": "B is a eukaryotic cytosolic 80S pair; C and D supply incorrect subunit sizes.",
+    "ExplanationFinding": "Correct basic explanation; S non-additivity is useful enrichment but not required for solving this item.",
+    "NEET2026UnitAndScope": "Unit 3 Cell Structure and Function — ribosomes",
+    "DifficultyAssessment": "Easy: recall subunits.",
+    "DuplicationAssessment": "Distinct from other organelle questions.",
+    "RevisionRationale": "No material correction required; origin/rights held.",
+    "ReferenceIDs": "SYL; CELL",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM_ORIGIN_UNVERIFIED",
+    "ProvenanceEvidence": "No recorded exam claim; provenance and rights remain pending.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_chem_dis_1",
+    "ChapterID": "chap_chemical_coord",
+    "ConceptID": "c_endocrine_disorders",
+    "QuestionType": "mcq",
+    "SourceLocation": "ChemicalCoordinationChapterData.kt:383",
+    "OriginalHistoricalReviewSHA256": "1b0ff22152cd3165a03d3718cc599c8fe41c101f960db76e6504da42960b6bcf",
+    "OriginalRuntimeFingerprintSHA256": "6567824e86f3373adb3c586b0b367006c68a1878fda2f7edf40f5a42946af1aa",
+    "ProposedFingerprintSHA256": "1b3f3d890af0c6088d015caa121353790dd72dfd31b10e6a0cc38787dcfb9ead",
+    "OriginalPrompt": "A disease characterized by acute fatigue, muscle weakness, weight loss, and altered carbohydrate metabolism due to hyposecretion of adrenal cortex hormones is:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Addison's Disease",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Graves' Disease",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Cushing's Syndrome",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Diabetes Insipidus",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Addison's disease results from underproduction of adrenal cortical hormones (cortisol and aldosterone) causing weakness, fatigue, and pigmentation.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Primary adrenal insufficiency (Addison disease) entails deficient adrenal cortex hormone synthesis, particularly cortisol and often aldosterone. Symptoms alone are nonspecific.",
+    "DistractorAssessment": "Graves disease usually produces hyperthyroidism; Cushing syndrome reflects pathological cortisol excess; diabetes insipidus involves impaired AVP secretion/action.",
+    "ExplanationFinding": "Correct key, but specify primary adrenal cortical dysfunction and avoid using a symptom list to diagnose disease.",
+    "NEET2026UnitAndScope": "Unit 5 Human Physiology — adrenal hormones and disorders",
+    "DifficultyAssessment": "Medium: gland and mechanism to name.",
+    "DuplicationAssessment": "Distinct from hormone receptors and heart, pituitary, parathyroid questions.",
+    "RevisionRationale": "Frame the classroom mechanism, not clinical diagnosis.",
+    "ReferenceIDs": "SYL; ENDOCRINE; ADDISON",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2021"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2021 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "ChemicalCoordinationChapterData.kt:434"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "No authenticated exact NEET 2021 item and key established.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_chem_dis_1",
+      "OriginalQuestionID": "q_chem_dis_1",
+      "ConceptID": "c_endocrine_disorders",
+      "OriginalConceptID": "c_endocrine_disorders",
+      "ChapterID": "chap_chemical_coord",
+      "QuestionType": "mcq",
+      "Prompt": "Which endocrine disorder is classically associated with primary failure of the adrenal cortex, causing deficient cortisol and often aldosterone production?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Graves disease",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Addison disease",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "Cushing syndrome",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Diabetes insipidus",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Addison disease is primary adrenal insufficiency. The cortex makes too little cortisol and often too little aldosterone. Graves disease, Cushing syndrome and diabetes insipidus involve different endocrine disturbances.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "6567824e86f3373adb3c586b0b367006c68a1878fda2f7edf40f5a42946af1aa",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "1b3f3d890af0c6088d015caa121353790dd72dfd31b10e6a0cc38787dcfb9ead"
+    }
+  },
+  {
+    "QuestionID": "q_chem_mech_1",
+    "ChapterID": "chap_chemical_coord",
+    "ConceptID": "c_mechanism_of_hormone_action",
+    "QuestionType": "mcq",
+    "SourceLocation": "ChemicalCoordinationChapterData.kt:364",
+    "OriginalHistoricalReviewSHA256": "6156c647e53466006144a4b5ca7f9a65c5b484b299d16b6ed68873979ce813c7",
+    "OriginalRuntimeFingerprintSHA256": "98c3d41a7ffccf7836c7c9609e621c85b9007fc03e24d8b929ef1031bc5d1c64",
+    "ProposedFingerprintSHA256": "897fb5e9c96b661a94519bf09a1a37d371bee3fe06a10bea7a557ad1e97b6c72",
+    "OriginalPrompt": "Which of the following hormones regulates gene expression by binding to intracellular nuclear receptors rather than generating membrane second messengers?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Estrogen",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Insulin",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Glucagon",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "FSH",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Steroid hormones (like Estrogen, Progesterone, Testosterone, Cortisol) and Iodothyronines diffuse through cell membranes to bind intracellular nuclear receptors and regulate gene expression.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Classical estrogen receptors are intracellular transcription regulators. Insulin acts through a membrane receptor tyrosine kinase; glucagon and FSH through membrane GPCRs.",
+    "DistractorAssessment": "B is RTK, not classical nuclear receptor; C and D use GPCR pathways, not classical estrogen-receptor action.",
+    "ExplanationFinding": "Key correct; original contrast conflates all membrane signaling with second messengers and overgeneralizes thyroid hormone membrane entry.",
+    "NEET2026UnitAndScope": "Unit 5 Human Physiology — mechanisms of hormone action",
+    "DifficultyAssessment": "Hard: discriminate receptor types.",
+    "DuplicationAssessment": "Distinct from hormone-source and physiological effects items.",
+    "RevisionRationale": "Ask specifically about the classical genomic mechanism; avoid absolute membrane-signaling claims.",
+    "ReferenceIDs": "SYL; ENDOCRINE; RECEPTORS",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2023"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2023 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "ChemicalCoordinationChapterData.kt:426"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "No authenticated exact NEET 2023 item and key established.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_chem_mech_1",
+      "OriginalQuestionID": "q_chem_mech_1",
+      "ConceptID": "c_mechanism_of_hormone_action",
+      "OriginalConceptID": "c_mechanism_of_hormone_action",
+      "ChapterID": "chap_chemical_coord",
+      "QuestionType": "mcq",
+      "Prompt": "Which hormone classically changes transcription by binding to an intracellular receptor that regulates gene expression?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Insulin",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Glucagon",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Estrogen",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "Follicle-stimulating hormone",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Classical estrogen receptors bind estrogen and regulate transcription. Insulin primarily binds a cell-surface receptor tyrosine kinase, while glucagon and FSH act primarily through membrane G-protein-coupled receptors. These pathways can also affect gene expression indirectly.",
+      "Difficulty": "Hard",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "98c3d41a7ffccf7836c7c9609e621c85b9007fc03e24d8b929ef1031bc5d1c64",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "897fb5e9c96b661a94519bf09a1a37d371bee3fe06a10bea7a557ad1e97b6c72"
+    }
+  },
+  {
+    "QuestionID": "q_chem_non_1",
+    "ChapterID": "chap_chemical_coord",
+    "ConceptID": "c_pancreas_gonads_other_tissues",
+    "QuestionType": "mcq",
+    "SourceLocation": "ChemicalCoordinationChapterData.kt:345",
+    "OriginalHistoricalReviewSHA256": "c8c83aa273469225d77721f84484001deef8af010375a1dc487e7dcbdf897667",
+    "OriginalRuntimeFingerprintSHA256": "bd17e50379e19e7b10405505bf8a2ff3880cb59c967af2938cc44421a189ec9b",
+    "ProposedFingerprintSHA256": "d691fa1a80b72747b42b6bff76717ca11bb4ea3224f33833b0a0e909ca3ed8d8",
+    "OriginalPrompt": "Atrial Natriuretic Factor (ANF) acts to:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Decrease blood pressure via vasodilation",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Increase blood pressure via vasoconstriction",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Stimulate glycogenolysis in hepatocytes",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Stimulate erythropoiesis in bone marrow",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "ANF is secreted by the atrial walls of the heart in response to increased blood pressure, causing vasodilation and renal Na+ excretion to decrease blood pressure.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "D",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Atrial stretch stimulates ANF/ANP secretion; natriuresis and vasodilation tend to lower circulating volume and blood pressure.",
+    "DistractorAssessment": "B opposes action; C glycogen breakdown is associated with glucagon/epinephrine; D erythropoiesis is EPO-related.",
+    "ExplanationFinding": "Key is accurate but immediate trigger is atrial wall stretch, not arterial blood pressure alone.",
+    "NEET2026UnitAndScope": "Unit 5 Human Physiology — hormones of heart and homeostasis",
+    "DifficultyAssessment": "Medium: link stimulus to integrated response.",
+    "DuplicationAssessment": "Distinct from PTH mineral balance and other endocrine pathways.",
+    "RevisionRationale": "Specify stretch and natriuresis in draft.",
+    "ReferenceIDs": "SYL; ENDOCRINE; ANP",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2022"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2022 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "ChemicalCoordinationChapterData.kt:418"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "No authenticated exact NEET 2022 item and key established.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_chem_non_1",
+      "OriginalQuestionID": "q_chem_non_1",
+      "ConceptID": "c_pancreas_gonads_other_tissues",
+      "OriginalConceptID": "c_pancreas_gonads_other_tissues",
+      "ChapterID": "chap_chemical_coord",
+      "QuestionType": "mcq",
+      "Prompt": "When atrial wall stretch increases the release of atrial natriuretic factor (ANF), which response helps counter the increased circulatory load?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Vasoconstriction with sodium retention",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Increased hepatic glycogen breakdown as the principal response",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Increased erythrocyte production as the principal response",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Vasodilation and increased renal sodium excretion",
+          "Correct": true
+        }
+      ],
+      "Explanation": "ANF released from stretched atria promotes vasodilation and renal sodium excretion (natriuresis). These actions help decrease blood volume and pressure.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "bd17e50379e19e7b10405505bf8a2ff3880cb59c967af2938cc44421a189ec9b",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "d691fa1a80b72747b42b6bff76717ca11bb4ea3224f33833b0a0e909ca3ed8d8"
+    }
+  },
+  {
+    "QuestionID": "q_chem_pit_1",
+    "ChapterID": "chap_chemical_coord",
+    "ConceptID": "c_endocrine_glands_hypothalamus_pituitary",
+    "QuestionType": "mcq",
+    "SourceLocation": "ChemicalCoordinationChapterData.kt:307",
+    "OriginalHistoricalReviewSHA256": "e6affccd9b79e487d859332332d0506a657519bce85a9c0513008c4331270c95",
+    "OriginalRuntimeFingerprintSHA256": "155edab1cebdd1f6ce0f04c83357a3364795f9d6ff24e65905b531018ea66784",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "The bony cavity of the sphenoid bone in which the pituitary gland is lodged is called:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Sella Turcica",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Acetabulum",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Glenoid cavity",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Foramen Magnum",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "The pituitary gland resides in the Sella Turcica, a saddle-shaped depression in the sphenoid bone of the skull.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "The pituitary is located in the hypophyseal fossa of the sella turcica, a depression of the sphenoid bone.",
+    "DistractorAssessment": "Acetabulum is the hip socket; glenoid cavity is the shoulder socket; foramen magnum transmits structures between cranial cavity and vertebral canal.",
+    "ExplanationFinding": "Original key and description are correct; the hypophyseal fossa distinction is optional enrichment.",
+    "NEET2026UnitAndScope": "Unit 5 Human Physiology — pituitary and endocrine glands",
+    "DifficultyAssessment": "Easy to medium: anatomical location recall.",
+    "DuplicationAssessment": "Distinct from hormones and receptor actions.",
+    "RevisionRationale": "No content correction required; source attribution held.",
+    "ReferenceIDs": "SYL; ENDOCRINE",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2020"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2020 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "ChemicalCoordinationChapterData.kt:402"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "No authenticated exact NEET 2020 item and key established.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_chem_thy_1",
+    "ChapterID": "chap_chemical_coord",
+    "ConceptID": "c_thyroid_parathyroid_adrenal_glands",
+    "QuestionType": "mcq",
+    "SourceLocation": "ChemicalCoordinationChapterData.kt:326",
+    "OriginalHistoricalReviewSHA256": "925a9b76e3263e3a3733328da6390bc1f589c81cb692c916bba1eacd4dab2ff3",
+    "OriginalRuntimeFingerprintSHA256": "a3475ed769af1562c37ce5bfa0f0febda366e364f9e8e686891899d0d969feb2",
+    "ProposedFingerprintSHA256": "1748186dc8ea7dd46f7500e239de0409ec2c309443f4cb740ad3ee8d5ad76f50",
+    "OriginalPrompt": "Which of the following hormones increases blood Ca2+ levels by stimulating bone resorption (demineralization)?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Parathyroid Hormone (PTH)",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Thyrocalcitonin (TCT)",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Aldosterone",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Insulin",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Parathyroid Hormone (PTH) is a hypercalcemic hormone that raises blood calcium by stimulating osteoclasts to dissolve bone matrix and increasing renal Ca2+ reabsorption.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "PTH raises circulating calcium via increased renal calcium reabsorption, indirect promotion of osteoclast-mediated bone resorption through osteoblast-lineage signaling, and increased active vitamin D generation.",
+    "DistractorAssessment": "Calcitonin counteracts resorption; aldosterone acts mainly on sodium/potassium balance; insulin primarily regulates fuel metabolism.",
+    "ExplanationFinding": "Correct key but original wording could imply direct osteoclast receptor action; describe indirect signaling accurately.",
+    "NEET2026UnitAndScope": "Unit 5 Human Physiology — parathyroid hormones and calcium balance",
+    "DifficultyAssessment": "Medium: identify opposing calcium regulation.",
+    "DuplicationAssessment": "Distinct from ANF sodium balance.",
+    "RevisionRationale": "Clarify indirect mechanism and preserve syllabus-level effect.",
+    "ReferenceIDs": "SYL; ENDOCRINE; PTH",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2019"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2019 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "ChemicalCoordinationChapterData.kt:410"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_UNVERIFIED",
+    "ProvenanceEvidence": "No authenticated exact NEET 2019 item and key established.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_chem_thy_1",
+      "OriginalQuestionID": "q_chem_thy_1",
+      "ConceptID": "c_thyroid_parathyroid_adrenal_glands",
+      "OriginalConceptID": "c_thyroid_parathyroid_adrenal_glands",
+      "ChapterID": "chap_chemical_coord",
+      "QuestionType": "mcq",
+      "Prompt": "Which hormone helps restore a low blood calcium concentration by increasing renal calcium reabsorption and promoting bone resorption indirectly?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Parathyroid hormone",
+          "Correct": true
+        },
+        {
+          "Label": "B",
+          "Text": "Calcitonin",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Aldosterone",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Insulin",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Parathyroid hormone raises blood calcium. It conserves renal calcium and promotes osteoclast-mediated bone resorption indirectly through osteoblast-lineage signaling, while also increasing formation of active vitamin D. Calcitonin has an opposing effect on bone resorption.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "a3475ed769af1562c37ce5bfa0f0febda366e364f9e8e686891899d0d969feb2",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "1748186dc8ea7dd46f7500e239de0409ec2c309443f4cb740ad3ee8d5ad76f50"
+    }
+  },
+  {
+    "QuestionID": "q_eco_1",
+    "ChapterID": "chap_ecology",
+    "ConceptID": "c_ecological_pyramids",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:1004",
+    "OriginalHistoricalReviewSHA256": "1f45addc9e2c9782c8fb6e8932ab97c9d55bce28b85ddb268fa1b55178d5e226",
+    "OriginalRuntimeFingerprintSHA256": "339b80653061fe42bf0fe3dd0836ea4c8aa87f87c2d8164ecd0f2ddabd0573f0",
+    "ProposedFingerprintSHA256": "a0e2f452f4f21b021daa24d3c9a4c0e215cb4165d6c8193428b372e81dc36cb6",
+    "OriginalPrompt": "Why is an ecological pyramid of energy ALWAYS upright?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Energy is lost as metabolic heat at each transfer step",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Top predators reproduce faster than plants",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Sunlight energy is reflected back into space",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Biomass in oceans is always smaller at the base",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Due to the Second Law of Thermodynamics and energy loss as heat/metabolism at each step (Lindeman's 10% rule), energy available always decreases at higher trophic levels.",
+    "OriginalDifficulty": "Easy",
+    "OriginalKey": "A",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "On a common area/time basis, net energy production transferred into subsequent trophic levels is lower because respiration dissipates energy and unconsumed/unassimilated material is not incorporated into the next consumer level.",
+    "DistractorAssessment": "B reproduction rate does not determine energy flow; C reflected incident sunlight does not explain losses between levels; D biomass snapshot cannot determine energy flux.",
+    "ExplanationFinding": "Answer is right but heat alone is not all losses and the 10% figure is an approximate teaching model, not a universal constant.",
+    "NEET2026UnitAndScope": "Unit 10 Ecology and Environment — energy flow and ecological pyramids",
+    "DifficultyAssessment": "Medium: distinguish flux from stock.",
+    "DuplicationAssessment": "Different from numerical transfer exercise and standing biomass inversion.",
+    "RevisionRationale": "State comparable units and distinguish metabolic losses from material not transferred.",
+    "ReferenceIDs": "SYL; ECOSYSTEM; ENERGY",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM_ORIGIN_UNVERIFIED",
+    "ProvenanceEvidence": "No recorded PYQ claim; actual origin and publication rights pending.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_eco_1",
+      "OriginalQuestionID": "q_eco_1",
+      "ConceptID": "c_ecological_pyramids",
+      "OriginalConceptID": "c_ecological_pyramids",
+      "ChapterID": "chap_ecology",
+      "QuestionType": "mcq",
+      "Prompt": "Why does a conventional pyramid of energy production remain upright when each trophic level is compared over the same area and time period?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Predators always reproduce faster than their prey",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Only part of each level's production becomes production at the next level because of respiration and incomplete consumption/assimilation",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "Oceanic producers always have greater standing biomass than consumers",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Sunlight is reflected equally from every trophic level",
+          "Correct": false
+        }
+      ],
+      "Explanation": "The next trophic level incorporates only a fraction of the preceding level's production. Respiration dissipates energy as heat, and some material is unconsumed or unassimilated. Energy flow therefore decreases upward, whereas standing biomass can be inverted. The 10% rule is an approximation.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "339b80653061fe42bf0fe3dd0836ea4c8aa87f87c2d8164ecd0f2ddabd0573f0",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "a0e2f452f4f21b021daa24d3c9a4c0e215cb4165d6c8193428b372e81dc36cb6"
+    }
+  },
+  {
+    "QuestionID": "q_eco_2",
+    "ChapterID": "chap_ecology",
+    "ConceptID": "c_ecological_pyramids",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:1021",
+    "OriginalHistoricalReviewSHA256": "08caf6a288c9ebf5d4ed605ef92561985c49c7a98c9d25f2a79f6dff058183f4",
+    "OriginalRuntimeFingerprintSHA256": "30e96a9325eff482df455a3aeade89327b47308550a09b5d916d533f9bf1f80b",
+    "ProposedFingerprintSHA256": "fa5bc80217680e1b5847b8b4265aaf5c1b1c6b70b8533787e3103258b5deab7f",
+    "OriginalPrompt": "In an open ocean marine ecosystem, the pyramid of biomass is typically:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Inverted",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Always upright",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Spindle-shaped",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Horizontal",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "In aquatic ecosystems, the pyramid of biomass is inverted because a small standing crop of phytoplankton supports a larger biomass of zooplankton and fish.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "A marine system can have lower instantaneous producer biomass than consumer biomass because rapidly turning-over phytoplankton support longer-lived zooplankton. This is possible, not universal.",
+    "DistractorAssessment": "B asserts always upright; C and D do not specify the observed lower producer/higher consumer standing stock.",
+    "ExplanationFinding": "Key consistent with classic aquatic example but original explanation generalizes inversion to all aquatic ecosystems and neglects turnover.",
+    "NEET2026UnitAndScope": "Unit 10 Ecology and Environment — ecological pyramids, biomass",
+    "DifficultyAssessment": "Medium: reason using standing stock vs productivity.",
+    "DuplicationAssessment": "Distinct from energy pyramid flux and transfer calculation.",
+    "RevisionRationale": "Use an original measured-snapshot scenario and explicitly distinguish biomass from energy.",
+    "ReferenceIDs": "SYL; ECOSYSTEM; ENERGY",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM_ORIGIN_UNVERIFIED",
+    "ProvenanceEvidence": "No recorded PYQ claim; origin and rights review pending.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_eco_2",
+      "OriginalQuestionID": "q_eco_2",
+      "ConceptID": "c_ecological_pyramids",
+      "OriginalConceptID": "c_ecological_pyramids",
+      "ChapterID": "chap_ecology",
+      "QuestionType": "mcq",
+      "Prompt": "In an ocean sampling area, phytoplankton have less standing biomass than the zooplankton they support, because phytoplankton reproduce rapidly and are consumed rapidly. What does the snapshot demonstrate?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "An inverted pyramid of energy",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "A universally upright pyramid of biomass",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "An inverted producer-to-primary-consumer biomass pyramid",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "Equal energy production at both trophic levels",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Standing biomass is the mass present at a particular time. Rapid producer turnover can sustain greater consumer standing biomass despite smaller producer biomass. This is an inverted biomass relationship, not an inverted energy pyramid, and need not occur in every aquatic ecosystem.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "30e96a9325eff482df455a3aeade89327b47308550a09b5d916d533f9bf1f80b",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "fa5bc80217680e1b5847b8b4265aaf5c1b1c6b70b8533787e3103258b5deab7f"
+    }
+  },
+  {
+    "QuestionID": "q_eco_3",
+    "ChapterID": "chap_ecology",
+    "ConceptID": "c_ecological_pyramids",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:1038",
+    "OriginalHistoricalReviewSHA256": "503d3c0b997b3c6fd4c56e2617efa89b5a7e0722047873a6bf90f84bc3e4d859",
+    "OriginalRuntimeFingerprintSHA256": "39debb27726c306a8137ebad5a7d27d1c4868dc439239d099557946561539dce",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "According to Lindeman's 10% law, if 10,000 J of net energy is available at the primary producer level, how much reaches the secondary consumer level?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "100 Joules",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "1,000 Joules",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "10 Joules",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "1 Joule",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Producers (10,000 J) -> Primary Consumers (1,000 J) -> Secondary Consumers (100 J).",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Applying the assumed 10% transfer twice: 10,000 × 0.1 = 1,000 J at primary consumers; 1,000 × 0.1 = 100 J at secondary consumers.",
+    "DistractorAssessment": "B is one transfer; C requires three transfers; D requires four transfers.",
+    "ExplanationFinding": "Correct arithmetic and the stated model. Real transfer efficiencies vary; the given 10% premise makes the calculation determinate.",
+    "NEET2026UnitAndScope": "Unit 10 Ecology and Environment — trophic transfer of energy",
+    "DifficultyAssessment": "Medium: two successive percentage calculations.",
+    "DuplicationAssessment": "Distinct from mechanism and standing-stock questions.",
+    "RevisionRationale": "No material change needed under explicit 10% model; retain pending rights clearance.",
+    "ReferenceIDs": "SYL; ECOSYSTEM; ENERGY",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM_ORIGIN_UNVERIFIED",
+    "ProvenanceEvidence": "No recorded attribution; source and rights not established.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  }
+]

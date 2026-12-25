@@ -1,0 +1,478 @@
+[
+  {
+    "Exam": "JEE-Main",
+    "Year": "2021",
+    "Session": "FEBRUARY",
+    "ClaimCount": 2,
+    "PriorityCounts": {
+      "P3": 2
+    },
+    "ClaimIDs": [
+      "q_chem_conc_1",
+      "q_chem_kin_03"
+    ],
+    "PriorSourcePursuit": {
+      "Exam": "JEE-Main",
+      "Year": "2021",
+      "Session": "FEBRUARY",
+      "SourceType": "OFFICIAL_FINAL_KEY_INDEX_LOCATED",
+      "URL": "https://jeemain.nta.nic.in/document/national-testing-agency-jee-main-feb-2021-final-answer-key-on-which-result-compiled-on-08-03-2021/",
+      "Finding": "Final answer-key notice located; exact question IDs not recorded in claims. Date/shift is not sufficient.",
+      "MissingEvidence": "Get original CBT question paper/recorded question IDs for Feb 24 shifts 1 and 2, and final key; compare item options/numerical answer."
+    },
+    "RequiredSharedEvidence": "Exact exam/session source and official result-final key; per-claim code/language/version/item identity still required. Official retrieval alone is not item authentication.",
+    "NewSourceRetrieved": false,
+    "ClaimsAuthenticated": 0,
+    "RightsGranted": 0
+  },
+  {
+    "Exam": "JEE-Main",
+    "Year": "2022",
+    "Session": "JULY_SESSION_2",
+    "ClaimCount": 1,
+    "PriorityCounts": {
+      "P3": 1
+    },
+    "ClaimIDs": [
+      "q_chem_sol_04"
+    ],
+    "PriorSourcePursuit": {
+      "Exam": "JEE-Main",
+      "Year": "2022",
+      "Session": "JULY_SESSION_2",
+      "SourceType": "OFFICIAL_CHALLENGE_NOTICE",
+      "URL": "https://nta.ac.in/Download/Notice/Notice_20220803205533.pdf",
+      "Finding": "Official notice describes candidate question-paper access and provisional keys; final result-key bytes not acquired.",
+      "MissingEvidence": "Acquire July 26 Shift 1 exact question ID and paper, plus final result key."
+    },
+    "RequiredSharedEvidence": "Exact exam/session source and official result-final key; per-claim code/language/version/item identity still required. Official retrieval alone is not item authentication.",
+    "NewSourceRetrieved": false,
+    "ClaimsAuthenticated": 0,
+    "RightsGranted": 0
+  },
+  {
+    "Exam": "JEE-Main",
+    "Year": "2022",
+    "Session": "JUNE_SESSION_1",
+    "ClaimCount": 1,
+    "PriorityCounts": {
+      "P3": 1
+    },
+    "ClaimIDs": [
+      "q_chem_coord_03"
+    ],
+    "PriorSourcePursuit": {
+      "Exam": "JEE-Main",
+      "Year": "2022",
+      "Session": "JUNE_SESSION_1",
+      "SourceType": "OFFICIAL_CHALLENGE_NOTICE",
+      "URL": "https://nta.ac.in/Download/Notice/Notice_20220702204623.pdf",
+      "Finding": "Official notice describes candidate question-paper access and provisional keys; provisional-final index is not treated as result-final key.",
+      "MissingEvidence": "Acquire June 28 Shift 1 exact question ID and paper, plus final result key."
+    },
+    "RequiredSharedEvidence": "Exact exam/session source and official result-final key; per-claim code/language/version/item identity still required. Official retrieval alone is not item authentication.",
+    "NewSourceRetrieved": false,
+    "ClaimsAuthenticated": 0,
+    "RightsGranted": 0
+  },
+  {
+    "Exam": "JEE-Main",
+    "Year": "2023",
+    "Session": "JANUARY_SESSION_1",
+    "ClaimCount": 1,
+    "PriorityCounts": {
+      "P3": 1
+    },
+    "ClaimIDs": [
+      "q_chem_ec_03"
+    ],
+    "PriorSourcePursuit": {
+      "Exam": "JEE-Main",
+      "Year": "2023",
+      "Session": "JANUARY_SESSION_1",
+      "SourceType": "OFFICIAL_FINAL_KEY_INDEX_LOCATED",
+      "URL": "https://jeemain.nta.nic.in/document/jee-main-2023-session-1-final-answer-keys/",
+      "Finding": "Official final key indexed for session 1; no question ID or original paper acquired.",
+      "MissingEvidence": "Acquire Jan 24 Shift 1 question ID and paper; compare item to final key."
+    },
+    "RequiredSharedEvidence": "Exact exam/session source and official result-final key; per-claim code/language/version/item identity still required. Official retrieval alone is not item authentication.",
+    "NewSourceRetrieved": false,
+    "ClaimsAuthenticated": 0,
+    "RightsGranted": 0
+  },
+  {
+    "Exam": "NEET-UG",
+    "Year": "2015",
+    "Session": "RETEST",
+    "ClaimCount": 1,
+    "PriorityCounts": {
+      "P3": 1
+    },
+    "ClaimIDs": [
+      "q_bc_vir_1"
+    ],
+    "PriorSourcePursuit": {
+      "Exam": "NEET-UG",
+      "Year": "2015",
+      "Session": "RETEST",
+      "SourceType": "CBSE_AUTHORITY_CONTEXT",
+      "URL": "https://www.cbse.gov.in/newsite_old/attach/08-07-2015.pdf#page=85",
+      "Finding": "CBSE report distinguishes cancelled May examination from July 25 re-test. No official item or final key located in checked results.",
+      "MissingEvidence": "Retrieve retest booklet and final key; do not substitute cancelled May paper."
+    },
+    "RequiredSharedEvidence": "Exact exam/session source and official result-final key; per-claim code/language/version/item identity still required. Official retrieval alone is not item authentication.",
+    "NewSourceRetrieved": false,
+    "ClaimsAuthenticated": 0,
+    "RightsGranted": 0
+  },
+  {
+    "Exam": "NEET-UG",
+    "Year": "2016",
+    "Session": "PHASE_I_OR_II",
+    "ClaimCount": 4,
+    "PriorityCounts": {
+      "P2": 1,
+      "P3": 3
+    },
+    "ClaimIDs": [
+      "q_bc_pro_1",
+      "q_chem_hydro_1",
+      "q_lw_aid_1",
+      "q_so_musc_1"
+    ],
+    "PriorSourcePursuit": {
+      "Exam": "NEET-UG",
+      "Year": "2016",
+      "Session": "PHASE_I_OR_II",
+      "SourceType": "CBSE_ARCHIVE_SEARCH",
+      "URL": "https://www.cbse.gov.in/",
+      "Finding": "Official CBSE searches did not yield the necessary booklet and final-key pair.",
+      "MissingEvidence": "Retrieve exact phase and original code/language booklet plus final key."
+    },
+    "RequiredSharedEvidence": "Exact exam/session source and official result-final key; per-claim code/language/version/item identity still required. Official retrieval alone is not item authentication.",
+    "NewSourceRetrieved": false,
+    "ClaimsAuthenticated": 0,
+    "RightsGranted": 0
+  },
+  {
+    "Exam": "NEET-UG",
+    "Year": "2017",
+    "Session": "UNSPECIFIED",
+    "ClaimCount": 3,
+    "PriorityCounts": {
+      "P2": 2,
+      "P3": 1
+    },
+    "ClaimIDs": [
+      "q_bc_mon_1",
+      "q_morph_fruit_1",
+      "q_so_frog_1"
+    ],
+    "PriorSourcePursuit": {
+      "Exam": "NEET-UG",
+      "Year": "2017",
+      "Session": "UNSPECIFIED",
+      "SourceType": "CBSE_ARCHIVE_SEARCH",
+      "URL": "https://www.cbse.gov.in/",
+      "Finding": "Official CBSE searches did not yield the necessary booklet and final-key pair.",
+      "MissingEvidence": "Retrieve CBSE booklet and final key."
+    },
+    "RequiredSharedEvidence": "Exact exam/session source and official result-final key; per-claim code/language/version/item identity still required. Official retrieval alone is not item authentication.",
+    "NewSourceRetrieved": false,
+    "ClaimsAuthenticated": 0,
+    "RightsGranted": 0
+  },
+  {
+    "Exam": "NEET-UG",
+    "Year": "2018",
+    "Session": "UNSPECIFIED",
+    "ClaimCount": 11,
+    "PriorityCounts": {
+      "P1": 4,
+      "P2": 3,
+      "P3": 4
+    },
+    "ClaimIDs": [
+      "q_anat_pyq_2",
+      "q_anat_pyq_3",
+      "q_b2_homol_1",
+      "q_cell_cyc_5",
+      "q_chem_hydro_3",
+      "q_chem_redox_2",
+      "q_lw_sys_1",
+      "q_micro_pyq_1",
+      "q_pg_photo_1",
+      "q_repro_5",
+      "q_so_cock_1"
+    ],
+    "PriorSourcePursuit": {
+      "Exam": "NEET-UG",
+      "Year": "2018",
+      "Session": "UNSPECIFIED",
+      "SourceType": "CBSE_AUTHORITY_CONTEXT",
+      "URL": "https://www.cbse.gov.in/CBSENew/annual-report/Annual_Report_2018_19.pdf#page=54",
+      "Finding": "Annual report confirms CBSE examination and historical candidate access to key and booklet code; not the paper or key itself.",
+      "MissingEvidence": "Retrieve code/language booklet and official final key."
+    },
+    "RequiredSharedEvidence": "Exact exam/session source and official result-final key; per-claim code/language/version/item identity still required. Official retrieval alone is not item authentication.",
+    "NewSourceRetrieved": false,
+    "ClaimsAuthenticated": 0,
+    "RightsGranted": 0
+  },
+  {
+    "Exam": "NEET-UG",
+    "Year": "2019",
+    "Session": "UNSPECIFIED",
+    "ClaimCount": 25,
+    "PriorityCounts": {
+      "P1": 3,
+      "P2": 12,
+      "P3": 10
+    },
+    "ClaimIDs": [
+      "q_ak_lower_1",
+      "q_anat_pyq_1",
+      "q_b2_human_ev_1",
+      "q_b2_nucl_1",
+      "q_b2_rnai_1",
+      "q_bc_fivek_1",
+      "q_biomol_2",
+      "q_breath_3",
+      "q_cell_cyc_3",
+      "q_chem_atom_3",
+      "q_chem_equil_2",
+      "q_chem_goc_2",
+      "q_chem_kin_02",
+      "q_chem_redox_3",
+      "q_chem_thermo_1",
+      "q_chem_thy_1",
+      "q_excr_pyq_3",
+      "q_hh_pyq_graft_rejection_neet2019",
+      "q_loco_skel_1",
+      "q_lw_nom_1",
+      "q_pg_aux_1",
+      "q_plant_king_3",
+      "q_repro_3",
+      "q_so_conn_1",
+      "q_srp_pyq_double_fert_neet2019"
+    ],
+    "PriorSourcePursuit": {
+      "Exam": "NEET-UG",
+      "Year": "2019",
+      "Session": "UNSPECIFIED",
+      "SourceType": "OFFICIAL_FINAL_KEY_LOCATED_ONLINE",
+      "URL": "https://www.nta.ac.in/Download/Notice/20190605125750.pdf",
+      "Finding": "Official final-key entries located for multiple booklet codes; no original paper bytes acquired in this checkpoint.",
+      "MissingEvidence": "Match session and code; archive original booklet and final key before comparing."
+    },
+    "RequiredSharedEvidence": "Exact exam/session source and official result-final key; per-claim code/language/version/item identity still required. Official retrieval alone is not item authentication.",
+    "NewSourceRetrieved": false,
+    "ClaimsAuthenticated": 0,
+    "RightsGranted": 0
+  },
+  {
+    "Exam": "NEET-UG",
+    "Year": "2020",
+    "Session": "UNSPECIFIED",
+    "ClaimCount": 35,
+    "PriorityCounts": {
+      "P1": 11,
+      "P2": 11,
+      "P3": 13
+    },
+    "ClaimIDs": [
+      "q_ak_higher_1",
+      "q_anat_pyq_4",
+      "q_anat_pyq_5",
+      "q_b1_men_1",
+      "q_b2_abo_1",
+      "q_b2_bt_1",
+      "q_b2_miller_1",
+      "q_biomol_1",
+      "q_biomol_4",
+      "q_breath_1",
+      "q_cell_cyc_1",
+      "q_chem_bond_1",
+      "q_chem_coord_02",
+      "q_chem_df_01",
+      "q_chem_ec_02",
+      "q_chem_equil_4",
+      "q_chem_goc_1",
+      "q_chem_hydro_2",
+      "q_chem_mole_2",
+      "q_chem_period_1",
+      "q_chem_pit_1",
+      "q_chem_redox_1",
+      "q_chem_thermo_4",
+      "q_excr_pyq_2",
+      "q_hh_pyq_widal_neet2020",
+      "q_loco_dis_1",
+      "q_micro_pyq_3",
+      "q_morph_flow_1",
+      "q_morph_root_1",
+      "q_pg_kin_1",
+      "q_plant_king_1",
+      "q_plant_king_5",
+      "q_repro_1",
+      "q_so_junc_1",
+      "q_srp_pyq_cleistogamy_neet2020"
+    ],
+    "PriorSourcePursuit": {
+      "Exam": "NEET-UG",
+      "Year": "2020",
+      "Session": "UNSPECIFIED",
+      "SourceType": "OFFICIAL_BOOKLET_ARCHIVE",
+      "URL": "https://neet.nta.nic.in/archive/",
+      "Finding": "Official multilingual 2020 archive lists many codes. Six code-specific documents selected; no assumption of complete coverage or identical ordering across languages.",
+      "MissingEvidence": "For remaining items identify exact session, code, language and question locator; inspect the corresponding paper/key."
+    },
+    "RequiredSharedEvidence": "Exact exam/session source and official result-final key; per-claim code/language/version/item identity still required. Official retrieval alone is not item authentication.",
+    "NewSourceRetrieved": false,
+    "ClaimsAuthenticated": 0,
+    "RightsGranted": 0
+  },
+  {
+    "Exam": "NEET-UG",
+    "Year": "2021",
+    "Session": "UNSPECIFIED",
+    "ClaimCount": 33,
+    "PriorityCounts": {
+      "P1": 3,
+      "P2": 9,
+      "P3": 21
+    },
+    "ClaimIDs": [
+      "q_ak_basis_1",
+      "q_b1_vir_1",
+      "q_b2_poly_1",
+      "q_b2_pop_gr_1",
+      "q_b2_sickle_1",
+      "q_bc_fung_1",
+      "q_biomol_3",
+      "q_biotech_pcr_1",
+      "q_breath_2",
+      "q_breath_5",
+      "q_cell_cyc_2",
+      "q_chem_atom_4",
+      "q_chem_bond_2",
+      "q_chem_coord_01",
+      "q_chem_df_02",
+      "q_chem_dis_1",
+      "q_chem_ec_01",
+      "q_chem_equil_1",
+      "q_chem_goc_4",
+      "q_chem_sol_03",
+      "q_excr_pyq_1",
+      "q_hh_pyq_hiv_macrophage_neet2021",
+      "q_loco_joint_1",
+      "q_loco_sarco_1",
+      "q_lw_def_1",
+      "q_micro_pyq_2",
+      "q_micro_pyq_4",
+      "q_morph_leaf_1",
+      "q_pg_plas_1",
+      "q_plant_king_2",
+      "q_plant_king_4",
+      "q_repro_2",
+      "q_srp_pyq_perisperm_neet2021"
+    ],
+    "PriorSourcePursuit": {
+      "Exam": "NEET-UG",
+      "Year": "2021",
+      "Session": "UNSPECIFIED",
+      "SourceType": "OFFICIAL_FINAL_KEY_LOCATED_ONLINE",
+      "URL": "https://nta.ac.in/Download/Notice/Notice_20211101205130.pdf",
+      "Finding": "NTA notice confirms final key for result dated 1 Nov 2021, and archive lists it; no original paper bytes acquired.",
+      "MissingEvidence": "Archive exact booklet and final key; verify code and position, including language/version."
+    },
+    "RequiredSharedEvidence": "Exact exam/session source and official result-final key; per-claim code/language/version/item identity still required. Official retrieval alone is not item authentication.",
+    "NewSourceRetrieved": false,
+    "ClaimsAuthenticated": 0,
+    "RightsGranted": 0
+  },
+  {
+    "Exam": "NEET-UG",
+    "Year": "2022",
+    "Session": "UNSPECIFIED",
+    "ClaimCount": 20,
+    "PriorityCounts": {
+      "P1": 4,
+      "P2": 9,
+      "P3": 7
+    },
+    "ClaimIDs": [
+      "q_ak_chord_1",
+      "q_b1_c3_1",
+      "q_b2_lac_1",
+      "q_b2_link_1",
+      "q_b2_pgr_1",
+      "q_biomol_5",
+      "q_biotech_vec_1",
+      "q_breath_4",
+      "q_cell_cyc_4",
+      "q_chem_df_03",
+      "q_chem_kin_01",
+      "q_chem_non_1",
+      "q_chem_period_2",
+      "q_excr_pyq_4",
+      "q_hh_pyq_interferon_neet2022",
+      "q_loco_slide_1",
+      "q_lw_cat_1",
+      "q_morph_aest_1",
+      "q_pg_eth_1",
+      "q_repro_4"
+    ],
+    "PriorSourcePursuit": {
+      "Exam": "NEET-UG",
+      "Year": "2022",
+      "Session": "UNSPECIFIED",
+      "SourceType": "OFFICIAL_FINAL_KEY_INDEX_LOCATED",
+      "URL": "https://neet.nta.nic.in/archive/",
+      "Finding": "Official archive lists final answer keys for NEET UG 2022; no original paper bytes acquired.",
+      "MissingEvidence": "Acquire actual final-key bytes and correct paper/session/code/language; distinguish re-exam."
+    },
+    "RequiredSharedEvidence": "Exact exam/session source and official result-final key; per-claim code/language/version/item identity still required. Official retrieval alone is not item authentication.",
+    "NewSourceRetrieved": false,
+    "ClaimsAuthenticated": 0,
+    "RightsGranted": 0
+  },
+  {
+    "Exam": "NEET-UG",
+    "Year": "2023",
+    "Session": "UNSPECIFIED",
+    "ClaimCount": 13,
+    "PriorityCounts": {
+      "P1": 3,
+      "P2": 3,
+      "P3": 7
+    },
+    "ClaimIDs": [
+      "q_ak_pisces_1",
+      "q_ak_tetra_1",
+      "q_b1_fm_2",
+      "q_b2_hardy_1",
+      "q_b2_ins_1",
+      "q_b2_mes_1",
+      "q_biotech_re_1",
+      "q_chem_mech_1",
+      "q_excr_pyq_5",
+      "q_hh_pyq_colostrum_iga_neet2023",
+      "q_micro_pyq_5",
+      "q_morph_fam_1",
+      "q_srp_pyq_pollen_shedding_neet2023"
+    ],
+    "PriorSourcePursuit": {
+      "Exam": "NEET-UG",
+      "Year": "2023",
+      "Session": "UNSPECIFIED",
+      "SourceType": "OFFICIAL_FINAL_KEY_INDEX_LOCATED",
+      "URL": "https://nta.ac.in/NoticeBoardArchive",
+      "Finding": "NTA archive lists final key for 7 May and 6 June 2023; no original paper bytes acquired.",
+      "MissingEvidence": "Acquire final key and exact dated paper; distinguish Manipur session."
+    },
+    "RequiredSharedEvidence": "Exact exam/session source and official result-final key; per-claim code/language/version/item identity still required. Official retrieval alone is not item authentication.",
+    "NewSourceRetrieved": false,
+    "ClaimsAuthenticated": 0,
+    "RightsGranted": 0
+  }
+]

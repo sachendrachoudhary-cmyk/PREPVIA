@@ -1,0 +1,15 @@
+{
+ "AcceptedPriorCheckpoint": "ENG-JEE-SUNDAY.3D.8C.7P",
+ "Prior7PReceiptSHA256": "551F74064D4EEFCA99E6910CB920E257BBB842104E2D7640D2C2CF2A94382421",
+ "Prior7PManifestSHA256": "6987D5A7A68DABB4D380F32734D06D90BBA5D000302334A395FB95C4D7FFF491",
+ "Accepted7QPilotToolingOnly": true,
+ "Prior7QPreflightReceiptSHA256": "3C3CFF70A804E54C22EE8140849FA965331276EA9F64E31C3471589F16CF0AF0",
+ "Final7QAcceptance": false,
+ "ActualReviewerAssignmentAndEvidenceCollection": "CONTROLLED_HOLD",
+ "ProposedSeparateEngineeringBranch": "ENG-JEE-SUNDAY.3D.8C.ER1",
+ "OwnerDeclaration": "I formally accept the verified pilot tooling and intake operationalization portion of ENG-JEE-SUNDAY.3D.8C.7Q. Actual reviewer assignment, approval evidence collection and final 7Q acceptance shall remain on controlled hold. I authorize proceeding with read-only engineering root-cause investigation and assessment-engine recovery diagnostics for the two unresolved historical regression failures, under ULTRA DEV AI 2.0, preserving all existing academic, engineering, security, provenance, rights, examination isolation and release restrictions.",
+ "SourceEditsAuthorized": false,
+ "TestAssertionChangesAuthorized": false,
+ "ActivationAuthorized": false,
+ "ReleaseAuthorized": false
+}

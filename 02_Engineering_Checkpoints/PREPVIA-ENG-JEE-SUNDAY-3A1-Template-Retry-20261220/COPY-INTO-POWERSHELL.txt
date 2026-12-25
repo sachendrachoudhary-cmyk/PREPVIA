@@ -1,0 +1,173 @@
+& {
+$ErrorActionPreference='Stop'
+$Kit=(Get-Location).Path
+$Root='D:\PREPVIA\02_Engineering_Checkpoints'
+$Seal=Join-Path $Root 'ENG-RESUME-1S-20261219-223451-807e8d52\PREPVIA-ENG-1R1-Verified-SourceOnly-20261219-223451-807e8d52.zip'
+$SealHash='5B2DB4C37DB9B71754B65E57F197B3128FB1B619840BF5F3D1829A37CA133C78'
+$FixtureRoot=Join-Path $env:USERPROFILE 'Downloads\PREPVIA-Launch-Backups\ACE-Core10J-20261214-185524'
+$jbr='C:\Program Files\Android\Android Studio\jbr'
+$sdk=Join-Path $env:LOCALAPPDATA 'Android\Sdk'
+$cache=Join-Path $env:LOCALAPPDATA 'PREPVIA-C8-Restore-8d464dc4d86f\gradle-home'
+function Hash([string]$p){(Get-FileHash -LiteralPath $p -Algorithm SHA256).Hash}
+function Rel([string]$p){
+    if($p -notmatch '^[A-Za-z0-9._/-]+$' -or $p -match '(^|/)(\.|\.\.)(/|$)' -or $p.StartsWith('/')){throw 'Unsafe relative path'}
+    $p.Replace('/','\')
+}
+foreach($dir in @($Root,$FixtureRoot,$jbr,$sdk,$cache)){
+    if(!(Test-Path -LiteralPath $dir -PathType Container)){throw "Required directory missing: $dir"}
+}
+if(!(Test-Path -LiteralPath $Seal -PathType Leaf) -or (Hash $Seal) -ne $SealHash){throw 'Exact accepted 1S source archive missing or hash mismatch. Stop, do not substitute an active repo.'}
+$inventory=@(Import-Csv -LiteralPath (Join-Path $Kit 'Artifact-Inventory-SHA256.csv'))
+foreach($r in $inventory){
+    $p=Join-Path $Kit (Rel $r.path)
+    if((Get-Item -LiteralPath $p).Length -ne [long]$r.bytes -or (Hash $p) -ne $r.sha256){throw "Kit artifact mismatch: $($r.path)"}
+}
+$src=@(Import-Csv -LiteralPath (Join-Path $Kit 'Accepted-Source-Expected-Inventory.csv'))
+$patch=@(Import-Csv -LiteralPath (Join-Path $Kit 'Candidate-Delta-Ledger.csv'))
+$fixtures=@(Import-Csv -LiteralPath (Join-Path $Kit 'Fixture-Candidates.csv'))
+$casesExpected=@(Import-Csv -LiteralPath (Join-Path $Kit 'Expected-Targeted-Test-IDs.csv'))
+$expected=@{}
+foreach($r in $src){
+    if($expected.ContainsKey($r.Path)){throw 'Duplicate baseline path'}
+    $null=Rel $r.Path
+    $expected[$r.Path]=$r.ExpectedSHA256
+}
+if($expected.Count -ne 403 -or $fixtures.Count -ne 5 -or $casesExpected.Count -ne 63){throw 'Unexpected manifest counts'}
+$after=@{};foreach($r in $src){$after[$r.Path]=$r.ExpectedSHA256}
+$seenPatch=@{}
+foreach($r in $patch){
+    $null=Rel $r.Path
+    if($seenPatch.ContainsKey($r.Path)){throw 'Duplicate patch path'}
+    $seenPatch[$r.Path]=$true
+    if($r.RequiredPreimage -eq 'ABSENT'){
+        if($after.ContainsKey($r.Path)){throw 'New file overlaps tracked path'}
+    }else{
+        if(!$after.ContainsKey($r.Path) -or $after[$r.Path] -ne $r.RequiredPreimage){throw 'Patch preimage mismatch'}
+    }
+    $p=Join-Path (Join-Path $Kit 'Candidate-Delta') (Rel $r.Path)
+    if((Hash $p) -ne $r.CandidateSHA256 -or (Get-Item -LiteralPath $p).Length -ne [long]$r.Bytes){throw 'Patch integrity mismatch'}
+    $after[$r.Path]=$r.CandidateSHA256
+}
+function FixtureMatches($dir,$r){
+    $p=Join-Path $dir $r.Name
+    (Test-Path -LiteralPath $p -PathType Leaf) -and ((Get-Item -LiteralPath $p).Length -eq [long]$r.Bytes) -and ((Hash $p) -eq $r.SHA256) -and !(Test-Path -LiteralPath ($p+'-wal')) -and !(Test-Path -LiteralPath ($p+'-shm'))
+}
+foreach($r in $fixtures){
+    if($r.Version -notin @('10','11','12','13','14') -or $r.Name -ne "Synthetic-V$($r.Version).db" -or !(FixtureMatches $FixtureRoot $r)){throw "Synthetic fixture mismatch: $($r.Name)"}
+}
+$stamp=(Get-Date -Format 'yyyyMMdd-HHmmss')+'-'+([guid]::NewGuid().ToString('N').Substring(0,8))
+$work=Join-Path $Root "ENG-JEE-SUNDAY-3A1-$stamp"
+$Clone=Join-Path $work 'Candidate'
+$fixtureCopy=Join-Path $work 'Synthetic-Fixture-Copies'
+New-Item -ItemType Directory -Path $Clone,$fixtureCopy|Out-Null
+Add-Type -AssemblyName System.IO.Compression
+Add-Type -AssemblyName System.IO.Compression.FileSystem
+$zip=[IO.Compression.ZipFile]::OpenRead($Seal)
+$seen=@{}
+try{
+    foreach($entry in $zip.Entries){
+        $path=$entry.FullName.Replace('\','/')
+        if(!$expected.ContainsKey($path) -or $seen.ContainsKey($path)){throw 'Unexpected archive member'}
+        $dest=Join-Path $Clone (Rel $path)
+        New-Item -ItemType Directory -Path (Split-Path -Parent $dest) -Force|Out-Null
+        $from=$entry.Open()
+        try{
+            $to=[IO.File]::Open($dest,[IO.FileMode]::CreateNew,[IO.FileAccess]::Write)
+            try{$from.CopyTo($to)}finally{$to.Dispose()}
+        }finally{$from.Dispose()}
+        if((Hash $dest) -ne $expected[$path]){throw "Source archive member mismatch: $path"}
+        $seen[$path]=$true
+    }
+}finally{$zip.Dispose()}
+if($seen.Count -ne 403){throw 'Incomplete source archive'}
+# The source-only seal intentionally omits external configuration templates.
+# Restore only a fixed synthetic comment-only file required by the secrets plugin.
+$templateSource=Join-Path $Kit 'Verification\Synthetic-Env-Example.txt'
+$templateHash='D74E8133981759C7D09B756C9776DED52C2D21D4DE47E5D866B7DC07CF71CA63'
+$templateDestination=Join-Path $Clone '.env.example'
+if((Hash $templateSource) -ne $templateHash){throw 'Synthetic template hash mismatch'}
+if(Test-Path -LiteralPath $templateDestination){throw 'Unexpected existing template in source-only clone'}
+Copy-Item -LiteralPath $templateSource -Destination $templateDestination
+if((Hash $templateDestination) -ne $templateHash){throw 'Synthetic template copy mismatch'}
+
+foreach($r in $patch){
+    $dest=Join-Path $Clone (Rel $r.Path)
+    New-Item -ItemType Directory -Path (Split-Path -Parent $dest) -Force|Out-Null
+    if($r.RequiredPreimage -eq 'ABSENT'){if(Test-Path -LiteralPath $dest){throw 'New candidate file unexpectedly exists'}}
+    elseif((Hash $dest) -ne $r.RequiredPreimage){throw 'Clone patch preimage mismatch'}
+    Copy-Item -LiteralPath (Join-Path (Join-Path $Kit 'Candidate-Delta') (Rel $r.Path)) -Destination $dest -Force
+    if((Hash $dest) -ne $r.CandidateSHA256){throw 'Clone patch postimage mismatch'}
+}
+foreach($r in $fixtures){
+    Copy-Item -LiteralPath (Join-Path $FixtureRoot $r.Name) -Destination (Join-Path $fixtureCopy $r.Name)
+    if(!(FixtureMatches $fixtureCopy $r)){throw 'Fixture copy mismatch'}
+}
+$typedFixture=Join-Path $work 'SYNTHETIC-Main-Paper-V2.bin'
+Copy-Item -LiteralPath (Join-Path $Kit 'Verification\SYNTHETIC-Main-Paper-V2.bin') -Destination $typedFixture
+if((Hash $typedFixture) -ne '995DEAECAAB9340CF0FA5268821DD8B4D2518F4F019DCE5F27FF97488282EF95'){throw 'Synthetic JEE blob mismatch'}
+$names=@('JAVA_HOME','ANDROID_HOME','ANDROID_SDK_ROOT','GRADLE_USER_HOME','KEYSTORE_PATH','STORE_PASSWORD','KEY_ALIAS','KEY_PASSWORD','ACE_V10_FIXTURE','ACE_V11_FIXTURE','ACE_V12_FIXTURE','ACE_V13_FIXTURE','ACE_V14_FIXTURE','PREPVIA_SYNTHETIC_JEE_PAPER')
+$old=@{};foreach($n in $names){$old[$n]=[Environment]::GetEnvironmentVariable($n,'Process')}
+$env:JAVA_HOME=$jbr;$env:ANDROID_HOME=$sdk;$env:ANDROID_SDK_ROOT=$sdk;$env:GRADLE_USER_HOME=$cache
+foreach($n in ($names|Select-Object -Skip 4)){[Environment]::SetEnvironmentVariable($n,$null,'Process')}
+foreach($r in $fixtures){[Environment]::SetEnvironmentVariable("ACE_V$($r.Version)_FIXTURE",(Join-Path $fixtureCopy $r.Name),'Process')}
+$env:PREPVIA_SYNTHETIC_JEE_PAPER=$typedFixture
+$filters=@('com.example.PrepviaJeeTypedPersistenceTest','com.example.data.repository.JeeSundayPaperContractTest','com.example.data.repository.JeeFrozenPaperV2Test','com.example.PrepviaAceAssessmentSnapshotTest','com.example.PrepviaAceSnapshotScoringTest','com.example.Phase6DProductionDatabaseMigrationValidationTest.test01_databaseVersionAndMigrationRegistration','com.example.Phase6CInfrastructureValidationTest.test07_appDatabaseVersionAndIntegrity','com.example.PrepviaHistoricalFixtureSafetyTest.historicalFixturesHaveSyntheticMarkersAndNoUnexpectedLearnerIdentifiers')
+$gradleArgs=@(':app:testDebugUnitTest','--offline','--rerun-tasks','--console=plain','--no-configuration-cache','--no-daemon','-PPREPVIA_DEV_BUILD=false','-PPREPVIA_GOOGLE_SIGN_IN_ENABLED=false')
+foreach($t in $filters){$gradleArgs+=@('--tests',$t)}
+$exitCode=-1
+Push-Location $Clone
+try{
+    $ErrorActionPreference='Continue'
+    & .\gradlew.bat @gradleArgs 2>&1|Tee-Object -FilePath (Join-Path $work 'Gradle-Local-Only.log')|Out-Host
+    $exitCode=$LASTEXITCODE
+}finally{
+    $ErrorActionPreference='Stop';Pop-Location
+    foreach($n in $names){[Environment]::SetEnvironmentVariable($n,$old[$n],'Process')}
+}
+$results=@()
+$testDir=Join-Path $Clone 'app\build\test-results\testDebugUnitTest'
+if(Test-Path -LiteralPath $testDir){
+    foreach($f in Get-ChildItem -LiteralPath $testDir -Filter 'TEST-*.xml' -File){
+        [xml]$x=Get-Content -LiteralPath $f.FullName -Raw
+        foreach($tc in $x.SelectNodes('//testcase')){
+            $bad=$tc.SelectSingleNode('failure');if(!$bad){$bad=$tc.SelectSingleNode('error')}
+            $state=if($bad){'FAIL'}elseif($tc.SelectSingleNode('skipped')){'SKIP'}else{'PASS'}
+            $type=if($bad){[string]$bad.GetAttribute('type')}else{''}
+            if($type -notmatch '^[A-Za-z0-9_.$]*$'){$type='REDACTED'}
+            $results+=[pscustomobject]@{Class=[string]$tc.classname;Test=[string]$tc.name;Outcome=$state;ExceptionType=$type}
+        }
+    }
+}
+$wanted=@{};foreach($r in $casesExpected){$wanted["$($r.Class)::$($r.Test)"]=$true}
+$actual=@{};$duplicates=0;$unexpected=0
+foreach($r in $results){
+    $key="$($r.Class)::$($r.Test)"
+    if($actual.ContainsKey($key)){$duplicates++}
+    $actual[$key]=$true
+    if(!$wanted.ContainsKey($key)){$unexpected++}
+}
+$missing=@($wanted.Keys|Where-Object{!$actual.ContainsKey($_)}|Sort-Object)
+$sourceChanges=@()
+foreach($k in $after.Keys){
+    $p=Join-Path $Clone (Rel $k)
+    if(!(Test-Path -LiteralPath $p -PathType Leaf) -or (Hash $p) -ne $after[$k]){$sourceChanges+=$k}
+}
+$fixtureChanges=@()
+foreach($r in $fixtures){if(!(FixtureMatches $FixtureRoot $r) -or !(FixtureMatches $fixtureCopy $r)){$fixtureChanges+=$r.Name}}
+$sealUnchanged=((Hash $Seal) -eq $SealHash)
+$blobUnchanged=((Hash $typedFixture) -eq '995DEAECAAB9340CF0FA5268821DD8B4D2518F4F019DCE5F27FF97488282EF95')
+$templateUnchanged=((Test-Path -LiteralPath $templateDestination -PathType Leaf) -and ((Hash $templateDestination) -eq $templateHash) -and ((Hash $templateSource) -eq $templateHash))
+$pass=@($results|Where-Object Outcome -eq PASS).Count
+$fail=@($results|Where-Object Outcome -eq FAIL).Count
+$skip=@($results|Where-Object Outcome -eq SKIP).Count
+$accepted=($exitCode -eq 0 -and $pass -eq $wanted.Count -and $fail -eq 0 -and $skip -eq 0 -and $duplicates -eq 0 -and $unexpected -eq 0 -and $missing.Count -eq 0 -and $sourceChanges.Count -eq 0 -and $fixtureChanges.Count -eq 0 -and $sealUnchanged -and $blobUnchanged -and $templateUnchanged)
+$receipt=Join-Path $work "PREPVIA-ENG-JEE-SUNDAY-3A1-Receipt-$stamp.json"
+# Export only bounded synthetic test identifiers/statuses. No test messages, credentials, logs, DBs, or actual learner data.
+$safeResults=@($results|Where-Object {$wanted.ContainsKey("$($_.Class)::$($_.Test)")})
+[ordered]@{Checkpoint='ENG-JEE-SUNDAY.3A';Retry='3A1';Status=if($accepted){'TARGETED_NATIVE_PASS'}else{'NOT_ACCEPTED'};
+    GradleExit=$exitCode;Expected=$wanted.Count;Total=$results.Count;Passed=$pass;Failed=$fail;Skipped=$skip;Missing=$missing;UnexpectedCount=$unexpected;DuplicateCount=$duplicates;Cases=$safeResults;
+    AcceptedSourceSealSHA256=$SealHash;SealUnchanged=$sealUnchanged;BaselineMembers=$seen.Count;CandidateTrackedMembers=$after.Count;
+    CandidateSourceChanges=$sourceChanges;FixtureChanges=$fixtureChanges;SyntheticBlobUnchanged=$blobUnchanged;SyntheticTemplateSHA256=$templateHash;SyntheticTemplateUnchanged=$templateUnchanged;NoProductionPromotion=$true}|ConvertTo-Json -Depth 6|Set-Content -LiteralPath $receipt -Encoding UTF8
+[pscustomobject]@{Accepted=$accepted;Expected=$wanted.Count;Passed=$pass;Failed=$fail;Skipped=$skip;GradleExit=$exitCode;Receipt=$receipt}|Format-List
+Write-Host 'Inspect receipt for private information, then upload ONLY receipt JSON. Do not send local logs or database files.' -ForegroundColor Green
+}

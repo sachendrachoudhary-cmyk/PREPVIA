@@ -1,0 +1,27 @@
+# Reference index — academic evidence not a licence
+Sources consulted for science and adopted syllabus, not for reproduction of question text. Paper leads with explicit item-specific limitations are in Biology-28-Provenance-and-Rights.csv. No source establishes original item's rights or official exact question/key identity.
+- SYL — official NTA NEET 2026 information bulletin Biology units 2, 4, 7, 10, https://examination.nta.gov.in/uploads/neet_Information_Bulletin_2026_6aee60b758.pdf ; Unit 2 families and morphology p77; Unit 4 growth/photosynthesis p78; Unit 10 population p80. Solanaceae, photoperiodism/vernalisation and heterophylly/plasticity not explicitly named; contextual coverage is held for eligibility. Adopted provisional 2027 basis.
+- MOL — NCERT XII, Molecular Basis of Inheritance, official chapter https://ncert.gov.in/textbook/pdf/lebo105.pdf ; replication, packaging, genetic code, transcription, translation and lac operon. Classroom/detailed scientific distinctions supplemented below.
+- LAC — lacZ, lacY and lacA and allolactose roles https://pmc.ncbi.nlm.nih.gov/articles/PMC3059962/ ; OpenStax regulation https://openstax.org/books/biology-2e/pages/16-2-prokaryotic-gene-regulation .
+- MES — Cooper, The Cell, replication of DNA and Meselson–Stahl experiment https://www.ncbi.nlm.nih.gov/sites/books/NBK9944/ ; independently derive hybrid/light duplex counts.
+- NUC — McGinty and Tan, A Brief Review of Nucleosome Structure https://pmc.ncbi.nlm.nih.gov/articles/PMC4598263/ ; nominal 147 bp core vs repeat/linker.
+- RNA — NCERT MOL plus Singh and Reddy, RNA polymerase II U snRNAs and Pol III U6 https://pmc.ncbi.nlm.nih.gov/articles/PMC298264/ .
+- DNA — DNA replication and genome processing, DNA Pol I exonuclease and priming in E. coli https://www.ncbi.nlm.nih.gov/books/NBK543453/ .
+- START — Bacterial translation initiation and alternative start codons https://pmc.ncbi.nlm.nih.gov/articles/PMC11633611/ ; standard genetic code per NCERT MOL.
+- RIBO — Rodnina et al., How Ribosomes Make Peptide Bonds, PMID 17157507 https://pubmed.ncbi.nlm.nih.gov/17157507/ .
+- CAP — Regulation of mRNA capping, 7-methylguanosine 5′–5′ triphosphate bridge https://pmc.ncbi.nlm.nih.gov/articles/PMC5270520/ .
+- MORPH — NCERT XI Morphology of Flowering Plants chapter mirror https://philoid.com/ncert/chapter/kebo105 ; older NCERT descriptions and family comparisons must be checked against current syllabus and scientific references. Secondary NCERT-era teaching examples (Rhizophora and phyllode) https://topperseducations.co.in/wp-content/uploads/2024/01/NEET-UG-BIOLOGY-QUIZ-14.pdf#page=10 .
+- SUN — Flower heads in Asteraceae, sterile sunflower rays and central perfect disc flowers https://pmc.ncbi.nlm.nih.gov/articles/PMC6026493/ ; DAV Botany morphology lab manual https://davjalandhar.com/dbt/botany/SOP-lab%20Manual/BSc.%20%28Medical%29%20Sem%20III.pdf#page=27 .
+- ACACIA — Wattle identification guide, modified petiole/rachis definition https://apps.lucidcentral.org/wattle/text/features/char_foliage_type_phyllodes.htm .
+- MANGROVE — NOAA red mangrove prop roots and black mangrove pneumatophores distinction https://sanctuaries.noaa.gov/pgallery/pgflorida/habitats/habitats_4.html .
+- POP — OpenStax Biology 2e, environmental limits to population growth https://openstax.org/books/biology-2e/pages/45-chapter-summary .
+- PHOTO — NCERT XI Photosynthesis in Higher Plants https://www.ncert.nic.in/textbook/pdf/kebo111.pdf ; C4 pathway, light reactions and cycle.
+- CALVIN — OpenStax Calvin Cycle https://openstax.org/books/concepts-biology/pages/5-3-the-calvin-cycle ; net triose-phosphate production and energetic accounting.
+- C4 — C4 photosynthesis and water stress (bicarbonate + PEP via PEPC) https://pmc.ncbi.nlm.nih.gov/articles/PMC2707343/ .
+- LIGHT — OpenStax light-dependent reactions https://openstax.org/books/biology/pages/8-2-the-light-dependent-reactions-of-photosynthesis ; PSII oxygen-evolving complex orientation structural paper https://pmc.ncbi.nlm.nih.gov/articles/PMC7293653/pdf/#page=2 .
+- GROWTH — NCERT XI Plant Growth and Development textbook mirror https://ncert24.com/assets/ots/pdf/ncert-books-class-11-biology-chapter-13.pdf ; older chapter incl photoperiodism https://www.neetprep.com/ncert/1628-Plant-Growth-Development-Plant-Growth-Development--NCERT-Chapter-PDF ; classical growth rates, PGR examples and developmental response. 
+- GA — Kaufman et al., experimental GA effect on sugarcane stem length and mass https://pubmed.ncbi.nlm.nih.gov/16661908/ ; illustrative crop yield not universal.
+- AUXIN — Auxin, cytokinin and control of shoot branching https://pmc.ncbi.nlm.nih.gov/articles/PMC3091808/ .
+- RICE — Kuroha et al., Science 2018, ethylene–gibberellin signaling in deepwater rice https://pubmed.ncbi.nlm.nih.gov/30002253/ .
+- FT — photoperiodic regulation and mobile FT protein from leaves to apex https://pmc.ncbi.nlm.nih.gov/articles/PMC4489636/ .
+- HET — Kim et al., molecular basis of heterophylly in amphibious Ranunculus trichophyllus https://pubmed.ncbi.nlm.nih.gov/29447166/ .

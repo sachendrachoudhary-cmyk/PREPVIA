@@ -1,0 +1,12 @@
+{
+  "Checkpoint": "ENG-JEE-SUNDAY.3D.8C.ER2",
+  "AcceptedPrior": "ENG-JEE-SUNDAY.3D.8C.ER1",
+  "AcceptedPriorOwnerReceiptSHA256": "F4AEEB6EE2A0F3C48ECC94E37F674AC0B2A557192F8A62CA70392AF0C4201E67",
+  "Authorization": "Controlled In-Memory Defect Reproduction and Runtime Causal Verification",
+  "TemporaryObservationOnlyDiagnosticDeltaAllowedInDisposableClone": true,
+  "PermanentRuntimeRemediationAuthorized": false,
+  "AssessmentActivationAuthorized": false,
+  "ProductionPromotionAuthorized": false,
+  "Final7QAcceptance": false,
+  "AllExistingAcademicEngineeringSecurityProvenanceRightsExaminationIsolationReleaseRestrictionsPreserved": true
+}

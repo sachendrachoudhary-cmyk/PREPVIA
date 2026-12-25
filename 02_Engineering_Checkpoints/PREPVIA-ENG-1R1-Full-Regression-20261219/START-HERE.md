@@ -1,0 +1,19 @@
+# PREPVIA — ENG-RESUME-PREFLIGHT.1R1 | Exact red evidence recovery + full regression
+19 December 2026 IST.
+
+## Verified 1R result
+Both new negative tests failed at intended assertions against the unchanged runtime:
+- test13b_availabilityMessageDoesNotCertifySourceOrScope — java.lang.AssertionError, Phase3GBiologyReadinessAuditTest.kt:542.
+- test13c_searchMappingDoesNotClaimIndependentVerification — org.junit.ComparisonFailure, Phase3GBiologyReadinessAuditTest.kt:567.
+JUnit ComparisonFailure is an AssertionError subtype. My 1R runner incorrectly recognized only the literal class name containing AssertionError, so the correct second red was rejected. RuntimeCandidateApplied=false, no green retest occurred, active/candidate/baseline integrity arrays empty. This is a test-harness gate classification defect, not an unexpected app failure. Do not repeat the two already established red tests or claim green completion.
+
+## Next execution
+Use the specific 1R test-only candidate D:\PREPVIA\02_Engineering_Checkpoints\ENG-RESUME-1R-20261219-220354-206a5436\Candidate (already contains exact one test file; all eight runtime files retain preimage hashes). Verify entire package, active paths, baseline paths, probes, prior receipt status and exact two test IDs, exact exception classes and exact assertion frames; compare every original 1R patch manifest row and hash, both existing test-only postimage and runtime preimages. Only after validation create a new isolated clone and apply the **same eight previously prepared runtime patches**, no additional test or runtime changes. No re-running red. Then check exact five locally confirmed synthetic v10–14 fixture file hashes/sizes, copy, execute safety gate, run full unfiltered debug unit-test task offline. No live database, signing, APK, activation, publication, mobile connection or production modification. Original historical fixture manifest unavailable; known synthetic fixtures only, not substitutes.
+
+## Execute
+Extract to D:\PREPVIA\02_Engineering_Checkpoints\PREPVIA-ENG-1R1-Full-Regression-20261219. Open PowerShell in extracted directory, open COPY-INTO-POWERSHELL-1R1-FULL-REGRESSION.txt with Notepad, copy entire contents, paste in PowerShell. Keep logs and all fixtures local. Upload ONLY PREPVIA-ENG-1R1-FullRegression-*.json after private-data check. Do not bypass any gate or repeat blindly.
+
+## Interpretation and continuity
+Last complete actual suite 1Q = 1104/1106, 2 known held failures, 0 skips; migration test passed, fixture gate accepted, all pre/post integrity arrays empty. Current 1R1 projection = 1106 PASS, 2 FAIL, 1108 IDs; not measured. Nonzero Gradle exit for two known held tests expected. Both new tests must pass; compare entire outcome ledger and actual fixture integrity. 31 legacy assessment definitions remain inactive. No new independent approval or publication. Patches address honest source-status presentation; preserve raw data, source records, eligibility, scoring, selection keys, lesson text, identifiers, and exam activation. UI not visually tested, broader raw mapping consumers, actual source rights and independent academic verification remain open.
+Cumulative checkpoint and complete regression/targeted evidence from 1H onward, previous full and projected IDs, exact patch inventory and source preimages included. Active project %USERPROFILE%\Downloads\PREPVIA-Sunday-Dev-20261208-175609. Preserve local verified source recovery seal 1O, accepted 1Q clone and 1R test-only clone; no production promotion. Room v15 retained.
+Next after accepted full regression: consolidate candidate/recovery evidence, close engineering recovery phase with explicit remaining holds, then prioritize scholarly correction intake (D:\PREPVIA\04_Scholar_Review\Review Outcomes) and academic scope/eligibility reconciliation, rather than unnecessary additional repetitive testing. If actual outcomes differ, investigate exact failures first.

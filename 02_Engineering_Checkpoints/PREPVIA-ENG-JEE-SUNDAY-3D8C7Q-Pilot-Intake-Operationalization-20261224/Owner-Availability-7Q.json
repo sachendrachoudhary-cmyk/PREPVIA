@@ -1,0 +1,11 @@
+{
+  "Checkpoint": "ENG-JEE-SUNDAY.3D.8C.7Q",
+  "OwnerResponse": {
+    "IndependentChemistryReviewer": "No independent reviewer currently available — prepare the pilot for later assignment",
+    "OriginAndRightsReviewer": "No rights reviewer or evidence available yet — keep the gate open"
+  },
+  "ReviewerAssignmentsMade": 0,
+  "ActualEvidenceReceived": 0,
+  "ApprovalGatesClosed": 0,
+  "Status": "BLOCKED_PENDING_REAL_REVIEWER_ASSIGNMENT_AND_EVIDENCE"
+}

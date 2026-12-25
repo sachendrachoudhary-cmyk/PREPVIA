@@ -1,0 +1,21 @@
+﻿{
+    "Phase":  "ENG-RESUME-PREFLIGHT.1",
+    "Timestamp":  "2026-12-18T13:12:30.2185760+05:30",
+    "HistoricalTests":  88,
+    "HistoricalPermanentFiles":  430,
+    "ExportedSourceFiles":  396,
+    "HeldFiles":  2,
+    "RoomSourceVersion":  15,
+    "TestTask":  ":app:testDebugUnitTest --offline --rerun-tasks",
+    "TestStatus":  "FAILED_OR_NO_FRESH_RESULTS",
+    "GradleExitCode":  1,
+    "FreshTestCases":  1084,
+    "Failures":  45,
+    "Errors":  0,
+    "Skipped":  0,
+    "ProductionFilesEdited":  false,
+    "APKInstalled":  false,
+    "Published":  false,
+    "StudentDatabaseExported":  false,
+    "Note":  "Export count uses this allowlist; not automatically the same counting rule as historical permanent files. Test IDs require reconciliation. Raw logs retained locally."
+}

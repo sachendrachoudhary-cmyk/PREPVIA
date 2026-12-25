@@ -1,0 +1,41 @@
+{
+  "Purpose": "Blank forms and review packets, not approvals. Copy blank forms into separate authorized review workspace; freeze checkpoint bytes. Send only the blind worksheet to the independent solver initially; separate key reference access is procedural, not encrypted or technically enforced.",
+  "DecisionVocabulary": [
+    "APPROVE",
+    "REJECT",
+    "REVISE",
+    "HOLD"
+  ],
+  "RequiredBindings": [
+    "PacketID",
+    "EvidenceID",
+    "LogicalQuestionID",
+    "FingerprintSHA256",
+    "DecisionType",
+    "ReviewerIdentity",
+    "ReviewerRole",
+    "QualificationOrAuthorityEvidence",
+    "DecisionDate",
+    "Decision",
+    "Reason",
+    "SupportingArtifactSHA256",
+    "SignedDecisionArtifactSHA256"
+  ],
+  "Rules": [
+    "Every approval requires exact fingerprint, independently attributable signed artifact, and separate authority/signature/byte verification. Empty fields are not decisions.",
+    "Origin, rights, scope, academic, selection and release are separate; missing, expired, rejected or mismatched evidence stays held.",
+    "No historical claim/key/rights transfer to alternate. Unknown origin is not original authorship.",
+    "No AI desk review or technical checkpoint impersonates independent reviewer.",
+    "One version per lineage; replacement adds no unique capacity.",
+    "No scope map, assertion waiver, assessment count or production change without separate authorized checkpoint."
+  ],
+  "SubmissionLifecycle": [
+    "Reviewer submits signed record plus hashed supporting evidence in authorized workspace",
+    "Custodian verifies identity, authority, signature, artifact bytes and fingerprint binding",
+    "Independent academic lead resolves exceptions; selection after G02/G03/G04",
+    "CTO authorizes isolated engineering, then fresh regression and separate release"
+  ],
+  "CurrentApprovalRecordsPopulated": 0,
+  "ReviewerAssignmentsMade": 0,
+  "GateClosuresGranted": 0
+}

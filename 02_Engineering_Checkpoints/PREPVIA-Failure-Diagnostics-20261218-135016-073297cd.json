@@ -1,0 +1,989 @@
+﻿{
+    "Checkpoint":  "ENG-RESUME-PREFLIGHT.1A",
+    "Total":  1084,
+    "Passed":  1039,
+    "Failed":  45,
+    "Skipped":  0,
+    "FailureDetails":  [
+                           {
+                               "Class":  "com.example.Phase2AcceptanceTest",
+                               "Test":  "test_case_F_low_human_audit_despite_high_ai",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: expected:\u003c68.0\u003e but was:\u003c0.0\u003e",
+                               "FirstLine":  "java.lang.AssertionError: expected:\u003c68.0\u003e but was:\u003c0.0\u003e",
+                               "ProjectFrames":  "\tat com.example.Phase2AcceptanceTest.test_case_F_low_human_audit_despite_high_ai(Phase2AcceptanceTest.kt:525)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase2AcceptanceTest",
+                               "Test":  "test_05_ai_human_dual_scoring_formula",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: expected:\u003c90.0\u003e but was:\u003c0.0\u003e",
+                               "FirstLine":  "java.lang.AssertionError: expected:\u003c90.0\u003e but was:\u003c0.0\u003e",
+                               "ProjectFrames":  "\tat com.example.Phase2AcceptanceTest.test_05_ai_human_dual_scoring_formula(Phase2AcceptanceTest.kt:157)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase2AcceptanceTest",
+                               "Test":  "test_13_content_trust_score_formula",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: expected:\u003c80.0\u003e but was:\u003c0.0\u003e",
+                               "FirstLine":  "java.lang.AssertionError: expected:\u003c80.0\u003e but was:\u003c0.0\u003e",
+                               "ProjectFrames":  "\tat com.example.Phase2AcceptanceTest.test_13_content_trust_score_formula(Phase2AcceptanceTest.kt:292)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase2AcceptanceTest",
+                               "Test":  "test_01_source_evidence_integrity",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: Evidence must be verified with high confidence",
+                               "FirstLine":  "java.lang.AssertionError: Evidence must be verified with high confidence",
+                               "ProjectFrames":  "\tat com.example.Phase2AcceptanceTest$test_01_source_evidence_integrity$1.invokeSuspend(Phase2AcceptanceTest.kt:74) | \tat com.example.Phase2AcceptanceTest.test_01_source_evidence_integrity(Phase2AcceptanceTest.kt:67)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase2AcceptanceTest",
+                               "Test":  "test_07_pyq_verification_rules",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: PYQ with verified evidence must pass",
+                               "FirstLine":  "java.lang.AssertionError: PYQ with verified evidence must pass",
+                               "ProjectFrames":  "\tat com.example.Phase2AcceptanceTest.test_07_pyq_verification_rules(Phase2AcceptanceTest.kt:182)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase2AcceptanceTest",
+                               "Test":  "test_case_A_correct_claim",
+                               "Result":  "failure",
+                               "ExceptionType":  "org.junit.ComparisonFailure",
+                               "Message":  "org.junit.ComparisonFailure: expected:\u003c[SUPPORTED]\u003e but was:\u003c[REQUIRES_HUMAN_REVIEW]\u003e",
+                               "FirstLine":  "org.junit.ComparisonFailure: expected:\u003c[SUPPORTED]\u003e but was:\u003c[REQUIRES_HUMAN_REVIEW]\u003e",
+                               "ProjectFrames":  "\tat com.example.Phase2AcceptanceTest.test_case_A_correct_claim(Phase2AcceptanceTest.kt:442)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase2AcceptanceTest",
+                               "Test":  "test_case_E_correct_pyq",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: Verified PYQ with source evidence must be approved",
+                               "FirstLine":  "java.lang.AssertionError: Verified PYQ with source evidence must be approved",
+                               "ProjectFrames":  "\tat com.example.Phase2AcceptanceTest.test_case_E_correct_pyq(Phase2AcceptanceTest.kt:501)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase2AcceptanceTest",
+                               "Test":  "test_11_hallucination_detection_against_evidence",
+                               "Result":  "failure",
+                               "ExceptionType":  "org.junit.ComparisonFailure",
+                               "Message":  "org.junit.ComparisonFailure: expected:\u003c[SUPPORTED]\u003e but was:\u003c[REQUIRES_HUMAN_REVIEW]\u003e",
+                               "FirstLine":  "org.junit.ComparisonFailure: expected:\u003c[SUPPORTED]\u003e but was:\u003c[REQUIRES_HUMAN_REVIEW]\u003e",
+                               "ProjectFrames":  "\tat com.example.Phase2AcceptanceTest.test_11_hallucination_detection_against_evidence(Phase2AcceptanceTest.kt:257)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase2AcceptanceTest",
+                               "Test":  "test_06_quality_confidence_tiers",
+                               "Result":  "failure",
+                               "ExceptionType":  "org.junit.ComparisonFailure",
+                               "Message":  "org.junit.ComparisonFailure: expected:\u003c[HIGH QUALITY CONFIDENCE]\u003e but was:\u003c[INDEPENDENT VERIFICATION NOT ESTABLISHED]\u003e",
+                               "FirstLine":  "org.junit.ComparisonFailure: expected:\u003c[HIGH QUALITY CONFIDENCE]\u003e but was:\u003c[INDEPENDENT VERIFICATION NOT ESTABLISHED]\u003e",
+                               "ProjectFrames":  "\tat com.example.Phase2AcceptanceTest.test_06_quality_confidence_tiers(Phase2AcceptanceTest.kt:165)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase3D1AssessmentValidationTest",
+                               "Test":  "test10_OnlyPublishedQuestionsAreEligibleForStudentAssessments",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: Only one of the four inserted records should increase the available count expected:\u003c2\u003e but was:\u003c1\u003e",
+                               "FirstLine":  "java.lang.AssertionError: Only one of the four inserted records should increase the available count expected:\u003c2\u003e but was:\u003c1\u003e",
+                               "ProjectFrames":  "\tat com.example.Phase3D1AssessmentValidationTest$test10_OnlyPublishedQuestionsAreEligibleForStudentAssessments$1.invokeSuspend(Phase3D1AssessmentValidationTest.kt:198) | \tat com.example.Phase3D1AssessmentValidationTest.test10_OnlyPublishedQuestionsAreEligibleForStudentAssessments(Phase3D1AssessmentValidationTest.kt:144)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase4AChemistryContentAuditTest",
+                               "Test":  "initializationError",
+                               "Result":  "failure",
+                               "ExceptionType":  "org.junit.runners.model.InvalidTestClassError",
+                               "Message":  "org.junit.runners.model.InvalidTestClassError: Invalid test class \u0027com.example.Phase4AChemistryContentAuditTest\u0027:\n  1. Method setUp() should be void",
+                               "FirstLine":  "org.junit.runners.model.InvalidTestClassError: Invalid test class \u0027com.example.Phase4AChemistryContentAuditTest\u0027:",
+                               "ProjectFrames":  "",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase4GMixedAssessmentPlayerValidationTest",
+                               "Test":  "test56_to_59_pyqAndNcertProvenanceIntegrity",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: PYQ mapping must be preserved for verified PYQ question",
+                               "FirstLine":  "java.lang.AssertionError: PYQ mapping must be preserved for verified PYQ question",
+                               "ProjectFrames":  "\tat com.example.Phase4GMixedAssessmentPlayerValidationTest$test56_to_59_pyqAndNcertProvenanceIntegrity$1.invokeSuspend(Phase4GMixedAssessmentPlayerValidationTest.kt:573) | \tat com.example.Phase4GMixedAssessmentPlayerValidationTest.test56_to_59_pyqAndNcertProvenanceIntegrity(Phase4GMixedAssessmentPlayerValidationTest.kt:565)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5APhysicsArchitectureValidationTest",
+                               "Test":  "test30_unifiedLearningPriorityServiceCompatibility",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: Must return 21 structural placeholder chapters expected:\u003c21\u003e but was:\u003c25\u003e",
+                               "FirstLine":  "java.lang.AssertionError: Must return 21 structural placeholder chapters expected:\u003c21\u003e but was:\u003c25\u003e",
+                               "ProjectFrames":  "\tat com.example.Phase5APhysicsArchitectureValidationTest$test30_unifiedLearningPriorityServiceCompatibility$1.invokeSuspend(Phase5APhysicsArchitectureValidationTest.kt:479) | \tat com.example.Phase5APhysicsArchitectureValidationTest.test30_unifiedLearningPriorityServiceCompatibility(Phase5APhysicsArchitectureValidationTest.kt:476)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5APhysicsArchitectureValidationTest",
+                               "Test":  "test44_to_48_scopeBoundariesAndOfflineReliability",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: No Physics questions should be seeded into active production question bank in Phase 5A",
+                               "FirstLine":  "java.lang.AssertionError: No Physics questions should be seeded into active production question bank in Phase 5A",
+                               "ProjectFrames":  "\tat com.example.Phase5APhysicsArchitectureValidationTest$test44_to_48_scopeBoundariesAndOfflineReliability$1.invokeSuspend(Phase5APhysicsArchitectureValidationTest.kt:587) | \tat com.example.Phase5APhysicsArchitectureValidationTest.test44_to_48_scopeBoundariesAndOfflineReliability(Phase5APhysicsArchitectureValidationTest.kt:583)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5BPhysicsFinalScopeAuditTest",
+                               "Test":  "test30_to_33_engine_integrations_verified",
+                               "Result":  "failure",
+                               "ExceptionType":  "android.database.sqlite.SQLiteConstraintException",
+                               "Message":  "android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: assessment_definitions.id (code 1555 SQLITE_CONSTRAINT_PRIMARYKEY)",
+                               "FirstLine":  "android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: assessment_definitions.id (code 1555 SQLITE_CONSTRAINT_PRIMARYKEY)",
+                               "ProjectFrames":  "\tat com.example.data.local.AssessmentDao_Impl.insertAssessment$lambda$0(AssessmentDao_Impl.kt:338)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5EPhysicsLearningIntelligenceValidationTest",
+                               "Test":  "test17_to_20_unifiedLearningPriorityServiceIntegration",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: expected:\u003c21\u003e but was:\u003c25\u003e",
+                               "FirstLine":  "java.lang.AssertionError: expected:\u003c21\u003e but was:\u003c25\u003e",
+                               "ProjectFrames":  "\tat com.example.Phase5EPhysicsLearningIntelligenceValidationTest$test17_to_20_unifiedLearningPriorityServiceIntegration$1.invokeSuspend(Phase5EPhysicsLearningIntelligenceValidationTest.kt:303) | \tat com.example.Phase5EPhysicsLearningIntelligenceValidationTest.test17_to_20_unifiedLearningPriorityServiceIntegration(Phase5EPhysicsLearningIntelligenceValidationTest.kt:287)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5GFullNEET720AssessmentIntegrationValidationTest",
+                               "Test":  "test13_neet540Preservation_and_jeeInactiveAudit",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: JEE assessments must remain strictly inactive",
+                               "FirstLine":  "java.lang.AssertionError: JEE assessments must remain strictly inactive",
+                               "ProjectFrames":  "\tat com.example.Phase5GFullNEET720AssessmentIntegrationValidationTest$test13_neet540Preservation_and_jeeInactiveAudit$1.invokeSuspend(Phase5GFullNEET720AssessmentIntegrationValidationTest.kt:607) | \tat com.example.Phase5GFullNEET720AssessmentIntegrationValidationTest.test13_neet540Preservation_and_jeeInactiveAudit(Phase5GFullNEET720AssessmentIntegrationValidationTest.kt:597)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                               "Test":  "test05_timerAndRestoration",
+                               "Result":  "failure",
+                               "ExceptionType":  "android.database.sqlite.SQLiteConstraintException",
+                               "Message":  "android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: assessment_sessions.id (code 1555 SQLITE_CONSTRAINT_PRIMARYKEY)",
+                               "FirstLine":  "android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: assessment_sessions.id (code 1555 SQLITE_CONSTRAINT_PRIMARYKEY)",
+                               "ProjectFrames":  "\tat com.example.data.local.AssessmentDao_Impl.insertSession$lambda$5(AssessmentDao_Impl.kt:366)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5IFinalIntegrationValidationTest",
+                               "Test":  "test15_unifiedLearningPriority",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: expected:\u003c42\u003e but was:\u003c73\u003e",
+                               "FirstLine":  "java.lang.AssertionError: expected:\u003c42\u003e but was:\u003c73\u003e",
+                               "ProjectFrames":  "\tat com.example.Phase5IFinalIntegrationValidationTest$test15_unifiedLearningPriority$1.invokeSuspend(Phase5IFinalIntegrationValidationTest.kt:499) | \tat com.example.Phase5IFinalIntegrationValidationTest.test15_unifiedLearningPriority(Phase5IFinalIntegrationValidationTest.kt:491)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                               "Test":  "test27_neet540_preservation",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: Chemistry question count strictly preserved at 61 expected:\u003c61\u003e but was:\u003c125\u003e",
+                               "FirstLine":  "java.lang.AssertionError: Chemistry question count strictly preserved at 61 expected:\u003c61\u003e but was:\u003c125\u003e",
+                               "ProjectFrames":  "\tat com.example.Phase5JPhysicsClass12ContentValidationTest$test27_neet540_preservation$1.invokeSuspend(Phase5JPhysicsClass12ContentValidationTest.kt:563) | \tat com.example.Phase5JPhysicsClass12ContentValidationTest.test27_neet540_preservation(Phase5JPhysicsClass12ContentValidationTest.kt:557)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5JPhysicsClass12ContentValidationTest",
+                               "Test":  "test30_final_inventory_reconciliation",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: Total Curriculum Chapters: 69 expected:\u003c69\u003e but was:\u003c107\u003e",
+                               "FirstLine":  "java.lang.AssertionError: Total Curriculum Chapters: 69 expected:\u003c69\u003e but was:\u003c107\u003e",
+                               "ProjectFrames":  "\tat com.example.Phase5JPhysicsClass12ContentValidationTest$test30_final_inventory_reconciliation$1.invokeSuspend(Phase5JPhysicsClass12ContentValidationTest.kt:651) | \tat com.example.Phase5JPhysicsClass12ContentValidationTest.test30_final_inventory_reconciliation(Phase5JPhysicsClass12ContentValidationTest.kt:635)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                               "Test":  "test02_crossSubjectSubjectIsolation",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: Phys accuracy must be 100% expected:\u003c100.0\u003e but was:\u003c0.0\u003e",
+                               "FirstLine":  "java.lang.AssertionError: Phys accuracy must be 100% expected:\u003c100.0\u003e but was:\u003c0.0\u003e",
+                               "ProjectFrames":  "\tat com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest$test02_crossSubjectSubjectIsolation$1.invokeSuspend(Phase5KUnifiedNEETLearningEcosystemValidationTest.kt:219) | \tat com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest.test02_crossSubjectSubjectIsolation(Phase5KUnifiedNEETLearningEcosystemValidationTest.kt:200)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                               "Test":  "test10_priorityFairnessAndAntiBias",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: Subject must be PHYSICS when Physics has extreme weakness expected:\u003cPHYSICS\u003e but was:\u003cBIOLOGY\u003e",
+                               "FirstLine":  "java.lang.AssertionError: Subject must be PHYSICS when Physics has extreme weakness expected:\u003cPHYSICS\u003e but was:\u003cBIOLOGY\u003e",
+                               "ProjectFrames":  "\tat com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest$test10_priorityFairnessAndAntiBias$1.invokeSuspend(Phase5KUnifiedNEETLearningEcosystemValidationTest.kt:445) | \tat com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest.test10_priorityFairnessAndAntiBias(Phase5KUnifiedNEETLearningEcosystemValidationTest.kt:437)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                               "Test":  "test14_partialDataStudentHandling",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: Physics must have data sufficient",
+                               "FirstLine":  "java.lang.AssertionError: Physics must have data sufficient",
+                               "ProjectFrames":  "\tat com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest$test14_partialDataStudentHandling$1.invokeSuspend(Phase5KUnifiedNEETLearningEcosystemValidationTest.kt:538) | \tat com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest.test14_partialDataStudentHandling(Phase5KUnifiedNEETLearningEcosystemValidationTest.kt:522)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                               "Test":  "test15_crossSubjectStudentHandling",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: Physics data must be sufficient",
+                               "FirstLine":  "java.lang.AssertionError: Physics data must be sufficient",
+                               "ProjectFrames":  "\tat com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest$test15_crossSubjectStudentHandling$1.invokeSuspend(Phase5KUnifiedNEETLearningEcosystemValidationTest.kt:566) | \tat com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest.test15_crossSubjectStudentHandling(Phase5KUnifiedNEETLearningEcosystemValidationTest.kt:552)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest",
+                               "Test":  "test20_neet540ContinuityAndPreservation",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: 540 projected marks must be 0 since neither Bio nor Chem was attempted expected:\u003c0\u003e but was:\u003c72\u003e",
+                               "FirstLine":  "java.lang.AssertionError: 540 projected marks must be 0 since neither Bio nor Chem was attempted expected:\u003c0\u003e but was:\u003c72\u003e",
+                               "ProjectFrames":  "\tat com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest$test20_neet540ContinuityAndPreservation$1.invokeSuspend(Phase5KUnifiedNEETLearningEcosystemValidationTest.kt:724) | \tat com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest.test20_neet540ContinuityAndPreservation(Phase5KUnifiedNEETLearningEcosystemValidationTest.kt:711)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5LStudentCommandCenterValidationTest",
+                               "Test":  "test11_strikeActionSundayFullMockDispatch",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError",
+                               "FirstLine":  "java.lang.AssertionError",
+                               "ProjectFrames":  "\tat com.example.Phase5LStudentCommandCenterValidationTest$test11_strikeActionSundayFullMockDispatch$1.invokeSuspend(Phase5LStudentCommandCenterValidationTest.kt:370) | \tat com.example.Phase5LStudentCommandCenterValidationTest.test11_strikeActionSundayFullMockDispatch(Phase5LStudentCommandCenterValidationTest.kt:365)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5LStudentCommandCenterValidationTest",
+                               "Test":  "test14_subjectSummaryChemistryIsolation",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: Chemistry projected marks should increase",
+                               "FirstLine":  "java.lang.AssertionError: Chemistry projected marks should increase",
+                               "ProjectFrames":  "\tat com.example.Phase5LStudentCommandCenterValidationTest$test14_subjectSummaryChemistryIsolation$1.invokeSuspend(Phase5LStudentCommandCenterValidationTest.kt:436) | \tat com.example.Phase5LStudentCommandCenterValidationTest.test14_subjectSummaryChemistryIsolation(Phase5LStudentCommandCenterValidationTest.kt:413)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5LStudentCommandCenterValidationTest",
+                               "Test":  "test15_subjectSummaryPhysicsIsolation",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: Physics projected marks should increase",
+                               "FirstLine":  "java.lang.AssertionError: Physics projected marks should increase",
+                               "ProjectFrames":  "\tat com.example.Phase5LStudentCommandCenterValidationTest$test15_subjectSummaryPhysicsIsolation$1.invokeSuspend(Phase5LStudentCommandCenterValidationTest.kt:464) | \tat com.example.Phase5LStudentCommandCenterValidationTest.test15_subjectSummaryPhysicsIsolation(Phase5LStudentCommandCenterValidationTest.kt:441)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5LStudentCommandCenterValidationTest",
+                               "Test":  "test20_asymmetricPerformanceWeakSubjectFocus",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError",
+                               "FirstLine":  "java.lang.AssertionError",
+                               "ProjectFrames":  "\tat com.example.Phase5LStudentCommandCenterValidationTest$test20_asymmetricPerformanceWeakSubjectFocus$1.invokeSuspend(Phase5LStudentCommandCenterValidationTest.kt:560) | \tat com.example.Phase5LStudentCommandCenterValidationTest.test20_asymmetricPerformanceWeakSubjectFocus(Phase5LStudentCommandCenterValidationTest.kt:542)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5MStudentCommandCenterIntelligenceHardeningValidationTest",
+                               "Test":  "test05_missionPayloadCorrectness",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError",
+                               "FirstLine":  "java.lang.AssertionError",
+                               "ProjectFrames":  "\tat com.example.Phase5MStudentCommandCenterIntelligenceHardeningValidationTest$test05_missionPayloadCorrectness$1.invokeSuspend(Phase5MStudentCommandCenterIntelligenceHardeningValidationTest.kt:181) | \tat com.example.Phase5MStudentCommandCenterIntelligenceHardeningValidationTest.test05_missionPayloadCorrectness(Phase5MStudentCommandCenterIntelligenceHardeningValidationTest.kt:175)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5MStudentCommandCenterIntelligenceHardeningValidationTest",
+                               "Test":  "test15_subjectIsolationNoContamination",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: Biology projected marks must remain 0 expected:\u003c0\u003e but was:\u003c232\u003e",
+                               "FirstLine":  "java.lang.AssertionError: Biology projected marks must remain 0 expected:\u003c0\u003e but was:\u003c232\u003e",
+                               "ProjectFrames":  "\tat com.example.Phase5MStudentCommandCenterIntelligenceHardeningValidationTest$test15_subjectIsolationNoContamination$1.invokeSuspend(Phase5MStudentCommandCenterIntelligenceHardeningValidationTest.kt:393) | \tat com.example.Phase5MStudentCommandCenterIntelligenceHardeningValidationTest.test15_subjectIsolationNoContamination(Phase5MStudentCommandCenterIntelligenceHardeningValidationTest.kt:380)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5MStudentCommandCenterIntelligenceHardeningValidationTest",
+                               "Test":  "test17_partialDataHonesty",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError",
+                               "FirstLine":  "java.lang.AssertionError",
+                               "ProjectFrames":  "\tat com.example.Phase5MStudentCommandCenterIntelligenceHardeningValidationTest$test17_partialDataHonesty$1.invokeSuspend(Phase5MStudentCommandCenterIntelligenceHardeningValidationTest.kt:425) | \tat com.example.Phase5MStudentCommandCenterIntelligenceHardeningValidationTest.test17_partialDataHonesty(Phase5MStudentCommandCenterIntelligenceHardeningValidationTest.kt:413)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase5MStudentCommandCenterIntelligenceHardeningValidationTest",
+                               "Test":  "test26_sundayExamCompatibility",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError",
+                               "FirstLine":  "java.lang.AssertionError",
+                               "ProjectFrames":  "\tat com.example.Phase5MStudentCommandCenterIntelligenceHardeningValidationTest$test26_sundayExamCompatibility$1.invokeSuspend(Phase5MStudentCommandCenterIntelligenceHardeningValidationTest.kt:539) | \tat com.example.Phase5MStudentCommandCenterIntelligenceHardeningValidationTest.test26_sundayExamCompatibility(Phase5MStudentCommandCenterIntelligenceHardeningValidationTest.kt:537)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase6A5ProductionAISecurityValidationTest",
+                               "Test":  "test14_existingAssessmentEngineUntouched",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: Biology assessments must be present",
+                               "FirstLine":  "java.lang.AssertionError: Biology assessments must be present",
+                               "ProjectFrames":  "\tat com.example.Phase6A5ProductionAISecurityValidationTest$test14_existingAssessmentEngineUntouched$1.invokeSuspend(Phase6A5ProductionAISecurityValidationTest.kt:440) | \tat com.example.Phase6A5ProductionAISecurityValidationTest.test14_existingAssessmentEngineUntouched(Phase6A5ProductionAISecurityValidationTest.kt:435)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase6BComprehensiveReleaseValidationTest",
+                               "Test":  "test12_aiTeacherCrossSubjectRouting",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: Response should reference electrochemistry or Nernst",
+                               "FirstLine":  "java.lang.AssertionError: Response should reference electrochemistry or Nernst",
+                               "ProjectFrames":  "\tat com.example.Phase6BComprehensiveReleaseValidationTest$test12_aiTeacherCrossSubjectRouting$1.invokeSuspend(Phase6BComprehensiveReleaseValidationTest.kt:521) | \tat com.example.Phase6BComprehensiveReleaseValidationTest.test12_aiTeacherCrossSubjectRouting(Phase6BComprehensiveReleaseValidationTest.kt:509)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.Phase6CInfrastructureValidationTest",
+                               "Test":  "test07_appDatabaseVersionAndIntegrity",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: AppDatabase must declare version = 10",
+                               "FirstLine":  "java.lang.AssertionError: AppDatabase must declare version = 10",
+                               "ProjectFrames":  "\tat com.example.Phase6CInfrastructureValidationTest.test07_appDatabaseVersionAndIntegrity(Phase6CInfrastructureValidationTest.kt:185)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.PhysicsAssessmentRepairPhase2Test",
+                               "Test":  "cleanVersion9CopyMigratesRepairsOnceAndPreservesProtectedRows",
+                               "Result":  "failure",
+                               "ExceptionType":  "org.junit.ComparisonFailure",
+                               "Message":  "org.junit.ComparisonFailure: expected:\u003c1[0]\u003e but was:\u003c1[5]\u003e",
+                               "FirstLine":  "org.junit.ComparisonFailure: expected:\u003c1[0]\u003e but was:\u003c1[5]\u003e",
+                               "ProjectFrames":  "\tat com.example.PhysicsAssessmentRepairPhase2Test$cleanVersion9CopyMigratesRepairsOnceAndPreservesProtectedRows$1.invokeSuspend(PhysicsAssessmentRepairPhase2Test.kt:42) | \tat com.example.PhysicsAssessmentRepairPhase2Test.cleanVersion9CopyMigratesRepairsOnceAndPreservesProtectedRows(PhysicsAssessmentRepairPhase2Test.kt:34)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.PrepviaAcademicCorrectionAuditTest",
+                               "Test":  "test05_NeetPhysicsFormulasAndRevisionRecordsResolve",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.AssertionError",
+                               "Message":  "java.lang.AssertionError: expected:\u003c16\u003e but was:\u003c32\u003e",
+                               "FirstLine":  "java.lang.AssertionError: expected:\u003c16\u003e but was:\u003c32\u003e",
+                               "ProjectFrames":  "\tat com.example.PrepviaAcademicCorrectionAuditTest$test05_NeetPhysicsFormulasAndRevisionRecordsResolve$1.invokeSuspend(PrepviaAcademicCorrectionAuditTest.kt:131) | \tat com.example.PrepviaAcademicCorrectionAuditTest.test05_NeetPhysicsFormulasAndRevisionRecordsResolve(PrepviaAcademicCorrectionAuditTest.kt:119)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.PrepviaAceAssessmentSnapshotTest",
+                               "Test":  "actualV14MigrationAndReopen",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.IllegalArgumentException",
+                               "Message":  "java.lang.IllegalArgumentException: Required value was null.",
+                               "FirstLine":  "java.lang.IllegalArgumentException: Required value was null.",
+                               "ProjectFrames":  "\tat com.example.PrepviaAceAssessmentSnapshotTest$actualV14MigrationAndReopen$1.invokeSuspend(PrepviaAceAssessmentSnapshotTest.kt:23) | \tat com.example.PrepviaAceAssessmentSnapshotTest.actualV14MigrationAndReopen(PrepviaAceAssessmentSnapshotTest.kt:22)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.PrepviaAceGovernanceTest",
+                               "Test":  "actualV11MigrationAndReopen",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.IllegalArgumentException",
+                               "Message":  "java.lang.IllegalArgumentException: Required value was null.",
+                               "FirstLine":  "java.lang.IllegalArgumentException: Required value was null.",
+                               "ProjectFrames":  "\tat com.example.PrepviaAceGovernanceTest$actualV11MigrationAndReopen$1.invokeSuspend(PrepviaAceGovernanceTest.kt:49) | \tat com.example.PrepviaAceGovernanceTest.actualV11MigrationAndReopen(PrepviaAceGovernanceTest.kt:48)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.PrepviaAcePublicationTest",
+                               "Test":  "actualV12MigrationAndReopen",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.IllegalArgumentException",
+                               "Message":  "java.lang.IllegalArgumentException: Required value was null.",
+                               "FirstLine":  "java.lang.IllegalArgumentException: Required value was null.",
+                               "ProjectFrames":  "\tat com.example.PrepviaAcePublicationTest$actualV12MigrationAndReopen$1.invokeSuspend(PrepviaAcePublicationTest.kt:99) | \tat com.example.PrepviaAcePublicationTest.actualV12MigrationAndReopen(PrepviaAcePublicationTest.kt:98)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.PrepviaAceSyllabusTest",
+                               "Test":  "actualV13MigrationAndReopen",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.IllegalArgumentException",
+                               "Message":  "java.lang.IllegalArgumentException: Required value was null.",
+                               "FirstLine":  "java.lang.IllegalArgumentException: Required value was null.",
+                               "ProjectFrames":  "\tat com.example.PrepviaAceSyllabusTest$actualV13MigrationAndReopen$1.invokeSuspend(PrepviaAceSyllabusTest.kt:103) | \tat com.example.PrepviaAceSyllabusTest.actualV13MigrationAndReopen(PrepviaAceSyllabusTest.kt:102)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.PrepviaAceVersionIntegrationTest",
+                               "Test":  "actualV10MigrationAndRegistryReopen",
+                               "Result":  "failure",
+                               "ExceptionType":  "java.lang.IllegalArgumentException",
+                               "Message":  "java.lang.IllegalArgumentException: Required value was null.",
+                               "FirstLine":  "java.lang.IllegalArgumentException: Required value was null.",
+                               "ProjectFrames":  "\tat com.example.PrepviaAceVersionIntegrationTest$actualV10MigrationAndRegistryReopen$1.invokeSuspend(PrepviaAceVersionIntegrationTest.kt:70) | \tat com.example.PrepviaAceVersionIntegrationTest.actualV10MigrationAndRegistryReopen(PrepviaAceVersionIntegrationTest.kt:69)",
+                               "Causes":  ""
+                           },
+                           {
+                               "Class":  "com.example.PrepviaPublishedContentDaoRegressionTest",
+                               "Test":  "initializationError",
+                               "Result":  "failure",
+                               "ExceptionType":  "org.junit.runners.model.InvalidTestClassError",
+                               "Message":  "org.junit.runners.model.InvalidTestClassError: Invalid test class \u0027com.example.PrepviaPublishedContentDaoRegressionTest\u0027:\n  1. Method setUp() should be void",
+                               "FirstLine":  "org.junit.runners.model.InvalidTestClassError: Invalid test class \u0027com.example.PrepviaPublishedContentDaoRegressionTest\u0027:",
+                               "ProjectFrames":  "",
+                               "Causes":  ""
+                           }
+                       ],
+    "FixtureEnvironment":  [
+                               {
+                                   "Variable":  "ACE_V10_FIXTURE",
+                                   "Defined":  false,
+                                   "FilePresent":  false
+                               },
+                               {
+                                   "Variable":  "ACE_V11_FIXTURE",
+                                   "Defined":  false,
+                                   "FilePresent":  false
+                               },
+                               {
+                                   "Variable":  "ACE_V12_FIXTURE",
+                                   "Defined":  false,
+                                   "FilePresent":  false
+                               },
+                               {
+                                   "Variable":  "ACE_V13_FIXTURE",
+                                   "Defined":  false,
+                                   "FilePresent":  false
+                               },
+                               {
+                                   "Variable":  "ACE_V14_FIXTURE",
+                                   "Defined":  false,
+                                   "FilePresent":  false
+                               }
+                           ],
+    "CandidateFixtureMetadata":  [
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core05BD-20261213-184432\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core05H-Final-20261213-193734\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core05H-MigrationRetest-20261213-194804\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06BD-20261213-200047\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06BD-20261213-200047\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06EF-20261213-201018\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06EF-20261213-201018\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06EF-20261213-201018\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06EF-R1-20261213-201919\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06EF-R1-20261213-201919\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06EF-R1-20261213-201919\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06GH-20261213-203511\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06GH-20261213-203511\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06GH-20261213-203511\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06GH-R1-20261213-203905\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06GH-R1-20261213-203905\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06GH-R1-20261213-203905\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06GH2-20261213-204544\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06GH2-20261213-204544\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06GH2-20261213-204544\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06I-20261213-205400\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06I-20261213-205400\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06I-20261213-205400\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06JK-20261213-210306\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06JK-20261213-210306\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core06JK-20261213-210306\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core07CE-20261213-211543\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core07CE-20261213-211543\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core07CE-20261213-211543\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core07CE-20261213-211543\\Synthetic-V13.db",
+                                         "Bytes":  4354048
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core07FI-20261213-212445\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core07FI-20261213-212445\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core07FI-20261213-212445\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core07FI-20261213-212445\\Synthetic-V13.db",
+                                         "Bytes":  4354048
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core07JK-20261213-214857\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core07JK-20261213-214857\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core07JK-20261213-214857\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core07JK-20261213-214857\\Synthetic-V13.db",
+                                         "Bytes":  4354048
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core08CF-20261213-215840\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core08CF-20261213-215840\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core08CF-20261213-215840\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core08CF-20261213-215840\\Synthetic-V13.db",
+                                         "Bytes":  4354048
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core08GI-20261213-220813\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core08GI-20261213-220813\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core08GI-20261213-220813\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core08GI-20261213-220813\\Synthetic-V13.db",
+                                         "Bytes":  4354048
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core08JK-20261213-221604\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core08JK-20261213-221604\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core08JK-20261213-221604\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core08JK-20261213-221604\\Synthetic-V13.db",
+                                         "Bytes":  4354048
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core09AD-20261213-222607\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core09AD-20261213-222607\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core09AD-20261213-222607\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core09AD-20261213-222607\\Synthetic-V13.db",
+                                         "Bytes":  4354048
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core09EH-20261213-223445\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core09EH-20261213-223445\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core09EH-20261213-223445\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core09EH-20261213-223445\\Synthetic-V13.db",
+                                         "Bytes":  4354048
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core09IJ-20261213-225327\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core09IJ-20261213-225327\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core09IJ-20261213-225327\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core09IJ-20261213-225327\\Synthetic-V13.db",
+                                         "Bytes":  4354048
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core09K-20261213-230004\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core09K-20261213-230004\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core09K-20261213-230004\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core09K-20261213-230004\\Synthetic-V13.db",
+                                         "Bytes":  4354048
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10BC-20261213-231010\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10BC-20261213-231010\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10BC-20261213-231010\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10BC-20261213-231010\\Synthetic-V13.db",
+                                         "Bytes":  4354048
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10DE-20261213-231757\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10DE-20261213-231757\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10DE-20261213-231757\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10DE-20261213-231757\\Synthetic-V13.db",
+                                         "Bytes":  4354048
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10FG-20261214-180602\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10FG-20261214-180602\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10FG-20261214-180602\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10FG-20261214-180602\\Synthetic-V13.db",
+                                         "Bytes":  4354048
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10HA-20261214-182004\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10HA-20261214-182004\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10HA-20261214-182004\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10HA-20261214-182004\\Synthetic-V13.db",
+                                         "Bytes":  4354048
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10HA-20261214-182004\\Synthetic-V14.db",
+                                         "Bytes":  4395008
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10HB-20261214-183113\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10HB-20261214-183113\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10HB-20261214-183113\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10HB-20261214-183113\\Synthetic-V13.db",
+                                         "Bytes":  4354048
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10HB-20261214-183113\\Synthetic-V14.db",
+                                         "Bytes":  4395008
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10I-20261214-184705\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10I-20261214-184705\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10I-20261214-184705\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10I-20261214-184705\\Synthetic-V13.db",
+                                         "Bytes":  4354048
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10I-20261214-184705\\Synthetic-V14.db",
+                                         "Bytes":  4395008
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10J-20261214-185524\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10J-20261214-185524\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10J-20261214-185524\\Synthetic-V12.db",
+                                         "Bytes":  4337664
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10J-20261214-185524\\Synthetic-V13.db",
+                                         "Bytes":  4354048
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10J-20261214-185524\\Synthetic-V14.db",
+                                         "Bytes":  4395008
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10K-FIX2AB-20261215-124036\\Synthetic-V10.db",
+                                         "Bytes":  4313088
+                                     },
+                                     {
+                                         "Root":  "PREPVIA-Launch-Backups",
+                                         "RelativePath":  "ACE-Core10K-FIX2AB-20261215-124036\\Synthetic-V11.db",
+                                         "Bytes":  4325376
+                                     }
+                                 ],
+    "Notes":  "Existing JUnit results only; no tests rerun, no source edits, no database bytes copied. Review redacted text before sharing."
+}

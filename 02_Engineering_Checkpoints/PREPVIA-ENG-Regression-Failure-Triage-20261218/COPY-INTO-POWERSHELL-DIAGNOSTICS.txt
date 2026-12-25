@@ -1,0 +1,123 @@
+& {
+$ErrorActionPreference = 'Stop'
+$Project = Join-Path $env:USERPROFILE 'Downloads\PREPVIA-Sunday-Dev-20261208-175609'
+$ReportDir = Join-Path $Project 'app\build\test-results\testDebugUnitTest'
+$OutputRoot = 'D:\PREPVIA\02_Engineering_Checkpoints'
+if (!(Test-Path -LiteralPath $ReportDir -PathType Container)) { throw 'Existing Test XML not found; do not rerun yet. Report this to PREPVIA chat.' }
+if (!(Test-Path -LiteralPath $OutputRoot -PathType Container)) { throw 'Checkpoint folder not found.' }
+$Expected = @'
+com.example.Phase2AcceptanceTest|test_case_F_low_human_audit_despite_high_ai
+com.example.Phase2AcceptanceTest|test_05_ai_human_dual_scoring_formula
+com.example.Phase2AcceptanceTest|test_13_content_trust_score_formula
+com.example.Phase2AcceptanceTest|test_01_source_evidence_integrity
+com.example.Phase2AcceptanceTest|test_07_pyq_verification_rules
+com.example.Phase2AcceptanceTest|test_case_A_correct_claim
+com.example.Phase2AcceptanceTest|test_case_E_correct_pyq
+com.example.Phase2AcceptanceTest|test_11_hallucination_detection_against_evidence
+com.example.Phase2AcceptanceTest|test_06_quality_confidence_tiers
+com.example.Phase3D1AssessmentValidationTest|test10_OnlyPublishedQuestionsAreEligibleForStudentAssessments
+com.example.Phase4AChemistryContentAuditTest|initializationError
+com.example.Phase4GMixedAssessmentPlayerValidationTest|test56_to_59_pyqAndNcertProvenanceIntegrity
+com.example.Phase5APhysicsArchitectureValidationTest|test30_unifiedLearningPriorityServiceCompatibility
+com.example.Phase5APhysicsArchitectureValidationTest|test44_to_48_scopeBoundariesAndOfflineReliability
+com.example.Phase5BPhysicsFinalScopeAuditTest|test30_to_33_engine_integrations_verified
+com.example.Phase5EPhysicsLearningIntelligenceValidationTest|test17_to_20_unifiedLearningPriorityServiceIntegration
+com.example.Phase5GFullNEET720AssessmentIntegrationValidationTest|test13_neet540Preservation_and_jeeInactiveAudit
+com.example.Phase5IFinalIntegrationValidationTest|test05_timerAndRestoration
+com.example.Phase5IFinalIntegrationValidationTest|test15_unifiedLearningPriority
+com.example.Phase5JPhysicsClass12ContentValidationTest|test27_neet540_preservation
+com.example.Phase5JPhysicsClass12ContentValidationTest|test30_final_inventory_reconciliation
+com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest|test02_crossSubjectSubjectIsolation
+com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest|test10_priorityFairnessAndAntiBias
+com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest|test14_partialDataStudentHandling
+com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest|test15_crossSubjectStudentHandling
+com.example.Phase5KUnifiedNEETLearningEcosystemValidationTest|test20_neet540ContinuityAndPreservation
+com.example.Phase5LStudentCommandCenterValidationTest|test11_strikeActionSundayFullMockDispatch
+com.example.Phase5LStudentCommandCenterValidationTest|test14_subjectSummaryChemistryIsolation
+com.example.Phase5LStudentCommandCenterValidationTest|test15_subjectSummaryPhysicsIsolation
+com.example.Phase5LStudentCommandCenterValidationTest|test20_asymmetricPerformanceWeakSubjectFocus
+com.example.Phase5MStudentCommandCenterIntelligenceHardeningValidationTest|test05_missionPayloadCorrectness
+com.example.Phase5MStudentCommandCenterIntelligenceHardeningValidationTest|test15_subjectIsolationNoContamination
+com.example.Phase5MStudentCommandCenterIntelligenceHardeningValidationTest|test17_partialDataHonesty
+com.example.Phase5MStudentCommandCenterIntelligenceHardeningValidationTest|test26_sundayExamCompatibility
+com.example.Phase6A5ProductionAISecurityValidationTest|test14_existingAssessmentEngineUntouched
+com.example.Phase6BComprehensiveReleaseValidationTest|test12_aiTeacherCrossSubjectRouting
+com.example.Phase6CInfrastructureValidationTest|test07_appDatabaseVersionAndIntegrity
+com.example.PhysicsAssessmentRepairPhase2Test|cleanVersion9CopyMigratesRepairsOnceAndPreservesProtectedRows
+com.example.PrepviaAcademicCorrectionAuditTest|test05_NeetPhysicsFormulasAndRevisionRecordsResolve
+com.example.PrepviaAceAssessmentSnapshotTest|actualV14MigrationAndReopen
+com.example.PrepviaAceGovernanceTest|actualV11MigrationAndReopen
+com.example.PrepviaAcePublicationTest|actualV12MigrationAndReopen
+com.example.PrepviaAceSyllabusTest|actualV13MigrationAndReopen
+com.example.PrepviaAceVersionIntegrationTest|actualV10MigrationAndRegistryReopen
+com.example.PrepviaPublishedContentDaoRegressionTest|initializationError
+'@ -split '\r?\n'
+$Details = @()
+$Total = 0
+$Passed = 0
+$Other = 0
+# Strip obvious credential-looking strings and host path prefixes, truncate fields.
+function Clean([string]$Text, [int]$Max=1800) {
+  if ([string]::IsNullOrWhiteSpace($Text)) { return '' }
+  $Text = $Text -replace '(?i)(password|token|secret|api[_-]?key|authorization)\s*[:=]\s*([^\s,;]+)', '$1=[REDACTED]'
+  $Text = $Text -replace '(?i)(AIza[0-9A-Za-z_-]{35}|gh[pousr]_[A-Za-z0-9_]{25,}|sk-[A-Za-z0-9_-]{20,})','[REDACTED]'
+  $Text = $Text.Replace($env:USERPROFILE,'[USERPROFILE]').Replace($Project,'[PROJECT]')
+  if ($Text.Length -gt $Max) { $Text = $Text.Substring(0,$Max) + ' [truncated]' }
+  return $Text
+}
+foreach ($File in Get-ChildItem -LiteralPath $ReportDir -Filter 'TEST-*.xml' -File) {
+  $settings = New-Object System.Xml.XmlReaderSettings
+  $settings.DtdProcessing = [System.Xml.DtdProcessing]::Prohibit
+  $settings.XmlResolver = $null
+  $reader = [System.Xml.XmlReader]::Create($File.FullName,$settings)
+  $doc = New-Object System.Xml.XmlDocument
+  $doc.XmlResolver = $null
+  try { $doc.Load($reader) } finally { $reader.Dispose() }
+  foreach ($tc in $doc.SelectNodes('//testcase')) {
+    $Total++
+    $bad = $tc.SelectSingleNode('failure|error')
+    if ($null -eq $bad) {
+      if ($null -ne $tc.SelectSingleNode('skipped')) { $Other++ } else { $Passed++ }
+      continue
+    }
+    $projectFrames = @($bad.InnerText -split '\r?\n' | Where-Object {$_ -match '^\s*at\s+com\.example\.'} | Select-Object -First 5)
+    $cause = @($bad.InnerText -split '\r?\n' | Where-Object {$_ -match '^\s*Caused by:'} | Select-Object -First 3)
+    $Details += [pscustomobject]@{
+      Class=$tc.GetAttribute('classname')
+      Test=$tc.GetAttribute('name')
+      Result=$bad.Name
+      ExceptionType=(Clean ($bad.GetAttribute('type')) 300)
+      Message=(Clean ($bad.GetAttribute('message')) 1800)
+      FirstLine=(Clean (($bad.InnerText -split '\r?\n' | Select-Object -First 1) -join '') 1000)
+      ProjectFrames=(Clean ($projectFrames -join ' | ') 1500)
+      Causes=(Clean ($cause -join ' | ') 1500)
+    }
+  }
+}
+$Actual = @($Details | ForEach-Object { "$($_.Class)|$($_.Test)" })
+$Difference = @(Compare-Object ($Expected | Sort-Object) ($Actual | Sort-Object))
+if ($Total -ne 1084 -or $Passed -ne 1039 -or $Details.Count -ne 45 -or $Other -ne 0 -or $Difference.Count -ne 0) {
+  throw "Existing XML does not match the uploaded run (total=$Total passed=$Passed failures=$($Details.Count)). Do not rerun yet; send this message."
+}
+$FixtureStatus = @(foreach ($n in 10..14) {
+  $name = "ACE_V${n}_FIXTURE"
+  $v = [Environment]::GetEnvironmentVariable($name,'Process')
+  [pscustomobject]@{Variable=$name;Defined=![string]::IsNullOrWhiteSpace($v);FilePresent=(![string]::IsNullOrWhiteSpace($v) -and (Test-Path -LiteralPath $v -PathType Leaf))}
+})
+# Local metadata only. Do not open or copy any database. These may be candidate fixtures, not proof.
+$SearchRoots = @('D:\PREPVIA\04_Database_Recovery', (Join-Path $env:USERPROFILE 'Downloads\PREPVIA-Launch-Backups'))
+$Candidates = @(foreach ($root in $SearchRoots) {
+  if (Test-Path -LiteralPath $root -PathType Container) {
+    Get-ChildItem -LiteralPath $root -Recurse -File -ErrorAction SilentlyContinue |
+      Where-Object { $_.Extension -in @('.db','.sqlite','.sqlite3') -and $_.Name -match '(?i)(fixture|synthetic|probe|ace[_-]?v(?:10|11|12|13|14))' } |
+      Select-Object -First 100 |
+      ForEach-Object { [pscustomobject]@{Root=(Split-Path -Leaf $root);RelativePath=$_.FullName.Substring($root.Length).TrimStart('\');Bytes=$_.Length} }
+  }
+})
+$Output = Join-Path $OutputRoot ("PREPVIA-Failure-Diagnostics-"+(Get-Date -Format 'yyyyMMdd-HHmmss')+'-'+[guid]::NewGuid().ToString('N').Substring(0,8)+'.json')
+[ordered]@{Checkpoint='ENG-RESUME-PREFLIGHT.1A';Total=$Total;Passed=$Passed;Failed=$Details.Count;Skipped=$Other;FailureDetails=$Details;FixtureEnvironment=$FixtureStatus;CandidateFixtureMetadata=$Candidates;Notes='Existing JUnit results only; no tests rerun, no source edits, no database bytes copied. Review redacted text before sharing.'} |
+  ConvertTo-Json -Depth 7 | Set-Content -LiteralPath $Output -Encoding UTF8
+Write-Host "Verified run match: $Total results, $Passed pass, $($Details.Count) fail" -ForegroundColor Green
+Write-Host "Diagnostic JSON: $Output" -ForegroundColor Cyan
+Write-Host 'Open the JSON, check for private information and upload ONLY that JSON here. Do not send database files.'
+}

@@ -1,0 +1,3 @@
+# PREPVIA ENG-JEE-SUNDAY.3D.7A — Trusted authority receipt protocol
+HOST PASS / TARGETED NATIVE PENDING. Predecessor 3D.6 accepted 363/363 native.
+Extract this package to a new directory in D:\PREPVIA\02_Engineering_Checkpoints. Run COPY-INTO-POWERSHELL.txt from that directory. The runner verifies all kit artifacts, accepted source seal, predecessor receipt, exact source deltas, fixture hashes and exact isolated native test IDs. Expected 419/419 PASS with zero failures/skips/missing/unexpected/duplicates. Upload only the generated receipt JSON. No production promotion. Read Action-Authority-Receipt-Contract.md for the detailed protocol, limitations and next substage.

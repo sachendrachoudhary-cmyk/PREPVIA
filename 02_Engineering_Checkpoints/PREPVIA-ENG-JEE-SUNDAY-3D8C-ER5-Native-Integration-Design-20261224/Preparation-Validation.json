@@ -1,0 +1,22 @@
+{
+  "PreparationOnly": true,
+  "PythonSyntaxFilesChecked": 2,
+  "IndependentStaticRegenerations": 2,
+  "EvidenceFilesByteIdentical": 10,
+  "ManifestPositiveFixtureCheck": true,
+  "ManifestNegativeFixturesRejected": [
+    "tampered_artifact",
+    "unexpected_extra_file",
+    "wrong_manifest_hash"
+  ],
+  "PriorReferenceKitManifestsChecked": 2,
+  "TrackedSourcesVerifiedBeforeAndAfter": 473,
+  "TrackedSourceDeltas": 0,
+  "NativeTestsPlanned": 41,
+  "NativeTestsImplemented": 0,
+  "FreshAndroidTestsExecuted": 0,
+  "OwnerWindowsVerificationExecuted": false,
+  "OwnerInstalledER4ReceiptLocallyVerified": false,
+  "PowerShellExecutedInPreparation": false,
+  "Limit": "Local static regeneration from accepted reference copies only. Actual owner receipt, PowerShell execution and recursive prior replay require Windows owner verification. No native integration or execution."
+}

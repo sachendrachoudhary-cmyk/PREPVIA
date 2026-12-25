@@ -1,0 +1,8 @@
+Prior 3B2 kit inventory: 61/61 SHA-256 and size matches.
+Accepted 3B2 handover: 8/8 matches.
+Prior kit SHA256: 51eab72b4f6918a9daf3d8f859676706f29f6d8bba0dfe2608b621be7e0cc62b
+Prior receipt SHA256: 69d83b34ec243098bbb48144b859a734d4c3a377d12ea686f4b621f2beec45ee
+All 33 prior delta files remain byte-for-byte identical.
+Five additive files, absent from 403-member baseline manifest.
+38 cumulative deltas = 24 additions + 14 preimage-checked replacements.
+427 expected candidate source members; 403-member owner archive must be verified locally.

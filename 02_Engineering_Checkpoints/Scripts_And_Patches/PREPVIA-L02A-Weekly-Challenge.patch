@@ -1,0 +1,320 @@
+diff --git a/app/src/main/java/com/example/data/repository/SundayExamService.kt b/app/src/main/java/com/example/data/repository/SundayExamService.kt
+index 6347977..9763911 100644
+--- a/app/src/main/java/com/example/data/repository/SundayExamService.kt
++++ b/app/src/main/java/com/example/data/repository/SundayExamService.kt
+@@ -316,7 +316,7 @@ class SundayExamService(
+         }
+ 
+         val examEndTime = exam.scheduledStartTime + (exam.durationSeconds * 1000L)
+-        if (currentTime > examEndTime) {
++        if (currentTime >= examEndTime) {
+             throw IllegalStateException("Sunday Common Exam window has closed. Submissions are no longer accepted.")
+         }
+ 
+@@ -390,6 +390,10 @@ class SundayExamService(
+         val participation = db.sundayExamDao().getParticipationBySessionId(sessionId)
+             ?: throw IllegalArgumentException("No Sunday Exam participation found for session $sessionId")
+ 
++        require(participation.studentId == studentId) { "This Sunday attempt belongs to another learner." }
++        if (participation.status in setOf(StudentExamState.SUBMITTED.name, StudentExamState.AUTO_SUBMITTED.name, StudentExamState.RESULT_PENDING.name, StudentExamState.RESULT_PUBLISHED.name)) {
++            return@withContext participation
++        }
+         val exam = db.sundayExamDao().getExamById(participation.examId)
+             ?: throw IllegalArgumentException("Sunday Exam ${participation.examId} not found.")
+ 
+diff --git a/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt b/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt
+index d4f6dbb..296e306 100644
+--- a/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt
++++ b/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt
+@@ -1869,6 +1869,20 @@ fun getStudentSundayParticipations(
+         return sundayExamService.getOrCreateUpcomingSundayExam(currentTime)
+     }
+ 
++    /** Local development only: never substitute the legacy Biology challenge. */
++    suspend fun getOrPrepareFullNeetSundayExam(
++        currentTime: Long = System.currentTimeMillis()
++    ): com.example.data.model.SundayExamDefinitionEntity {
++        val now = java.time.Instant.ofEpochMilli(currentTime)
++        val date = now.atZone(SundayExamSchedule.INDIA_ZONE).toLocalDate()
++        val schedule = SundayExamSchedule.fullPaper(date, java.time.Duration.ofHours(3))
++        val id = "sunday_neet_full_${schedule.opensAt().toEpochMilli()}"
++        db.sundayExamDao().getExamById(id)?.let { return it }
++        // A paper cannot be created after its official opening. Prepare the next slot instead.
++        val preparationDate = if (now.isBefore(schedule.opensAt())) date else date.plusDays(1)
++        return prepareFullNeetSundayExam(preparationDate, currentTime)
++    }
++
+     /**
+      * Prepare one local full NEET paper for a Sunday development test.
+      * This paper is excluded from the ordinary practice library.
+diff --git a/app/src/main/java/com/example/ui/components/SundayExamComponents.kt b/app/src/main/java/com/example/ui/components/SundayExamComponents.kt
+index fc65f6a..ff41dc9 100644
+--- a/app/src/main/java/com/example/ui/components/SundayExamComponents.kt
++++ b/app/src/main/java/com/example/ui/components/SundayExamComponents.kt
+@@ -29,7 +29,6 @@ import androidx.compose.material.icons.filled.MenuBook
+ import androidx.compose.material.icons.filled.PlayArrow
+ import androidx.compose.material.icons.filled.Star
+ import androidx.compose.material.icons.filled.Warning
+-import kotlinx.coroutines.delay
+ import androidx.compose.material3.Button
+ import androidx.compose.material3.ButtonDefaults
+ import androidx.compose.material3.Card
+@@ -88,9 +87,18 @@ fun SundayExamBannerCard(
+     onViewResult: (examId: String) -> Unit,
+     modifier: Modifier = Modifier
+ ) {
+-    val currentTime = System.currentTimeMillis()
+-    val isExamLive = currentTime in exam.scheduledStartTime..(exam.scheduledStartTime + exam.durationSeconds * 1000L)
+-    val isAfterClose = currentTime > (exam.scheduledStartTime + exam.durationSeconds * 1000L)
++    var currentTime by remember(exam.id) { mutableStateOf(System.currentTimeMillis()) }
++    LaunchedEffect(exam.id) {
++        while (true) {
++            currentTime = System.currentTimeMillis()
++            delay(1000L)
++        }
++    }
++    val closeTime = exam.scheduledStartTime + exam.durationSeconds * 1000L
++    val closeLabel = Instant.ofEpochMilli(closeTime).atZone(ZoneId.of("Asia/Kolkata")).format(DateTimeFormatter.ofPattern("h:mm a"))
++    val resultLabel = Instant.ofEpochMilli(exam.resultReleaseTime).atZone(ZoneId.of("Asia/Kolkata")).format(DateTimeFormatter.ofPattern("h:mm a"))
++    val isExamLive = currentTime in exam.scheduledStartTime until closeTime
++    val isAfterClose = currentTime >= closeTime
+     val isResultReleased = currentTime >= exam.resultReleaseTime
+ 
+     val statusText = when {
+@@ -163,7 +171,7 @@ fun SundayExamBannerCard(
+                             color = MaterialTheme.colorScheme.onSurface
+                         )
+                         Text(
+-                            text = "Weekly Official NEET Biology Mock Test",
++                            text = if (exam.questionCount == 180) "Biology, Chemistry and Physics" else "Weekly NEET Biology Mock Test",
+                             style = MaterialTheme.typography.bodySmall,
+                             fontSize = 11.sp,
+                             color = MaterialTheme.colorScheme.onSurfaceVariant
+@@ -232,7 +240,7 @@ fun SundayExamBannerCard(
+                         )
+                         Text(
+                             text = if (isResultReleased) "Score: ${participation?.score ?: 0}/${participation?.maximumMarks ?: 200} (${participation?.accuracyPct ?: 0.0}% Accuracy)"
+-                            else "Results release at 12:00 PM IST (10 mins after close)",
++                            else "Results release at $resultLabel IST",
+                             style = MaterialTheme.typography.bodySmall,
+                             color = MaterialTheme.colorScheme.onSurfaceVariant
+                         )
+@@ -265,7 +273,7 @@ fun SundayExamBannerCard(
+                             color = Color(0xFF2E7D32)
+                         )
+                         Text(
+-                            text = "Ends strictly at 11:50 AM IST â€¢ Strict timer",
++                            text = "Ends strictly at $closeLabel IST",
+                             style = MaterialTheme.typography.bodySmall,
+                             color = MaterialTheme.colorScheme.onSurfaceVariant
+                         )
+@@ -281,7 +289,7 @@ fun SundayExamBannerCard(
+                     ) {
+                         Icon(Icons.Default.PlayArrow, contentDescription = null, modifier = Modifier.size(18.dp))
+                         Spacer(modifier = Modifier.width(6.dp))
+-                        Text("Start Sunday Exam", fontWeight = FontWeight.Bold)
++                        Text(if (participation?.status == StudentExamState.STARTED.name) "Resume Sunday Exam" else "Start Sunday Exam", fontWeight = FontWeight.Bold)
+                     }
+                 }
+             } else if (isAfterClose) {
+@@ -298,7 +306,7 @@ fun SundayExamBannerCard(
+                             color = Color(0xFFE65100)
+                         )
+                         Text(
+-                            text = "Official results release at 12:00 PM IST",
++                            text = "Official results release at $resultLabel IST",
+                             style = MaterialTheme.typography.bodySmall,
+                             color = MaterialTheme.colorScheme.onSurfaceVariant
+                         )
+@@ -375,7 +383,7 @@ fun SundayExamSection(
+         }
+ 
+         // 2. Competition & Cohort Summary Card
+-        val examsWithParticipants = allExams.filter { it.totalParticipants > 0 }
++        val examsWithParticipants = allExams.filter { it.totalParticipants > 0 && it.resultReleaseTime <= System.currentTimeMillis() && it.questionCount == 180 }
+         if (examsWithParticipants.isNotEmpty()) {
+             Card(
+                 modifier = Modifier.fillMaxWidth(),
+@@ -395,12 +403,12 @@ fun SundayExamSection(
+                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                         Text("AVG SCORE", style = MaterialTheme.typography.labelSmall, fontSize = 10.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                         val avg = examsWithParticipants.map { it.averageScore }.average()
+-                        Text("${if (avg.isNaN()) 0 else avg.toInt()} / 200", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
++                        Text("${if (avg.isNaN()) 0 else avg.toInt()} / 720", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
+                     }
+                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                         Text("TOP SCORE", style = MaterialTheme.typography.labelSmall, fontSize = 10.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                         val top = examsWithParticipants.maxOfOrNull { it.topScore } ?: 0
+-                        Text("$top / 200", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
++                        Text("$top / 720", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
+                     }
+                 }
+             }
+@@ -436,7 +444,7 @@ fun SundayExamSection(
+                         fontWeight = FontWeight.Bold
+                     )
+                     Text(
+-                        text = "Join every Sunday at 11:00 AM IST to benchmark your NEET Biology rank against peers.",
++                        text = "Join every Sunday at 11:00 AM IST to practice a full NEET paper.",
+                         style = MaterialTheme.typography.bodySmall,
+                         color = MaterialTheme.colorScheme.onSurfaceVariant,
+                         fontSize = 12.sp
+@@ -445,7 +453,7 @@ fun SundayExamSection(
+             }
+         } else {
+             val examMap = allExams.associateBy { it.id }
+-            pastParticipations.forEach { part ->
++            pastParticipations.filter { part -> examMap[part.examId]?.resultReleaseTime?.let { it <= System.currentTimeMillis() } == true }.forEach { part ->
+                 val exam = examMap[part.examId]
+                 Card(
+                     modifier = Modifier.fillMaxWidth(),
+@@ -673,11 +681,11 @@ fun SundayExamResultView(
+                         }
+                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                             Text("AVG COHORT", style = MaterialTheme.typography.labelSmall, fontSize = 10.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+-                            Text("${exam.averageScore.toInt()} / 200", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
++                            Text("${exam.averageScore.toInt()} / 720", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold)
+                         }
+                         Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                             Text("TOP SCORE", style = MaterialTheme.typography.labelSmall, fontSize = 10.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+-                            Text("${exam.topScore} / 200", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
++                            Text("${exam.topScore} / 720", style = MaterialTheme.typography.titleSmall, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.primary)
+                         }
+                     }
+                 }
+@@ -987,7 +995,7 @@ fun SundayExamPendingResultScreen(
+         Spacer(modifier = Modifier.height(8.dp))
+ 
+         Text(
+-            text = "Official competition ranks, percentiles, and chapter diagnostics are processed and published 10 minutes after exam close (12:00 PM IST).",
++            text = "Scores and explanations are withheld until ${Instant.ofEpochMilli(exam.resultReleaseTime).atZone(ZoneId.of("Asia/Kolkata")).format(DateTimeFormatter.ofPattern("h:mm a"))} IST.",
+             style = MaterialTheme.typography.bodyMedium,
+             color = MaterialTheme.colorScheme.onSurfaceVariant,
+             textAlign = androidx.compose.ui.text.style.TextAlign.Center
+diff --git a/app/src/main/java/com/example/ui/viewmodel/TeachingEngineViewModel.kt b/app/src/main/java/com/example/ui/viewmodel/TeachingEngineViewModel.kt
+index 429ee62..ccf1e00 100644
+--- a/app/src/main/java/com/example/ui/viewmodel/TeachingEngineViewModel.kt
++++ b/app/src/main/java/com/example/ui/viewmodel/TeachingEngineViewModel.kt
+@@ -647,15 +647,6 @@ class TeachingEngineViewModel(application: Application) : AndroidViewModel(appli
+         // Phase 2C AI Teacher observers are collected in the learner-scoped group above.
+ 
+         // Phase 3E Sunday Common NEET Biology Exam Observers
+-        viewModelScope.launch {
+-            repository.activeOrUpcomingSundayExam.collectLatest { exam ->
+-                _uiState.value = _uiState.value.copy(activeSundayExam = exam)
+-                if (exam != null) {
+-                    refreshSundayExamParticipation(exam.id)
+-                }
+-            }
+-        }
+-
+         viewModelScope.launch {
+             repository.allSundayExams.collectLatest { exams ->
+                 _uiState.value = _uiState.value.copy(allSundayExams = exams)
+@@ -2156,6 +2147,10 @@ class TeachingEngineViewModel(application: Application) : AndroidViewModel(appli
+     fun submitAssessment(isAutoSubmit: Boolean = false) {
+         val currentSession = _uiState.value.activeAssessmentSession ?: return
+         if (currentSession.isSubmitting || currentSession.isFinished) return
++        if (_uiState.value.activeSundayParticipation?.sessionId == currentSession.session.id) {
++            submitSundayExam(isAutoSubmit)
++            return
++        }
+ 
+         viewModelScope.launch {
+             try {
+@@ -2215,6 +2210,17 @@ class TeachingEngineViewModel(application: Application) : AndroidViewModel(appli
+                     )
+                     return@launch
+                 }
++                val sundayParticipation = db.sundayExamDao().getParticipationBySessionId(sessionId)
++                if (sundayParticipation != null) {
++                    val sundayExam = db.sundayExamDao().getExamById(sundayParticipation.examId)
++                    if (sundayExam == null || System.currentTimeMillis() < sundayExam.resultReleaseTime) {
++                        _uiState.value = _uiState.value.copy(toastMessage = "Sunday results are not available yet.")
++                        return@launch
++                    }
++                    // The existing generic review launcher starts another attempt; do not use it here.
++                    loadSundayExamResult(sundayParticipation.examId)
++                    return@launch
++                }
+                 val sessionState = repository.startAssessment(session.assessmentId, learnerId)
+                 _uiState.value = _uiState.value.copy(
+                     activeAssessmentSession = sessionState,
+@@ -2242,6 +2248,7 @@ class TeachingEngineViewModel(application: Application) : AndroidViewModel(appli
+ 
+     fun setTestLibraryTab(tab: Int) {
+         _uiState.value = _uiState.value.copy(testLibraryTab = tab)
++        if (tab == 0 && _uiState.value.learnerProfile.targetExam.startsWith("NEET")) refreshSundayExamState()
+     }
+ 
+     fun setSolutionReviewFilter(filter: String) {
+@@ -2561,11 +2568,11 @@ class TeachingEngineViewModel(application: Application) : AndroidViewModel(appli
+     fun refreshSundayExamState() {
+         viewModelScope.launch {
+             try {
+-                val exam = repository.getOrCreateUpcomingSundayExam()
++                val exam = repository.getOrPrepareFullNeetSundayExam()
+                 _uiState.value = _uiState.value.copy(activeSundayExam = exam)
+                 refreshSundayExamParticipation(exam.id)
+             } catch (e: Exception) {
+-                // Log or retain state
++                _uiState.value = _uiState.value.copy(activeSundayExam = null, activeSundayParticipation = null, toastMessage = e.message ?: "Sunday paper unavailable")
+             }
+         }
+     }
+@@ -2575,6 +2582,7 @@ class TeachingEngineViewModel(application: Application) : AndroidViewModel(appli
+             try {
+                 val learnerId = authenticatedLearnerId() ?: return@launch
+                 val part = db.sundayExamDao().getParticipation(examId, learnerId)
++                if (authenticatedLearnerId() != learnerId || _uiState.value.activeSundayExam?.id != examId) return@launch
+                 _uiState.value = _uiState.value.copy(activeSundayParticipation = part)
+                 if (part != null && (part.status == com.example.data.model.StudentExamState.SUBMITTED.name ||
+                             part.status == com.example.data.model.StudentExamState.AUTO_SUBMITTED.name ||
+@@ -2599,12 +2607,16 @@ class TeachingEngineViewModel(application: Application) : AndroidViewModel(appli
+                     )
+                     return@launch
+                 }
++                require(_uiState.value.learnerProfile.targetExam.startsWith("NEET")) { "This paper is for NEET learners." }
+                 val sessionState = repository.startSundayExam(examId, learnerId)
+                 val participation = db.sundayExamDao().getParticipation(examId, learnerId)
++                if (authenticatedLearnerId() != learnerId) return@launch
+ 
+                 _uiState.value = _uiState.value.copy(
+                     activeAssessmentSession = sessionState,
+                     activeSundayParticipation = participation,
++                    sundayExamStudentResult = null,
++                    assessmentReviewMode = false,
+                     isSundayExamLaunching = false,
+                     studentTab = 6
+                 )
+@@ -2639,17 +2651,12 @@ class TeachingEngineViewModel(application: Application) : AndroidViewModel(appli
+                     studentId = learnerId,
+                     isAutoSubmit = isAutoSubmit
+                 )
+-                val evalResult = repository.submitAssessment(currentSession.session.id, isAutoSubmit)
+-
++                if (authenticatedLearnerId() != learnerId) return@launch
+                 _uiState.value = _uiState.value.copy(
+                     activeSundayParticipation = participation,
+-                    activeAssessmentSession = currentSession.copy(
+-                        session = evalResult.session,
+-                        result = evalResult.result,
+-                        reviewItems = evalResult.reviewItems,
+-                        isSubmitting = false,
+-                        isFinished = true
+-                    ),
++                    activeAssessmentSession = null,
++                    assessmentReviewMode = false,
++                    activeMixedBreakdown = null,
+                     toastMessage = if (isAutoSubmit) "Time is up! Sunday Exam auto-submitted." else "Sunday Exam submitted successfully!"
+                 )
+ 
+@@ -2670,7 +2677,7 @@ class TeachingEngineViewModel(application: Application) : AndroidViewModel(appli
+             try {
+                 val learnerId = authenticatedLearnerId() ?: return@launch
+                 val result = repository.getSundayExamResult(examId, learnerId)
+-                _uiState.value = _uiState.value.copy(sundayExamStudentResult = result)
++                if (authenticatedLearnerId() == learnerId) _uiState.value = _uiState.value.copy(sundayExamStudentResult = result)
+             } catch (e: Exception) {
+                 // Ignore
+             }

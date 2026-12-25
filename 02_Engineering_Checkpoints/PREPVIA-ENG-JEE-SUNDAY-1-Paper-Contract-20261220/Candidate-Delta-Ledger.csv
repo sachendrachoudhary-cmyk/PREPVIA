@@ -1,0 +1,4 @@
+Path,RequiredPreimage,CandidateSHA256,Bytes
+app/src/main/java/com/example/data/repository/JeeSundayPaperContract.java,ABSENT,81b9adda663a63e44cdec222fa4f5a88e5a29661e35f57b63d5c21afffa8ee4f,10228
+app/src/test/java/com/example/data/repository/JeeSundayPaperContractChecks.java,ABSENT,5df8faa4e1d9df7062020aa42fec7b199a289edaf403b4d12125ad6dd721d734,9518
+app/src/test/java/com/example/data/repository/JeeSundayPaperContractTest.java,ABSENT,ead765b2568f762d7fbd63bbfe0be54bd6081d19a4663206a0aa730752ed71b6,2116

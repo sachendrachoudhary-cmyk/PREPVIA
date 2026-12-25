@@ -1,0 +1,72 @@
+# PREPVIA — PART 19 RESUME
+## EXACT NEXT CHECKPOINT
+**ENG-JEE-SUNDAY.3D.8C.6D — Consolidated Academic Corrections and Provenance Disposition.**
+
+Owner/CTO Sachendra Choudhary formally accepted ENG-JEE-SUNDAY.3D.8C.6C.7 on 22 December 2026 with the explicit instruction:
+"I formally accept ENG-JEE-SUNDAY.3D.8C.6C.7 as a verified academic review checkpoint. Prepare the comprehensive accepted handover package and detailed continuation prompt for PREPVIA – Part 19 under ULTRA DEV AI 2.0."
+
+This acceptance concerns completion of AI-assisted item-level review, not independent teacher approval, intellectual-property clearance, eligibility, release, publication, comprehensive regression or production promotion. The original receipts retain their pending-acceptance status text because they are immutable evidence. The separate CTO acceptance record is the subsequent authority.
+
+## Operating roles and protocol
+Continue ULTRA DEV AI 2.0 in all previously assigned product, academic, system architecture, Android/Kotlin/Room, assessment engine, engineering, integration, test/QA, security/privacy, release management and continuity roles. Official root D:\PREPVIA; checkpoints D:\PREPVIA\02_Engineering_Checkpoints. Do not substitute the obsolete recovery-backup workspace as the canonical active source. Preserve historical accepted work and architecture; use fresh isolated candidates for authorized new engineering. Owner executes PowerShell 7 commands (pwsh -NoLogo -NoProfile -File), verify hashes before execution, and records exit codes and SHA-256 receipts. Use verify-only then separate fresh owner-install checkpoint, no overwriting, no global execution-policy changes, no hidden test skips. Do not assume permission to write outside the allowed workspace. If direct writing is unavailable, provide an owner's manual command sequence. Follow Chat Continuity and Handover Protocol, warn before practical context loss, preserve cumulative evidence, exact next action and comprehensive handover; no invented context percentages.
+
+## Authority chain
+Read EVERYTHING in this handover: the immutable nested accepted 6A ZIP, its prior accepted 3D.7C handover, nested sealed R1, source-only seal, manifests, engineering receipts, synthetic fixtures, assessment recovery and exact corpus; additionally all eight review registers, draft sets, provenance ledgers, references, verifiers, artifact manifests and owner receipts under Review-Checkpoints. The 6A ZIP is preserved byte-for-byte at Prior-Authority/PREPVIA-ENG-JEE-SUNDAY-3D8C6A-Accepted-Handover-20261221-191330-7227637a.zip (SHA256 57E1261E3B01430A875994126DF76963D4375102C5B7CD0506FDCDB2E293B2D1). Its PART18-RESUME.md remains historical authority for prior engineering. Its old next step is superseded by this Part 19 resume. Do not repeat already accepted tests or item-level reviews.
+
+Owner checkpoints and receipt hashes (SHA-256):
+- 6A: ENG-JEE-SUNDAY-3D8C6A-20261221-190359-a645d326 / 8AD3DA4285BFBD4F12A355E01D013403D62FBEBF5BA4FF7A7D53F4B85730BA79
+- 6B: ENG-JEE-SUNDAY-3D8C6B-20261222-112803-4b879169 / 42001ECD53A7C511E230D1343B9A5315FAB366B8783CF367828C763A145E40F9
+- 6C1: ENG-JEE-SUNDAY-3D8C6C1-20261222-115859-671d80aa / A61AD29306BBA6ECD6E0BEB0EE8154C42487B78BE5CA07D899366E7366785042
+- 6C2: ENG-JEE-SUNDAY-3D8C6C2-20261222-121257-160b8b7d / 2834E1127CDF7F16737DE0A49D5CB8C5EFF2D03F316E750603E09506AE5C4E28
+- 6C3: ENG-JEE-SUNDAY-3D8C6C3-20261222-150519-b005a086 / E8688CFD2ADCE8D7ABB35FCD0AC6F1A76046B3384D08B6D8DD6F7D589AB5D05D
+- 6C4: ENG-JEE-SUNDAY-3D8C6C4-20261222-152542-33f0a328 / 9F11E27BB0FCD4CA3B804DCD655011EE780BAF652BEA38CEA64F4EF4E7D34DFF
+- 6C5: ENG-JEE-SUNDAY-3D8C6C5-20261222-165410-cdde0b85 / D12D058FA26BB0DD97727257E806E8C61731BC4592532458EFAB888C33020606
+- 6C6: ENG-JEE-SUNDAY-3D8C6C6-20261222-170839-1a535080 / 4B127489C4E433D63F682D82AAF859E1264C5BD40FF506A11238DB0A4C48DFD6
+- 6C7: ENG-JEE-SUNDAY-3D8C6C7-20261222-172638-0162ba44 / 6AA511FA03F620020147D4D43024C2E334013CF1F0B301A3730DE0EBB96A3F0B.
+  Artifact manifest SHA 6AA74AA937BFCACAE0D42CE0F274725835E5C7AAC63B93616A2719E1F2B3368F; review register F48A0A0B63750BCBA2728091437EF6CB7E79D26BD56DCBFC3FD1CA27A9B54CDA; drafts E01BBDC763ED2B6DA734FA119538B4520C9CF34FD6367CFE8BDFF404116632EB. Owner verify and install exit codes 0. Receipt independently read from official path, hash exact.
+- Exact original corpus SHA 35C22E4A9A75343AF057E5E7145588BDECF5A741C07343DCFE93E9819212340E. Official authority: D:\PREPVIA\02_Engineering_Checkpoints\PREPVIA-3D8C6A-Handover-20261221-191330-7227637a\ENG-JEE-SUNDAY-3D8C6A-20261221-190359-a645d326\Exact-251-Question-Academic-Review-Corpus.json and the control ledger in same directory. Refined 31-definitions recovery authority under sibling ENG-JEE-SUNDAY-3D8C5-20261221-185326-c68329b5.
+
+## Accepted status
+| Review | Exact items | No change | Revise | Replace |
+|---|---:|---:|---:|---:|
+| 6B Chemistry | 56 | 24 | 26 | 6 |
+| 6C1 Biology | 29 | 5 | 19 | 5 |
+| 6C2 Biology | 25 | 7 | 15 | 3 |
+| 6C3 Biology | 24 | 7 | 16 | 1 |
+| 6C4 Biology | 28 | 7 | 14 | 7 |
+| 6C5 Biology | 27 | 10 | 10 | 7 |
+| 6C6 Biology | 28 | 12 | 10 | 6 |
+| 6C7 Biology | 34 | 13 | 17 | 4 |
+| Total | 251 | 85 | 127 | 39 |
+
+195/195 Biology; 56/56 Chemistry; 251/251 exact corpus IDs. 166 changed draft fingerprints. 150 historical recorded PYQ claims, 101 no recorded claim. No actual rights/teacher/release approvals and no question activation. Provenance categories differ across review generations: preserve exact historical labels and map explicitly in 6D, not silent reclassification. A replacement draft uses a new proposed ID and replaces an original; NOT additional capacity. No source/candidate/test/device modifications during academic review. Preserve 3D.8C.7 capacity as separate stage; no additional capacity credit yet.
+
+3D.7C accepted 503/503 targeted native, 444/444 cumulative host, 403 source seal members, 84 accepted engineering deltas (70 additions and 14 replacements), 473 tracked candidate files. Candidate Room 17 versus production Room 15. 3D.8A original comprehensive inventory 1602 (1108 historical +503 targeted −9 overlap), five synthetic migration fixtures. 3D.8B 1598/1602, two new development gateway configuration failures investigated in 3D.8C.1. Development-only property -PPREPVIA_GATEWAY_DEVELOPMENT_URL=http://10.0.2.2:8080/v1/ai, staging/production blank, no actual backend/credential setup. 3D.8C.2 1600/1602 with zero new failures, no comprehensive regression acceptance. Exact historical holds:
+- com.example.Phase4AChemistryContentAuditTest::test09_chemistry_assessment_core_integration_audit
+- com.example.Phase6A5ProductionAISecurityValidationTest::test14_existingAssessmentEngineUntouched
+Chemistry historical expectation includes 18 published definitions, current route excludes States of Matter; Biology requires published assessments. Do not publish merely to satisfy tests, reduce prescribed question counts, change assertions, hide skips or waive failures. Seed implementation early return if any assessment exists, legacy chapter IDs and historical question-count reduction require controlled contract review before integration. 3D.8C.4B temporary native in-memory probe: 31 audited definitions, 883 candidate rows, 251 unique questions, 473 sources unchanged; not a permanent delta. 3D.8C.5 771 scope-adjusted rows, 17 technically sufficient (not release-approved), 14 held. Pristine isolated candidate path D:\PREPVIA\02_Engineering_Checkpoints\ENG-JEE-SUNDAY-3D8A-20261221-171627-bcdee014\Candidate.
+
+## Capacity and scope still open (Option A)
+Owner explicitly approved preserving requested in-scope assessment counts and developing genuine originals. Minimum recorded technical shortfall 91 BEFORE review (zero new capacity credited), not final number.
+Biology chapter deficits: anatomy 10, biomolecules 10, breathing 10, cell cycle 10, excretion 10, human health 6, microbes 10, plant kingdom 10, reproductive health 10 = 86. Chemistry Batch 2 Grand 20 eligible for 25 requested = 5. Grand Bio 45 requested, 30/32 chapter coverage; chap_neural and chap_biodiversity absent; extra capacity may be required. Personalized mode and PYQ sprint held. States of Matter route excluded pending applicable syllabus. Official NEET 2026 basis provisional for 2027; verify authoritative 2027 publication when available before changing eligibility. Original counts must be preserved, not reduced.
+Prior proposed concept remaps (not authorized): q_hh_pyq_graft_rejection_neet2019 c_antibody_structure_types -> c_innate_acquired_immunity; q_micro_pyq_1 c_microbes_household_products -> c_microbes_industrial_bioactive; q_trans_3 c_protein_synthesis -> c_transcription_prokaryote_eukaryote. Explicit later-tranche syllabus-boundary IDs: q_b2_sickle_1, q_hh_pyq_graft_rejection_neet2019, q_lw_aid_1, q_morph_fam_1, q_pg_photo_1, q_pg_plas_1, q_plant_king_5, q_enz_1, q_so_cock_1. Inspect all earlier review registers for further scope/mapping or duplicate findings; these nine named IDs do not exhaust every earlier item-level issue. No eligibility changes authorized. Preserve differences between objective duplicates, actual content duplicates and mapping changes. Tranche 7 flagged q_photo_1 vs q_b1_zs_1, q_repro_2 inaccurate statutory premise, q_repro_3 broad STI claim, q_srp_pyq_double_fert_neet2019 ambiguity; proposed replacements already drafted.
+
+## 6D — next deliverable and acceptance criteria
+Begin from immutable exact corpus and accepted 6B + 6C1–7 evidence. Do not re-review all 251. Create a new independently verifiable consolidated correction/provenance register keyed by original QuestionID and original runtime SHA:
+1. Normalize disposition labels (Chemistry REVISE_DRAFT/REPLACE_DRAFT vs Biology REVISION_DRAFT/REPLACEMENT_DRAFT); preserve original field and source checkpoint/receipt. Exact 251 original IDs, each represented once, 85 unchanged/127 revisions/39 replacements unless an explicit documented reconciliation changes a proposed disposition after review. No silent changes.
+2. Reconcile all 166 draft original/proposed IDs, changed fingerprints, answer keys, explanations, concepts and exact options. Track proposed remaps, replacement ID collision checks, exact duplicate and semantic learning-objective findings; flag non-unique or unresolved drafts for disposition. Every new revision must preserve an auditable chain.
+3. Preserve 150 historical claims and 101 without historical claim; map raw provenance labels to carefully documented normalized buckets, distinguish exact officially authenticated item/key/locator, related/nonexact, secondary conflict, unconfirmed claim, origin unknown, rights pending. No unverified attribution or inferred rights grant. Explicitly remove unauthorized PYQ branding only in proposed drafts; preserve historical attribution and evidence. Do not count an item as rights-cleared solely because it is AI-reviewed, paraphrased or original-looking.
+4. Separate academic/scientific disposition, independent-teacher review, provenance, rights, syllabus eligibility, duplicate integrity, runtime integration and assessment release. Use actual evidence and identify owner decisions needed. Official 2026 provisional 2027 syllabus, not assumed final.
+5. Produce consolidated JSON/CSV register, canonical proposed draft index with stable original and proposed fingerprints, replacement/remap/duplicate/boundary exception ledger, provenance disposition and rights hold ledger, 31-definition assessment impact and technical shortfall re-evaluation without automatic capacity credit. Include reviewer/action trail, source receipt hashes, reference evidence and reproducible manifest plus verify-only PowerShell script and fresh owner checkpoint procedure.
+6. Present verified facts, limitations and unresolved exceptions, then request formal CTO acceptance. No runtime writes, activation, test modification, release or production promotion. Do not advance to 3D.8C.7 before 6D acceptance and authorized capacity-development scope.
+
+## Subsequent roadmap (proposed checkpoint subdivisions allowed)
+- 3D.8C.7: genuine original question development/capacity recovery after 6D. Minimum 91 plus any evidenced additional grand coverage/rights/replacement shortages. Develop syllabus-aligned original unique questions, independent solution/distractor checks, provenance/rights documentation, original fingerprint and exact assessment eligibility evidence. Recompute capacity only after explicit verification; no reuse inflation/duplicate credit.
+- 3D.8C.8: controlled assessment integration, eligibility, migration, regression and security on fresh isolated candidate; no assessment activation merely for historical tests.
+- 3D.8C.9: comprehensive regression and explicit resolution of two historical holds, inventory integrity, no hidden/unexplained skips.
+- 3D.8D: controlled DEV APK build, preflight, separate physical Motorola Edge 60 Pro authorization and verification; no device writes or data clearing without individual gate.
+- Other established backlog: ten-set practice reattempt rotation, Weekly Test UI top-right metric redesign, launch academic and security gates. PREPVIA AI Content Factory 2.0 deferred until after current upload/launch.
+- DEV Android app com.aistudio.neetteachingengine.kpvztx.dev (label PREPVIA DEV); earlier versionName 1.1.0-dev, versionCode 2, minSdk24 target/compile36; verify actual candidate metadata from sealed sources when required, historical values not new build proof. Earlier Firebase/Google Sign-In DEV validation does not authorize a new production backend/signing or promotion.
+
+## Non-negotiable restrictions
+No modification of accepted seals or receipts. No real credentials, secrets, production services or user data. Use synthetic fixtures only. No Gradle rerun of accepted work; new test gate only when appropriate. No APK build/device write/uninstall/clear, production signing, upload or promotion. No assessment activation or publication authorization. No independent teacher approval, provenance, rights or release claims without substantiation. The owner acceptance of 6C.7 is not an academic release or comprehensive regression acceptance. Maintain official working folder, checkpoint segregation and cumulative evidence. Next action exactly 6D; no bypassing of holds.

@@ -1,0 +1,19 @@
+# JEE Sunday typed score evidence — 3C1
+Version 1. Isolated source candidate; not an academic or release authorization.
+
+## Marking and completeness
+- Frozen Main policy: 75 questions, 300 maximum, +4/−1/0; exact stored integer and choice values, no lookup of mutable keys. Score can be negative.
+- Frozen Advanced explicit section rules, including correct-subset credit when enabled, wrong-option penalty, and inclusive numeric bounds. Synthetic policy does not imply the official 2027 Advanced pattern. Missing or explicitly blank answers earn zero; answered wrong at zero penalty is still incorrect. All questions counted, ordered as frozen; subject totals are derived and checked against the frozen maximum. Distinct outcomes: FULL, PARTIAL, INCORRECT, UNANSWERED.
+- Only explicitly finalized SUBMITTED or AUTO_SUBMITTED attempt is evaluated; verifies paper/assessment/student binding, start, expiry, action and submit timestamps, exact expected digest and every response's session and allowed write time, canonical type/value, uniqueness and membership. Read-only adapter additionally re-restores frozen bytes against caller-supplied hash and slot, verifies unpublished V2 definition/metadata, and rejects legacy overlap. It does not close or create sessions.
+- Combined Advanced aggregate needs both finalized papers, valid same-date pair and shared syllabus, same learner, distinct sessions, respective frozen digests. No score estimate for incomplete pair, no ranks or percentile. Aggregate is not a live result.
+
+## Canonical digests
+All numeric encodings are big-endian Java DataOutputStream int (32-bit), long (64-bit), boolean (one byte). Strings are exact strictly encodable UTF-8, prefixed with nonnegative byte length int. SHA-256 lowercase hexadecimal. Domain strings separate formats.
+1. Submission evidence: domain PREPVIA-JEE-SUBMISSION-V1, paper SHA, slot ID, assessment ID, session ID, student ID, status, startedAt/expiresAt/lastActionAt/submittedAt (epoch millis), question count. Per question in frozen order: question ID, stored-response-present boolean, if present its exact canonical type/value and updatedAt. Missing row and explicit blank yield same marks but distinct evidence digests. No evaluation-clock value (repeated deterministic scoring).
+2. Score evidence: domain PREPVIA-JEE-SCORE-V1, submission SHA, item count, per frozen item ID, subject enum, section index, marks, maximum, outcome enum. Totals derived from immutable item evidence.
+3. Combined evidence: domain PREPVIA-JEE-ADVANCED-COMBINED-V1, first and second result SHA in paper-number order. Totals derived from both.
+
+These are consistency digests, not signatures. No raw private learner or question data are exported from the verification runner. The engine is internal-use by contract; Java visibility is required for the cross-package Kotlin adapter, not an access-control guarantee. No app caller has been wired. Adapter uses a read transaction and refuses already-published definitions; it is staging-only. Never ship answer keys to real learners or use device-local authority/digests as tamper protection. Production scorer, authorization, key custody, result release, aggregate eligibility, storage/idempotent conflict policy and signed server evidence remain necessary. No schema migration, persistent result record or release UI in this tranche, by design.
+
+## Tests
+21 host-executed Java scorer checks: full Main, negative/blank/numeric, inclusive bounds, Advanced partial and mixed penalties, same-score differing evidence, immutable result, ordering, ownership, clock and tampering, valid/invalid Advance aggregation. 105 earlier host checks rerun; cumulative 126/126. Six added Room/Robolectric tests for read-only preview, open state, owner/route/clock/hash rejection, stored corruption, published definition/metadata rejection, and two-paper finalization. Those require owner Windows Gradle execution.

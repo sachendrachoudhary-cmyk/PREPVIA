@@ -1,0 +1,29 @@
+{
+  "SchemaPurpose": "Blank owner/reviewer intake only; does not grant approval. Do not populate by assumption. Origin, rights, independent academic and engineering decisions separate.",
+  "Required": [
+    "EvidenceID",
+    "FingerprintSHA256",
+    "LogicalQuestionID",
+    "ReviewerRole",
+    "ReviewerIdentity",
+    "DecisionDate",
+    "Decision",
+    "EvidenceArtifactSHA256",
+    "EvidenceLocator",
+    "Reason",
+    "ApplicableExamSessionLanguageAndCodeIfPYQ",
+    "RightsBasisAndPermittedUse",
+    "RightsExpiryIfApplicable",
+    "IndependentAcademicDecisionArtifactIfApplicable"
+  ],
+  "Defaults": {
+    "OriginDecision": null,
+    "RightsDecision": null,
+    "IndependentTeacherDecision": null,
+    "AcademicReleaseDecision": null,
+    "SelectionAuthorized": false,
+    "EligibilityAuthorized": false,
+    "CapacityCredit": 0
+  },
+  "VersionRule": "A correction or replacement is never an additional unique slot; exact PYQ attribution and rights do not transfer."
+}

@@ -1,0 +1,10 @@
+Gate,Status,Evidence,Required
+ENG-FULL,1Q-VERIFIED-WITH-HOLDS,"1Q 1104/1106, 2 held failures, v14 migration passed",Recheck full suite after 1R candidate if accepted
+ENG-SEAL,VERIFIED-LOCAL-RECEIPT,1O 403 archive members verified; all three integrity arrays empty,Retain source-only archive locally; not a full backup
+ACAD-ASMT,BLOCKED,31 held definitions; 18 chemistry/13 biology; two failing IDs,"Reconcile exact chapter IDs, approved question inventory and exact allocations; no activation until approved"
+ACAD-PYQ,BLOCKED,Frozen contract passes; 32 raw physics mapping rows over 16 IDs,"Verify source paper, answer key, exact item and rights; review conflicting/duplicate claims without deletion"
+ENG-PROVENANCE,1P-VERIFIED-1R-CANDIDATE-PENDING,Legacy review guard verified in 1Q; remaining unverified presentation terminology,1R exact red-green; full suite and physical UI check; broader raw uses remain open
+ACAD-SCHOLAR,WAITING-REVIEW-OUTPUTS,No new independent approval recorded in engineering ledger,"Intake expert evidence by exact item ID and revision hash; adjudicate, fix draft, re-review; no production import"
+ENG-PROMOTE,NOT-AUTHORIZED,Conditional regression only; 23 tracked candidate deltas plus five probes,"Review delta and recovery plan, all applicable gates and explicit promotion authorization before active change"
+DEV-RELEASE,PENDING,No new APK or device acceptance for current candidate,Controlled DEV build/signature and phone validation only after approval; no public distribution
+PUBLIC-RELEASE,BLOCKED,All above gates unresolved,Full release audit and owner authorization

@@ -1,0 +1,2930 @@
+[
+  {
+    "QuestionID": "q_b2_hardy_1",
+    "ChapterID": "chap_evolution",
+    "ConceptID": "c_hardy_weinberg_equilibrium",
+    "QuestionType": "mcq",
+    "SourceLocation": "Batch2ExpansionContents.kt:919",
+    "OriginalHistoricalReviewSHA256": "d0049a5e53e7924eb2b2b7d266c1f3abd512416f878003dfa969e1b2b174d230",
+    "OriginalRuntimeFingerprintSHA256": "dbc4c2f1761f357ab1abeca139e75c1b3cbbbee3277d13340fdfce577930a0a9",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "In a population in Hardy-Weinberg equilibrium, the frequency of an autosomal recessive trait (aa) is 4% (0.04). What is the percentage of heterozygous carriers (Aa) in this population?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "32%",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "16%",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "48%",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "64%",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "q^2 = 0.04 => q = sqrt(0.04) = 0.2. Since p + q = 1, p = 1 - 0.2 = 0.8. Heterozygous carrier frequency 2pq = 2 * (0.8) * (0.2) = 0.32 = 32%.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "For aa at equilibrium, q²=0.04 so q=0.20 and p=0.80, hence 2pq=0.32 (32%). Genotype frequencies 0.64+0.32+0.04=1.",
+    "DistractorAssessment": "16% is not 2pq; 48% incorrectly combines terms; 64% is AA frequency.",
+    "ExplanationFinding": "Correct independent calculation and percentage conversion; equilibrium assumptions are explicit.",
+    "NEET2026UnitAndScope": "Unit 7 Genetics and Evolution — Hardy-Weinberg equilibrium",
+    "DifficultyAssessment": "Medium-hard algebra with square root and heterozygote probability.",
+    "DuplicationAssessment": "Distinct from Mendelian family crosses; population equilibrium not offspring probability.",
+    "RevisionRationale": "No content correction; hold false specific paper locator separately.",
+    "ReferenceIDs": "SYL; EVOL",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2023"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET 2023 Question Paper Code G2 Q162"
+      },
+      {
+        "Field": "Source location",
+        "Value": "Batch2ExpansionData.kt:335"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_CONFLICT_SECONDARY",
+    "ProvenanceEvidence": "Secondary code G2 2023 Q162 is about female reproductive cycles, not this population problem. Specific locator conflicts; other origin not determined.",
+    "ProvenanceReference": "https://infinitylearn.com/surge/wp-content/uploads/securepdfs/2023/05/NEET-2023-QP-Key-and-Solutions-G2_infinitylearn-by-sri-chaitanya.pdf#page=41",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_b2_homol_1",
+    "ChapterID": "chap_evolution",
+    "ConceptID": "c_homology_analogy_adaptive_radiation",
+    "QuestionType": "mcq",
+    "SourceLocation": "Batch2ExpansionContents.kt:904",
+    "OriginalHistoricalReviewSHA256": "e23413fec0b6c3aa06a3ebb7fcbe601f78582314a477afb3b58e2f7f54bf5ee8",
+    "OriginalRuntimeFingerprintSHA256": "3665a57ef207343707a8a397dc7aa86259e4b3e057e17f9096fe638870449462",
+    "ProposedFingerprintSHA256": "bee3050c627c14702993eca650b1f1f3cdf84f60fd1ff3738c926089c1bf1187",
+    "OriginalPrompt": "Which of the following pairs of plant structures represents an example of homology resulting from divergent evolution?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Sweet potato and Potato",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Thorns of Bougainvillea and Tendrils of Cucurbita",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Eyes of Octopus and Mammals",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Flippers of Penguin and Dolphin",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Thorns of Bougainvillea and tendrils of Cucurbita are both modified axillary buds (same embryonic origin/anatomy) adapted for different functions (protection vs climbing), representing homology.",
+    "OriginalDifficulty": "Easy",
+    "OriginalKey": "B",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Bougainvillea thorn and Cucurbita tendril are stem/axillary shoot modifications with different functions; shared structural origin supports homology.",
+    "DistractorAssessment": "A storage root versus stem tuber (analogy); C animal eyes are convergent examples; D animal flippers can share homologous vertebrate forelimb structure while swimming adaptations converge. C and D fail plant restriction.",
+    "ExplanationFinding": "Correct B within plant scope; options mix plants and animals, and flipper comparison is ambiguous without level of structure.",
+    "NEET2026UnitAndScope": "Unit 7 Genetics and Evolution — comparative anatomy/homology",
+    "DifficultyAssessment": "Medium: discriminate structural origin rather than option category.",
+    "DuplicationAssessment": "Distinct from human evolution and population genetics.",
+    "RevisionRationale": "Use all-plant alternatives and explicitly ask shared morphological origin with different roles.",
+    "ReferenceIDs": "SYL; EVOL",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2018"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET 2018 Question Paper Code AA Q112"
+      },
+      {
+        "Field": "Source location",
+        "Value": "Batch2ExpansionData.kt:334"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_CONFLICT_SECONDARY",
+    "ProvenanceEvidence": "2018 code AA question 112 asks World Ozone Day; related divergence/homology questions appear at 177 and 179 but not recorded exact locator.",
+    "ProvenanceReference": "https://static.collegedekho.com/media/uploads/2022/06/16/neet-2018-code-aa.pdf#page=28",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_b2_homol_1",
+      "OriginalQuestionID": "q_b2_homol_1",
+      "ConceptID": "c_homology_analogy_adaptive_radiation",
+      "OriginalConceptID": "c_homology_analogy_adaptive_radiation",
+      "ChapterID": "chap_evolution",
+      "QuestionType": "mcq",
+      "Prompt": "Which pair illustrates homologous stem modifications adapted to different roles?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Storage root of sweet potato and stem tuber of potato",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Leaf tendril of pea and stem tendril of Cucurbita",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Thorn of Bougainvillea and stem tendril of Cucurbita",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "Storage root of carrot and stem tuber of potato",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Bougainvillea thorns and Cucurbita tendrils derive from stem/axillary shoot structures and serve defense and climbing, respectively. The storage-root/stem-tuber pairs and the leaf/stem tendrils have different structural origins.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "3665a57ef207343707a8a397dc7aa86259e4b3e057e17f9096fe638870449462",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "bee3050c627c14702993eca650b1f1f3cdf84f60fd1ff3738c926089c1bf1187"
+    }
+  },
+  {
+    "QuestionID": "q_b2_human_ev_1",
+    "ChapterID": "chap_evolution",
+    "ConceptID": "c_human_evolution_stages",
+    "QuestionType": "mcq",
+    "SourceLocation": "Batch2ExpansionContents.kt:934",
+    "OriginalHistoricalReviewSHA256": "a254f82d377cec74dd72cbf22cf2f2cb5f39dc4c3385e6bdbb4f1adbb3309ec0",
+    "OriginalRuntimeFingerprintSHA256": "3b8b068d037eb377b61ba5f297dcf1a17eb587defc134e872d50737cfeedd11d",
+    "ProposedFingerprintSHA256": "7008d5c42ca7bdb55f5bad61f6dddc070032b113115652ce7c8e9f664ea88180",
+    "OriginalPrompt": "Match the hominid ancestor with its correct cranial capacity: Homo habilis, Homo erectus, Neanderthal man.",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Habilis 900cc, Erectus 650cc, Neanderthal 1400cc",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Habilis 1400cc, Erectus 900cc, Neanderthal 650cc",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Habilis 650-800cc, Erectus 900cc, Neanderthal 1400cc",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Habilis 450cc, Erectus 900cc, Neanderthal 1200cc",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "According to NCERT, Homo habilis cranial capacity was 650-800 cc, Homo erectus had 900 cc, and Neanderthal man had 1400 cc.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "C",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "The conventional textbook approximations are H. habilis 650–800 cm³, H. erectus about 900 cm³, H. neanderthalensis about 1400 cm³. These are representative teaching values, not species-wide fixed capacities.",
+    "DistractorAssessment": "A and B swap reference values; D assigns habilis too small and Neanderthal a different representative value.",
+    "ExplanationFinding": "Correct C textbook association; calling all three direct ancestors presupposes a linear genealogy and values vary among fossils.",
+    "NEET2026UnitAndScope": "Unit 7 Genetics and Evolution — human evolution",
+    "DifficultyAssessment": "Medium: compare representative ranges and species.",
+    "DuplicationAssessment": "Distinct from origin-of-life and structural homology.",
+    "RevisionRationale": "Explicitly request approximate textbook representative estimates; avoid linear ancestor claim.",
+    "ReferenceIDs": "SYL; EVOL; HOMININS",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2019"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET 2019 Question Paper Code Q4 Q177"
+      },
+      {
+        "Field": "Source location",
+        "Value": "Batch2ExpansionData.kt:336"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "2019 P4 Q59 has a related four-hominin matching question including H. sapiens; Q4 Q177 exact stem not matched in secondary scan.",
+    "ProvenanceReference": "https://www.spiroacademy.com/pdf-notes/NEET-2019/P4-Key%26Qus.pdf#page=9",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_b2_human_ev_1",
+      "OriginalQuestionID": "q_b2_human_ev_1",
+      "ConceptID": "c_human_evolution_stages",
+      "OriginalConceptID": "c_human_evolution_stages",
+      "ChapterID": "chap_evolution",
+      "QuestionType": "mcq",
+      "Prompt": "Using the representative cranial capacities in the school textbook, select the correct association for Homo habilis, Homo erectus and Homo neanderthalensis, respectively.",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "About 900, 650–800 and 1400 cm³",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "About 650–800, 900 and 1400 cm³",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "About 1400, 900 and 650–800 cm³",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "About 450, 1400 and 900 cm³",
+          "Correct": false
+        }
+      ],
+      "Explanation": "The textbook gives approximately 650–800 cm³, 900 cm³ and 1400 cm³, respectively. These values are representative, not fixed for every fossil or evidence of a simple linear sequence of direct ancestors.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "3b8b068d037eb377b61ba5f297dcf1a17eb587defc134e872d50737cfeedd11d",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "7008d5c42ca7bdb55f5bad61f6dddc070032b113115652ce7c8e9f664ea88180"
+    }
+  },
+  {
+    "QuestionID": "q_b2_miller_1",
+    "ChapterID": "chap_evolution",
+    "ConceptID": "c_origin_of_life_miller_urey",
+    "QuestionType": "mcq",
+    "SourceLocation": "Batch2ExpansionContents.kt:889",
+    "OriginalHistoricalReviewSHA256": "a4ddfd710450b265bd5276b86aac2a0ef6d8a1fa31c9989211e55880ad2b7cfc",
+    "OriginalRuntimeFingerprintSHA256": "ed2e475d6bbf59630ea051e9e0262026ebf0d59a1a3526bed488b614749cf107",
+    "ProposedFingerprintSHA256": "f55cdb364479e92bf7034e4123bb40a9cf3765c8f78be0ce7c454dedf0183b98",
+    "OriginalPrompt": "In his classic 1953 experiment simulating primitive Earth conditions, S.L. Miller maintained a spark discharge temperature of:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "1000°C",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "600°C",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "800°C",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "37°C",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "S.L. Miller created electric discharge in a closed flask containing CH4, H2, NH3, and water vapor at exactly 800°C.",
+    "OriginalDifficulty": "Easy",
+    "OriginalKey": "C",
+    "ProposedKey": "D",
+    "ReviewDisposition": "REPLACEMENT_DRAFT",
+    "IndependentSolution": "Miller's 1953 apparatus used heated water and an electric spark through an assumed reducing gas mixture; amino acids were detected. The original study does not establish an exactly controlled 800°C spark-discharge temperature.",
+    "DistractorAssessment": "All four temperatures are unreliable as an exact spark setting; even the expected 800°C textbook wording is not an experimentally established spark temperature.",
+    "ExplanationFinding": "Material flaw: confuses textbook temperature description with precise original experimental spark temperature; encoding corruption in temperature symbols.",
+    "NEET2026UnitAndScope": "Unit 7 Genetics and Evolution — chemical origin of life",
+    "DifficultyAssessment": "Medium: infer experimental conclusion rather than memorize an unsupported precise temperature.",
+    "DuplicationAssessment": "Distinct from human/evolutionary mechanisms.",
+    "RevisionRationale": "Replace with new experiment-interpretation scenario; avoid implying the experiment produced life or identified the actual early atmosphere.",
+    "ReferenceIDs": "SYL; EVOL; MILLER",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2020"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET 2020 Question Paper Code H2 Q133"
+      },
+      {
+        "Field": "Source location",
+        "Value": "Batch2ExpansionData.kt:333"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_CONFLICT_SECONDARY",
+    "ProvenanceEvidence": "2020 H2 Q133 asks water hyacinth/water lily pollination. Related 2020 E1 Q38 asks gas mixture plus textbook temperature, not exact spark temperature.",
+    "ProvenanceReference": "https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/sm_sa/Ques%26Ans_NEET2020_%28Code-H2%29_0.pdf#page=16",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_b2_miller_1_replacement_draft_r1",
+      "OriginalQuestionID": "q_b2_miller_1",
+      "ConceptID": "c_origin_of_life_miller_urey",
+      "OriginalConceptID": "c_origin_of_life_miller_urey",
+      "ChapterID": "chap_evolution",
+      "QuestionType": "mcq",
+      "Prompt": "In a classroom analysis of Miller's 1953 experiment, amino acids are recovered from a nonliving reaction mixture exposed to an electrical discharge. Which conclusion is justified?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Living cells were created directly by the discharge.",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "The actual composition of Earth's earliest atmosphere was proved.",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "All amino acids in present organisms arose by this single route.",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Some organic building blocks can form abiotically under the tested conditions.",
+          "Correct": true
+        }
+      ],
+      "Explanation": "The experiment demonstrated abiotic synthesis of amino acids under the assumed laboratory conditions. It did not produce living organisms or establish the unique composition or history of Earth's early atmosphere.",
+      "Difficulty": "Medium",
+      "DraftKind": "REPLACEMENT_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "ed2e475d6bbf59630ea051e9e0262026ebf0d59a1a3526bed488b614749cf107",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "f55cdb364479e92bf7034e4123bb40a9cf3765c8f78be0ce7c454dedf0183b98"
+    }
+  },
+  {
+    "QuestionID": "q_excr_pyq_1",
+    "ChapterID": "chap_excretion",
+    "ConceptID": "c_nitrogenous_waste_ammonotelism",
+    "QuestionType": "mcq",
+    "SourceLocation": "ExcretionChapterData.kt:334",
+    "OriginalHistoricalReviewSHA256": "91c9fb907c662411f1f0a9cbf997f8c7a9117ca73610323bce1a53885b334348",
+    "OriginalRuntimeFingerprintSHA256": "93cf02b90b7249d033abc79f283118a967f10cd19f678b5f7caecf82dd6ef0c0",
+    "ProposedFingerprintSHA256": "4329e6f5a31e0f9e8006a417c3f8db3146a6179d0ea05cf99b04eb384f958afd",
+    "OriginalPrompt": "[NEET 2021] Which of the following pairs of organisms are uricotelic in their mode of excretion?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Birds and Reptiles",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Mammals and Terrestrial amphibians",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Aquatic amphibians and Bony fishes",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Cartilaginous fishes and Mammals",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Reptiles, birds, land snails, and insects are uricotelic organisms because they excrete nitrogenous wastes as uric acid in the form of pellet or paste with minimum water loss.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Birds and most terrestrial reptiles excrete much nitrogen as poorly soluble uric acid, conserving water. Mammals and most adult terrestrial amphibians are generally ureotelic; many aquatic amphibians and bony fishes are ammonotelic.",
+    "DistractorAssessment": "B and D contain urea-excreting mammals or elasmobranchs; C generally excretes ammonia. A is valid for standard textbook groups, not every reptile.",
+    "ExplanationFinding": "Key correct; qualify species/habitat exceptions and remove unauthenticated exam header.",
+    "NEET2026UnitAndScope": "Unit 5 Human Physiology — nitrogenous wastes and excretion modes",
+    "DifficultyAssessment": "Medium: compare water requirements and major forms.",
+    "DuplicationAssessment": "Distinct from nephron physiology and regulation.",
+    "RevisionRationale": "Use representative named organisms rather than universal reptile claim.",
+    "ReferenceIDs": "SYL; EXCR",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2021"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2021 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "ExcretionChapterData.kt:458"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "NEET 2022 secondary compilation asks a named uricotelic organism (Pavo), related but not exact 2021 pair.",
+    "ProvenanceReference": "https://prepxl.acadxl.com/resources/neet-pyqs/biology/excretory-products-and-their-elimination",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_excretion_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_excr_pyq_1",
+      "OriginalQuestionID": "q_excr_pyq_1",
+      "ConceptID": "c_nitrogenous_waste_ammonotelism",
+      "OriginalConceptID": "c_nitrogenous_waste_ammonotelism",
+      "ChapterID": "chap_excretion",
+      "QuestionType": "mcq",
+      "Prompt": "Which pair typically eliminates much of its nitrogenous waste as uric acid, thereby limiting water loss?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Human and shark",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Pigeon and terrestrial lizard",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "Carp and aquatic tadpole",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Human and adult terrestrial frog",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Birds and many terrestrial reptiles are uricotelic. Uric acid has low solubility, allowing much nitrogen to be eliminated with relatively little water. Mammals typically excrete urea; many aquatic fishes and tadpoles excrete ammonia.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "93cf02b90b7249d033abc79f283118a967f10cd19f678b5f7caecf82dd6ef0c0",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "4329e6f5a31e0f9e8006a417c3f8db3146a6179d0ea05cf99b04eb384f958afd"
+    }
+  },
+  {
+    "QuestionID": "q_excr_pyq_2",
+    "ChapterID": "chap_excretion",
+    "ConceptID": "c_nephron_structure_types",
+    "QuestionType": "mcq",
+    "SourceLocation": "ExcretionChapterData.kt:352",
+    "OriginalHistoricalReviewSHA256": "0f004103fe2d03e1a9dcdbc700b3618e0107f8f31e016c22e680004d6508b2b8",
+    "OriginalRuntimeFingerprintSHA256": "810a2e6d2b21d457026fee6d7c11816be15ac1a6932e9d76052455a996af543b",
+    "ProposedFingerprintSHA256": "47fb3c02933ea52fefe0617111a0bf7fd731bb7a2b3a128d6b6ceb5b31ddd3b2",
+    "OriginalPrompt": "[NEET 2020] The epithelial cells of Bowman's capsule called podocytes are arranged in an intricate manner so as to leave some minute spaces called:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Filtration slits or slit pores",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Fenestrae",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Macula densa",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Pedicel canals",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Podocytes are specialized epithelial cells of the visceral layer of Bowman's capsule that possess pedicels leaving filtration slits or slit pores through which blood is filtered into the capsular space.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Interdigitating podocyte foot processes enclose filtration slits bridged by slit diaphragms; capillary endothelial fenestrae and GBM are separate layers of glomerular filtration barrier.",
+    "DistractorAssessment": "Fenestrae belong to endothelial cells, macula densa to DCT, pedicel the process rather than its gap; 'pedicel canals' is nonstandard.",
+    "ExplanationFinding": "Key accurate but filtration is through a multi-layer barrier, not podocyte gaps alone. Remove exam header.",
+    "NEET2026UnitAndScope": "Unit 5 Human Physiology — nephron structure and glomerular filtration",
+    "DifficultyAssessment": "Medium-hard: distinguish structures and cell locations.",
+    "DuplicationAssessment": "Different from PCT, loop and endocrine regulation.",
+    "RevisionRationale": "Emphasize anatomical location of slit instead of vague gap.",
+    "ReferenceIDs": "SYL; EXCR",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2020"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2020 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "ExcretionChapterData.kt:466"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "Secondary 2019 collection has a match-list item with podocytes and filtration slits; not the recorded 2020 direct MCQ.",
+    "ProvenanceReference": "https://res.cloudinary.com/duozhsg6a/image/upload/fl_attachment/v1793725382/Resources-Dev/jylarvj6encivtpsjy1q.pdf#page=60",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_excretion_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_excr_pyq_2",
+      "OriginalQuestionID": "q_excr_pyq_2",
+      "ConceptID": "c_nephron_structure_types",
+      "OriginalConceptID": "c_nephron_structure_types",
+      "ChapterID": "chap_excretion",
+      "QuestionType": "mcq",
+      "Prompt": "In a schematic of the glomerular filtration barrier, the narrow spaces between adjacent podocyte foot processes, bridged by specialized diaphragms, are called what?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Endothelial fenestrae",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Macula densa",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Filtration slits",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "Collecting duct pores",
+          "Correct": false
+        }
+      ],
+      "Explanation": "The spaces between interdigitating podocyte foot processes are filtration slits. They and their slit diaphragms participate with the basement membrane and fenestrated endothelium in filtration.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "810a2e6d2b21d457026fee6d7c11816be15ac1a6932e9d76052455a996af543b",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "47fb3c02933ea52fefe0617111a0bf7fd731bb7a2b3a128d6b6ceb5b31ddd3b2"
+    }
+  },
+  {
+    "QuestionID": "q_excr_pyq_3",
+    "ChapterID": "chap_excretion",
+    "ConceptID": "c_urine_formation_gfr",
+    "QuestionType": "mcq",
+    "SourceLocation": "ExcretionChapterData.kt:370",
+    "OriginalHistoricalReviewSHA256": "a833c2ac218d00d205d253648b899f771e30940483ec1fcd0caa6ed790d7752f",
+    "OriginalRuntimeFingerprintSHA256": "7e9d0fa87069fe17e57ce413e90f89e8399d8fbfc88594f6e0be1884bc2f32fc",
+    "ProposedFingerprintSHA256": "b0f249a6c7aea3dfa7037a8d04c7dbf764175691c64cbac1a6de64b6058f7b86",
+    "OriginalPrompt": "[NEET 2019] Removal of proximal convoluted tubule (PCT) from the nephron will result in:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "More concentrated urine",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "No urine formation",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "More dilute urine in large volume",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "No change in quality and quantity of urine",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "PCT is lined by simple cuboidal brush-border epithelium and is responsible for reabsorbing 70-80% of electrolytes and water. Removal of PCT results in excretion of more dilute, unabsorbed urine in massive volume.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "C",
+    "ProposedKey": "D",
+    "ReviewDisposition": "REPLACEMENT_DRAFT",
+    "IndependentSolution": "The PCT normally reabsorbs most filtered water and sodium (roughly two-thirds to about 70%, textbook values vary), glucose and other solutes. Reducing reabsorption increases delivery downstream, but urine volume/osmolality also depend on GFR, remaining segments, ADH and perfusion.",
+    "DistractorAssessment": "A and C impose unsupported final concentration outcomes; B may apply if anatomical continuity is lost, making literal removal ill-defined; D ignores PCT function.",
+    "ExplanationFinding": "Original simplified removal scenario cannot guarantee final dilute large-volume urine; materially ambiguous.",
+    "NEET2026UnitAndScope": "Unit 5 Human Physiology — urine formation and tubular reabsorption",
+    "DifficultyAssessment": "Medium-hard: apply mass balance under stated assumptions.",
+    "DuplicationAssessment": "Distinct from concentrating mechanism (medullary gradient) and hormonal feedback.",
+    "RevisionRationale": "Replace with defined conceptual segment model, avoiding final urine prediction.",
+    "ReferenceIDs": "SYL; EXCR; PCT",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2019"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2019 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "ExcretionChapterData.kt:474"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_YEAR_CONFLICT_SECONDARY",
+    "ProvenanceEvidence": "Near-matching removal item occurs in secondary 2015 code F Q95 (different answer wording). No exact 2019 evidence; recorded year contradicted by secondary lead but reuse cannot be excluded.",
+    "ProvenanceReference": "https://www.meniit.com/pdf/2023/11/neet-2015-paper-code-f-meniit-3868294.pdf#page=12",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_excretion_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_excr_pyq_3_replacement_draft_r1",
+      "OriginalQuestionID": "q_excr_pyq_3",
+      "ConceptID": "c_urine_formation_gfr",
+      "OriginalConceptID": "c_urine_formation_gfr",
+      "ChapterID": "chap_excretion",
+      "QuestionType": "mcq",
+      "Prompt": "In a simplified nephron model, glomerular filtration remains constant, but proximal-tubule water and sodium reabsorption decrease. Before downstream compensation, what reaches the loop of Henle?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Less water and less sodium",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "More water but less sodium",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "No filtrate because filtration stops",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "More water and more sodium",
+          "Correct": true
+        }
+      ],
+      "Explanation": "The PCT normally returns a large fraction of filtered water and sodium to the blood. If less is reabsorbed while filtered load is fixed, more remains in the tubular fluid entering the loop. The final urine depends on subsequent nephron transport and regulation.",
+      "Difficulty": "Medium",
+      "DraftKind": "REPLACEMENT_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "7e9d0fa87069fe17e57ce413e90f89e8399d8fbfc88594f6e0be1884bc2f32fc",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "b0f249a6c7aea3dfa7037a8d04c7dbf764175691c64cbac1a6de64b6058f7b86"
+    }
+  },
+  {
+    "QuestionID": "q_excr_pyq_4",
+    "ChapterID": "chap_excretion",
+    "ConceptID": "c_countercurrent_multiplier",
+    "QuestionType": "mcq",
+    "SourceLocation": "ExcretionChapterData.kt:388",
+    "OriginalHistoricalReviewSHA256": "5deb149b3d829944aa2a6d5349eb9f091c1dc73e6972c7889bf184efe875dd5e",
+    "OriginalRuntimeFingerprintSHA256": "29b141029fe32f3ad73ef21998889c32a1782b41401c5409996975b025b2c3b3",
+    "ProposedFingerprintSHA256": "5efa0247e030795570248bf28a25903fc1727c061785480aac33a0f1976cdc8d",
+    "OriginalPrompt": "[NEET 2022] Which statement is INCORRECT regarding the countercurrent mechanism?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "The ascending limb of Loop of Henle is permeable to water",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Medullary gradient is maintained by NaCl and urea",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Flow of filtrate in the two limbs of Henle loop is in opposite directions",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Human kidneys can concentrate initial filtrate 4 times",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "The ascending limb of Henle's loop is impermeable to water but actively/passively permeable to electrolytes. The descending limb is permeable to water but almost impermeable to electrolytes.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Ascending limbs have low water permeability and remove NaCl, whereas descending thin limb is relatively water permeable. Countercurrent arrangement and urea contribute to medullary gradient; maximal urine may be around 1200 mOsm/kg from roughly 300.",
+    "DistractorAssessment": "A is false; B and C correct; D is approximate maximal concentration under appropriate conditions, not all states.",
+    "ExplanationFinding": "Key accurate but D should not imply invariant four-fold concentration. Remove unverified exam tag.",
+    "NEET2026UnitAndScope": "Unit 5 Human Physiology — countercurrent multiplier and exchange",
+    "DifficultyAssessment": "Medium-hard: distinguish flow, permeability and gradients.",
+    "DuplicationAssessment": "Distinct from PCT reabsorption and RAAS.",
+    "RevisionRationale": "Positive stem on functional relationship and explicit approximate limits in explanation.",
+    "ReferenceIDs": "SYL; EXCR",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2022"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2022 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "ExcretionChapterData.kt:482"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "Secondary 2023 Manipur assertion-reason item tests ascending-limb water impermeability, not exact 2022 stem.",
+    "ProvenanceReference": "https://prepxl.acadxl.com/resources/neet-pyqs/biology/excretory-products-and-their-elimination",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_excretion_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_excr_pyq_4",
+      "OriginalQuestionID": "q_excr_pyq_4",
+      "ConceptID": "c_countercurrent_multiplier",
+      "OriginalConceptID": "c_countercurrent_multiplier",
+      "ChapterID": "chap_excretion",
+      "QuestionType": "mcq",
+      "Prompt": "Which feature of the loop of Henle helps establish the hyperosmotic renal medulla?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "The ascending limb removes NaCl while remaining relatively impermeable to water.",
+          "Correct": true
+        },
+        {
+          "Label": "B",
+          "Text": "The ascending limb loses water but retains all NaCl.",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Filtrate in both limbs always travels in the same direction.",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "The descending limb actively pumps water into the tubular lumen.",
+          "Correct": false
+        }
+      ],
+      "Explanation": "The ascending limb removes salt without equivalent water movement, while the descending limb is comparatively water permeable. Opposing flow helps multiply the gradient, with urea recycling and vasa recta exchange also contributing. Maximal concentration varies with physiological conditions.",
+      "Difficulty": "Hard",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "29b141029fe32f3ad73ef21998889c32a1782b41401c5409996975b025b2c3b3",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "5efa0247e030795570248bf28a25903fc1727c061785480aac33a0f1976cdc8d"
+    }
+  },
+  {
+    "QuestionID": "q_excr_pyq_5",
+    "ChapterID": "chap_excretion",
+    "ConceptID": "c_kidney_regulation_raas_adh",
+    "QuestionType": "mcq",
+    "SourceLocation": "ExcretionChapterData.kt:406",
+    "OriginalHistoricalReviewSHA256": "452507ead278267153ce0fc36aadebfe0924802801464e181614740457e95519",
+    "OriginalRuntimeFingerprintSHA256": "15d6d0cc66c71878ff2007bc3b02438c619dbeb3689324db05c77cbb84da77f7",
+    "ProposedFingerprintSHA256": "04ef7006d6192ddf13bd4a71a536927defb49c3b64a1426485f212847eee673e",
+    "OriginalPrompt": "[NEET 2023] A fall in Glomerular Filtration Rate (GFR) activates:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Juxtaglomerular cells to release renin",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Adrenal cortex to release atrial natriuretic factor",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Adrenal medulla to release aldosterone",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Posterior pituitary to suppress ADH release",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "A fall in GFR or blood pressure stimulates the Juxtaglomerular (JG) cells to release the enzyme Renin, initiating the RAAS cascade to restore GFR back to normal.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Reduced renal perfusion, decreased NaCl delivery to macula densa or sympathetic signaling stimulates renin release by juxtaglomerular granular cells, leading to angiotensin II and aldosterone.",
+    "DistractorAssessment": "ANF secreted by atria; aldosterone from adrenal cortex, not medulla; ADH suppression not characteristic corrective response to reduced circulating volume.",
+    "ExplanationFinding": "Correct GFR feedback at school level but a GFR fall alone is not universal direct renin stimulus; refine causal signal. Remove exam header.",
+    "NEET2026UnitAndScope": "Unit 5 Human Physiology — renal regulation and RAAS",
+    "DifficultyAssessment": "Medium: identify sensing/release sequence.",
+    "DuplicationAssessment": "Distinct from ANF item in 6C3: opposing volume-regulatory pathways.",
+    "RevisionRationale": "Specify reduced perfusion pressure and avoid guaranteed GFR restoration.",
+    "ReferenceIDs": "SYL; EXCR; RENIN",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2023"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2023 Official Paper"
+      },
+      {
+        "Field": "Source location",
+        "Value": "ExcretionChapterData.kt:490"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "2023 A1 Q186 Phase 2 asks RAAS event order, related but not exact direct question.",
+    "ProvenanceReference": "https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/target_solutions/Questions_and_Answers_NEET-2023_Code-A1_Phase-2_FINAL.pdf#page=43",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_excretion_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_excr_pyq_5",
+      "OriginalQuestionID": "q_excr_pyq_5",
+      "ConceptID": "c_kidney_regulation_raas_adh",
+      "OriginalConceptID": "c_kidney_regulation_raas_adh",
+      "ChapterID": "chap_excretion",
+      "QuestionType": "mcq",
+      "Prompt": "Reduced renal perfusion pressure can activate which first endocrine step of the renin–angiotensin–aldosterone system?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "ANF release from adrenal cortex",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Renin release from juxtaglomerular granular cells",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "Aldosterone release from adrenal medulla",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "ADH suppression by the posterior pituitary",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Reduced perfusion can stimulate granular cells of the juxtaglomerular apparatus to release renin. Angiotensin II then contributes to vascular regulation and stimulates aldosterone secretion from adrenal cortex. These responses help maintain perfusion and extracellular volume.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "15d6d0cc66c71878ff2007bc3b02438c619dbeb3689324db05c77cbb84da77f7",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "04ef7006d6192ddf13bd4a71a536927defb49c3b64a1426485f212847eee673e"
+    }
+  },
+  {
+    "QuestionID": "q_b2_abo_1",
+    "ChapterID": "chap_genetics",
+    "ConceptID": "c_incomplete_dominance_codominance",
+    "QuestionType": "mcq",
+    "SourceLocation": "Batch2ExpansionContents.kt:769",
+    "OriginalHistoricalReviewSHA256": "e73f5acbc19b55298a91b1c72df485f85f29e1c234e669fff1532af1e57df071",
+    "OriginalRuntimeFingerprintSHA256": "0ca066b768426227102f63d11b63c1ecb19c94f424274122ac83874181571481",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "A man with blood group 'A' marries a woman with blood group 'B'. What are all the possible blood groups of their offspring if both parents are heterozygous?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "A, B, AB, and O",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Only AB and O",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Only A and B",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Only AB",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Heterozygous father genotype is IA i and heterozygous mother genotype is IB i. The gametic cross produces IA IB (AB), IA i (A), IB i (B), and i i (O). Thus, all four blood groups (A, B, AB, and O) are possible in equal 25% ratios.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Iᴬi × Iᴮi forms IᴬIᴮ, Iᴬi, Iᴮi, ii in equal expected proportions; phenotypes AB, A, B, O. Standard ABO model, not rare modifying phenotypes.",
+    "DistractorAssessment": "B omits singly dominant phenotypes; C omits AB and O; D omits three possibilities.",
+    "ExplanationFinding": "Correct genotype cross and 1:1:1:1 probabilities under ordinary Mendelian assumptions.",
+    "NEET2026UnitAndScope": "Unit 7 Genetics and Evolution — ABO multiple alleles and codominance",
+    "DifficultyAssessment": "Medium: gamete pairing.",
+    "DuplicationAssessment": "Distinct from autosomal monohybrid and population equilibrium.",
+    "RevisionRationale": "No material content change; particular PYQ code/number is not supported.",
+    "ReferenceIDs": "SYL; GEN",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2020"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET 2020 Question Paper Code F1 Q142"
+      },
+      {
+        "Field": "Source location",
+        "Value": "Batch2ExpansionData.kt:326"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_CONFLICT_SECONDARY",
+    "ProvenanceEvidence": "2020 F1 Q142 asks a metal ion in physiology; F1 Q48 concerns the ABO gene but not this cross.",
+    "ProvenanceReference": "https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/sm_sa/Ques%26Ans_NEET2020_%28Code-F1%29.pdf#page=18",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_b2_dihybrid_1",
+    "ChapterID": "chap_genetics",
+    "ConceptID": "c_dihybrid_independent_assortment",
+    "QuestionType": "mcq",
+    "SourceLocation": "Batch2ExpansionContents.kt:784",
+    "OriginalHistoricalReviewSHA256": "d17b8a562fe52ad046276a5b0bae5e411c3e76152fc6fd9c0eb52a8cea2087ec",
+    "OriginalRuntimeFingerprintSHA256": "2d48bedac82ad66fab21c592d268245f58ca326e8099f61020a4c606ed381e3a",
+    "ProposedFingerprintSHA256": "25f8f78bb2e672e4ec3c12a65101cacd64b4ceb52641a815ec671c02a05764b0",
+    "OriginalPrompt": "In a dihybrid cross between RRYY (Round Yellow) and rryy (Wrinkled Green) pea plants, what proportion of the F2 generation will have recombinant phenotypes?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "9/16 (56.25%)",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "6/16 (37.5%)",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "10/16 (62.5%)",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "1/16 (6.25%)",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "In the F2 generation (9:3:3:1), the parental phenotypes are Round Yellow (9/16) and Wrinkled Green (1/16). The recombinant phenotypes are Round Green (3/16) and Wrinkled Yellow (3/16). Total recombinant proportion = 3/16 + 3/16 = 6/16 (37.5%).",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "B",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "RRYY × rryy produces F1 RrYy. Independent assortment plus complete dominance and F1 selfing yields 9:3:3:1; round green and wrinkled yellow each 3/16, sum 6/16.",
+    "DistractorAssessment": "A double dominant 9/16; C sums parental phenotypes 10/16; D double recessive 1/16.",
+    "ExplanationFinding": "Correct phenotype computation, but F1 selfing, independent loci and complete dominance should be explicit; recombinant phenotype not necessarily recombinant gamete.",
+    "NEET2026UnitAndScope": "Unit 7 Genetics and Evolution — dihybrid assortment",
+    "DifficultyAssessment": "Hard: two-locus phenotypic probability.",
+    "DuplicationAssessment": "Distinct from ABO, monohybrid and recombination chromatids.",
+    "RevisionRationale": "State all model assumptions and contrast phenotype with gamete recombination.",
+    "ReferenceIDs": "SYL; GEN",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM_ORIGIN_UNVERIFIED",
+    "ProvenanceEvidence": "No recorded claim; common curricular calculation does not establish authorship or rights.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_b2_dihybrid_1",
+      "OriginalQuestionID": "q_b2_dihybrid_1",
+      "ConceptID": "c_dihybrid_independent_assortment",
+      "OriginalConceptID": "c_dihybrid_independent_assortment",
+      "ChapterID": "chap_genetics",
+      "QuestionType": "mcq",
+      "Prompt": "Round yellow (RRYY) and wrinkled green (rryy) pea plants are crossed. Their F1 plants self-pollinate. With independent assortment and complete dominance at both loci, what fraction of F2 has a phenotypic combination unlike either original parent?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "9/16",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "1/16",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "6/16",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "10/16",
+          "Correct": false
+        }
+      ],
+      "Explanation": "F1 RrYy gives F2 9 round yellow:3 round green:3 wrinkled yellow:1 wrinkled green. The two nonparental phenotype classes total 3/16 + 3/16 = 6/16. This is a phenotype fraction, not a direct measure of crossover frequency.",
+      "Difficulty": "Hard",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "2d48bedac82ad66fab21c592d268245f58ca326e8099f61020a4c606ed381e3a",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "25f8f78bb2e672e4ec3c12a65101cacd64b4ceb52641a815ec671c02a05764b0"
+    }
+  },
+  {
+    "QuestionID": "q_b2_link_1",
+    "ChapterID": "chap_genetics",
+    "ConceptID": "c_chromosomal_theory_linkage",
+    "QuestionType": "mcq",
+    "SourceLocation": "Batch2ExpansionContents.kt:799",
+    "OriginalHistoricalReviewSHA256": "db6345a0dbe721085ea69a0befcd39cacd3f8d66c52675327ad98dbadfee436e",
+    "OriginalRuntimeFingerprintSHA256": "747b9dbb1b6153792d62ae5a98ebf33154f7be609a67d4df956049600c249f2b",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "Who among the following used the frequency of recombination between gene pairs on the same chromosome as a measure of the distance between genes and mapped their position on the chromosome?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Thomas Hunt Morgan",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Alfred Sturtevant",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Sutton and Boveri",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Gregor Johann Mendel",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Alfred Sturtevant, a student of T.H. Morgan, utilized the frequency of recombination between gene pairs on the same chromosome to construct the first genetic linkage maps.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "B",
+    "ProposedKey": "B",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Alfred Sturtevant pioneered genetic linkage mapping using recombination frequencies to infer relative positions of loci on chromosomes.",
+    "DistractorAssessment": "Morgan demonstrated linkage and sex-linked inheritance; Sutton/Boveri chromosome theory; Mendel inheritance laws, not linkage maps.",
+    "ExplanationFinding": "Correct B; mapping reliability for distant loci is limited by multiple crossovers, not needed for historical question.",
+    "NEET2026UnitAndScope": "Unit 7 Genetics and Evolution — linkage and crossing over",
+    "DifficultyAssessment": "Medium: distinguish scientists' contributions.",
+    "DuplicationAssessment": "Distinct from q_cell_1 proposed single crossover chromatid outcome and dihybrid inheritance.",
+    "RevisionRationale": "No content change; recorded reference is contradicted in secondary evidence.",
+    "ReferenceIDs": "SYL; GEN",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2022"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET 2022 Question Paper Code R2 Q167"
+      },
+      {
+        "Field": "Source location",
+        "Value": "Batch2ExpansionData.kt:327"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_CONFLICT_SECONDARY",
+    "ProvenanceEvidence": "2022 R2 Q167 concerns crop/gizzard in animals. Related R2 Q197 tests mapping, and secondary 2023 paper Q165 has the Sturtevant question.",
+    "ProvenanceReference": "https://static.collegedekho.com/media/uploads/2022/07/18/code-r2__ques-ans_neet-2022.pdf#page=34",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_b2_sickle_1",
+    "ChapterID": "chap_genetics",
+    "ConceptID": "c_genetic_disorders_pedigree",
+    "QuestionType": "mcq",
+    "SourceLocation": "Batch2ExpansionContents.kt:814",
+    "OriginalHistoricalReviewSHA256": "d3cec209606d5cf3698c7ba00f7610551f19850bd45f31d807beda378bcf6513",
+    "OriginalRuntimeFingerprintSHA256": "4622fbccfb7416386ae960fd82524da3a5ff9f59bfdc9ade2ce0a5be7af6aa81",
+    "ProposedFingerprintSHA256": "16bb653d0ae104590517fd31d4607f9afa0f0221534d20a7f0de299c32263072",
+    "OriginalPrompt": "Sickle-cell anemia is caused by a point mutation leading to the substitution of which amino acid at the 6th position of the beta-globin chain?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Valine by Glutamic acid",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Glutamic acid by Lysine",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Glutamic acid by Valine",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Leucine by Valine",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Sickle-cell anemia results from single base substitution at 6th codon of beta-globin gene from GAG to GUG, causing substitution of Glutamic acid by Valine.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "C",
+    "ProposedKey": "D",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "HbS variant replaces glutamate with valine at traditional position 6 of mature beta-globin (HGVS protein position includes initiator Met). Coding DNA GAG→GTG; mRNA GAG→GUG. Valine hydrophobicity contributes to deoxygenated HbS polymerization.",
+    "DistractorAssessment": "A reverses substitution; B/Glu→Lys is different; D/Leu→Val not HbS.",
+    "ExplanationFinding": "Key C correct; original calls GUG a gene DNA codon, incorrect DNA/RNA distinction. Explicit NEET 2026 disease list names thalassemia, not sickle-cell; broader mutation/translation concept is relevant; scope eligibility held.",
+    "NEET2026UnitAndScope": "Unit 7 Genetics and Evolution — missense mutation and translation; named sickle-cell disorder not explicitly listed under Mendelian disorders in 2026; provisional contextual example only, verify eligibility",
+    "DifficultyAssessment": "Medium-hard: discriminate coding DNA and mRNA.",
+    "DuplicationAssessment": "Distinct from Mendelian probability; molecular impact, not disease diagnosis.",
+    "RevisionRationale": "Revise into coding DNA/mRNA mutation example and retain explicit syllabus boundary hold; no automatic eligibility.",
+    "ReferenceIDs": "SYL; GEN; HBB",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2021"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET 2021 Question Paper Code N2 Q154"
+      },
+      {
+        "Field": "Source location",
+        "Value": "Batch2ExpansionData.kt:328"
+      }
+    ],
+    "ProvenanceDisposition": "RECORDED_REFERENCE_CONFLICT_SECONDARY",
+    "ProvenanceEvidence": "2021 N2 Q154 asks terminalisation of chiasmata; official N2 key confirms position but not this stem.",
+    "ProvenanceReference": "https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_management_files/sm_sa/Ans%26Sol_NEET-2021%20%28Code-N2%29.pdf#page=40",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_b2_sickle_1",
+      "OriginalQuestionID": "q_b2_sickle_1",
+      "ConceptID": "c_genetic_disorders_pedigree",
+      "OriginalConceptID": "c_genetic_disorders_pedigree",
+      "ChapterID": "chap_genetics",
+      "QuestionType": "mcq",
+      "Prompt": "In the HbS example of a missense mutation, the coding-strand DNA triplet changes from GAG to GTG. Which corresponding mRNA change and amino acid substitution are correct?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "GAG to GTG; valine replaces glutamate",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "GAG to GUG; lysine replaces glutamate",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "GUC to GAG; glutamate replaces valine",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "GAG to GUG; valine replaces glutamate",
+          "Correct": true
+        }
+      ],
+      "Explanation": "The coding DNA change GAG→GTG corresponds to mRNA GAG→GUG (RNA uses U in place of T). The mature beta-globin chain has valine in place of glutamate at traditional position 6. This is a missense mutation.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "4622fbccfb7416386ae960fd82524da3a5ff9f59bfdc9ade2ce0a5be7af6aa81",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "16bb653d0ae104590517fd31d4607f9afa0f0221534d20a7f0de299c32263072"
+    }
+  },
+  {
+    "QuestionID": "q_cell_1",
+    "ChapterID": "chap_genetics",
+    "ConceptID": "c_cell_division",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:845",
+    "OriginalHistoricalReviewSHA256": "8605ba05dc830678ff0d82d9247097c84b26ae094d685996a18e23f67c699674",
+    "OriginalRuntimeFingerprintSHA256": "3084d6877159275b9cd41da2f57937cf94fa7728211b0a5747432280c3c922ef",
+    "ProposedFingerprintSHA256": "2e6715a276961b64192c59d8a7d99795b072735c9f15ad47c59e251cc6d7e81a",
+    "OriginalPrompt": "In which sub-stage of Prophase I does crossing over (genetic recombination) occur?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Pachytene",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Zygotene",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Diplotene",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Leptotene",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Crossing over between non-sister chromatids of homologous chromosomes occurs specifically during Pachytene of Prophase I, mediated by Recombinase.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REPLACEMENT_DRAFT",
+    "IndependentSolution": "Pachytene is the school-level stage associated with crossing over between nonsister chromatids after homolog synapsis; recombination starts earlier molecularly and is multistep.",
+    "DistractorAssessment": "B synapsis zygotene; C visible chiasmata diplotene; D condensation leptotene.",
+    "ExplanationFinding": "Key A correct; near-identical stage recall to accepted 6C3 q_cell_cyc_3. Avoid repeating same question in assessment corpus.",
+    "NEET2026UnitAndScope": "Unit 7 Genetics and Evolution — linkage/crossing over; Unit 3 meiosis",
+    "DifficultyAssessment": "Medium-hard: infer products of a single crossover.",
+    "DuplicationAssessment": "Near-duplicate of 6C3 q_cell_cyc_3, so new scenario tests chromatid products, not stage recall. Distinct from q_b2_dihybrid_1 phenotype probability.",
+    "RevisionRationale": "Replace using original single-crossover thought experiment within same concept.",
+    "ReferenceIDs": "SYL; GEN; CELL_CYCLE",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM_ORIGIN_UNVERIFIED",
+    "ProvenanceEvidence": "No recorded PYQ claim; no proof of original authorship.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_cell_1_replacement_draft_r1",
+      "OriginalQuestionID": "q_cell_1",
+      "ConceptID": "c_cell_division",
+      "OriginalConceptID": "c_cell_division",
+      "ChapterID": "chap_genetics",
+      "QuestionType": "mcq",
+      "Prompt": "A meiotic bivalent contains four chromatids. For two linked markers, exactly one reciprocal crossover occurs between two non-sister chromatids within the interval. How many chromatids carry recombinant marker combinations?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "One",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Two",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "Three",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Four",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Only the two participating non-sister chromatids exchange segments in a single reciprocal crossover. The two other chromatids retain the parental marker combinations. Thus two recombinant and two parental chromatids result.",
+      "Difficulty": "Hard",
+      "DraftKind": "REPLACEMENT_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "3084d6877159275b9cd41da2f57937cf94fa7728211b0a5747432280c3c922ef",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "2e6715a276961b64192c59d8a7d99795b072735c9f15ad47c59e251cc6d7e81a"
+    }
+  },
+  {
+    "QuestionID": "q_cell_2",
+    "ChapterID": "chap_genetics",
+    "ConceptID": "c_cell_division",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:862",
+    "OriginalHistoricalReviewSHA256": "ee5c4d58b77fc9d07c0cc117fa7f3c81b4366a837fa2fabedbb88388d4ee63d8",
+    "OriginalRuntimeFingerprintSHA256": "b2c6c73af6558b3e2e9fb6f6b4b8bd3755a9133835a1e1bd6592567c77cec857",
+    "ProposedFingerprintSHA256": "dc4194ccdfb11bb4fa4c43e5e7e3a36fd0403fa930f8a3c448cdc6521c3928fd",
+    "OriginalPrompt": "During which phase of the cell cycle does DNA replication take place?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "S Phase of Interphase",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "G1 Phase",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "G2 Phase",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "M Phase Prophase",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "DNA replication occurs exclusively in the S (Synthesis) phase of Interphase, doubling the DNA content from 2C to 4C.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REPLACEMENT_DRAFT",
+    "IndependentSolution": "Nuclear genome replication in a typical cycling cell occurs in S phase before division; genomic DNA amount doubles while chromosome number does not. Repair synthesis and organellar DNA replication are not necessarily exclusive to S phase.",
+    "DistractorAssessment": "B and C are gap phases under normal cycle; D prophase is mitotic, not nuclear genome duplication.",
+    "ExplanationFinding": "Key accurate for bulk nuclear replication but 'exclusively' overstates; near-duplicate of 6C3 q_cell_cyc_1.",
+    "NEET2026UnitAndScope": "Unit 3 Cell Structure and Function — cell cycle and meiosis, linked Unit 7 inheritance",
+    "DifficultyAssessment": "Medium: compare premeiotic S phase with interkinesis.",
+    "DuplicationAssessment": "6C3 q_cell_cyc_1 already covers DNA replication in S and C/n changes. New scenario addresses absence of S phase between meiotic divisions.",
+    "RevisionRationale": "Replace with distinct application of reductional division; same concept and preserved count.",
+    "ReferenceIDs": "SYL; GEN; CELL_CYCLE",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM_ORIGIN_UNVERIFIED",
+    "ProvenanceEvidence": "No recorded claim; rights held.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_cell_2_replacement_draft_r1",
+      "OriginalQuestionID": "q_cell_2",
+      "ConceptID": "c_cell_division",
+      "OriginalConceptID": "c_cell_division",
+      "ChapterID": "chap_genetics",
+      "QuestionType": "mcq",
+      "Prompt": "A diploid cell has completed meiosis I. Before meiosis II begins, what normally happens to its nuclear chromosomes?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "A new S phase duplicates their DNA again.",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Homologous chromosomes pair and cross over again.",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "No new genome-wide replication occurs; existing sister chromatids separate in meiosis II.",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "The diploid chromosome number is restored by fusion of the two nuclei.",
+          "Correct": false
+        }
+      ],
+      "Explanation": "DNA replicates once before meiosis I. Interkinesis between the meiotic divisions normally lacks a new S phase. Meiosis II separates sister chromatids, producing haploid products.",
+      "Difficulty": "Medium",
+      "DraftKind": "REPLACEMENT_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "b2c6c73af6558b3e2e9fb6f6b4b8bd3755a9133835a1e1bd6592567c77cec857",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "dc4194ccdfb11bb4fa4c43e5e7e3a36fd0403fa930f8a3c448cdc6521c3928fd"
+    }
+  },
+  {
+    "QuestionID": "q_cell_3",
+    "ChapterID": "chap_genetics",
+    "ConceptID": "c_cell_division",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:879",
+    "OriginalHistoricalReviewSHA256": "0706102b0525b1440e14baae4ad016d555c1285970756df20d7c9eb27f3580b4",
+    "OriginalRuntimeFingerprintSHA256": "54999d245a58e2540da860bda62e78acff45d1ed9f3a0345f8fe57cf4fa823a1",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "X-shaped structures known as Chiasmata first become clearly visible during:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Diplotene",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Zygotene",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Diakinesis",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Metaphase I",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "Dissolution of the synaptonemal complex in Diplotene reveals the X-shaped crossover contact points called Chiasmata.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Diplotene follows pachytene; dissolution of the synaptonemal complex reveals persistent chiasmata at crossover sites.",
+    "DistractorAssessment": "Zygotene synapsis; diakinesis terminalisation; metaphase I bivalents align, chiasmata already visible.",
+    "ExplanationFinding": "Correct stage and explanation; distinguish crossover formation from visible chiasmata.",
+    "NEET2026UnitAndScope": "Unit 3 Cell Structure and Function — meiosis; Unit 7 crossing over",
+    "DifficultyAssessment": "Medium-hard: distinguish stages.",
+    "DuplicationAssessment": "Related to accepted q_cell_cyc_3 but different learning target (visible chiasmata not crossing-over stage); retain as distinct. No duplicate of new crossover product item.",
+    "RevisionRationale": "No material academic change.",
+    "ReferenceIDs": "SYL; CELL_CYCLE",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM_ORIGIN_UNVERIFIED",
+    "ProvenanceEvidence": "No recorded claim; rights held.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_mendel_1",
+    "ChapterID": "chap_genetics",
+    "ConceptID": "c_mendelian_genetics",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:792",
+    "OriginalHistoricalReviewSHA256": "9b362b0744a2dad9f919daabdfdfd611e3470188af640cd63d60160ff87c7dbb",
+    "OriginalRuntimeFingerprintSHA256": "05682cbb12209b81d5c1a94e0c1d9caca8005ca0dc78c0bddd7a5dcbffb692a4",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "What is the expected genotypic ratio in the F2 generation of a classic Mendelian monohybrid cross (Tt x Tt)?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "1 : 2 : 1",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "3 : 1",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "9 : 3 : 3 : 1",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "1 : 1",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "A monohybrid heterozygous cross yields 1 TT : 2 Tt : 1 tt, which is a 1:2:1 genotypic ratio (3:1 phenotypic).",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Tt parents produce T and t gametes (1/2 each), giving TT=1/4, Tt=1/2, tt=1/4. Ratio 1:2:1.",
+    "DistractorAssessment": "3:1 phenotype under complete dominance; 9:3:3:1 dihybrid; 1:1 test cross, not selfing.",
+    "ExplanationFinding": "Correct ratio and explanation; standard assumptions of equal segregation and viability.",
+    "NEET2026UnitAndScope": "Unit 7 Genetics and Evolution — Mendelian monohybrid inheritance",
+    "DifficultyAssessment": "Medium: Punnett square.",
+    "DuplicationAssessment": "Distinct from dihybrid and ABO probability; direct single locus genotypes.",
+    "RevisionRationale": "No academic revision.",
+    "ReferenceIDs": "SYL; GEN",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM_ORIGIN_UNVERIFIED",
+    "ProvenanceEvidence": "No recorded exam source; origin and rights unresolved.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_mendel_2",
+    "ChapterID": "chap_genetics",
+    "ConceptID": "c_mendelian_genetics",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:809",
+    "OriginalHistoricalReviewSHA256": "7ece76314c5c75c0ca459fb141b1ba4a2cb28cfe1fb2b2b6801e4c5b074d208e",
+    "OriginalRuntimeFingerprintSHA256": "333312638f2f9def1956a9aa4ed8110f894750253d60e23ad9bc90a296b5340d",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "To determine the unknown genotype of a dominant phenotype plant, Mendel performed a:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Test cross with homozygous recessive",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Back cross with homozygous dominant",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Reciprocal cross",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Dihybrid selfing",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "A test cross crosses the unknown dominant individual with a homozygous recessive (tt) partner to test for heterozygosity.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "A",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "Cross a dominant-phenotype individual T_ with tt. TT gives all Tt; Tt gives 1:1 Tt:tt expected, assuming complete dominance and segregation; finite sample cannot prove TT with certainty.",
+    "DistractorAssessment": "Backcross to TT hides recessive progeny; reciprocal cross swaps sexes; dihybrid selfing has other purposes.",
+    "ExplanationFinding": "Correct definition and rationale; finite sample caveat not required for naming the cross.",
+    "NEET2026UnitAndScope": "Unit 7 Genetics and Evolution — test cross",
+    "DifficultyAssessment": "Medium: choose appropriate diagnostic cross.",
+    "DuplicationAssessment": "Distinct from monohybrid selfing and segregation law.",
+    "RevisionRationale": "No academic revision; no absolute proof claim in stem.",
+    "ReferenceIDs": "SYL; GEN",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM_ORIGIN_UNVERIFIED",
+    "ProvenanceEvidence": "No recorded claim; rights pending.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_mendel_3",
+    "ChapterID": "chap_genetics",
+    "ConceptID": "c_mendelian_genetics",
+    "QuestionType": "mcq",
+    "SourceLocation": "PilotData.kt:826",
+    "OriginalHistoricalReviewSHA256": "e14bbb8f4a5aa030350e6e8b0be95470c3c524be5505eb21c509cacf00404777",
+    "OriginalRuntimeFingerprintSHA256": "38267a623b4f36b7566f921cabf41ef33d3fedd3902d3135e73a0d1791c6c52e",
+    "ProposedFingerprintSHA256": "dc6982eb7e255a0bada1d70b9606c9f90da2e863f28ee12fe5efd8b502cfeebe",
+    "OriginalPrompt": "Which of Mendel's laws has NO exception in diploid sexually reproducing organisms?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Law of Segregation",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Law of Independent Assortment",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Law of Dominance",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Law of Co-dominance",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "The Law of Segregation (purity of gametes) is universal in diploid organisms because homologous chromosomes must segregate in Meiosis I. Independent Assortment has exceptions due to linkage.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "A",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Mendelian segregation means the two alleles at one locus pass into separate gametes in ordinary meiosis; linkage modifies independent assortment and dominance relation varies. Segregation distortion/meiotic drive can depart from equal transmission.",
+    "DistractorAssessment": "B independent assortment has linkage exceptions; C dominance is not universal; D codominance is an inheritance pattern, not one of Mendel's laws.",
+    "ExplanationFinding": "Original key targets textbook segregation, but universal 'NO exception' and explicit universal statement are false without normal meiosis/transmission assumptions.",
+    "NEET2026UnitAndScope": "Unit 7 Genetics and Evolution — Mendelian segregation and deviations",
+    "DifficultyAssessment": "Medium-hard: identify normal single-locus principle without absolute claim.",
+    "DuplicationAssessment": "Distinct from q_mendel_1 ratio and test cross.",
+    "RevisionRationale": "Replace categorical no-exception wording with normal meiosis model; use authentic competing principles.",
+    "ReferenceIDs": "SYL; GEN; DRIVE",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM_ORIGIN_UNVERIFIED",
+    "ProvenanceEvidence": "No recorded claim; rights held.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_mendel_3",
+      "OriginalQuestionID": "q_mendel_3",
+      "ConceptID": "c_mendelian_genetics",
+      "OriginalConceptID": "c_mendelian_genetics",
+      "ChapterID": "chap_genetics",
+      "QuestionType": "mcq",
+      "Prompt": "Assuming normal meiotic segregation and equal transmission, a heterozygote Aa makes gametes carrying A or a, rather than both alleles at that locus. Which principle does this illustrate?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Independent assortment of different loci",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Complete dominance",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Law of segregation",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "Codominance",
+          "Correct": false
+        }
+      ],
+      "Explanation": "In ordinary Mendelian segregation, the homologous alleles separate during gamete formation so each haploid gamete receives one allele at the locus. Independent assortment concerns different loci. Dominance and codominance concern expression, not separation.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "38267a623b4f36b7566f921cabf41ef33d3fedd3902d3135e73a0d1791c6c52e",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "dc6982eb7e255a0bada1d70b9606c9f90da2e863f28ee12fe5efd8b502cfeebe"
+    }
+  },
+  {
+    "QuestionID": "q_hh_antibody_h2l2_bonds",
+    "ChapterID": "chap_human_health",
+    "ConceptID": "c_antibody_structure_types",
+    "QuestionType": "mcq",
+    "SourceLocation": "HumanHealthChapterData.kt:606",
+    "OriginalHistoricalReviewSHA256": "8ba255b1185c8af0b5cbde0b8a857e18324db1a068c40922f87fcc2563c71b2f",
+    "OriginalRuntimeFingerprintSHA256": "c01c32e8d72055cbf5bff88d5c0cb2382b713e3f723239c82553ca7a88e5bd9c",
+    "ProposedFingerprintSHA256": null,
+    "OriginalPrompt": "In a typical antibody molecule represented by formula H2L2, the polypeptide chains are held together by:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Phosphodiester bonds",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Disulfide bonds",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Glycosidic linkages",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Hydrogen bonds only",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "NCERT Class XII, Chapter 8, Page 151: The 4 polypeptide chains (2 heavy and 2 light) of an antibody molecule are linked by covalent disulfide (-S-S-) bonds.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "B",
+    "ProposedKey": "B",
+    "ReviewDisposition": "NO_CONTENT_CHANGE",
+    "IndependentSolution": "A typical immunoglobulin monomer consists of two heavy and two light polypeptides linked by interchain disulfide bonds; intrachain disulfides stabilize domains and noncovalent interactions contribute.",
+    "DistractorAssessment": "A phosphodiester link nucleotides; C glycosidic bonds link sugars; D hydrogen bonds alone cannot account for covalent linkage.",
+    "ExplanationFinding": "Key B and basic explanation correct. Page/chapter numbers vary by NCERT edition, so not authoritative proof of provenance.",
+    "NEET2026UnitAndScope": "Unit 8 Biology and Human Welfare — basic immunology/antibody structure",
+    "DifficultyAssessment": "Medium: distinguish protein linkage types.",
+    "DuplicationAssessment": "Distinct from passive immunity and T cell graft response.",
+    "RevisionRationale": "No content correction; retain historical edition locator without treating it as rights evidence.",
+    "ReferenceIDs": "SYL; HEALTH",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM_ORIGIN_UNVERIFIED",
+    "ProvenanceEvidence": "No recorded claim; textbook association alone does not establish origin or reuse permissions.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_human_health_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": null
+  },
+  {
+    "QuestionID": "q_hh_cancer_metastasis_property",
+    "ChapterID": "chap_human_health",
+    "ConceptID": "c_cancer_mechanisms_treatment",
+    "QuestionType": "mcq",
+    "SourceLocation": "HumanHealthChapterData.kt:672",
+    "OriginalHistoricalReviewSHA256": "f133750d22c9eca4fd0ea25ca1daeb9ae8f6de15e45bc24c763b7235c17e7cc1",
+    "OriginalRuntimeFingerprintSHA256": "b5d47f16594ecd3a1051f78fcd0b2f36491b455fa2c5f91a56964403e4f41aa3",
+    "ProposedFingerprintSHA256": "bd383016b6bf17b36027a3038d44b6c48a3b4ed35b893f8fc995c90502ced49f",
+    "OriginalPrompt": "The most feared property of malignant tumors where cells slough off and reach distant sites through blood to seed secondary tumors is called:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Contact inhibition",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Metastasis",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Anaplasia",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Apoptosis",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "NCERT Class XII, Chapter 8, Page 157: Metastasis is the migration and seeding of secondary tumors at distant sites via blood and lymph, representing the most feared property of malignant tumors.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "B",
+    "ProposedKey": "D",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Metastasis is spread of malignant cells from primary site to distant sites and establishment of secondary tumors. Hematogenous and lymphatic routes occur.",
+    "DistractorAssessment": "Contact inhibition limits cell growth; anaplasia loss of differentiation; apoptosis programmed cell death.",
+    "ExplanationFinding": "Key B correct; subjective superlative 'most feared' not needed, and blood is not sole route.",
+    "NEET2026UnitAndScope": "Unit 8 Biology and Human Welfare — cancer",
+    "DifficultyAssessment": "Medium: distinguish tumor properties.",
+    "DuplicationAssessment": "Distinct from immune modulation treatment question.",
+    "RevisionRationale": "Use objective definition and both dissemination routes.",
+    "ReferenceIDs": "SYL; HEALTH; CANCER",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM_ORIGIN_UNVERIFIED",
+    "ProvenanceEvidence": "No recorded claim; rights held.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_human_health_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_hh_cancer_metastasis_property",
+      "OriginalQuestionID": "q_hh_cancer_metastasis_property",
+      "ConceptID": "c_cancer_mechanisms_treatment",
+      "OriginalConceptID": "c_cancer_mechanisms_treatment",
+      "ChapterID": "chap_human_health",
+      "QuestionType": "mcq",
+      "Prompt": "Cancer cells from a primary tumor enter lymphatic or blood vessels, reach a distant organ and establish a secondary tumor. What is this process called?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Contact inhibition",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Anaplasia",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Apoptosis",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Metastasis",
+          "Correct": true
+        }
+      ],
+      "Explanation": "Metastasis involves malignant cells spreading from their original site and establishing tumors in other tissues. The cells can disseminate through blood or lymphatic vessels; local invasion alone is not distant metastasis.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "b5d47f16594ecd3a1051f78fcd0b2f36491b455fa2c5f91a56964403e4f41aa3",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "bd383016b6bf17b36027a3038d44b6c48a3b4ed35b893f8fc995c90502ced49f"
+    }
+  },
+  {
+    "QuestionID": "q_hh_innate_barriers_interferon",
+    "ChapterID": "chap_human_health",
+    "ConceptID": "c_innate_acquired_immunity",
+    "QuestionType": "mcq",
+    "SourceLocation": "HumanHealthChapterData.kt:562",
+    "OriginalHistoricalReviewSHA256": "106f4576c6203906e52c2f0d6ad29921ffe906d6be1bfa5e48497777a939996e",
+    "OriginalRuntimeFingerprintSHA256": "34553105c4315bc42f0ac04cb7511f47e25e23137f73d2a2855b279522ea8bc8",
+    "ProposedFingerprintSHA256": "b8f3d9cf209b00c106f6cc40fcfb64e75648f219f988fe3d86a6a484c7eb2b08",
+    "OriginalPrompt": "Which of the following is correctly matched as a Cytokine barrier of innate immunity?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Mucus coating of urogenital tract — Cellular barrier",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Acid in stomach — Physical barrier",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Interferons produced by virus-infected cells — Cytokine barrier",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Polymorphonuclear leukocytes — Physiological barrier",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "NCERT Class XII, Chapter 8, Page 151: Virus-infected cells secrete proteins called Interferons, which protect non-infected cells from further viral infection (Cytokine barrier).",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "C",
+    "ProposedKey": "A",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Virus-infected cells can produce type I interferons that induce antiviral responses in nearby and producing cells; this is a cytokine component of innate immunity.",
+    "DistractorAssessment": "A mucus a physical barrier; B stomach acid physiological/chemical barrier; D neutrophils cellular innate barrier.",
+    "ExplanationFinding": "C correct; interferon signaling can reduce viral replication but does not guarantee prevention of all infection. Clarify mechanism.",
+    "NEET2026UnitAndScope": "Unit 8 Biology and Human Welfare — innate immune barriers",
+    "DifficultyAssessment": "Medium: classify defenses and infer mechanism.",
+    "DuplicationAssessment": "Distinct from colostrum passive antibody and cancer interferon clinical context.",
+    "RevisionRationale": "Use consistent barrier pairs and explain antiviral state rather than absolute protection.",
+    "ReferenceIDs": "SYL; HEALTH; IFN",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM_ORIGIN_UNVERIFIED",
+    "ProvenanceEvidence": "No recorded claim, rights pending.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_human_health_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_hh_innate_barriers_interferon",
+      "OriginalQuestionID": "q_hh_innate_barriers_interferon",
+      "ConceptID": "c_innate_acquired_immunity",
+      "OriginalConceptID": "c_innate_acquired_immunity",
+      "ChapterID": "chap_human_health",
+      "QuestionType": "mcq",
+      "Prompt": "Which pairing correctly identifies an innate immune defense and its category?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Type I interferon signaling — cytokine defense",
+          "Correct": true
+        },
+        {
+          "Label": "B",
+          "Text": "Neutrophil phagocytosis — physical barrier",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Stomach acid — cellular defense",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Mucus layer — antibody-mediated defense",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Type I interferons are cytokines that can induce antiviral responses in infected and neighboring cells. Neutrophils are cellular defenses, stomach acid is a chemical/physiological defense, and mucus is part of a physical barrier.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "34553105c4315bc42f0ac04cb7511f47e25e23137f73d2a2855b279522ea8bc8",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "b8f3d9cf209b00c106f6cc40fcfb64e75648f219f988fe3d86a6a484c7eb2b08"
+    }
+  },
+  {
+    "QuestionID": "q_hh_malaria_hemozoin_paroxysm",
+    "ChapterID": "chap_human_health",
+    "ConceptID": "c_pathogens_human_diseases",
+    "QuestionType": "mcq",
+    "SourceLocation": "HumanHealthChapterData.kt:518",
+    "OriginalHistoricalReviewSHA256": "4d6a115faa46c2e62aa322df2d6bb0e43c7e7f3859b3b3b5c2ecc3e9a5d72a1c",
+    "OriginalRuntimeFingerprintSHA256": "171a534530a1f9b7ef11244d76be55be356231d0efd2136567607bfec9e6f363",
+    "ProposedFingerprintSHA256": "c82bcb5e8b21f5c1e8609bf10c98ae86b961ccb9a4a8a33524f1764833ad79c3",
+    "OriginalPrompt": "The recurring chills and high fever recurring every 3 to 4 days in malaria are caused by the release of:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Sporozoites from mosquito salivary glands",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Hemozoin released upon RBC lysis",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Histamine from mast cells",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Interferons from hepatocytes",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "NCERT Class XII, Chapter 8, Page 147: The rupture of erythrocytic schizonts releases toxic hemozoin crystals into the bloodstream, triggering chills and high fever.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "B",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REPLACEMENT_DRAFT",
+    "IndependentSolution": "Erythrocytic schizont rupture releases parasite material including hemozoin and stimulates innate inflammatory mediators, which contribute to fever and chills. Periodicity varies by species and synchrony (often 48 or 72 h), not universal 3–4 days.",
+    "DistractorAssessment": "A sporozoites are inoculated during mosquito bite, not cyclical rupture; C histamine is not principal explanation; D hepatocyte interferon alone not correct.",
+    "ExplanationFinding": "Original B captures textbook association but implies hemozoin alone and fixed fever period, clinically misleading.",
+    "NEET2026UnitAndScope": "Unit 8 Biology and Human Welfare — Plasmodium life cycle and pathology",
+    "DifficultyAssessment": "Medium-hard: infer cause from erythrocytic phase.",
+    "DuplicationAssessment": "Distinct from Widal/bacterial identification and other immune questions.",
+    "RevisionRationale": "Replace with stage-based scenario; no fever timetable or diagnostic claim.",
+    "ReferenceIDs": "SYL; HEALTH; MALARIA",
+    "RecordedPYQClaim": false,
+    "AttributionClaims": [],
+    "ProvenanceDisposition": "NO_RECORDED_PYQ_CLAIM_ORIGIN_UNVERIFIED",
+    "ProvenanceEvidence": "No recorded exam claim; origin and rights unresolved.",
+    "ProvenanceReference": "",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_human_health_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_hh_malaria_hemozoin_paroxysm_replacement_draft_r1",
+      "OriginalQuestionID": "q_hh_malaria_hemozoin_paroxysm",
+      "ConceptID": "c_pathogens_human_diseases",
+      "OriginalConceptID": "c_pathogens_human_diseases",
+      "ChapterID": "chap_human_health",
+      "QuestionType": "mcq",
+      "Prompt": "In a classroom model of the malaria life cycle, synchronized rupture of infected red blood cells releases merozoites and parasite products. What best explains associated fever and chills?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Mosquito salivary sporozoites are repeatedly injected each day.",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Released parasite products, including hemozoin, can trigger host inflammatory responses.",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "All hepatocytes release antibodies into red blood cells.",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Gametocytes reproduce asexually inside mosquito salivary glands.",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Blood-stage parasite rupture releases products that stimulate host inflammatory mediators, contributing to fever and chills. Hemozoin is a relevant parasite product but is not the sole cause. Fever patterns depend on species and synchronization and alone cannot diagnose malaria.",
+      "Difficulty": "Medium",
+      "DraftKind": "REPLACEMENT_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "171a534530a1f9b7ef11244d76be55be356231d0efd2136567607bfec9e6f363",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "c82bcb5e8b21f5c1e8609bf10c98ae86b961ccb9a4a8a33524f1764833ad79c3"
+    }
+  },
+  {
+    "QuestionID": "q_hh_pyq_colostrum_iga_neet2023",
+    "ChapterID": "chap_human_health",
+    "ConceptID": "c_innate_acquired_immunity",
+    "QuestionType": "mcq",
+    "SourceLocation": "HumanHealthChapterData.kt:540",
+    "OriginalHistoricalReviewSHA256": "7617562a573a8a77da70d101248dd0c1ddaad22c42742a007bb8399e115cca5f",
+    "OriginalRuntimeFingerprintSHA256": "c83a5abe5aff0500350364085a2d313dda56c3d18c62d4cc6849aece56241a26",
+    "ProposedFingerprintSHA256": "4a5632c0f118e00ad32bf599bb770d1a1560f98b2552d51f9c46b9d5095e5926",
+    "OriginalPrompt": "[NEET-UG 2023] Colostrum, the yellowish fluid secreted by the mother during initial days of lactation, is very essential to impart immunity to the newborn infant because it contains:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Immunoglobulin A (IgA) providing passive immunity",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Immunoglobulin M (IgM) providing active immunity",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Interferons providing cytokine barriers",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Natural killer cells providing cell-mediated immunity",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "NCERT Class XII, Chapter 8, Page 152: Colostrum contains abundant secretory IgA antibodies, conferring essential natural passive immunity to the newborn.",
+    "OriginalDifficulty": "Easy",
+    "OriginalKey": "A",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Colostrum is rich in maternal secretory IgA, which provides passive mucosal protection, chiefly in infant gastrointestinal tract. Infant does not need to synthesize that transferred antibody.",
+    "DistractorAssessment": "B class and immunity type wrong; C interferons innate cytokines do not explain IgA transfer; D NK cells not key to transferred humoral passive protection.",
+    "ExplanationFinding": "Key A correct; refine mucosal rather than broad systemic immunity; remove unverified exam header.",
+    "NEET2026UnitAndScope": "Unit 8 Biology and Human Welfare — passive immunity; Unit 6 lactation context",
+    "DifficultyAssessment": "Easy-medium: distinguish maternal transfer from active response.",
+    "DuplicationAssessment": "Distinct from antibody structure and innate interferon barrier.",
+    "RevisionRationale": "Specify secretory IgA and local action, not absolute protection.",
+    "ReferenceIDs": "SYL; HEALTH; IGA",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2023"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2023 Official Paper Q156"
+      },
+      {
+        "Field": "Source location",
+        "Value": "HumanHealthChapterData.kt:406"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "Secondary 2024 Q1 Q162 tests related colostrum assertion/reason, not exact 2023 Q156. No paper code supplied for recorded claim.",
+    "ProvenanceReference": "https://www.zigyan.com/free-resources/previous-year-paper/neet/2024/neet-2024-main-question-paper-with-solutions-114.pdf#page=74",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_human_health_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_hh_pyq_colostrum_iga_neet2023",
+      "OriginalQuestionID": "q_hh_pyq_colostrum_iga_neet2023",
+      "ConceptID": "c_innate_acquired_immunity",
+      "OriginalConceptID": "c_innate_acquired_immunity",
+      "ChapterID": "chap_human_health",
+      "QuestionType": "mcq",
+      "Prompt": "Maternal antibodies in early breast milk act on an infant's intestinal mucosa without requiring the infant to generate those antibodies. Which antibody and immunity type best describe this protection?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "IgM; active immunity",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "IgE; active immunity",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Secretory IgA; natural passive immunity",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "IgD; cell-mediated immunity",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Colostrum contains high levels of maternal secretory IgA, which helps protect mucosal surfaces. It is natural passive immunity because the antibody is transferred rather than synthesized by the infant in response to the specific antigen.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "c83a5abe5aff0500350364085a2d313dda56c3d18c62d4cc6849aece56241a26",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "4a5632c0f118e00ad32bf599bb770d1a1560f98b2552d51f9c46b9d5095e5926"
+    }
+  },
+  {
+    "QuestionID": "q_hh_pyq_graft_rejection_neet2019",
+    "ChapterID": "chap_human_health",
+    "ConceptID": "c_antibody_structure_types",
+    "QuestionType": "mcq",
+    "SourceLocation": "HumanHealthChapterData.kt:584",
+    "OriginalHistoricalReviewSHA256": "3aead2f1543a24a0ed5547586e68a9b7dac5b249c81db6c9d2a3d827dba843de",
+    "OriginalRuntimeFingerprintSHA256": "66c65c5cac236cb02e7efd18e8e4af00fc93d24446078fd2eb5727268d99d73e",
+    "ProposedFingerprintSHA256": "dd8cdc9e2485375993aa07c31ed75ebb45521f3dbed98357ae30ada8a5184967",
+    "OriginalPrompt": "[NEET-UG 2019] Which of the following immune responses is primarily responsible for rejection of kidney graft?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Auto-immune response",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Cell-mediated immune response (CMI)",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Humoral immune response",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Inflammatory immune response",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "NCERT Class XII, Chapter 8, Page 152: Graft rejection following organ transplantation is mediated by T-lymphocytes via Cell-Mediated Immunity (CMI).",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "B",
+    "ProposedKey": "D",
+    "ReviewDisposition": "REPLACEMENT_DRAFT",
+    "IndependentSolution": "Recognition of donor alloantigen by recipient T cells can produce T-cell-mediated graft rejection. Antibody-mediated rejection also exists and is clinically significant; not all kidney rejection is solely CMI.",
+    "DistractorAssessment": "Autoimmunity targets self; humoral responses can mediate antibody-associated graft rejection; inflammatory response is broader and not a specific defined mechanism. Original B textbook target but C can also apply without mechanism specified.",
+    "ExplanationFinding": "Material ambiguity and concept mismatch: original mapped to antibody structure, but stem tests cellular acquired immunity. Propose concept remap only, with affected assessment eligibility held.",
+    "NEET2026UnitAndScope": "Unit 8 Biology and Human Welfare — acquired cellular versus humoral immunity; transplant is contextual and not named explicitly as syllabus topic",
+    "DifficultyAssessment": "Medium-hard: distinguish stated immune mechanism.",
+    "DuplicationAssessment": "Distinct from antibody chain bonds and passive maternal antibodies.",
+    "RevisionRationale": "Replace with original scenario identifying T-cell mechanism; propose remap from c_antibody_structure_types to c_innate_acquired_immunity, no runtime or assessment allocation change.",
+    "ReferenceIDs": "SYL; HEALTH; GRAFT",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2019"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2019 Official Paper Q138"
+      },
+      {
+        "Field": "Source location",
+        "Value": "HumanHealthChapterData.kt:414"
+      }
+    ],
+    "ProvenanceDisposition": "PAPER_CORROBORATION_UNVERIFIED",
+    "ProvenanceEvidence": "Secondary 2019 code Q1 Q77 and P1 Q162 have near-matching kidney-graft question with option permutation; specific Q138 without booklet code not authenticated.",
+    "ProvenanceReference": "https://dcx0p3on5z8dw.cloudfront.net/Aakash/s3fs-public/pdf_answers/2019-05/NEET-2019%20%28Code-Q1%29_Solutions.pdf#page=16",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_human_health_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_hh_pyq_graft_rejection_neet2019_replacement_draft_r1",
+      "OriginalQuestionID": "q_hh_pyq_graft_rejection_neet2019",
+      "ConceptID": "c_innate_acquired_immunity",
+      "OriginalConceptID": "c_antibody_structure_types",
+      "ChapterID": "chap_human_health",
+      "QuestionType": "mcq",
+      "Prompt": "In a model of transplant rejection, recipient T lymphocytes recognize donor alloantigens and mediate damage to donor cells. Which specific immune mechanism does this illustrate?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Natural passive immunity",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Antibody-independent physical barrier",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "Antibody-mediated humoral rejection only",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "T-cell-mediated adaptive immunity",
+          "Correct": true
+        }
+      ],
+      "Explanation": "Recognition and damage mediated by recipient T lymphocytes illustrate cell-mediated adaptive immunity. Antibody-mediated graft rejection is a separate possible mechanism; this scenario specifies T-cell involvement.",
+      "Difficulty": "Medium",
+      "DraftKind": "REPLACEMENT_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "66c65c5cac236cb02e7efd18e8e4af00fc93d24446078fd2eb5727268d99d73e",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "dd8cdc9e2485375993aa07c31ed75ebb45521f3dbed98357ae30ada8a5184967"
+    }
+  },
+  {
+    "QuestionID": "q_hh_pyq_hiv_macrophage_neet2021",
+    "ChapterID": "chap_human_health",
+    "ConceptID": "c_aids_hiv_lifecycle",
+    "QuestionType": "mcq",
+    "SourceLocation": "HumanHealthChapterData.kt:628",
+    "OriginalHistoricalReviewSHA256": "3d340a0521a511f857bae3b16a9e2f778c57ddc97680b392ddd69b816e428ccd",
+    "OriginalRuntimeFingerprintSHA256": "3069b4fe9b71844ba68cd33f4062f70f935913d68504ab76828f8bc68cb9a1ad",
+    "ProposedFingerprintSHA256": "4199ae198b9a98fb5823c97252245394318fc9d1c56220cbba5fc472225af339",
+    "OriginalPrompt": "[NEET-UG 2021] In human body, which of the following acts as an HIV factory by continuously producing virus particles without immediate cell lysis?",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Erythrocytes (RBCs)",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "B-lymphocytes",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Cytotoxic CD8+ T-cells",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Macrophages",
+        "Correct": true
+      }
+    ],
+    "OriginalExplanation": "NCERT Class XII, Chapter 8, Page 155: Macrophages continue to produce virus particles, acting like an HIV factory, while CD4+ Helper T-cells are progressively destroyed.",
+    "OriginalDifficulty": "Hard",
+    "OriginalKey": "D",
+    "ProposedKey": "B",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Macrophages can support HIV replication and persist as infected cells; CD4 helper T lymphocytes are major targets and their loss impairs immunity. Neither all strains nor all infected macrophages continuously produce virus without death.",
+    "DistractorAssessment": "A red cells lack nuclear machinery; B B cells not classic productive target; C CD8 cytotoxic cells not the canonical main target.",
+    "ExplanationFinding": "Key D fits textbook macrophage description, but 'continuously' and no immediate lysis must not be treated as invariant. Remove unverified header.",
+    "NEET2026UnitAndScope": "Unit 8 Biology and Human Welfare — HIV and AIDS",
+    "DifficultyAssessment": "Medium-hard: identify possible infected cell populations.",
+    "DuplicationAssessment": "Distinct from graft T cell and cytokine barrier.",
+    "RevisionRationale": "Use qualified textbook description and explain that CD4 T cells also support replication.",
+    "ReferenceIDs": "SYL; HEALTH; HIV",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2021"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2021 Official Paper Q165"
+      },
+      {
+        "Field": "Source location",
+        "Value": "HumanHealthChapterData.kt:422"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "Secondary 2023 Q184 concerns HIV replication in blood corpuscles, related but not exact. 2021 M1 Q165 concerns avian pneumatic bones; code unspecified so cannot declare recorded locator false.",
+    "ProvenanceReference": "https://vedemy.com/pyq/pq-neet-2023/q/184",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_human_health_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_hh_pyq_hiv_macrophage_neet2021",
+      "OriginalQuestionID": "q_hh_pyq_hiv_macrophage_neet2021",
+      "ConceptID": "c_aids_hiv_lifecycle",
+      "OriginalConceptID": "c_aids_hiv_lifecycle",
+      "ChapterID": "chap_human_health",
+      "QuestionType": "mcq",
+      "Prompt": "Alongside CD4 helper T lymphocytes, which cell type can support HIV replication and may persist as a longer-lived infected cell?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "Mature erythrocytes",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "Macrophages",
+          "Correct": true
+        },
+        {
+          "Label": "C",
+          "Text": "Platelets",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "Neutrophils as the principal productive target",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Macrophages can be infected and support HIV replication, while CD4 helper T lymphocytes are major targets of infection and depletion. Viral production and persistence vary by cell type and viral strain; not every infected macrophage produces virus continuously.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "3069b4fe9b71844ba68cd33f4062f70f935913d68504ab76828f8bc68cb9a1ad",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "4199ae198b9a98fb5823c97252245394318fc9d1c56220cbba5fc472225af339"
+    }
+  },
+  {
+    "QuestionID": "q_hh_pyq_interferon_neet2022",
+    "ChapterID": "chap_human_health",
+    "ConceptID": "c_cancer_mechanisms_treatment",
+    "QuestionType": "mcq",
+    "SourceLocation": "HumanHealthChapterData.kt:650",
+    "OriginalHistoricalReviewSHA256": "da3b8d1a69a6521798c0c44794ae4a3a77a5ccf7240e1f99d7a5b0602a7056f7",
+    "OriginalRuntimeFingerprintSHA256": "997233fe2bc7277d97797683e0e63a82ab629770dea1d946222c15946ded3aa8",
+    "ProposedFingerprintSHA256": "5b8e9d1e73759822e952cb2a40b3e60e9d9745c6c911cfbc83ea08d7c166e5d4",
+    "OriginalPrompt": "[NEET-UG 2022] In cancer treatment, substances called biological response modifiers (such as alpha-interferon) are administered to patients because they:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Activate the patient's immune system and help destroy the tumor",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Directly kill tumor cells through ionizing radiation",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Restore contact inhibition to neoplastic cells",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Block the cellular oncogenes permanently",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "NCERT Class XII, Chapter 8, Page 159: Tumor cells avoid detection and destruction by the immune system. Biological response modifiers such as alpha-interferon activate the patient's immune system to destroy tumors.",
+    "OriginalDifficulty": "Medium",
+    "OriginalKey": "A",
+    "ProposedKey": "C",
+    "ReviewDisposition": "REVISION_DRAFT",
+    "IndependentSolution": "Interferon alfa is a biological response modifier with immunomodulatory and anti-proliferative actions; it can increase antitumor immune activity in specific treatment settings.",
+    "DistractorAssessment": "B describes radiotherapy, C wrongly guarantees restoration of contact inhibition, D wrongly guarantees permanent oncogene block.",
+    "ExplanationFinding": "A is correct general mechanism, but wording risks universal effect/standard use; treatment-specific use varies and not every tumor responds. Remove PYQ header.",
+    "NEET2026UnitAndScope": "Unit 8 Biology and Human Welfare — cancer and immunology",
+    "DifficultyAssessment": "Medium: compare immunotherapy/radiotherapy mechanisms.",
+    "DuplicationAssessment": "Distinct from innate antiviral cytokine item: antitumor context, not same question.",
+    "RevisionRationale": "Qualify biological modifier as mechanism, not treatment recommendation or guaranteed tumor destruction.",
+    "ReferenceIDs": "SYL; HEALTH; CANCER_IFN",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2022"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2022 Official Paper Q172"
+      },
+      {
+        "Field": "Source location",
+        "Value": "HumanHealthChapterData.kt:430"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "Secondary 2025 NEET solution discusses alpha-interferon as an immune modifier in a statement question; exact 2022 Q172 with booklet code not authenticated.",
+    "ProvenanceReference": "https://biology.eflora.co.in/wp-content/uploads/2025/12/2025-NEET-Biology-Solved-Paper.pdf#page=11",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_human_health_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_hh_pyq_interferon_neet2022",
+      "OriginalQuestionID": "q_hh_pyq_interferon_neet2022",
+      "ConceptID": "c_cancer_mechanisms_treatment",
+      "OriginalConceptID": "c_cancer_mechanisms_treatment",
+      "ChapterID": "chap_human_health",
+      "QuestionType": "mcq",
+      "Prompt": "In cancer biology, why is interferon alfa classified as a biological response modifier in certain treatment contexts?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "It delivers ionizing radiation directly into tumors.",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "It permanently switches off every oncogene.",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "It can modulate immune activity and inhibit proliferation of some cancer cells.",
+          "Correct": true
+        },
+        {
+          "Label": "D",
+          "Text": "It always restores normal contact inhibition to all tumor cells.",
+          "Correct": false
+        }
+      ],
+      "Explanation": "Interferon alfa can activate aspects of antitumor immune responses and exert antiproliferative effects. It is not radiation, nor a guaranteed cure or permanent gene switch. Its clinical use depends on the cancer and treatment context.",
+      "Difficulty": "Medium",
+      "DraftKind": "REVISION_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "997233fe2bc7277d97797683e0e63a82ab629770dea1d946222c15946ded3aa8",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "5b8e9d1e73759822e952cb2a40b3e60e9d9745c6c911cfbc83ea08d7c166e5d4"
+    }
+  },
+  {
+    "QuestionID": "q_hh_pyq_widal_neet2020",
+    "ChapterID": "chap_human_health",
+    "ConceptID": "c_pathogens_human_diseases",
+    "QuestionType": "mcq",
+    "SourceLocation": "HumanHealthChapterData.kt:496",
+    "OriginalHistoricalReviewSHA256": "66432514b46bb4d70bc61d255daf39369d3086d302652d016871a0c32e014ea2",
+    "OriginalRuntimeFingerprintSHA256": "1cd249f1803d1387184980e6df4a033df4e4ed3351989fa4086ef130a22bef10",
+    "ProposedFingerprintSHA256": "97d6f0026fbcb7f6a9f650bdabd045928ead79b1cb2c87e10e1aa49ee95b2b80",
+    "OriginalPrompt": "[NEET-UG 2020] Widal test is carried out for the diagnostic confirmation of:",
+    "OriginalOptions": [
+      {
+        "Label": "A",
+        "Text": "Malaria",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Pneumonia",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Typhoid fever",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Amoebiasis",
+        "Correct": false
+      }
+    ],
+    "OriginalExplanation": "NCERT Class XII, Chapter 8, Page 146: Typhoid fever caused by Salmonella typhi is confirmed by the serological Widal agglutination test.",
+    "OriginalDifficulty": "Easy",
+    "OriginalKey": "C",
+    "ProposedKey": "D",
+    "ReviewDisposition": "REPLACEMENT_DRAFT",
+    "IndependentSolution": "Widal serology is historically associated with Salmonella Typhi antibodies. It is unreliable for standalone confirmation; blood culture is preferred in contemporary guidance. Clinical diagnosis cannot be established by a single Widal result.",
+    "DistractorAssessment": "Malaria is a protozoal blood-stage disease, pneumonia a respiratory syndrome, amoebiasis due to E. histolytica; Widal is associated with typhoid, not those.",
+    "ExplanationFinding": "Key C matches historical textbook association but original explicitly asserts diagnostic confirmation, clinically unsafe as a standalone claim.",
+    "NEET2026UnitAndScope": "Unit 8 Biology and Human Welfare — typhoid pathogen and historical diagnostic concept",
+    "DifficultyAssessment": "Medium: distinguish historical association and current diagnostic limitation.",
+    "DuplicationAssessment": "Distinct from malaria erythrocytic-pathology item.",
+    "RevisionRationale": "Replace with new classroom interpretation distinguishing pathogen association from standalone confirmation, not patient-specific clinical advice.",
+    "ReferenceIDs": "SYL; HEALTH; TYPHOID",
+    "RecordedPYQClaim": true,
+    "AttributionClaims": [
+      {
+        "Field": "Exam name",
+        "Value": "NEET-UG"
+      },
+      {
+        "Field": "Exam year",
+        "Value": "2020"
+      },
+      {
+        "Field": "Reference as recorded (unverified)",
+        "Value": "NEET-UG 2020 Official Paper Q142"
+      },
+      {
+        "Field": "Source location",
+        "Value": "HumanHealthChapterData.kt:398"
+      }
+    ],
+    "ProvenanceDisposition": "RELATED_PAPER_ITEM_NOT_EXACT",
+    "ProvenanceEvidence": "2019 R3 Q142 has typhoid-agent/Widal matching item, related but materially different from recorded 2020 claim; cannot establish 2020 exact provenance.",
+    "ProvenanceReference": "https://www.resonance.ac.in/answer-key-solutions/NEET/2019/Solution/Code-R3.pdf#page=54",
+    "RightsClearance": "PENDING",
+    "AssessmentIDs": [
+      "asmt_adaptive_mastery_recovery",
+      "asmt_human_health_core",
+      "asmt_neet_biology_grand_simulation",
+      "asmt_pyq_special_sprint"
+    ],
+    "AcademicReviewStatus": "AI_REVIEW_COMPLETE_PENDING_CTO_AND_CONSOLIDATION",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "Draft": {
+      "QuestionID": "q_hh_pyq_widal_neet2020_replacement_draft_r1",
+      "OriginalQuestionID": "q_hh_pyq_widal_neet2020",
+      "ConceptID": "c_pathogens_human_diseases",
+      "OriginalConceptID": "c_pathogens_human_diseases",
+      "ChapterID": "chap_human_health",
+      "QuestionType": "mcq",
+      "Prompt": "A student encounters the historical Widal agglutination test in a chapter on human diseases. Which statement about its association and limitation is scientifically accurate?",
+      "Options": [
+        {
+          "Label": "A",
+          "Text": "It detects Plasmodium in red cells directly.",
+          "Correct": false
+        },
+        {
+          "Label": "B",
+          "Text": "It is specific proof of amoebiasis in every case.",
+          "Correct": false
+        },
+        {
+          "Label": "C",
+          "Text": "It establishes pneumonia by detecting tissue inflammation.",
+          "Correct": false
+        },
+        {
+          "Label": "D",
+          "Text": "It is associated with antibodies against typhoid bacteria but is not reliable alone to confirm acute typhoid.",
+          "Correct": true
+        }
+      ],
+      "Explanation": "Widal serology is historically associated with typhoid fever due to Salmonella Typhi. False positives and other limitations mean a Widal result alone is not reliable confirmation; contemporary guidance favors blood culture for diagnosis. This is a biology concept, not a clinical testing recommendation for an individual.",
+      "Difficulty": "Medium",
+      "DraftKind": "REPLACEMENT_DRAFT",
+      "OriginalRuntimeFingerprintSHA256": "1cd249f1803d1387184980e6df4a033df4e4ed3351989fa4086ef130a22bef10",
+      "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+      "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+      "IndependentTeacherApproval": false,
+      "PublicationAuthorized": false,
+      "Activated": false,
+      "CapacityCredit": 0,
+      "ProposedFingerprintSHA256": "97d6f0026fbcb7f6a9f650bdabd045928ead79b1cb2c87e10e1aa49ee95b2b80"
+    }
+  }
+]

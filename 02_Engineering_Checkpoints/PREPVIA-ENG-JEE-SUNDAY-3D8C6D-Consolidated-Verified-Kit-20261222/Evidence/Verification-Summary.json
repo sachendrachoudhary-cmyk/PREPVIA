@@ -1,0 +1,163 @@
+{
+  "Checkpoint": "ENG-JEE-SUNDAY.3D.8C.6D",
+  "Status": "CONSOLIDATED_EVIDENCE_READY_PENDING_OWNER_VERIFICATION_AND_CTO_ACCEPTANCE",
+  "HandoverSHA256": "692ED817187124161B0592EC0EDDD2BB807BC6375E2666EC57EE8791BEA2732C",
+  "OuterManifestRows": 86,
+  "Prior6AManifestRows": 33,
+  "Prior3D7CManifestRows": 15,
+  "R1ManifestRows": 225,
+  "SourceSealMembers": 403,
+  "TrackedSourceRecords": 473,
+  "Deltas": 84,
+  "SyntheticFixtures": 5,
+  "TargetedNativeAccepted": 503,
+  "HostAccepted": 444,
+  "ComprehensivePassed": 1600,
+  "ComprehensiveExpected": 1602,
+  "HistoricalFailureIDs": [
+    "com.example.Phase4AChemistryContentAuditTest::test09_chemistry_assessment_core_integration_audit",
+    "com.example.Phase6A5ProductionAISecurityValidationTest::test14_existingAssessmentEngineUntouched"
+  ],
+  "ComprehensiveRegressionAccepted": false,
+  "Originals": 251,
+  "Drafts": 166,
+  "Dispositions": {
+    "NO_CONTENT_CHANGE": 85,
+    "REPLACEMENT_DRAFT": 39,
+    "REVISION_DRAFT": 127
+  },
+  "OriginalKeyDistribution": {
+    "A": 204,
+    "C": 14,
+    "B": 30,
+    "D": 3
+  },
+  "ProposedKeyDistribution": {
+    "A": 101,
+    "D": 44,
+    "B": 61,
+    "C": 45
+  },
+  "ChangedKeys": 129,
+  "RecordedClaims": 150,
+  "NoRecordedClaim": 101,
+  "RawProvenanceCounts": {
+    "NO_RECORDED_CLAIM_ORIGIN_UNVERIFIED": 20,
+    "RECORDED_REFERENCE_UNVERIFIED": 72,
+    "RECORDED_REFERENCE_CONTRADICTED": 3,
+    "RECORDED_REFERENCE_UNVERIFIED_PAPER_LOCATED": 6,
+    "PAPER_CORROBORATION_UNVERIFIED": 5,
+    "RECORDED_YEAR_CONFLICT_SECONDARY": 5,
+    "RELATED_PAPER_ITEM_NOT_EXACT": 37,
+    "NO_RECORDED_PYQ_CLAIM_ORIGIN_UNVERIFIED": 45,
+    "RECORDED_REFERENCE_CONFLICT_SECONDARY": 14,
+    "NO_RECORDED_PYQ_CLAIM": 36,
+    "SECONDARY_CORROBORATION_UNVERIFIED": 8
+  },
+  "NormalizedProvenanceCounts": {
+    "NO_RECORDED_CLAIM_ORIGIN_UNKNOWN": 101,
+    "CLAIM_UNCONFIRMED": 72,
+    "RECORDED_REFERENCE_CONTRADICTION": 3,
+    "PAPER_LOCATED_ITEM_NOT_AUTHENTICATED": 6,
+    "SECONDARY_CORROBORATION_NOT_AUTHENTICATED": 13,
+    "SECONDARY_YEAR_CONFLICT": 5,
+    "RELATED_ITEM_NOT_EXACT": 37,
+    "SECONDARY_LOCATOR_CONFLICT": 14
+  },
+  "AuthenticatedExactPYQ": 0,
+  "RightsClearances": 0,
+  "TeacherApprovals": 0,
+  "AcademicReleaseApprovals": 0,
+  "Activated": 0,
+  "NewCapacityCredited": 0,
+  "ConceptRemaps": [
+    "q_anat_pyq_5",
+    "q_hh_pyq_graft_rejection_neet2019",
+    "q_micro_pyq_1",
+    "q_trans_3"
+  ],
+  "ScopeBoundaryIDs": [
+    "q_anat_pyq_5",
+    "q_b2_sickle_1",
+    "q_biomol_5",
+    "q_chem_ec_03",
+    "q_chem_hydro_4",
+    "q_chem_hydro_5",
+    "q_enz_1",
+    "q_hh_pyq_graft_rejection_neet2019",
+    "q_lw_aid_1",
+    "q_morph_fam_1",
+    "q_pg_photo_1",
+    "q_pg_plas_1",
+    "q_plant_king_5",
+    "q_so_cock_1"
+  ],
+  "CrossUnitMappingIDs": [
+    "q_anat_pyq_1",
+    "q_chem_atom_2",
+    "q_chem_atom_4",
+    "q_chem_bond_4",
+    "q_chem_conc_1",
+    "q_chem_emp_1",
+    "q_chem_goc_1",
+    "q_chem_goc_5",
+    "q_chem_redox_2",
+    "q_chem_redox_3",
+    "q_chem_sol_02",
+    "q_enz_2"
+  ],
+  "ObjectivePairs": [
+    [
+      "q_anat_pyq_2",
+      "q_anat_pyq_4"
+    ],
+    [
+      "q_b1_prot_1",
+      "q_bc_pro_1"
+    ],
+    [
+      "q_b1_vir_1",
+      "q_bc_vir_1"
+    ],
+    [
+      "q_b1_whit_1",
+      "q_bc_fivek_1"
+    ],
+    [
+      "q_b2_rnai_1",
+      "q_biotech_vec_4"
+    ],
+    [
+      "q_cell_cyc_3",
+      "q_cell_1"
+    ],
+    [
+      "q_cell_cyc_1",
+      "q_cell_2"
+    ],
+    [
+      "q_b1_zs_1",
+      "q_photo_1"
+    ]
+  ],
+  "OriginalExactContentGroups": 0,
+  "ProposedExactContentGroups": 0,
+  "OriginalExactStemGroups": 0,
+  "ProposedExactStemGroups": 0,
+  "SameConceptClusters": 31,
+  "ExceptionRows": 51,
+  "AssessmentDefinitions": 31,
+  "ScopeAdjustedRows": 771,
+  "MinimumTechnicalShortfall": 91,
+  "HypotheticalAffectedDefinitionShortfalls": 124,
+  "HypotheticalScenarioWarning": "Sum across definitions may double-count shared questions; mapping items hypothetically held; not an additional unique capacity requirement or eligibility change. Rights/teacher holds separate.",
+  "GrandCoverageMissing": [
+    "chap_neural",
+    "chap_biodiversity"
+  ],
+  "FreshRegressionExecuted": false,
+  "LiveCandidateRehashed": false,
+  "RuntimeSourceModified": false,
+  "DeviceWrites": false,
+  "ProductionPromotion": false
+}

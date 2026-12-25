@@ -1,0 +1,11 @@
+# Independent academic correction intake
+## What the owner should share
+When ready, upload a ZIP of the review reports saved in D:\PREPVIA\04_Scholar_Review\Review Outcomes (PDF, DOCX, CSV, HTML, JSON or Markdown supported as available). Preserve original names, reviewer identity/qualification, date, exact review export/snapshot if known and citations. Remove private student information and credentials. Do not send database, signing files, or live source. No need to transform reports by hand; the empty interchange CSV is optional and will be populated in the next workstream.
+
+## Workflow
+1. Inventory all reports and hash originals. Distinguish independent human expert vs AI tool suggestions vs editorial review. A scholar's identity/qualification and explicit item decision must be evidenced; no self-declared approval. Resolve duplicates and conflicting reports.
+2. Match to exact stable chapter/topic/question/content/diagram ID and reviewed revision. If ambiguous, hold rather than guess. Reconcile with latest authoritative academic handover; no repeated authoring.
+3. Triage factual answer/explanation errors, notation and units, source/copyright/rights, examination scope, ambiguity/difficulty, redundant questions, visuals, answer-key errors. Critical or high severity suspected errors held from release review.
+4. Validate every proposed correction independently against appropriate primary references, official exam syllabus/version, and academic evidence. Record accepted/rejected/needs evidence and rationale. AI output is advisory. No claims of licensing or human approval without actual documentation.
+5. Create isolated versioned draft amendments, retaining exact original IDs with revision hashes and rollback. Re-review corrections independently, preserve reviewer verdicts. Check duplicates, question answer uniqueness, blueprint allocation and per-exam eligibility. No production source or active content changes.
+6. Stage only explicitly approved revisions, run validation and regression on new candidate, review 31 missing definition dispositions against approved inventory. No activation to force tests green. Controlled DEV preview/QA and release process separately approved.

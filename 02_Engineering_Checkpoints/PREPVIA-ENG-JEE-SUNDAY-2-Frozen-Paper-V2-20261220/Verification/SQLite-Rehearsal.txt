@@ -1,0 +1,12 @@
+PASS additive DDL preserves legacy V1 schema, rows, digest field, DB version in rehearsal
+PASS exact Java-generated synthetic blob and digest round-trip through SQLite
+PASS repeated capture rejected
+PASS same slot cannot be inserted twice
+PASS existing session prevents retroactive capture
+PASS existing V1 snapshot prevents V2 overwrite
+PASS published definition rejected by preparation guard
+PASS NEET definition rejected by JEE path
+PASS invalid allocation, time, version or late capture rejected
+PASS parent deletion restricted while frozen V2 exists
+PASS rollback and foreign key check; existing V1 rows and digest unchanged
+TOTAL 11/11 PASS (synthetic SQLite rehearsal only)

@@ -1,0 +1,14 @@
+PASS authMessagesFailClosed
+PASS competitiveUnknownCannotUseLegacy
+PASS correctTitles
+PASS exactRoute
+PASS invalidTitleRejected
+PASS neetLegacySundayRetained
+PASS ordinaryPracticeRetained
+PASS privatePracticeSessionRemainsVisible
+PASS reservedSundayDeniedEvenIfPublished
+PASS scheduledJeeCannotUseLegacy
+PASS scopeIsolation
+PASS unknownProfileDenied
+PASS unpublishedPracticeDenied
+TOTAL 13/13 PASS

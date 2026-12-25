@@ -1,0 +1,220 @@
+diff --git a/app/src/main/java/com/example/data/repository/SundayExamSchedule.java b/app/src/main/java/com/example/data/repository/SundayExamSchedule.java
+new file mode 100644
+index 0000000000000000000000000000000000000000..d05213de999c4b8f2493fd2aeb232d9b7237a735
+--- /dev/null
++++ b/app/src/main/java/com/example/data/repository/SundayExamSchedule.java
+@@ -0,0 +1,65 @@
++package com.example.data.repository;
++
++import java.time.DayOfWeek;
++import java.time.Duration;
++import java.time.Instant;
++import java.time.LocalDate;
++import java.time.LocalTime;
++import java.time.ZoneId;
++import java.time.temporal.TemporalAdjusters;
++
++/** Shared Sunday calendar rules for the weekly exam and the existing Biology challenge. */
++public final class SundayExamSchedule {
++    public static final ZoneId INDIA_ZONE = ZoneId.of("Asia/Kolkata");
++
++    private static final LocalTime START_TIME = LocalTime.of(11, 0);
++    private static final Duration FULL_PAPER_RESULT_DELAY = Duration.ofMinutes(30);
++
++    private final Instant opensAt;
++    private final Instant closesAt;
++    private final Instant resultsAt;
++
++    private SundayExamSchedule(Instant opensAt, Duration duration, Duration resultDelay) {
++        if (duration.isZero() || duration.isNegative()) {
++            throw new IllegalArgumentException("Exam duration must be positive.");
++        }
++        if (resultDelay.isNegative()) {
++            throw new IllegalArgumentException("Result delay must be non-negative.");
++        }
++        this.opensAt = opensAt;
++        this.closesAt = opensAt.plus(duration);
++        this.resultsAt = closesAt.plus(resultDelay);
++    }
++
++    public static Instant startOnOrAfter(LocalDate dateInIndia) {
++        return dateInIndia.with(TemporalAdjusters.nextOrSame(DayOfWeek.SUNDAY))
++                .atTime(START_TIME)
++                .atZone(INDIA_ZONE)
++                .toInstant();
++    }
++
++    public static SundayExamSchedule fullPaper(LocalDate dateInIndia, Duration paperDuration) {
++        return fromStart(startOnOrAfter(dateInIndia), paperDuration, FULL_PAPER_RESULT_DELAY);
++    }
++
++    static SundayExamSchedule fromStart(Instant opensAt, Duration duration, Duration resultDelay) {
++        return new SundayExamSchedule(opensAt, duration, resultDelay);
++    }
++
++    public Instant opensAt() {
++        return opensAt;
++    }
++
++    public Instant closesAt() {
++        return closesAt;
++    }
++
++    public Instant resultsAt() {
++        return resultsAt;
++    }
++
++    /** The caller supplies trusted time. Early submission never changes result availability. */
++    public boolean areResultsAvailableAt(Instant now) {
++        return !now.isBefore(resultsAt);
++    }
++}
+diff --git a/app/src/main/java/com/example/data/repository/SundayExamService.kt b/app/src/main/java/com/example/data/repository/SundayExamService.kt
+index 75bd0c82fed32d117bd4c1ede6e2c3e32e294103..d2f430979de5b22267e0b7634ed1e26e746e8918 100644
+--- a/app/src/main/java/com/example/data/repository/SundayExamService.kt
++++ b/app/src/main/java/com/example/data/repository/SundayExamService.kt
+@@ -18,11 +18,10 @@ import com.example.data.model.SundayExamPublicationStatus
+ import com.example.data.model.SundayExamStudentResult
+ import kotlinx.coroutines.Dispatchers
+ import kotlinx.coroutines.withContext
+-import java.time.DayOfWeek
++import java.time.Duration
+ import java.time.Instant
+ import java.time.LocalDate
+ import java.time.ZoneId
+-import java.time.temporal.TemporalAdjusters
+ import java.util.UUID
+ 
+ /**
+@@ -49,7 +48,7 @@ class SundayExamService(
+ ) {
+ 
+     companion object {
+-        val IST_ZONE: ZoneId = ZoneId.of("Asia/Kolkata")
++        val IST_ZONE: ZoneId = SundayExamSchedule.INDIA_ZONE
+         const val DEFAULT_DURATION_SECONDS = 3000 // 50 minutes
+         const val DEFAULT_QUESTION_COUNT = 50
+         const val RESULT_RELEASE_DELAY_SECONDS = 600 // Exactly 10 minutes (600s)
+@@ -63,15 +62,7 @@ class SundayExamService(
+      * Calculates the exact epoch millis for Sunday at 11:00 AM IST for a given date.
+      */
+     fun calculateSundayStartTimeForDate(date: LocalDate): Long {
+-        val sundayDate = if (date.dayOfWeek == DayOfWeek.SUNDAY) {
+-            date
+-        } else {
+-            date.with(TemporalAdjusters.next(DayOfWeek.SUNDAY))
+-        }
+-        return sundayDate.atTime(11, 0, 0)
+-            .atZone(IST_ZONE)
+-            .toInstant()
+-            .toEpochMilli()
++        return SundayExamSchedule.startOnOrAfter(date).toEpochMilli()
+     }
+ 
+     /**
+@@ -81,27 +72,13 @@ class SundayExamService(
+      * or next Sunday depending on [forNewScheduling].
+      */
+     fun calculateSundayExamStartTime(currentTime: Long = System.currentTimeMillis(), forNewScheduling: Boolean = false): Long {
+-        val zdt = Instant.ofEpochMilli(currentTime).atZone(IST_ZONE)
+-        val today = zdt.toLocalDate()
+-        val currentSunday11Am = today.atTime(11, 0, 0).atZone(IST_ZONE).toInstant().toEpochMilli()
+-
+-        return if (today.dayOfWeek == DayOfWeek.SUNDAY) {
+-            if (forNewScheduling && currentTime > (currentSunday11Am + (DEFAULT_DURATION_SECONDS * 1000L))) {
+-                // Today's exam has concluded, schedule for next Sunday
+-                today.with(TemporalAdjusters.next(DayOfWeek.SUNDAY))
+-                    .atTime(11, 0, 0)
+-                    .atZone(IST_ZONE)
+-                    .toInstant()
+-                    .toEpochMilli()
+-            } else {
+-                currentSunday11Am
+-            }
++        val today = Instant.ofEpochMilli(currentTime).atZone(IST_ZONE).toLocalDate()
++        val start = calculateSundayStartTimeForDate(today)
++        val end = start + (DEFAULT_DURATION_SECONDS * 1000L)
++        return if (forNewScheduling && currentTime > end) {
++            calculateSundayStartTimeForDate(today.plusDays(7))
+         } else {
+-            today.with(TemporalAdjusters.next(DayOfWeek.SUNDAY))
+-                .atTime(11, 0, 0)
+-                .atZone(IST_ZONE)
+-                .toInstant()
+-                .toEpochMilli()
++            start
+         }
+     }
+ 
+@@ -109,8 +86,11 @@ class SundayExamService(
+      * Calculates official result release timestamp: exactly 10 minutes after exam closure.
+      */
+     fun calculateResultReleaseTime(startTime: Long, durationSeconds: Int = DEFAULT_DURATION_SECONDS): Long {
+-        val officialEndTime = startTime + (durationSeconds * 1000L)
+-        return officialEndTime + (RESULT_RELEASE_DELAY_SECONDS * 1000L)
++        return SundayExamSchedule.fromStart(
++            Instant.ofEpochMilli(startTime),
++            Duration.ofSeconds(durationSeconds.toLong()),
++            Duration.ofSeconds(RESULT_RELEASE_DELAY_SECONDS.toLong())
++        ).resultsAt().toEpochMilli()
+     }
+ 
+     /**
+diff --git a/app/src/test/java/com/example/SundayExamScheduleTest.java b/app/src/test/java/com/example/SundayExamScheduleTest.java
+new file mode 100644
+index 0000000000000000000000000000000000000000..e12df55f62deaaf6c5208d4fb64071b5218f01d2
+--- /dev/null
++++ b/app/src/test/java/com/example/SundayExamScheduleTest.java
+@@ -0,0 +1,52 @@
++package com.example;
++
++import com.example.data.repository.SundayExamSchedule;
++import java.time.Duration;
++import java.time.Instant;
++import java.time.LocalDate;
++import org.junit.Test;
++
++import static org.junit.Assert.assertEquals;
++import static org.junit.Assert.assertFalse;
++import static org.junit.Assert.assertTrue;
++
++public class SundayExamScheduleTest {
++    @Test
++    public void opensOnSundayAtElevenInIndia() {
++        Instant sundayStart = Instant.parse("2026-12-13T05:30:00Z");
++
++        assertEquals(sundayStart, SundayExamSchedule.startOnOrAfter(LocalDate.of(2026, 12, 12)));
++        assertEquals(sundayStart, SundayExamSchedule.startOnOrAfter(LocalDate.of(2026, 12, 13)));
++        assertEquals(Instant.parse("2026-12-20T05:30:00Z"),
++                SundayExamSchedule.startOnOrAfter(LocalDate.of(2026, 12, 14)));
++    }
++
++    @Test
++    public void earlySubmissionDoesNotRevealResults() {
++        SundayExamSchedule schedule =
++                SundayExamSchedule.fullPaper(LocalDate.of(2026, 12, 13), Duration.ofHours(3));
++
++        assertEquals(Instant.parse("2026-12-13T05:30:00Z"), schedule.opensAt());
++        assertEquals(Instant.parse("2026-12-13T08:30:00Z"), schedule.closesAt());
++        assertEquals(Instant.parse("2026-12-13T09:00:00Z"), schedule.resultsAt());
++        assertFalse(schedule.areResultsAvailableAt(Instant.parse("2026-12-13T06:30:00Z")));
++        assertFalse(schedule.areResultsAvailableAt(schedule.closesAt()));
++        assertFalse(schedule.areResultsAvailableAt(schedule.resultsAt().minusMillis(1)));
++        assertTrue(schedule.areResultsAvailableAt(schedule.resultsAt()));
++    }
++
++    @Test
++    public void resultTimeUsesActualPaperDurationAcrossYearBoundary() {
++        SundayExamSchedule schedule =
++                SundayExamSchedule.fullPaper(LocalDate.of(2026, 12, 31), Duration.ofMinutes(150));
++
++        assertEquals(Instant.parse("2027-01-03T05:30:00Z"), schedule.opensAt());
++        assertEquals(Instant.parse("2027-01-03T08:00:00Z"), schedule.closesAt());
++        assertEquals(Instant.parse("2027-01-03T08:30:00Z"), schedule.resultsAt());
++    }
++
++    @Test(expected = IllegalArgumentException.class)
++    public void rejectsZeroLengthPapers() {
++        SundayExamSchedule.fullPaper(LocalDate.of(2026, 12, 13), Duration.ZERO);
++    }
++}

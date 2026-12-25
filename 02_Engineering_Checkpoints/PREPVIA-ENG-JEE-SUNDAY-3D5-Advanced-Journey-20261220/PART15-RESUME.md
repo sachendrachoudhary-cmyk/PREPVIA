@@ -1,0 +1,2 @@
+# Continuation
+Validate the 3D.5 native receipt and raw JUnit XML against the exact Expected-Targeted-Test-IDs.csv; accept only 321/321 with clean integrity checks. Then proceed to 3D.6 controlled result interface under all inherited restrictions. If the native gate fails, stop and diagnose the isolated candidate; no production promotion. Official owner root D:\PREPVIA; checkpoint directory D:\PREPVIA\02_Engineering_Checkpoints. Read MASTER-HANDOVER.md, Advanced-Journey-Contract.md, Cumulative-Checkpoint.json and OUTSTANDING-GATES.md.

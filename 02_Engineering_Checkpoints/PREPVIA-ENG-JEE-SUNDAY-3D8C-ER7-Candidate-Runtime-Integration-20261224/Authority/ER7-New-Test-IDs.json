@@ -1,0 +1,14 @@
+[
+  "com.example.ER7RuntimeRecoveryIntegrationTest::exact_runtime_catalog_contracts_preserved",
+  "com.example.ER7RuntimeRecoveryIntegrationTest::startup_with_physics_published_registers_without_insert",
+  "com.example.ER7RuntimeRecoveryIntegrationTest::empty_database_and_no_published_rows_never_materialize_targets",
+  "com.example.ER7RuntimeRecoveryIntegrationTest::all_reserved_collisions_hidden_from_actual_libraries",
+  "com.example.ER7RuntimeRecoveryIntegrationTest::all_reserved_ids_deny_direct_and_repository_start_when_absent",
+  "com.example.ER7RuntimeRecoveryIntegrationTest::linked_published_collision_denies_start_without_session_or_timer",
+  "com.example.ER7RuntimeRecoveryIntegrationTest::generic_creation_cannot_claim_reserved_id_even_when_absent",
+  "com.example.ER7RuntimeRecoveryIntegrationTest::held_history_is_preserved_without_resume_answer_or_rescore",
+  "com.example.ER7RuntimeRecoveryIntegrationTest::legacy_snapshot_capture_and_read_deny_reserved_ids",
+  "com.example.ER7RuntimeRecoveryIntegrationTest::dedicated_sunday_collision_does_not_create_participation",
+  "com.example.ER7RuntimeRecoveryIntegrationTest::typed_jee_staging_access_and_preview_deny_recovery_id",
+  "com.example.ER7RuntimeRecoveryIntegrationTest::non_target_frozen_unpublished_learner_paper_still_resumes"
+]

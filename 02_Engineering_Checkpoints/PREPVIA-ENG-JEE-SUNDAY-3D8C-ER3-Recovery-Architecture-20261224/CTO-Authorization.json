@@ -1,0 +1,13 @@
+{
+  "Accepted": "ENG-JEE-SUNDAY.3D.8C.ER2",
+  "AcceptedReceiptSHA256": "7DA5CA104E573FA96872DDCE4EC168DA9421EAC02567CCD67A3A4B292D96310A",
+  "AcceptedManifestSHA256": "BFF1F9039B33E15F6D3B13DA6595F46B87E6980E4904754E43EEB30AAB7D293D",
+  "Authorized": "ENG-JEE-SUNDAY.3D.8C.ER3 — Assessment-Engine Recovery Architecture and Contract-Safe Correction Design",
+  "Scope": "Design and read-only evidence reconstruction; owner evidence-only checkpoint installation after verify-only run.",
+  "Final7QAcceptance": false,
+  "PermanentRuntimeImplementation": false,
+  "AssessmentActivation": false,
+  "HistoricalRegressionWaiver": false,
+  "ProductionPromotion": false,
+  "NewCapacityCredit": 0
+}

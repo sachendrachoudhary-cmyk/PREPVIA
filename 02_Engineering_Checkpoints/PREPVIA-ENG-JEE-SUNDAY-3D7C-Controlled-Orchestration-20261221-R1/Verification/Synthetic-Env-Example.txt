@@ -1,0 +1,2 @@
+# PREPVIA isolated offline unit-test template.
+# Intentionally contains no property values or credentials.

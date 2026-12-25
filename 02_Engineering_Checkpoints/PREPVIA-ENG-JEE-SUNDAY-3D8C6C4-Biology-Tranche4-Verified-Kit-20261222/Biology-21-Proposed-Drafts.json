@@ -1,0 +1,884 @@
+[
+  {
+    "QuestionID": "q_b2_homol_1",
+    "OriginalQuestionID": "q_b2_homol_1",
+    "ConceptID": "c_homology_analogy_adaptive_radiation",
+    "OriginalConceptID": "c_homology_analogy_adaptive_radiation",
+    "ChapterID": "chap_evolution",
+    "QuestionType": "mcq",
+    "Prompt": "Which pair illustrates homologous stem modifications adapted to different roles?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Storage root of sweet potato and stem tuber of potato",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Leaf tendril of pea and stem tendril of Cucurbita",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Thorn of Bougainvillea and stem tendril of Cucurbita",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Storage root of carrot and stem tuber of potato",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Bougainvillea thorns and Cucurbita tendrils derive from stem/axillary shoot structures and serve defense and climbing, respectively. The storage-root/stem-tuber pairs and the leaf/stem tendrils have different structural origins.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "3665a57ef207343707a8a397dc7aa86259e4b3e057e17f9096fe638870449462",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "bee3050c627c14702993eca650b1f1f3cdf84f60fd1ff3738c926089c1bf1187"
+  },
+  {
+    "QuestionID": "q_b2_human_ev_1",
+    "OriginalQuestionID": "q_b2_human_ev_1",
+    "ConceptID": "c_human_evolution_stages",
+    "OriginalConceptID": "c_human_evolution_stages",
+    "ChapterID": "chap_evolution",
+    "QuestionType": "mcq",
+    "Prompt": "Using the representative cranial capacities in the school textbook, select the correct association for Homo habilis, Homo erectus and Homo neanderthalensis, respectively.",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "About 900, 650–800 and 1400 cm³",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "About 650–800, 900 and 1400 cm³",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "About 1400, 900 and 650–800 cm³",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "About 450, 1400 and 900 cm³",
+        "Correct": false
+      }
+    ],
+    "Explanation": "The textbook gives approximately 650–800 cm³, 900 cm³ and 1400 cm³, respectively. These values are representative, not fixed for every fossil or evidence of a simple linear sequence of direct ancestors.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "3b8b068d037eb377b61ba5f297dcf1a17eb587defc134e872d50737cfeedd11d",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "7008d5c42ca7bdb55f5bad61f6dddc070032b113115652ce7c8e9f664ea88180"
+  },
+  {
+    "QuestionID": "q_b2_miller_1_replacement_draft_r1",
+    "OriginalQuestionID": "q_b2_miller_1",
+    "ConceptID": "c_origin_of_life_miller_urey",
+    "OriginalConceptID": "c_origin_of_life_miller_urey",
+    "ChapterID": "chap_evolution",
+    "QuestionType": "mcq",
+    "Prompt": "In a classroom analysis of Miller's 1953 experiment, amino acids are recovered from a nonliving reaction mixture exposed to an electrical discharge. Which conclusion is justified?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Living cells were created directly by the discharge.",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "The actual composition of Earth's earliest atmosphere was proved.",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "All amino acids in present organisms arose by this single route.",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Some organic building blocks can form abiotically under the tested conditions.",
+        "Correct": true
+      }
+    ],
+    "Explanation": "The experiment demonstrated abiotic synthesis of amino acids under the assumed laboratory conditions. It did not produce living organisms or establish the unique composition or history of Earth's early atmosphere.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "ed2e475d6bbf59630ea051e9e0262026ebf0d59a1a3526bed488b614749cf107",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "f55cdb364479e92bf7034e4123bb40a9cf3765c8f78be0ce7c454dedf0183b98"
+  },
+  {
+    "QuestionID": "q_excr_pyq_1",
+    "OriginalQuestionID": "q_excr_pyq_1",
+    "ConceptID": "c_nitrogenous_waste_ammonotelism",
+    "OriginalConceptID": "c_nitrogenous_waste_ammonotelism",
+    "ChapterID": "chap_excretion",
+    "QuestionType": "mcq",
+    "Prompt": "Which pair typically eliminates much of its nitrogenous waste as uric acid, thereby limiting water loss?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Human and shark",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Pigeon and terrestrial lizard",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Carp and aquatic tadpole",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Human and adult terrestrial frog",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Birds and many terrestrial reptiles are uricotelic. Uric acid has low solubility, allowing much nitrogen to be eliminated with relatively little water. Mammals typically excrete urea; many aquatic fishes and tadpoles excrete ammonia.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "93cf02b90b7249d033abc79f283118a967f10cd19f678b5f7caecf82dd6ef0c0",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "4329e6f5a31e0f9e8006a417c3f8db3146a6179d0ea05cf99b04eb384f958afd"
+  },
+  {
+    "QuestionID": "q_excr_pyq_2",
+    "OriginalQuestionID": "q_excr_pyq_2",
+    "ConceptID": "c_nephron_structure_types",
+    "OriginalConceptID": "c_nephron_structure_types",
+    "ChapterID": "chap_excretion",
+    "QuestionType": "mcq",
+    "Prompt": "In a schematic of the glomerular filtration barrier, the narrow spaces between adjacent podocyte foot processes, bridged by specialized diaphragms, are called what?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Endothelial fenestrae",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Macula densa",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Filtration slits",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Collecting duct pores",
+        "Correct": false
+      }
+    ],
+    "Explanation": "The spaces between interdigitating podocyte foot processes are filtration slits. They and their slit diaphragms participate with the basement membrane and fenestrated endothelium in filtration.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "810a2e6d2b21d457026fee6d7c11816be15ac1a6932e9d76052455a996af543b",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "47fb3c02933ea52fefe0617111a0bf7fd731bb7a2b3a128d6b6ceb5b31ddd3b2"
+  },
+  {
+    "QuestionID": "q_excr_pyq_3_replacement_draft_r1",
+    "OriginalQuestionID": "q_excr_pyq_3",
+    "ConceptID": "c_urine_formation_gfr",
+    "OriginalConceptID": "c_urine_formation_gfr",
+    "ChapterID": "chap_excretion",
+    "QuestionType": "mcq",
+    "Prompt": "In a simplified nephron model, glomerular filtration remains constant, but proximal-tubule water and sodium reabsorption decrease. Before downstream compensation, what reaches the loop of Henle?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Less water and less sodium",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "More water but less sodium",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "No filtrate because filtration stops",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "More water and more sodium",
+        "Correct": true
+      }
+    ],
+    "Explanation": "The PCT normally returns a large fraction of filtered water and sodium to the blood. If less is reabsorbed while filtered load is fixed, more remains in the tubular fluid entering the loop. The final urine depends on subsequent nephron transport and regulation.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "7e9d0fa87069fe17e57ce413e90f89e8399d8fbfc88594f6e0be1884bc2f32fc",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "b0f249a6c7aea3dfa7037a8d04c7dbf764175691c64cbac1a6de64b6058f7b86"
+  },
+  {
+    "QuestionID": "q_excr_pyq_4",
+    "OriginalQuestionID": "q_excr_pyq_4",
+    "ConceptID": "c_countercurrent_multiplier",
+    "OriginalConceptID": "c_countercurrent_multiplier",
+    "ChapterID": "chap_excretion",
+    "QuestionType": "mcq",
+    "Prompt": "Which feature of the loop of Henle helps establish the hyperosmotic renal medulla?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "The ascending limb removes NaCl while remaining relatively impermeable to water.",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "The ascending limb loses water but retains all NaCl.",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Filtrate in both limbs always travels in the same direction.",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "The descending limb actively pumps water into the tubular lumen.",
+        "Correct": false
+      }
+    ],
+    "Explanation": "The ascending limb removes salt without equivalent water movement, while the descending limb is comparatively water permeable. Opposing flow helps multiply the gradient, with urea recycling and vasa recta exchange also contributing. Maximal concentration varies with physiological conditions.",
+    "Difficulty": "Hard",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "29b141029fe32f3ad73ef21998889c32a1782b41401c5409996975b025b2c3b3",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "5efa0247e030795570248bf28a25903fc1727c061785480aac33a0f1976cdc8d"
+  },
+  {
+    "QuestionID": "q_excr_pyq_5",
+    "OriginalQuestionID": "q_excr_pyq_5",
+    "ConceptID": "c_kidney_regulation_raas_adh",
+    "OriginalConceptID": "c_kidney_regulation_raas_adh",
+    "ChapterID": "chap_excretion",
+    "QuestionType": "mcq",
+    "Prompt": "Reduced renal perfusion pressure can activate which first endocrine step of the renin–angiotensin–aldosterone system?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "ANF release from adrenal cortex",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Renin release from juxtaglomerular granular cells",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Aldosterone release from adrenal medulla",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "ADH suppression by the posterior pituitary",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Reduced perfusion can stimulate granular cells of the juxtaglomerular apparatus to release renin. Angiotensin II then contributes to vascular regulation and stimulates aldosterone secretion from adrenal cortex. These responses help maintain perfusion and extracellular volume.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "15d6d0cc66c71878ff2007bc3b02438c619dbeb3689324db05c77cbb84da77f7",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "04ef7006d6192ddf13bd4a71a536927defb49c3b64a1426485f212847eee673e"
+  },
+  {
+    "QuestionID": "q_b2_dihybrid_1",
+    "OriginalQuestionID": "q_b2_dihybrid_1",
+    "ConceptID": "c_dihybrid_independent_assortment",
+    "OriginalConceptID": "c_dihybrid_independent_assortment",
+    "ChapterID": "chap_genetics",
+    "QuestionType": "mcq",
+    "Prompt": "Round yellow (RRYY) and wrinkled green (rryy) pea plants are crossed. Their F1 plants self-pollinate. With independent assortment and complete dominance at both loci, what fraction of F2 has a phenotypic combination unlike either original parent?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "9/16",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "1/16",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "6/16",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "10/16",
+        "Correct": false
+      }
+    ],
+    "Explanation": "F1 RrYy gives F2 9 round yellow:3 round green:3 wrinkled yellow:1 wrinkled green. The two nonparental phenotype classes total 3/16 + 3/16 = 6/16. This is a phenotype fraction, not a direct measure of crossover frequency.",
+    "Difficulty": "Hard",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "2d48bedac82ad66fab21c592d268245f58ca326e8099f61020a4c606ed381e3a",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "25f8f78bb2e672e4ec3c12a65101cacd64b4ceb52641a815ec671c02a05764b0"
+  },
+  {
+    "QuestionID": "q_b2_sickle_1",
+    "OriginalQuestionID": "q_b2_sickle_1",
+    "ConceptID": "c_genetic_disorders_pedigree",
+    "OriginalConceptID": "c_genetic_disorders_pedigree",
+    "ChapterID": "chap_genetics",
+    "QuestionType": "mcq",
+    "Prompt": "In the HbS example of a missense mutation, the coding-strand DNA triplet changes from GAG to GTG. Which corresponding mRNA change and amino acid substitution are correct?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "GAG to GTG; valine replaces glutamate",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "GAG to GUG; lysine replaces glutamate",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "GUC to GAG; glutamate replaces valine",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "GAG to GUG; valine replaces glutamate",
+        "Correct": true
+      }
+    ],
+    "Explanation": "The coding DNA change GAG→GTG corresponds to mRNA GAG→GUG (RNA uses U in place of T). The mature beta-globin chain has valine in place of glutamate at traditional position 6. This is a missense mutation.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "4622fbccfb7416386ae960fd82524da3a5ff9f59bfdc9ade2ce0a5be7af6aa81",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "16bb653d0ae104590517fd31d4607f9afa0f0221534d20a7f0de299c32263072"
+  },
+  {
+    "QuestionID": "q_cell_1_replacement_draft_r1",
+    "OriginalQuestionID": "q_cell_1",
+    "ConceptID": "c_cell_division",
+    "OriginalConceptID": "c_cell_division",
+    "ChapterID": "chap_genetics",
+    "QuestionType": "mcq",
+    "Prompt": "A meiotic bivalent contains four chromatids. For two linked markers, exactly one reciprocal crossover occurs between two non-sister chromatids within the interval. How many chromatids carry recombinant marker combinations?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "One",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Two",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Three",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Four",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Only the two participating non-sister chromatids exchange segments in a single reciprocal crossover. The two other chromatids retain the parental marker combinations. Thus two recombinant and two parental chromatids result.",
+    "Difficulty": "Hard",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "3084d6877159275b9cd41da2f57937cf94fa7728211b0a5747432280c3c922ef",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "2e6715a276961b64192c59d8a7d99795b072735c9f15ad47c59e251cc6d7e81a"
+  },
+  {
+    "QuestionID": "q_cell_2_replacement_draft_r1",
+    "OriginalQuestionID": "q_cell_2",
+    "ConceptID": "c_cell_division",
+    "OriginalConceptID": "c_cell_division",
+    "ChapterID": "chap_genetics",
+    "QuestionType": "mcq",
+    "Prompt": "A diploid cell has completed meiosis I. Before meiosis II begins, what normally happens to its nuclear chromosomes?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "A new S phase duplicates their DNA again.",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Homologous chromosomes pair and cross over again.",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "No new genome-wide replication occurs; existing sister chromatids separate in meiosis II.",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "The diploid chromosome number is restored by fusion of the two nuclei.",
+        "Correct": false
+      }
+    ],
+    "Explanation": "DNA replicates once before meiosis I. Interkinesis between the meiotic divisions normally lacks a new S phase. Meiosis II separates sister chromatids, producing haploid products.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "b2c6c73af6558b3e2e9fb6f6b4b8bd3755a9133835a1e1bd6592567c77cec857",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "dc4194ccdfb11bb4fa4c43e5e7e3a36fd0403fa930f8a3c448cdc6521c3928fd"
+  },
+  {
+    "QuestionID": "q_mendel_3",
+    "OriginalQuestionID": "q_mendel_3",
+    "ConceptID": "c_mendelian_genetics",
+    "OriginalConceptID": "c_mendelian_genetics",
+    "ChapterID": "chap_genetics",
+    "QuestionType": "mcq",
+    "Prompt": "Assuming normal meiotic segregation and equal transmission, a heterozygote Aa makes gametes carrying A or a, rather than both alleles at that locus. Which principle does this illustrate?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Independent assortment of different loci",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Complete dominance",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Law of segregation",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Codominance",
+        "Correct": false
+      }
+    ],
+    "Explanation": "In ordinary Mendelian segregation, the homologous alleles separate during gamete formation so each haploid gamete receives one allele at the locus. Independent assortment concerns different loci. Dominance and codominance concern expression, not separation.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "38267a623b4f36b7566f921cabf41ef33d3fedd3902d3135e73a0d1791c6c52e",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "dc6982eb7e255a0bada1d70b9606c9f90da2e863f28ee12fe5efd8b502cfeebe"
+  },
+  {
+    "QuestionID": "q_hh_cancer_metastasis_property",
+    "OriginalQuestionID": "q_hh_cancer_metastasis_property",
+    "ConceptID": "c_cancer_mechanisms_treatment",
+    "OriginalConceptID": "c_cancer_mechanisms_treatment",
+    "ChapterID": "chap_human_health",
+    "QuestionType": "mcq",
+    "Prompt": "Cancer cells from a primary tumor enter lymphatic or blood vessels, reach a distant organ and establish a secondary tumor. What is this process called?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Contact inhibition",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Anaplasia",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Apoptosis",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Metastasis",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Metastasis involves malignant cells spreading from their original site and establishing tumors in other tissues. The cells can disseminate through blood or lymphatic vessels; local invasion alone is not distant metastasis.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "b5d47f16594ecd3a1051f78fcd0b2f36491b455fa2c5f91a56964403e4f41aa3",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "bd383016b6bf17b36027a3038d44b6c48a3b4ed35b893f8fc995c90502ced49f"
+  },
+  {
+    "QuestionID": "q_hh_innate_barriers_interferon",
+    "OriginalQuestionID": "q_hh_innate_barriers_interferon",
+    "ConceptID": "c_innate_acquired_immunity",
+    "OriginalConceptID": "c_innate_acquired_immunity",
+    "ChapterID": "chap_human_health",
+    "QuestionType": "mcq",
+    "Prompt": "Which pairing correctly identifies an innate immune defense and its category?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Type I interferon signaling — cytokine defense",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Neutrophil phagocytosis — physical barrier",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Stomach acid — cellular defense",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Mucus layer — antibody-mediated defense",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Type I interferons are cytokines that can induce antiviral responses in infected and neighboring cells. Neutrophils are cellular defenses, stomach acid is a chemical/physiological defense, and mucus is part of a physical barrier.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "34553105c4315bc42f0ac04cb7511f47e25e23137f73d2a2855b279522ea8bc8",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "b8f3d9cf209b00c106f6cc40fcfb64e75648f219f988fe3d86a6a484c7eb2b08"
+  },
+  {
+    "QuestionID": "q_hh_malaria_hemozoin_paroxysm_replacement_draft_r1",
+    "OriginalQuestionID": "q_hh_malaria_hemozoin_paroxysm",
+    "ConceptID": "c_pathogens_human_diseases",
+    "OriginalConceptID": "c_pathogens_human_diseases",
+    "ChapterID": "chap_human_health",
+    "QuestionType": "mcq",
+    "Prompt": "In a classroom model of the malaria life cycle, synchronized rupture of infected red blood cells releases merozoites and parasite products. What best explains associated fever and chills?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Mosquito salivary sporozoites are repeatedly injected each day.",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Released parasite products, including hemozoin, can trigger host inflammatory responses.",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "All hepatocytes release antibodies into red blood cells.",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Gametocytes reproduce asexually inside mosquito salivary glands.",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Blood-stage parasite rupture releases products that stimulate host inflammatory mediators, contributing to fever and chills. Hemozoin is a relevant parasite product but is not the sole cause. Fever patterns depend on species and synchronization and alone cannot diagnose malaria.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "171a534530a1f9b7ef11244d76be55be356231d0efd2136567607bfec9e6f363",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "c82bcb5e8b21f5c1e8609bf10c98ae86b961ccb9a4a8a33524f1764833ad79c3"
+  },
+  {
+    "QuestionID": "q_hh_pyq_colostrum_iga_neet2023",
+    "OriginalQuestionID": "q_hh_pyq_colostrum_iga_neet2023",
+    "ConceptID": "c_innate_acquired_immunity",
+    "OriginalConceptID": "c_innate_acquired_immunity",
+    "ChapterID": "chap_human_health",
+    "QuestionType": "mcq",
+    "Prompt": "Maternal antibodies in early breast milk act on an infant's intestinal mucosa without requiring the infant to generate those antibodies. Which antibody and immunity type best describe this protection?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "IgM; active immunity",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "IgE; active immunity",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Secretory IgA; natural passive immunity",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "IgD; cell-mediated immunity",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Colostrum contains high levels of maternal secretory IgA, which helps protect mucosal surfaces. It is natural passive immunity because the antibody is transferred rather than synthesized by the infant in response to the specific antigen.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "c83a5abe5aff0500350364085a2d313dda56c3d18c62d4cc6849aece56241a26",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "4a5632c0f118e00ad32bf599bb770d1a1560f98b2552d51f9c46b9d5095e5926"
+  },
+  {
+    "QuestionID": "q_hh_pyq_graft_rejection_neet2019_replacement_draft_r1",
+    "OriginalQuestionID": "q_hh_pyq_graft_rejection_neet2019",
+    "ConceptID": "c_innate_acquired_immunity",
+    "OriginalConceptID": "c_antibody_structure_types",
+    "ChapterID": "chap_human_health",
+    "QuestionType": "mcq",
+    "Prompt": "In a model of transplant rejection, recipient T lymphocytes recognize donor alloantigens and mediate damage to donor cells. Which specific immune mechanism does this illustrate?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Natural passive immunity",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Antibody-independent physical barrier",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Antibody-mediated humoral rejection only",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "T-cell-mediated adaptive immunity",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Recognition and damage mediated by recipient T lymphocytes illustrate cell-mediated adaptive immunity. Antibody-mediated graft rejection is a separate possible mechanism; this scenario specifies T-cell involvement.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "66c65c5cac236cb02e7efd18e8e4af00fc93d24446078fd2eb5727268d99d73e",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "dd8cdc9e2485375993aa07c31ed75ebb45521f3dbed98357ae30ada8a5184967"
+  },
+  {
+    "QuestionID": "q_hh_pyq_hiv_macrophage_neet2021",
+    "OriginalQuestionID": "q_hh_pyq_hiv_macrophage_neet2021",
+    "ConceptID": "c_aids_hiv_lifecycle",
+    "OriginalConceptID": "c_aids_hiv_lifecycle",
+    "ChapterID": "chap_human_health",
+    "QuestionType": "mcq",
+    "Prompt": "Alongside CD4 helper T lymphocytes, which cell type can support HIV replication and may persist as a longer-lived infected cell?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Mature erythrocytes",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Macrophages",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Platelets",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Neutrophils as the principal productive target",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Macrophages can be infected and support HIV replication, while CD4 helper T lymphocytes are major targets of infection and depletion. Viral production and persistence vary by cell type and viral strain; not every infected macrophage produces virus continuously.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "3069b4fe9b71844ba68cd33f4062f70f935913d68504ab76828f8bc68cb9a1ad",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "4199ae198b9a98fb5823c97252245394318fc9d1c56220cbba5fc472225af339"
+  },
+  {
+    "QuestionID": "q_hh_pyq_interferon_neet2022",
+    "OriginalQuestionID": "q_hh_pyq_interferon_neet2022",
+    "ConceptID": "c_cancer_mechanisms_treatment",
+    "OriginalConceptID": "c_cancer_mechanisms_treatment",
+    "ChapterID": "chap_human_health",
+    "QuestionType": "mcq",
+    "Prompt": "In cancer biology, why is interferon alfa classified as a biological response modifier in certain treatment contexts?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "It delivers ionizing radiation directly into tumors.",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "It permanently switches off every oncogene.",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "It can modulate immune activity and inhibit proliferation of some cancer cells.",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "It always restores normal contact inhibition to all tumor cells.",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Interferon alfa can activate aspects of antitumor immune responses and exert antiproliferative effects. It is not radiation, nor a guaranteed cure or permanent gene switch. Its clinical use depends on the cancer and treatment context.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "997233fe2bc7277d97797683e0e63a82ab629770dea1d946222c15946ded3aa8",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "5b8e9d1e73759822e952cb2a40b3e60e9d9745c6c911cfbc83ea08d7c166e5d4"
+  },
+  {
+    "QuestionID": "q_hh_pyq_widal_neet2020_replacement_draft_r1",
+    "OriginalQuestionID": "q_hh_pyq_widal_neet2020",
+    "ConceptID": "c_pathogens_human_diseases",
+    "OriginalConceptID": "c_pathogens_human_diseases",
+    "ChapterID": "chap_human_health",
+    "QuestionType": "mcq",
+    "Prompt": "A student encounters the historical Widal agglutination test in a chapter on human diseases. Which statement about its association and limitation is scientifically accurate?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "It detects Plasmodium in red cells directly.",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "It is specific proof of amoebiasis in every case.",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "It establishes pneumonia by detecting tissue inflammation.",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "It is associated with antibodies against typhoid bacteria but is not reliable alone to confirm acute typhoid.",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Widal serology is historically associated with typhoid fever due to Salmonella Typhi. False positives and other limitations mean a Widal result alone is not reliable confirmation; contemporary guidance favors blood culture for diagnosis. This is a biology concept, not a clinical testing recommendation for an individual.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "1cd249f1803d1387184980e6df4a033df4e4ed3351989fa4086ef130a22bef10",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "97d6f0026fbcb7f6a9f650bdabd045928ead79b1cb2c87e10e1aa49ee95b2b80"
+  }
+]

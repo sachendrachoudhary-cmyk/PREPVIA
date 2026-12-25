@@ -1,0 +1,4 @@
+# START HERE — PREPVIA ENG-JEE-SUNDAY.3D.7B accepted handover
+21 December 2026 (IST). Read MASTER-HANDOVER.md, PART16-RESUME.md, Cumulative-Checkpoint.json and OUTSTANDING-GATES.md, then inspect the nested sealed R1 candidate and its contracts and ledgers. Verify this package and all manifested files before continuation.
+3D.7B accepted for isolated synthetic candidate only: 460/460 exact targeted native, 401/401 exact cumulative host, owner separate writer-exit/reader restart receipt PASS. No production-storage integration, actual external authority or release.
+Continue directly with ENG-JEE-SUNDAY.3D.7C — Controlled Orchestration and External Authority Integration Requirements. Preserve all accepted deltas, test IDs, source-only seal, fixtures, and predecessor evidence. Do not repeat prior accepted implementation.

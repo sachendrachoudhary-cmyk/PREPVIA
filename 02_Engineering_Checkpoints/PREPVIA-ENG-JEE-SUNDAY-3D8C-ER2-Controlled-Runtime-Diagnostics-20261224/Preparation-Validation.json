@@ -1,0 +1,20 @@
+{
+  "Status": "ER2_TOOLING_PREPARED_OWNER_RUNTIME_EXECUTION_REQUIRED",
+  "AcceptedDetachedSourceHashesVerifiedBeforeAndAfter": 473,
+  "PriorER1EvidenceFilesRegeneratedByteIdenticallyInCopyMode": 4,
+  "TemporaryTrackedTraceFiles": 1,
+  "TemporaryAddedDiagnosticTests": 1,
+  "OriginalHistoricalMethodSourcesModified": 0,
+  "SyntheticParserPositivePhasesPassed": 2,
+  "SyntheticParserRejectionCasesPassed": 8,
+  "AndroidRuntimeTestsActuallyExecuted": 0,
+  "PowerShellExecutionVerifiedInPreparationEnvironment": false,
+  "KotlinCompilationVerifiedInPreparationEnvironment": false,
+  "FreshComprehensiveRegressionExecuted": false,
+  "HistoricalFailuresResolved": 0,
+  "HistoricalFailuresWaived": 0,
+  "NewCapacityCredited": 0,
+  "ApprovalGatesClosed": 0,
+  "Final7QAcceptance": false,
+  "PreparationLimit": "Detached source and Python verification only. Synthetic parser XML is not runtime evidence. Owner Windows offline Android toolchain required."
+}

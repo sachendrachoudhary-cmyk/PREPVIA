@@ -1,0 +1,434 @@
+[
+  {
+    "QuestionID": "q_prepvia_3d8c7d_bio_excr_001",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.142857,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_excr_pyq_1",
+        "Prompt": "Which pair typically eliminates much of its nitrogenous waste as uric acid, thereby limiting water loss?"
+      },
+      {
+        "LexicalTokenJaccard": 0.142857,
+        "SourceType": "7C_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7c_bio_breath_004",
+        "Prompt": "Two model alveoli have equal exchange surface area, identical gas gradients and the same membrane material. The barrier to diffusion in model Y is twice as thick as in model X. How does the initial diffusion rate in Y compare with X?"
+      },
+      {
+        "LexicalTokenJaccard": 0.142857,
+        "SourceType": "7D_SIBLING",
+        "Locator": "q_prepvia_3d8c7d_bio_excr_008",
+        "Prompt": "A model of the inner renal medulla retains normal salt transport but reduces the contribution of urea to its interstitial solute pool. Other factors are kept equal. Which property is expected to decrease most directly?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_excr_pyq_1, compares ammonia and urea mechanisms rather than identifying uricotelic organisms.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7d_bio_excr_002",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.15,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/JeeChemistryPhysicalChapterData.kt:449",
+        "Prompt": "A first-order reaction is 75% complete in 60 minutes. The time required for the reaction to be 87.5% complete is:"
+      },
+      {
+        "LexicalTokenJaccard": 0.146341,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_b1_emb_1",
+        "Prompt": "Which of the following hormones is produced in women ONLY during pregnancy and serves as the basis for clinical pregnancy tests?"
+      },
+      {
+        "LexicalTokenJaccard": 0.146341,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/Batch1ExpansionData.kt:1502",
+        "Prompt": "Which of the following hormones is produced in women ONLY during pregnancy and serves as the basis for clinical pregnancy tests?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Distinct from q_excr_pyq_1 and excr_001: distinguishes the organ of synthesis from elimination.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7d_bio_excr_003",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.181818,
+        "SourceType": "7D_SIBLING",
+        "Locator": "q_prepvia_3d8c7d_bio_excr_010",
+        "Prompt": "A classroom diagram follows the renal hormonal response after aldosterone has already reached its target cells. Which transport tendency is associated with its action in the late distal nephron?"
+      },
+      {
+        "LexicalTokenJaccard": 0.179487,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_b2_bt_1",
+        "Prompt": "A susceptible caterpillar ingests a conventional crystalline Cry protoxin. Which sequence best explains its conversion into an active form in the midgut?"
+      },
+      {
+        "LexicalTokenJaccard": 0.175,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_biomol_1",
+        "Prompt": "A purified sample is identified as HbA, the predominant form of hemoglobin in a healthy adult. Which polypeptide composition represents its quaternary structure?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_excr_pyq_2, follows vascular anatomy rather than podocyte filtration slits.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7d_bio_excr_004",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.1875,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_ak_basis_1",
+        "Prompt": "Which of the following animals is correctly matched with its body cavity (coelom) type?"
+      },
+      {
+        "LexicalTokenJaccard": 0.1875,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/AnimalKingdomChapterData.kt:359",
+        "Prompt": "Which of the following animals is correctly matched with its body cavity (coelom) type?"
+      },
+      {
+        "LexicalTokenJaccard": 0.186047,
+        "SourceType": "7D_SIBLING",
+        "Locator": "q_prepvia_3d8c7d_bio_excr_010",
+        "Prompt": "A classroom diagram follows the renal hormonal response after aldosterone has already reached its target cells. Which transport tendency is associated with its action in the late distal nephron?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Distinct from filtration barrier and vascular outflow; assesses structural nephron type.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7d_bio_excr_005",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.186047,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_cardiac_2",
+        "Prompt": "A resting adult has a steady heart rate of 75 beats per minute. What is the time for one cardiac cycle?"
+      },
+      {
+        "LexicalTokenJaccard": 0.16,
+        "SourceType": "7C_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7c_bio_breath_001",
+        "Prompt": "A teaching model assigns a tidal volume of 480 mL, an inspiratory reserve volume of 2520 mL and an expiratory reserve volume of 1050 mL to a resting adult. What volume can be expelled between maximal inspiration and maximal expiration?"
+      },
+      {
+        "LexicalTokenJaccard": 0.155556,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_cardiac_3",
+        "Prompt": "A ventricle ejects 70 mL per beat when the heart rate is 72 beats/min. Calculate cardiac output in litres per minute."
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_excr_pyq_3 proximal reabsorption and q_excr_pyq_5 GFR regulation; calculates gross filtrate production.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7d_bio_excr_006",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.137255,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/MathSetsRelationsFunctionsChapterData.kt:246",
+        "Prompt": "On the set of integers Z, a relation R is defined by a R b if and only if (3a + 4b) is divisible by 7. The relation R is:"
+      },
+      {
+        "LexicalTokenJaccard": 0.132075,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_breath_4",
+        "Prompt": "Using the textbook approximation for normal resting gas exchange, how much CO2 is released into the alveoli per 100 mL of deoxygenated blood?"
+      },
+      {
+        "LexicalTokenJaccard": 0.127273,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_ak_basis_1",
+        "Prompt": "A zoologist observes a fluid-filled cavity between the gut and body wall of a roundworm. It is not completely lined by mesoderm. Which classification is justified?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_excr_pyq_3, incorporates secretion explicitly and evaluates total excreted solute rather than proximal delivery.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7d_bio_excr_007",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "7D_SIBLING",
+        "Locator": "q_prepvia_3d8c7d_bio_excr_009",
+        "Prompt": "In two idealised models of the same kidney, the medullary gradient and filtered load are identical. In model P, the collecting duct responds normally to increased ADH; model Q lacks that increase in ADH action. Which change is expected in P relative to Q?"
+      },
+      {
+        "LexicalTokenJaccard": 0.163265,
+        "SourceType": "7C_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7c_bio_breath_008",
+        "Prompt": "As blood passes through a model pulmonary capillary, oxygenation and carbon dioxide removal favour the conversion of bicarbonate back into exhalable carbon dioxide. Which reversible enzyme-assisted transformation directly supplies carbon dioxide?"
+      },
+      {
+        "LexicalTokenJaccard": 0.150943,
+        "SourceType": "7D_SIBLING",
+        "Locator": "q_prepvia_3d8c7d_bio_excr_008",
+        "Prompt": "A model of the inner renal medulla retains normal salt transport but reduces the contribution of urea to its interstitial solute pool. Other factors are kept equal. Which property is expected to decrease most directly?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_excr_pyq_4, focuses on the vascular exchanger, not ascending-limb salt transport.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7d_bio_excr_008",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.169811,
+        "SourceType": "7C_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7c_bio_breath_007",
+        "Prompt": "In a model of blood leaving an active tissue, a tracer labels carbon dioxide-derived carbon. Which transported chemical form is expected to account for the largest share of that carbon under normal physiology?"
+      },
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "7D_SIBLING",
+        "Locator": "q_prepvia_3d8c7d_bio_excr_004",
+        "Prompt": "A kidney section shows a nephron with its renal corpuscle close to the corticomedullary boundary and a loop extending deep into the medulla. Which nephron type is described?"
+      },
+      {
+        "LexicalTokenJaccard": 0.160714,
+        "SourceType": "7D_SIBLING",
+        "Locator": "q_prepvia_3d8c7d_bio_health_003",
+        "Prompt": "A Y-shaped antibody model has its two arm tips altered while the stem and chain-linking bonds remain intact. If the changes affect the variable antigen-contact regions, which property is most directly affected?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Distinct from q_excr_pyq_4 ascending limb and excr_007 vascular preservation; isolates urea's contribution.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7d_bio_excr_009",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.183333,
+        "SourceType": "7A_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7a_chem_goc_001",
+        "Prompt": "In an idealised electron-accounting model, a C−Br bond in bromoethane is broken and both electrons of that bonding pair are assigned to bromine. Immediately after cleavage, before any further reaction, which fragments and cleavage type does the model represent?"
+      },
+      {
+        "LexicalTokenJaccard": 0.178571,
+        "SourceType": "7C_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7c_bio_breath_006",
+        "Prompt": "Two idealised blood samples have the same volume and the same oxygen partial pressure, with identical haemoglobin affinity and percentage saturation. Sample P contains twice as much functional haemoglobin as sample Q. Which statement about haemoglobin-bound oxygen is correct?"
+      },
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "7D_SIBLING",
+        "Locator": "q_prepvia_3d8c7d_bio_excr_007",
+        "Prompt": "In a model kidney, the blood vessels running beside long loops of Henle are arranged as hairpin loops. Which role of these vessels most directly helps preserve the already established medullary osmotic gradient?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_excr_pyq_5 renin release, isolates ADH-mediated water conservation.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7d_bio_excr_010",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.186047,
+        "SourceType": "7D_SIBLING",
+        "Locator": "q_prepvia_3d8c7d_bio_excr_004",
+        "Prompt": "A kidney section shows a nephron with its renal corpuscle close to the corticomedullary boundary and a loop extending deep into the medulla. Which nephron type is described?"
+      },
+      {
+        "LexicalTokenJaccard": 0.181818,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_biotech_bio_2",
+        "Prompt": "A desired protein has already been made by cells in a bioreactor. Which activity belongs to the biosynthetic stage rather than recovery and purification after biosynthesis?"
+      },
+      {
+        "LexicalTokenJaccard": 0.181818,
+        "SourceType": "7D_SIBLING",
+        "Locator": "q_prepvia_3d8c7d_bio_excr_003",
+        "Prompt": "A tracer is placed in glomerular blood but cannot cross the filtration barrier. Which sequence best represents its route immediately after the glomerular capillary network in a cortical nephron?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_excr_pyq_5 initiation of RAAS and q_chem_non_1 ANF action; tests the downstream transport response.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7d_bio_health_001",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.162162,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_biotech_vec_3",
+        "Prompt": "A labeled pBR322 diagram identifies the rop gene separately from the origin of replication and the selectable markers. Which role belongs to the protein encoded by rop?"
+      },
+      {
+        "LexicalTokenJaccard": 0.146341,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_ak_chord_1",
+        "Prompt": "A marine filter feeder has a notochord that extends into its anterior region and is retained as an adult, as in lancelets. To which group does this combination point?"
+      },
+      {
+        "LexicalTokenJaccard": 0.142857,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_ak_lower_1",
+        "Prompt": "Which sequence correctly represents the alternation of forms in the life cycle of Obelia?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_hh_malaria_hemozoin_paroxysm and q_hh_pyq_widal_neet2020, examines another syllabus-listed pathogen association.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7d_bio_health_002",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.181818,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_bc_mon_1",
+        "Prompt": "A bacterial isolate lacks a peptidoglycan cell wall and is not inhibited by an antibiotic whose target is peptidoglycan cross-linking. Which explanation best accounts for this?"
+      },
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_hh_pyq_colostrum_iga_neet2023",
+        "Prompt": "Maternal antibodies in early breast milk act on an infant's intestinal mucosa without requiring the infant to generate those antibodies. Which antibody and immunity type best describe this protection?"
+      },
+      {
+        "LexicalTokenJaccard": 0.157895,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_dna_2",
+        "Prompt": "Which enzyme is responsible for removing RNA primers and filling the gaps with DNA in prokaryotes?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Distinct from colostrum passive immunity, cytokine barriers and graft rejection; addresses immune memory.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7d_bio_health_003",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.160714,
+        "SourceType": "7D_SIBLING",
+        "Locator": "q_prepvia_3d8c7d_bio_excr_008",
+        "Prompt": "A model of the inner renal medulla retains normal salt transport but reduces the contribution of urea to its interstitial solute pool. Other factors are kept equal. Which property is expected to decrease most directly?"
+      },
+      {
+        "LexicalTokenJaccard": 0.157895,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_bc_fivek_1_replacement_draft_r1",
+        "Prompt": "Two multicellular eukaryotes are heterotrophic. Organism X digests food externally, absorbs nutrients and has chitin-rich cell walls. Organism Y ingests food and lacks a cell wall. Under the five-kingdom approach, which pairing is most appropriate?"
+      },
+      {
+        "LexicalTokenJaccard": 0.142857,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/PhysicsOscillationsChapterData.kt:267",
+        "Prompt": "If a particle oscillates in simple harmonic motion with a fundamental frequency ν, the frequency with which its kinetic energy oscillates between zero and maximum value is:"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_hh_antibody_h2l2_bonds, targets function of antigen-binding regions rather than chain linkage.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7d_bio_health_004",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.175,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_biotech_vec_3",
+        "Prompt": "A labeled pBR322 diagram identifies the rop gene separately from the origin of replication and the selectable markers. Which role belongs to the protein encoded by rop?"
+      },
+      {
+        "LexicalTokenJaccard": 0.162791,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_biotech_vec_5",
+        "Prompt": "A diagram shows a plasmid that contains a selectable marker and a transcription promoter but lacks a compatible replication-origin region. Which ability is directly affected by absence of the origin?"
+      },
+      {
+        "LexicalTokenJaccard": 0.159091,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_b1_c4_1",
+        "Prompt": "In a typical Kranz-anatomy C4 leaf, carbonic anhydrase supplies bicarbonate for the initial carbon-fixation step. In which cell and by which enzyme is it incorporated into oxaloacetate?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_hh_pyq_hiv_macrophage_neet2021 cell type, tests the viral genome-conversion step.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7d_bio_health_005",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.128205,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_cell_cyc_5",
+        "Prompt": "Failure of cytokinesis after telophase stage of cell division results in which of the following cellular conditions?"
+      },
+      {
+        "LexicalTokenJaccard": 0.128205,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/CellCycleChapterData.kt:448",
+        "Prompt": "Failure of cytokinesis after telophase stage of cell division results in which of the following cellular conditions?"
+      },
+      {
+        "LexicalTokenJaccard": 0.12766,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_biotech_bio_5",
+        "Prompt": "A continuously supplied culture remains at approximately constant cell density even though individual cells continue dividing. Which explanation is most consistent with this observation?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_hh_cancer_metastasis_property spread and q_hh_pyq_interferon_neet2022 response modifiers; tests local growth regulation.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7d_bio_health_006",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.162791,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_bc_pro_1_replacement_draft_r1",
+        "Prompt": "A coastal bloom contains motile unicellular protists with two flagella in grooves and rigid plates that contain cellulose. Which group is the best identification?"
+      },
+      {
+        "LexicalTokenJaccard": 0.159091,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_b2_ins_1",
+        "Prompt": "In the early recombinant method that produced human insulin as separate A and B polypeptides in bacteria, which step is needed after both chains are isolated?"
+      },
+      {
+        "LexicalTokenJaccard": 0.146341,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_b1_fm_2",
+        "Prompt": "In the textbook example of a human erythrocyte plasma membrane, which approximate mass percentages are assigned to protein and lipid, respectively?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Distinct from malaria, typhoid and health_001 nematode association; assesses fungal pathogen classification.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  }
+]

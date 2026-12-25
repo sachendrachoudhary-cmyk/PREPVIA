@@ -1,0 +1,99 @@
+diff --git a/app/src/main/java/com/example/data/repository/SundayExamService.kt b/app/src/main/java/com/example/data/repository/SundayExamService.kt
+index d2f430979de5b22267e0b7634ed1e26e746e8918..65d4f1f8dc023fb4c6ff03095957d950de169140 100644
+--- a/app/src/main/java/com/example/data/repository/SundayExamService.kt
++++ b/app/src/main/java/com/example/data/repository/SundayExamService.kt
+@@ -516,8 +516,25 @@ class SundayExamService(
+         val exam = db.sundayExamDao().getExamById(examId) ?: return@withContext null
+         val participation = db.sundayExamDao().getParticipation(examId, studentId) ?: return@withContext null
+ 
+-        val isReleased = currentTime >= exam.resultReleaseTime
+-        val countdown = if (!isReleased) ((exam.resultReleaseTime - currentTime) / 1000).coerceAtLeast(0L) else 0L
++        if (currentTime < exam.resultReleaseTime) {
++            val remainingMillis = exam.resultReleaseTime - currentTime
++            val countdownSeconds = remainingMillis / 1000L + if (remainingMillis % 1000L == 0L) 0L else 1L
++            return@withContext SundayExamStudentResult(
++                exam = exam.copy(averageScore = 0.0, topScore = 0),
++                participation = participation.copy(
++                    score = 0,
++                    correctCount = 0,
++                    incorrectCount = 0,
++                    unattemptedCount = 0,
++                    accuracyPct = 0.0,
++                    percentage = 0.0,
++                    rank = 0,
++                    percentile = 0.0
++                ),
++                assessmentResult = null,
++                countdownSeconds = countdownSeconds
++            )
++        }
+ 
+         // Retrieve underlying Assessment Result
+         val asmtResult = db.assessmentDao().getResultForSessionSync(participation.sessionId)
+@@ -613,8 +630,7 @@ class SundayExamService(
+             nextBestActionTargetId = nextBestAction.second,
+             nextBestActionReason = nextBestAction.third,
+             comparison = comparison,
+-            isResultReleased = isReleased,
+-            countdownSeconds = countdown
++            isResultReleased = true
+         )
+     }
+ 
+diff --git a/app/src/test/java/com/example/Phase3ESundayExamValidationTest.kt b/app/src/test/java/com/example/Phase3ESundayExamValidationTest.kt
+index 84e4a803bff176b53d7191dbb988101302dd110b..5d5fca6faffc65834a3a8a83e575640e3c08d3d2 100644
+--- a/app/src/test/java/com/example/Phase3ESundayExamValidationTest.kt
++++ b/app/src/test/java/com/example/Phase3ESundayExamValidationTest.kt
+@@ -285,4 +285,52 @@ class Phase3ESundayExamValidationTest {
+         assertEquals("Delta must be +20.0%", 20.0, result.comparison.deltaPercentage, 0.1)
+         assertTrue("Display text must indicate increase", result.comparison.displayText.contains("+20.0%"))
+     }
++
++    @Test
++    fun pendingSundayResultDoesNotExposeScoresBeforeRelease() = runBlocking {
++        val releaseTime = 1_800_000_000_000L
++        val exam = SundayExamDefinitionEntity(
++            scheduledStartTime = releaseTime - 3_600_000L,
++            resultReleaseTime = releaseTime,
++            averageScore = 128.0,
++            topScore = 160
++        )
++        db.sundayExamDao().insertExam(exam)
++        db.sundayExamDao().insertOrUpdateParticipation(
++            SundayExamParticipationEntity(
++                examId = exam.id,
++                studentId = "Sunday-timing-test",
++                sessionId = "Sunday-timing-session",
++                status = StudentExamState.SUBMITTED.name,
++                score = 160,
++                correctCount = 40,
++                percentage = 80.0,
++                rank = 1,
++                submittedAt = releaseTime - 1_200_000L
++            )
++        )
++
++        val pending = requireNotNull(sundayExamService.getStudentExamResult(
++            exam.id, "Sunday-timing-test", currentTime = releaseTime - 1L
++        ))
++        assertFalse(pending.isResultReleased)
++        assertEquals(1L, pending.countdownSeconds)
++        assertEquals(0, pending.participation.score)
++        assertEquals(0, pending.participation.correctCount)
++        assertEquals(0, pending.participation.rank)
++        assertEquals(0, pending.exam.topScore)
++        assertNull(pending.assessmentResult)
++        assertTrue(pending.allChapterMetrics.isEmpty())
++        assertTrue(pending.attentionConcepts.isEmpty())
++
++        val published = requireNotNull(sundayExamService.getStudentExamResult(
++            exam.id, "Sunday-timing-test", currentTime = releaseTime
++        ))
++        assertTrue(published.isResultReleased)
++        assertEquals(0L, published.countdownSeconds)
++        assertEquals(160, published.participation.score)
++        assertEquals(40, published.participation.correctCount)
++        assertEquals(1, published.participation.rank)
++        assertEquals(160, published.exam.topScore)
++    }
+ }

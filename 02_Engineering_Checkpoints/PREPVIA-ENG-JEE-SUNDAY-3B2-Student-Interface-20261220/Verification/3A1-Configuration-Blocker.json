@@ -1,0 +1,20 @@
+{
+  "previous_receipt_sha256": "1fe73b29733ba6081b10e53587c5774c3aa4cd87393c37dfc29dd58c9f0d851a",
+  "prior_archive_sha256": "f2057156c3c5f3af083869d07629ec3a9cd01f9d61647daa8662af9f195306f1",
+  "native_attempt": {
+    "exit": 1,
+    "expected": 63,
+    "executed": 0,
+    "missing_ids_exact": true,
+    "seal_unchanged_reported": true,
+    "baseline_members": 403,
+    "tracked_members": 413,
+    "tracked_changes": 0,
+    "fixture_changes": 0
+  },
+  "owner_console_cause": "Project :app configuration FileNotFoundException: Candidate/.env.example missing",
+  "accepted_build_configuration": "Both secrets plugin propertiesFileName and defaultPropertiesFileName are .env.example",
+  "correction": "Fresh clone gets explicit verified comment-only synthetic template; does not copy .env, real secrets, or previous private template; no candidate source modifications",
+  "template_sha256": "D74E8133981759C7D09B756C9776DED52C2D21D4DE47E5D866B7DC07CF71CA63",
+  "template_is_non_source_artifact": true
+}

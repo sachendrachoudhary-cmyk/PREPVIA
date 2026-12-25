@@ -1,0 +1,176 @@
+[
+  {
+    "LogicalQuestionID": "q_anat_pyq_5",
+    "BookletYear": 2020,
+    "BookletCode": "E1",
+    "QuestionNumber": 29,
+    "Pages": [
+      {
+        "BookletFile": "2022021530.pdf",
+        "BookletSHA256": "375A71E294B979FDBBE3837374ED4293A1F2A2D44E7828A24A466F16A49B0D0D",
+        "Language": "Hindi+English; English column inspected",
+        "PDFPage": 8,
+        "EmbeddedImageSHA256": [
+          "EF20DFA061E2169962710C28A0A98115CD4094D22CB6610C1570A094EAD18E4C"
+        ]
+      },
+      {
+        "BookletFile": "2022021555.pdf",
+        "BookletSHA256": "5B6D11DFAA2918E6E638DA7A178CBC41A26573967E76C6D1F0E352D533F715F4",
+        "Language": "English",
+        "PDFPage": 5,
+        "EmbeddedImageSHA256": [
+          "96388AF3F0CE66A117E47E7687852FADB3B7C57228DF1449C36E857864FA428E",
+          "96388AF3F0CE66A117E47E7687852FADB3B7C57228DF1449C36E857864FA428E"
+        ]
+      }
+    ],
+    "VisualFinding": "Same-year related objective: the booklet asks for a false statement about heartwood and sapwood; its false statement concerns sapwood position, whereas the stored item asks about heartwood water conduction. Stem and options differ.",
+    "Finding": "RELATED_NOT_EXACT"
+  },
+  {
+    "LogicalQuestionID": "q_b1_men_1",
+    "BookletYear": 2020,
+    "BookletCode": "E1",
+    "QuestionNumber": 54,
+    "Pages": [
+      {
+        "BookletFile": "2022021530.pdf",
+        "BookletSHA256": "375A71E294B979FDBBE3837374ED4293A1F2A2D44E7828A24A466F16A49B0D0D",
+        "Language": "Hindi+English; English column inspected",
+        "PDFPage": 13,
+        "EmbeddedImageSHA256": [
+          "EC50794B6E7CB5BFC04B09412CDE3C60C9253513C41DD0CCEC6F8848DF8600DC"
+        ]
+      },
+      {
+        "BookletFile": "2022021555.pdf",
+        "BookletSHA256": "5B6D11DFAA2918E6E638DA7A178CBC41A26573967E76C6D1F0E352D533F715F4",
+        "Language": "English",
+        "PDFPage": 7,
+        "EmbeddedImageSHA256": [
+          "C44C91580C955CB10C6DC8774222B83C3D18FC3C7364FFDABD32DACE4E21B7A1",
+          "C44C91580C955CB10C6DC8774222B83C3D18FC3C7364FFDABD32DACE4E21B7A1"
+        ]
+      }
+    ],
+    "VisualFinding": "Same-year endocrine objective; the booklet offers high estrogen but not an LH surge. The stored item specifically asks for the immediate ovulation trigger and keys the LH surge. Different options and focus; no key transfer.",
+    "Finding": "RELATED_NOT_EXACT"
+  },
+  {
+    "LogicalQuestionID": "q_breath_3",
+    "BookletYear": 2020,
+    "BookletCode": "E1",
+    "QuestionNumber": 19,
+    "Pages": [
+      {
+        "BookletFile": "2022021530.pdf",
+        "BookletSHA256": "375A71E294B979FDBBE3837374ED4293A1F2A2D44E7828A24A466F16A49B0D0D",
+        "Language": "Hindi+English; English column inspected",
+        "PDFPage": 5,
+        "EmbeddedImageSHA256": [
+          "6D9C91D3A868F6E0FE0904B9DE644D05B16A296A17B1B8D8D88D078EB2291A22"
+        ]
+      },
+      {
+        "BookletFile": "2022021555.pdf",
+        "BookletSHA256": "5B6D11DFAA2918E6E638DA7A178CBC41A26573967E76C6D1F0E352D533F715F4",
+        "Language": "English",
+        "PDFPage": 3,
+        "EmbeddedImageSHA256": [
+          "85DA1AFD5BA4A998BD96951E81078904D7212B856768B5AEE3BF544A370819B7",
+          "85DA1AFD5BA4A998BD96951E81078904D7212B856768B5AEE3BF544A370819B7"
+        ]
+      }
+    ],
+    "VisualFinding": "Cross-year lead: booklet tests an incorrect oxygen-transport statement, including pH and carbon dioxide; stored 2019 claim asks for conditions favoring dissociation. Not the same task or choices.",
+    "Finding": "CROSS_YEAR_RELATED_NOT_EXACT"
+  },
+  {
+    "LogicalQuestionID": "q_morph_flow_1",
+    "BookletYear": 2020,
+    "BookletCode": "E1",
+    "QuestionNumber": 20,
+    "Pages": [
+      {
+        "BookletFile": "2022021530.pdf",
+        "BookletSHA256": "375A71E294B979FDBBE3837374ED4293A1F2A2D44E7828A24A466F16A49B0D0D",
+        "Language": "Hindi+English; English column inspected",
+        "PDFPage": 5,
+        "EmbeddedImageSHA256": [
+          "6D9C91D3A868F6E0FE0904B9DE644D05B16A296A17B1B8D8D88D078EB2291A22"
+        ]
+      },
+      {
+        "BookletFile": "2022021555.pdf",
+        "BookletSHA256": "5B6D11DFAA2918E6E638DA7A178CBC41A26573967E76C6D1F0E352D533F715F4",
+        "Language": "English",
+        "PDFPage": 3,
+        "EmbeddedImageSHA256": [
+          "85DA1AFD5BA4A998BD96951E81078904D7212B856768B5AEE3BF544A370819B7",
+          "85DA1AFD5BA4A998BD96951E81078904D7212B856768B5AEE3BF544A370819B7"
+        ]
+      }
+    ],
+    "VisualFinding": "Same-year close correspondence. Stored stem specifies sunflower; booklet does not. The last two options are interchanged. Correct concept agrees, but ordered options and wording differ; scientific limitations remain.",
+    "Finding": "CLOSE_NONEXACT"
+  },
+  {
+    "LogicalQuestionID": "q_plant_king_1",
+    "BookletYear": 2020,
+    "BookletCode": "E1",
+    "QuestionNumber": 50,
+    "Pages": [
+      {
+        "BookletFile": "2022021530.pdf",
+        "BookletSHA256": "375A71E294B979FDBBE3837374ED4293A1F2A2D44E7828A24A466F16A49B0D0D",
+        "Language": "Hindi+English; English column inspected",
+        "PDFPage": 12,
+        "EmbeddedImageSHA256": [
+          "0846C422C575D6F31801DBA3DBC102683D2D842E38C150B70B29C2C360D98DB8"
+        ]
+      },
+      {
+        "BookletFile": "2022021555.pdf",
+        "BookletSHA256": "5B6D11DFAA2918E6E638DA7A178CBC41A26573967E76C6D1F0E352D533F715F4",
+        "Language": "English",
+        "PDFPage": 7,
+        "EmbeddedImageSHA256": [
+          "C44C91580C955CB10C6DC8774222B83C3D18FC3C7364FFDABD32DACE4E21B7A1",
+          "C44C91580C955CB10C6DC8774222B83C3D18FC3C7364FFDABD32DACE4E21B7A1"
+        ]
+      }
+    ],
+    "VisualFinding": "Same-year close correspondence on floridean starch; common correct compound pair, moved from source position 2 to stored A, different distractors and stem wording.",
+    "Finding": "CLOSE_NONEXACT"
+  },
+  {
+    "LogicalQuestionID": "q_repro_4",
+    "BookletYear": 2020,
+    "BookletCode": "E1",
+    "QuestionNumber": 5,
+    "Pages": [
+      {
+        "BookletFile": "2022021530.pdf",
+        "BookletSHA256": "375A71E294B979FDBBE3837374ED4293A1F2A2D44E7828A24A466F16A49B0D0D",
+        "Language": "Hindi+English; English column inspected",
+        "PDFPage": 2,
+        "EmbeddedImageSHA256": [
+          "CCAA845555B57BAEF459D605D068EDE5149EB36085E7CD6B97269B3AD93B6B39"
+        ]
+      },
+      {
+        "BookletFile": "2022021555.pdf",
+        "BookletSHA256": "5B6D11DFAA2918E6E638DA7A178CBC41A26573967E76C6D1F0E352D533F715F4",
+        "Language": "English",
+        "PDFPage": 2,
+        "EmbeddedImageSHA256": [
+          "61EBC287C0CB09C0C746A3272509C20AE282514E5A910ADBEEE64C0319ED74AD",
+          "61EBC287C0CB09C0C746A3272509C20AE282514E5A910ADBEEE64C0319ED74AD"
+        ]
+      }
+    ],
+    "VisualFinding": "Cross-year lead: booklet asks which paired methods involve embryo transfer; the stored 2022 claim focuses on the more-than-eight-blastomere transfer category. Different question and choices.",
+    "Finding": "CROSS_YEAR_RELATED_NOT_EXACT"
+  }
+]

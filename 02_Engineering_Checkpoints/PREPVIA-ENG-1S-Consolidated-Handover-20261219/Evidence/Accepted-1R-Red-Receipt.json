@@ -1,0 +1,95 @@
+﻿{
+    "Checkpoint":  "ENG-RESUME-PREFLIGHT.1R",
+    "Red":  {
+                "GradleExit":  1,
+                "Total":  2,
+                "Passed":  0,
+                "Failed":  2,
+                "Cases":  [
+                              {
+                                  "Class":  "com.example.Phase3GBiologyReadinessAuditTest",
+                                  "Test":  "test13b_availabilityMessageDoesNotCertifySourceOrScope",
+                                  "Outcome":  "FAIL",
+                                  "ExceptionType":  "java.lang.AssertionError",
+                                  "ProjectFrames":  "\tat com.example.Phase3GBiologyReadinessAuditTest$test13b_availabilityMessageDoesNotCertifySourceOrScope$1.invokeSuspend(Phase3GBiologyReadinessAuditTest.kt:542) | \tat com.example.Phase3GBiologyReadinessAuditTest.test13b_availabilityMessageDoesNotCertifySourceOrScope(Phase3GBiologyReadinessAuditTest.kt:530)"
+                              },
+                              {
+                                  "Class":  "com.example.Phase3GBiologyReadinessAuditTest",
+                                  "Test":  "test13c_searchMappingDoesNotClaimIndependentVerification",
+                                  "Outcome":  "FAIL",
+                                  "ExceptionType":  "org.junit.ComparisonFailure",
+                                  "ProjectFrames":  "\tat com.example.Phase3GBiologyReadinessAuditTest$test13c_searchMappingDoesNotClaimIndependentVerification$1.invokeSuspend(Phase3GBiologyReadinessAuditTest.kt:567) | \tat com.example.Phase3GBiologyReadinessAuditTest.test13c_searchMappingDoesNotClaimIndependentVerification(Phase3GBiologyReadinessAuditTest.kt:554)"
+                              }
+                          ],
+                "Skipped":  0
+            },
+    "RuntimeCandidateApplied":  false,
+    "Retest":  null,
+    "Comparison":  null,
+    "OriginalChanged":  [
+
+                        ],
+    "BaselineCloneChanged":  [
+
+                             ],
+    "CandidateUnexpectedChanges":  [
+
+                                   ],
+    "CandidatePatch":  [
+                           {
+                               "Path":  "app/src/test/java/com/example/Phase3GBiologyReadinessAuditTest.kt",
+                               "Before":  "2A45F08285047D189131B0BF1143130B86DFD1F05678E7F4E027FC7BE68CCB21",
+                               "After":  "211B97D098B2B9E3B322EF3658F7038CFA0BA6B4255B79ADE299AEE5E34BCB68",
+                               "Kind":  "TEST"
+                           },
+                           {
+                               "Path":  "app/src/main/java/com/example/data/repository/SundayExamService.kt",
+                               "Before":  "D8DFDAC1404B4CEE0B45DFA775F432078D6700E50087C2E33E9A52266259B3A5",
+                               "After":  "95DDC30F128ED921AAC1BA29313160CAE51BA88412CFE749FD6783260DA00B29",
+                               "Kind":  "RUNTIME"
+                           },
+                           {
+                               "Path":  "app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt",
+                               "Before":  "78BCB0347F598AFAA013587BB7D6F1078E0BCA39A04838896013E9CA71ED5478",
+                               "After":  "A05B57931ED9E1F1742D7218BE9AD4584EDA1957B6D7897840E6BD195747BF86",
+                               "Kind":  "RUNTIME"
+                           },
+                           {
+                               "Path":  "app/src/main/java/com/example/ui/components/AssessmentComponents.kt",
+                               "Before":  "0D57829A20C4E73A2DFBE6B34DC3CFC511C84DDC2920E1E9CC627A34BC75AAB0",
+                               "After":  "57B8F751185E181C22C0E13ABE58ADA88425E837F50458796755661DC66D5EBD",
+                               "Kind":  "RUNTIME"
+                           },
+                           {
+                               "Path":  "app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt",
+                               "Before":  "867EE26EEEED6898873BDA0A0DA371A233510B13C4253F5630F491C5970A9018",
+                               "After":  "F7730A87EE9B0DB86F4EED322B0121686E71D6502EE79B3FC28D32C1530DE6F6",
+                               "Kind":  "RUNTIME"
+                           },
+                           {
+                               "Path":  "app/src/main/java/com/example/ui/components/StudentProgressIntelligenceScreen.kt",
+                               "Before":  "B08A4128603F58A1B4B6FFE50E0154BA6E042EEC68520689B054D18EA40E8BC2",
+                               "After":  "1D48E98EC3D09D6A3180D7D7190FF20EBE91A3B86D6FFA8EB73CB8AD8BA896E4",
+                               "Kind":  "RUNTIME"
+                           },
+                           {
+                               "Path":  "app/src/main/java/com/example/ui/components/UnifiedNeet540DashboardView.kt",
+                               "Before":  "90EF508BF5BBD1CC1CED0A0497E610F87D6DADBAA9C572DFC4A12E9EFFB9F46A",
+                               "After":  "8334F3DC80C30F9E65E98EBFFC494ED1092A396554F636E8B1D75E17FD8023D4",
+                               "Kind":  "RUNTIME"
+                           },
+                           {
+                               "Path":  "app/src/main/java/com/example/ui/screens/AITeacherSessionScreen.kt",
+                               "Before":  "5BA2176F82624DDC9CC999F8C98A41DD8C8A35C1DA778C36254F55E2B87BD176",
+                               "After":  "3045C1F30FAA2DB82A77ED8FA2F828F3A707FF8013E56FD224DE696486FD1115",
+                               "Kind":  "RUNTIME"
+                           },
+                           {
+                               "Path":  "app/src/main/java/com/example/ui/screens/LearnerPortalScreen.kt",
+                               "Before":  "0A0C36A94510C58DCDE2221284F94042C0C978A24BC660E228A77687CCE0C311",
+                               "After":  "A9F88B491A76675738E3BE16A55257E16579A161A189EDFBB2A1FF5282FF3870",
+                               "Kind":  "RUNTIME"
+                           }
+                       ],
+    "Notes":  "Two new source-status negative regressions and eight conditional runtime presentation patches. Expected 59 previously passing IDs plus two new tests; no fixture-dependent test classes. No historical/live database, APK, activation, publication or production change."
+}

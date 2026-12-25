@@ -1,0 +1,758 @@
+[
+  {
+    "QuestionID": "q_biotech_bio_1",
+    "OriginalQuestionID": "q_biotech_bio_1",
+    "ConceptID": "c_bioreactors_downstream",
+    "OriginalConceptID": "c_bioreactors_downstream",
+    "ChapterID": "chap_biotech_principles",
+    "QuestionType": "mcq",
+    "Prompt": "Two stirred vessels use similar impellers; one also introduces gas below the liquid surface as dispersed bubbles. Which function is directly associated with this additional feature?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Automatically separating the finished protein",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Increasing gas–liquid contact for oxygen exchange",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Replacing the need for an impeller",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Preventing all changes in pH",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Dispersed bubbles provide a gas–liquid interface through which oxygen can transfer when required by the culture. The stirrer and other controls serve distinct functions; a sparger does not itself purify the product.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "4c8202d3a7e9df629926fb1558d9ffcf051bddf108436efb3c2cbc2728d96a53",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "4cdfdf4018a89f60c21fdf4ed2f646713c2ed0eccfd7c215f2f56a17ef9a7c04"
+  },
+  {
+    "QuestionID": "q_biotech_bio_2",
+    "OriginalQuestionID": "q_biotech_bio_2",
+    "ConceptID": "c_bioreactors_downstream",
+    "OriginalConceptID": "c_bioreactors_downstream",
+    "ChapterID": "chap_biotech_principles",
+    "QuestionType": "mcq",
+    "Prompt": "A desired protein has already been made by cells in a bioreactor. Which activity belongs to the biosynthetic stage rather than recovery and purification after biosynthesis?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Separating the product-containing fraction from cell material",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Removing unwanted proteins from the product fraction",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Maintaining cells while they synthesize the desired protein",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Concentrating the isolated product",
+        "Correct": false
+      }
+    ],
+    "Explanation": "The biosynthetic stage creates the desired molecule through cellular activity. Downstream work separates, concentrates and purifies the product. Clinical evaluation and product release testing are distinct controls, not synonymous with purification.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "e3704aa5a13772281f1316cdb7d4666143a4f550afbb2392b255fb1321ad44e0",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "ad7970bc73a5763988226bb738a6f0632796eaf6b86ffea6edf991e7c10ebad6"
+  },
+  {
+    "QuestionID": "q_biotech_bio_3_replacement_draft_r1",
+    "OriginalQuestionID": "q_biotech_bio_3",
+    "ConceptID": "c_bioreactors_downstream",
+    "OriginalConceptID": "c_bioreactors_downstream",
+    "ChapterID": "chap_biotech_principles",
+    "QuestionType": "mcq",
+    "Prompt": "A small culture can make a useful protein, but it does not supply enough material for a larger demand. What is the principal reason to use a bioreactor for the production stage?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "To convert proteins directly into plasmid DNA",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "To replace purification with a clinical trial",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "To make all cells independent of nutrients",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "To support a larger controlled culture capable of producing more material",
+        "Correct": true
+      }
+    ],
+    "Explanation": "A bioreactor provides a controlled environment for biological production at an appropriate scale. Its volume varies with the process; production does not remove the need for product recovery or quality control.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "990f20120ef41dd5f5f102b163976a4f227df8e3c65f37c8049b20b6e8bf5cce",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "a7025c5e0c4ab6f25100737286ee25f500eb08a16e7aa8204d2dd672b7aa1b08"
+  },
+  {
+    "QuestionID": "q_biotech_bio_4",
+    "OriginalQuestionID": "q_biotech_bio_4",
+    "ConceptID": "c_bioreactors_downstream",
+    "OriginalConceptID": "c_bioreactors_downstream",
+    "ChapterID": "chap_biotech_principles",
+    "QuestionType": "mcq",
+    "Prompt": "A diagram of a textbook stirred-tank bioreactor shows a rounded bottom rather than sharp lower corners. Which design objective is most directly served by this shape?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Facilitating circulation and mixing near the base",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Measuring oxygen concentration electrically",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Separating product by molecular size",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Detecting the pH of the broth",
+        "Correct": false
+      }
+    ],
+    "Explanation": "A curved lower surface helps circulation near the base and can reduce regions of poor mixing. Separate devices perform measurement and downstream separation; shape alone cannot guarantee perfect uniformity.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "17b1ea73bda365fd94d8faf61965e1052ecdf2ba6fbb8f787ad32e956e5dd6f6",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "38b65ade8e051dc54788cc7f65fe193ef92d048342905e9134c5b94ddad759ea"
+  },
+  {
+    "QuestionID": "q_biotech_bio_5",
+    "OriginalQuestionID": "q_biotech_bio_5",
+    "ConceptID": "c_bioreactors_downstream",
+    "OriginalConceptID": "c_bioreactors_downstream",
+    "ChapterID": "chap_biotech_principles",
+    "QuestionType": "mcq",
+    "Prompt": "A continuously supplied culture remains at approximately constant cell density even though individual cells continue dividing. Which explanation is most consistent with this observation?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Cell division has stopped entirely",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Production of new cells is balanced by removal of cells from the vessel",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Every cell has entered the death phase",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "All nutrients have permanently disappeared",
+        "Correct": false
+      }
+    ],
+    "Explanation": "In a continuous culture, active growth can be balanced by culture removal, giving a nearly constant cell population. This differs from an isolated batch undergoing unrestricted exponential increase; a stable cell density does not guarantee maximal product yield.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "25b5cb86147f9fb2b67f9f177aafcad3bf347a75788de59eee4998e4d958a2ec",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "76d50067a22c1b11f1e3e403abb1e4f2c05aa1457af51ff010f0864a4a6df0d4"
+  },
+  {
+    "QuestionID": "q_biotech_host_1",
+    "OriginalQuestionID": "q_biotech_host_1",
+    "ConceptID": "c_competent_hosts",
+    "OriginalConceptID": "c_competent_hosts",
+    "ChapterID": "chap_biotech_principles",
+    "QuestionType": "mcq",
+    "Prompt": "In a textbook example of chemical competence, a positively charged divalent ion helps reduce electrostatic repulsion involving the negatively charged DNA and cell surface. Which ion is the example commonly cited?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Na+",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Cl−",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Ca2+",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "K+",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Calcium carries two positive charges and is commonly associated with chemical competence in the textbook description. The other listed ions are monovalent in the forms shown; the precise mechanism involves more than cell-wall pores alone.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "54feaec8a55ae5cc2610941253f7b4cae1afb00401853e85835cb1896b40d80d",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "bc44974dade8d28347a2dcc34d2cc159a7c3250d692b54a8701e1ed3259ff812"
+  },
+  {
+    "QuestionID": "q_biotech_host_2",
+    "OriginalQuestionID": "q_biotech_host_2",
+    "ConceptID": "c_competent_hosts",
+    "OriginalConceptID": "c_competent_hosts",
+    "ChapterID": "chap_biotech_principles",
+    "QuestionType": "mcq",
+    "Prompt": "In textbook descriptions of introducing plasmid DNA into bacteria, what distinguishes heat-shock transformation from microinjection?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "It places DNA inside a nucleus using a fine needle",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "It uses a DNA-coated solid particle as the delivery vehicle",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "It converts DNA into a protein before entry",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "It involves a transient temperature change rather than direct injection",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Heat shock refers to a transient temperature change in a chemical transformation approach. Microinjection is localized mechanical delivery using a fine needle; particle bombardment is a different physical method.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "d9ca790a919a04f5e98929a0d333385d047d4cc8a9d5024b3da031f4f2fba176",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "6e68bc3d090fdbdfd083c19d12f6be5747820931e927c4a7d1b8e72194c7b660"
+  },
+  {
+    "QuestionID": "q_biotech_pcr_1",
+    "OriginalQuestionID": "q_biotech_pcr_1",
+    "ConceptID": "c_pcr_amplification",
+    "OriginalConceptID": "c_pcr_amplification",
+    "ChapterID": "chap_biotech_principles",
+    "QuestionType": "mcq",
+    "Prompt": "A diagram of one conventional PCR cycle is missing its arrows. The three events are separation of template strands (X), base pairing of primers (Y), and elongation of primers (Z). Which order should the arrows show?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Y → Z → X",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Z → X → Y",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "X → Z → Y",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "X → Y → Z",
+        "Correct": true
+      }
+    ],
+    "Explanation": "The template strands first separate. Complementary primers then anneal at sites that define the target, and DNA polymerase subsequently extends their 3′ ends. The cycle is repeated for amplification.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "641024e694bfe60d40b66b6badb7769012d6024c55684de95dd68c58f7aea1f2",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "b4c415e5a604e9daf299693adde021c60ee6d7c01b4998cb4259ab771a132fcc"
+  },
+  {
+    "QuestionID": "q_biotech_pcr_3",
+    "OriginalQuestionID": "q_biotech_pcr_3",
+    "ConceptID": "c_pcr_amplification",
+    "OriginalConceptID": "c_pcr_amplification",
+    "ChapterID": "chap_biotech_principles",
+    "QuestionType": "mcq",
+    "Prompt": "A simplified model begins with 4 double-stranded DNA target molecules. If their number doubles in each of 8 ideal amplification cycles, how many target molecules are present at the end, including the original four?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "32",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "1,024",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "256",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "2,048",
+        "Correct": false
+      }
+    ],
+    "Explanation": "The idealized count is N=N0×2^n. Substituting N0=4 and n=8 gives 4×256=1,024 total molecules. Real reactions can deviate from perfect doubling.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "67c5b1d5fc43c246d9dd49309b90857c4ee555393e9546491d957bf240ca6dde",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "d9aaf59f4cb7555d0968931592150786c6edecda8c38e68b7140407db0ca13fe"
+  },
+  {
+    "QuestionID": "q_biotech_pcr_4_replacement_draft_r1",
+    "OriginalQuestionID": "q_biotech_pcr_4",
+    "ConceptID": "c_pcr_amplification",
+    "OriginalConceptID": "c_pcr_amplification",
+    "ChapterID": "chap_biotech_principles",
+    "QuestionType": "mcq",
+    "Prompt": "A short DNA primer has already paired with a matching region of a longer DNA template. Which statement correctly describes the next synthesis event?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "New DNA grows from the template's physical 5′ end",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Polymerase adds nucleotides exclusively to both ends of the primer",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Polymerase extends the primer's 3′ end, making new DNA in the 5′ to 3′ direction",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "The primer must always be attached at the very end of the original template",
+        "Correct": false
+      }
+    ],
+    "Explanation": "A DNA polymerase extends an existing primer from its free 3′ hydroxyl group, so the new strand grows from 5′ to 3′. Primer binding may occur within a longer template and does not require its physical terminus.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "9186e2e15d613427db85f31ecc10830fd2259649ef6226f20ce52bd4f34c296a",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "434a9668ad6449882525c612a9e4d708ebaa213f1f0417723c937f034089c713"
+  },
+  {
+    "QuestionID": "q_biotech_pcr_5",
+    "OriginalQuestionID": "q_biotech_pcr_5",
+    "ConceptID": "c_pcr_amplification",
+    "OriginalConceptID": "c_pcr_amplification",
+    "ChapterID": "chap_biotech_principles",
+    "QuestionType": "mcq",
+    "Prompt": "DNA polymerase requires a suitable divalent metal ion to assist nucleotide addition. Which ion is conventionally associated with this catalytic role?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Na+",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Fe3+",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Cl−",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Mg2+",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Magnesium ions commonly participate in DNA polymerase catalysis by facilitating the chemical reaction that adds nucleotides to the growing strand. A suitably charged ion is not by itself sufficient; the enzyme's active site is specific.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "339790526a648b297b54d5846910d8fe549954b6d05ebad494245921e671f4a6",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "f8955b6e3206f3f132eacf6cb714c22863932674d04ca2215081a4bb1ead995f"
+  },
+  {
+    "QuestionID": "q_biotech_re_2",
+    "OriginalQuestionID": "q_biotech_re_2",
+    "ConceptID": "c_restriction_enzymes",
+    "OriginalConceptID": "c_restriction_enzymes",
+    "ChapterID": "chap_biotech_principles",
+    "QuestionType": "mcq",
+    "Prompt": "Assertion (A): EcoRI can create single-stranded overhangs when it cuts DNA at its recognition sequence.\nReason (R): Complementary overhangs can base-pair with one another before covalent sealing by DNA ligase.\nChoose the correct relationship.",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Both A and R are true, and R explains why the enzyme creates overhangs",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Both A and R are true, but R does not explain why the enzyme creates overhangs",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "A is true, but R is false",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "A is false, but R is true",
+        "Correct": false
+      }
+    ],
+    "Explanation": "EcoRI generates overhangs because it cuts the two strands at staggered positions. Complementary overhangs can subsequently base-pair and help align fragments for ligation. That consequence does not cause the enzyme's staggered cleavage.",
+    "Difficulty": "Hard",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "e63e8ffd74afd77699eac2ff058bfb7a3d88eb96dc7c3febe23d8693bb8f476b",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "0fd99610ca916a954eadea865b861192a1200b9da4cc5879672db8542a49fcc6"
+  },
+  {
+    "QuestionID": "q_biotech_re_3",
+    "OriginalQuestionID": "q_biotech_re_3",
+    "ConceptID": "c_restriction_enzymes",
+    "OriginalConceptID": "c_restriction_enzymes",
+    "ChapterID": "chap_biotech_principles",
+    "QuestionType": "mcq",
+    "Prompt": "Which enzyme is historically recognized as the first characterized sequence-specific Type II restriction endonuclease?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "EcoRI",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "BamHI",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "HindII",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "PstI",
+        "Correct": false
+      }
+    ],
+    "Explanation": "HindII from Haemophilus influenzae was the first discovered Type II restriction endonuclease characterized for sequence-specific cleavage. Earlier restriction systems also existed, so the Type II qualification is important.",
+    "Difficulty": "Easy",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "16458cf1a3f12c2a59d64f9d7adfd7fd5172f054deb52c977c9a60fc8fb58b76",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "088d6879a665a3095d92c3eeae90ecfff80df0ee5ed7ae6a8f42bd22726411e6"
+  },
+  {
+    "QuestionID": "q_biotech_vec_1",
+    "OriginalQuestionID": "q_biotech_vec_1",
+    "ConceptID": "c_cloning_vectors",
+    "OriginalConceptID": "c_cloning_vectors",
+    "ChapterID": "chap_biotech_principles",
+    "QuestionType": "mcq",
+    "Prompt": "A schematic plasmid has a selectable marker. A diagram after insertion of a DNA fragment shows that the marker's coding region is interrupted. Which inference best describes the principle being illustrated?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "The origin of replication always becomes inactive",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Every host cell acquires an additional chromosome",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "The interrupted marker may lose its function through insertional inactivation",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "A protein marker is converted into a new DNA polymerase",
+        "Correct": false
+      }
+    ],
+    "Explanation": "An inserted DNA fragment can disrupt a functional marker region, causing loss of its original phenotype. This is insertional inactivation; the consequences depend on the location and structure of the insertion.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "7d4a97547b15f446b43cfb2597452fd7af07eea5fb137e6e413776a91f831134",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "316716271d9bf0ec04a011d24c747203831ff9623283c7ba6eb22fbfc04ccd77"
+  },
+  {
+    "QuestionID": "q_biotech_vec_2",
+    "OriginalQuestionID": "q_biotech_vec_2",
+    "ConceptID": "c_cloning_vectors",
+    "OriginalConceptID": "c_cloning_vectors",
+    "ChapterID": "chap_biotech_principles",
+    "QuestionType": "mcq",
+    "Prompt": "In a teaching diagram of a blue–white reporter system, intact reporter function causes a blue product from a chromogenic substrate. A white colony is observed where reporter function may have been interrupted. Which conclusion is justified?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "The reporter may have been disrupted, but whiteness alone does not prove the desired insertion",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Every white colony necessarily has the exact desired DNA sequence",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "The chromogenic substrate must have become DNA",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "All blue colonies lack reporter enzyme activity",
+        "Correct": false
+      }
+    ],
+    "Explanation": "A common blue–white system depends on functional beta-galactosidase reporter activity. Loss of reporter activity can result in whiteness, making it a screening signal rather than definitive proof of insert identity or orientation.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "5cbec3780e96e2d903299660af333a16d5076513140c06febce0659a4dbdb873",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "8eeb67951c30bca1cd5dcab623e1d756ce9d58d530566b437cde145c62be787a"
+  },
+  {
+    "QuestionID": "q_biotech_vec_3",
+    "OriginalQuestionID": "q_biotech_vec_3",
+    "ConceptID": "c_cloning_vectors",
+    "OriginalConceptID": "c_cloning_vectors",
+    "ChapterID": "chap_biotech_principles",
+    "QuestionType": "mcq",
+    "Prompt": "A labeled pBR322 diagram identifies the rop gene separately from the origin of replication and the selectable markers. Which role belongs to the protein encoded by rop?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Encoding ribosomal RNA of the host",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Participating in regulation of plasmid copy number",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Forming the recognition sequence of every restriction enzyme",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Directly replacing the plasmid origin of replication",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Rop contributes to regulation of pBR322 replication and copy number. It is an encoded protein, whereas the origin is a DNA sequence associated with replication initiation; selectable markers have a different role.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "9ffd298e18e4d868cd1a57235eb835ad3b297afd97c2681fa604108043f16321",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "894206c46f97a2bcd34a2fd64c94d417373301df3e186dc380b91a35049aebfc"
+  },
+  {
+    "QuestionID": "q_biotech_vec_4_replacement_draft_r1",
+    "OriginalQuestionID": "q_biotech_vec_4",
+    "ConceptID": "c_cloning_vectors",
+    "OriginalConceptID": "c_cloning_vectors",
+    "ChapterID": "chap_biotech_principles",
+    "QuestionType": "mcq",
+    "Prompt": "A textbook model of plant gene transfer distinguishes a bacterial plasmid from the DNA segment that enters the plant cell. What is the key distinction?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "The whole bacterial chromosome must become a plant chromosome",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "The bacterial plasmid's proteins replace all plant proteins",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "The plant must acquire the bacterium's complete genome",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "A designated transferable DNA segment, rather than the entire bacterial plasmid, enters the plant cell",
+        "Correct": true
+      }
+    ],
+    "Explanation": "In Agrobacterium-mediated transfer the T-DNA is the designated transferred segment. A bacterial vector can carry information without transferring the entire plasmid or bacterial genome into the plant. This is a conceptual distinction, not a transfer procedure.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "cb055530b7664b9fe3a2c94d1d662709a7b953051ec912645aae34c15df6f435",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "b788d72479026e857317bb24156ce1eba57e7b84caa423904a19c4edfa505ffc"
+  },
+  {
+    "QuestionID": "q_biotech_vec_5",
+    "OriginalQuestionID": "q_biotech_vec_5",
+    "ConceptID": "c_cloning_vectors",
+    "OriginalConceptID": "c_cloning_vectors",
+    "ChapterID": "chap_biotech_principles",
+    "QuestionType": "mcq",
+    "Prompt": "A diagram shows a plasmid that contains a selectable marker and a transcription promoter but lacks a compatible replication-origin region. Which ability is directly affected by absence of the origin?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Recognizing a chromogenic reporter color",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Binding one amino acid during translation",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Initiating plasmid DNA replication in the host",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Changing the genetic code of the host",
+        "Correct": false
+      }
+    ],
+    "Explanation": "A compatible origin supports initiation of plasmid replication. A selectable marker or transcription promoter cannot substitute for that function. The actual number of copies also depends on replication-control features and host context.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "0b4cd181205fb34eccd87b6fbf314df7671e307c411fbacda9ac596877ad10ec",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "ed600441c14f9b3696b61b73f89e889695fdb6406eb9f4fb29fa96c22e9a52fa"
+  }
+]

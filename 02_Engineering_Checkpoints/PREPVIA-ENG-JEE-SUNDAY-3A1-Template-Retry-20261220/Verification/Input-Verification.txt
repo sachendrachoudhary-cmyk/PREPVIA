@@ -1,0 +1,9 @@
+eng_current: 396/396 SHA-256 and byte lengths verified
+eng_1s_accepted: 67/67 SHA-256 and byte lengths verified
+acad_review_intake_5: 17/17 SHA-256 and byte lengths verified
+eng_jee_sunday_1: 11/11 SHA-256 and byte lengths verified
+eng_jee_sunday_2: 20/20 SHA-256 and byte lengths verified
+Accepted 1S expected source members: 403; 401 bytes rehashed, two owner-only hashes matched metadata but bytes unavailable.
+Prior .1/.2 delta: six exact byte matches. .3A: 4 additional files and 11 existing replacements; 21 cumulative candidate files, 413 expected tracked members.
+Expected native target: 63 distinct test identifiers.
+All candidate sources isolated; no active source file updated.

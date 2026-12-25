@@ -1,0 +1,716 @@
+[
+  {
+    "QuestionID": "q_breath_1",
+    "OriginalQuestionID": "q_breath_1",
+    "ConceptID": "c_respiratory_volumes_capacities",
+    "OriginalConceptID": "c_respiratory_volumes_capacities",
+    "ChapterID": "chap_breathing",
+    "QuestionType": "mcq",
+    "Prompt": "A student records gas moving in and out of the mouth during lung-volume manoeuvres using simple spirometry. Which pair cannot be directly determined by that method alone?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Tidal volume and vital capacity",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Residual volume and functional residual capacity",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Inspiratory reserve volume and expiratory reserve volume",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Inspiratory capacity and vital capacity",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Even after maximal expiration, residual volume (RV) remains in the lungs. Functional residual capacity is expiratory reserve volume plus RV, so it also cannot be measured by simple spirometry alone. Other methods are needed for capacities containing RV.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "6c85447abc7dcd0233dc61501127142cefd1e6db5aa0165ec9fd7520a4e8661c",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "e11623d1110e891069a0bc3ed10341abb8c3780ae76122c1dd61a7d0d6d3461e"
+  },
+  {
+    "QuestionID": "q_breath_2",
+    "OriginalQuestionID": "q_breath_2",
+    "ConceptID": "c_gas_exchange_alveoli_tissues",
+    "OriginalConceptID": "c_gas_exchange_alveoli_tissues",
+    "ChapterID": "chap_breathing",
+    "QuestionType": "mcq",
+    "Prompt": "Which pair approximates the typical oxygen and carbon dioxide partial pressures in alveolar air in the NCERT reference table (mm Hg, respectively)?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "40 and 45",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "159 and 0.3",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "104 and 40",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "95 and 40",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Typical alveolar values are about 104 mm Hg for oxygen and 40 mm Hg for carbon dioxide. Incoming mixed venous blood has lower oxygen and higher carbon dioxide partial pressure, driving exchange in opposite directions. These are representative values, not universal constants.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "35181ab49bde67698522aea43bef0b697e276f754a6034354ec6edac079384d6",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "9686ecab3807788e52e7ba43b335b88dd2011d6a9fcc997c9c9afa05a7326d87"
+  },
+  {
+    "QuestionID": "q_breath_3",
+    "OriginalQuestionID": "q_breath_3",
+    "ConceptID": "c_oxygen_transport_dissociation_curve",
+    "OriginalConceptID": "c_oxygen_transport_dissociation_curve",
+    "ChapterID": "chap_breathing",
+    "QuestionType": "mcq",
+    "Prompt": "At the same oxygen partial pressure, which combination reduces haemoglobin's affinity for oxygen and shifts its oxygen dissociation curve to the right?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Lower CO2, higher pH and lower temperature",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Lower CO2, higher pH and unchanged temperature",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Unchanged CO2 and pH with lower temperature",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Higher CO2, lower pH and higher temperature",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Higher CO2 and lower pH favour oxygen unloading (Bohr effect); increased temperature also reduces oxygen affinity. A decrease in PO2 alone moves the operating point along an unchanged curve rather than causing a shift.",
+    "Difficulty": "Hard",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "083ca06c47c5ea3179966ac7f5e9715e12ee2cf8499b02ff3d995bae91f05807",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "fd5386584dc901b90549291deaf228ea70dddcc6ba2b98270e0db2a3cfbe4675"
+  },
+  {
+    "QuestionID": "q_breath_4",
+    "OriginalQuestionID": "q_breath_4",
+    "ConceptID": "c_carbon_dioxide_transport",
+    "OriginalConceptID": "c_carbon_dioxide_transport",
+    "ChapterID": "chap_breathing",
+    "QuestionType": "mcq",
+    "Prompt": "Using the textbook approximation for normal resting gas exchange, how much CO2 is released into the alveoli per 100 mL of deoxygenated blood?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "About 4 mL",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "About 5 mL",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "About 10 mL",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "About 20 mL",
+        "Correct": false
+      }
+    ],
+    "Explanation": "About 4 mL CO2 is released per 100 mL of deoxygenated blood under normal resting conditions. Do not confuse this with the approximate 5 mL O2 delivered to tissues per 100 mL oxygenated blood.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "47c89f473ce77de343471e9ed28b89cccfbeee986b676bc0ecc90f65d211c04e",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "8cf5c835cd332c83281af99e83e4325f32e2cb223032116d7de823203f180da4"
+  },
+  {
+    "QuestionID": "q_cell_cyc_1",
+    "OriginalQuestionID": "q_cell_cyc_1",
+    "ConceptID": "c_interphase_cell_cycle_phases",
+    "OriginalConceptID": "c_interphase_cell_cycle_phases",
+    "ChapterID": "chap_cell_cycle",
+    "QuestionType": "mcq",
+    "Prompt": "A typical diploid animal cell with centrioles enters S phase with 2n chromosomes and 2C DNA. Which describes the end of S phase?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "4n chromosomes, 2C DNA; loss of centrioles",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "2n chromosomes, 4C DNA; centriole duplication",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "4n chromosomes, 4C DNA; separation of sister chromatids",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "2n chromosomes, 2C DNA; disassembly of the nuclear envelope",
+        "Correct": false
+      }
+    ],
+    "Explanation": "DNA replication doubles the amount of DNA, not the chromosome count, because sister chromatids remain joined at their centromeric regions. Centrioles duplicate during S phase in a typical cycling animal cell.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "607a4290423430d25180593819d15c14a3ca4bc9dbb0f5e7c6e4f92a3eca6e4b",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "b0a3ad188dcd93dceecfe3907bac36a715f489f95607fdfcdecb1347f4e65e15"
+  },
+  {
+    "QuestionID": "q_cell_cyc_3",
+    "OriginalQuestionID": "q_cell_cyc_3",
+    "ConceptID": "c_meiosis_1_prophase_substages",
+    "OriginalConceptID": "c_meiosis_1_prophase_substages",
+    "ChapterID": "chap_cell_cycle",
+    "QuestionType": "mcq",
+    "Prompt": "In the standard textbook description of prophase I, recombination nodules associated with exchange between non-sister chromatids of paired homologues characterize which stage?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Leptotene",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Zygotene",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Pachytene",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Diakinesis",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Pachytene is the characteristic stage of crossing over between non-sister chromatids of synapsed homologous chromosomes. Synapsis occurs during zygotene; chiasmata become conspicuous in diplotene. The molecular recombination process is multistep.",
+    "Difficulty": "Hard",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "82d6ecea58fad068ee620743f408e642f88a7c73a8882a5bd458be31971c7dec",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "0b7a1da7bb0109d1400ef2b28b40e6a9a10e39a3e6a010aa86c3524e30a0600a"
+  },
+  {
+    "QuestionID": "q_cell_cyc_5_replacement_draft_r1",
+    "OriginalQuestionID": "q_cell_cyc_5",
+    "ConceptID": "c_cell_cycle_checkpoints_regulation",
+    "OriginalConceptID": "c_cell_cycle_checkpoints_regulation",
+    "ChapterID": "chap_cell_cycle",
+    "QuestionType": "mcq",
+    "Prompt": "A somatic cell with 2n = 6 completes normal mitotic chromosome segregation and re-forms its two nuclei, but its cytoplasm fails to divide. What is its immediate condition?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Two independent cells each with six chromosomes",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "One cell with one nucleus containing twelve chromosomes",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "One cell with two nuclei each containing three chromosomes",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "One cell with two nuclei each containing six chromosomes",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Normal mitosis produces two diploid nuclei, each containing six chromosomes. Without cytokinesis they remain in one cell. Its combined DNA content is doubled relative to the original G1 cell, but each nucleus remains diploid; later whole-genome duplication is possible, not inevitable.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "be7aef76214e9c1861afb15c5475fd0a16be7fa87c85c3c1d65191e849a2aaee",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "924e6f28187ff116c590c1fe367b276ea0a67ff8b0fe1d0ad88e39c553070532"
+  },
+  {
+    "QuestionID": "q_b1_cil_1",
+    "OriginalQuestionID": "q_b1_cil_1",
+    "ConceptID": "c_cilia_flagella_centrosome",
+    "OriginalConceptID": "c_cilia_flagella_centrosome",
+    "ChapterID": "chap_cell_unit",
+    "QuestionType": "mcq",
+    "Prompt": "Which structural feature distinguishes a typical motile eukaryotic ciliary axoneme from a typical centriole?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Nine peripheral triplets and no central pair",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Nine peripheral doublets surrounding two central singlets",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "A central bundle of actin filaments",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "A ring of flagellin monomers",
+        "Correct": false
+      }
+    ],
+    "Explanation": "The typical motile axoneme has nine microtubule doublets plus a central pair (9+2). A centriole has nine triplets without a central pair. Most nonmotile primary cilia have nine doublets without a central pair, so not every cilium is 9+2.",
+    "Difficulty": "Hard",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "82f6915f77bb2aa8a185f1bffb4b0a0fd04f40a25fbd010ae8b0ab185fa15dd9",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "4d98b7007bdc3c5939656d50bbdd1c22d8ba10d43de52f0f393560f5805c270d"
+  },
+  {
+    "QuestionID": "q_b1_endo_1",
+    "OriginalQuestionID": "q_b1_endo_1",
+    "ConceptID": "c_endomembrane_system",
+    "OriginalConceptID": "c_endomembrane_system",
+    "ChapterID": "chap_cell_unit",
+    "QuestionType": "mcq",
+    "Prompt": "Which pair is excluded from the conventional textbook classification of the eukaryotic endomembrane system?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Endoplasmic reticulum and Golgi apparatus",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Golgi apparatus and lysosomes",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Mitochondria and peroxisomes",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Lysosomes and vacuoles",
+        "Correct": false
+      }
+    ],
+    "Explanation": "The conventional endomembrane system includes ER, Golgi apparatus, lysosomes and vacuoles. Mitochondria and peroxisomes are classified separately, even though they can interact with other cellular compartments.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "d5f9cf217e1ac832a713d25945c20cc12463cdccb3c08d5a6a1803e59cc431b4",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "2cde181e3e3c79f8249cf16a5b6a3065e06869c4ff220af72a3b7a8e3078db1d"
+  },
+  {
+    "QuestionID": "q_b1_endo_2",
+    "OriginalQuestionID": "q_b1_endo_2",
+    "ConceptID": "c_endomembrane_system",
+    "OriginalConceptID": "c_endomembrane_system",
+    "ChapterID": "chap_cell_unit",
+    "QuestionType": "mcq",
+    "Prompt": "Which pH range best represents the lumen of a typical functional lysosome?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "7.2–7.4",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "8.0–8.5",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "10.0–12.0",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "4.5–5.0",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Proton pumps maintain a characteristic acidic lysosomal lumen, approximately pH 4.5–5. That environment supports acid hydrolases, although individual enzymes have different precise activity optima.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "e97521e025cfdd51363477b650fa2eaf1f555ca4e50ce970a7c87783eda68c4e",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "a3b9e1a7a48f74b509dfcfcea6b5f25426d5f410c21237128991fc78eb1059cf"
+  },
+  {
+    "QuestionID": "q_b1_fm_2",
+    "OriginalQuestionID": "q_b1_fm_2",
+    "ConceptID": "c_fluid_mosaic_model",
+    "OriginalConceptID": "c_fluid_mosaic_model",
+    "ChapterID": "chap_cell_unit",
+    "QuestionType": "mcq",
+    "Prompt": "In the textbook example of a human erythrocyte plasma membrane, which approximate mass percentages are assigned to protein and lipid, respectively?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "52% and 40%",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "40% and 52%",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "50% and 50%",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "60% and 20%",
+        "Correct": false
+      }
+    ],
+    "Explanation": "NCERT gives approximate mass fractions of 52% protein and 40% lipid for the red blood cell membrane. The remaining fraction includes carbohydrate. Membrane composition varies among cells.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "6e07bda36a0699048e82f3b5aa88c4d632007caecad75d4de1f709f7ca4c74fa",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "237d9ed25e37d79db84cb703dfe279be1b443364109f79795dbd1b5b301c3085"
+  },
+  {
+    "QuestionID": "q_chem_dis_1",
+    "OriginalQuestionID": "q_chem_dis_1",
+    "ConceptID": "c_endocrine_disorders",
+    "OriginalConceptID": "c_endocrine_disorders",
+    "ChapterID": "chap_chemical_coord",
+    "QuestionType": "mcq",
+    "Prompt": "Which endocrine disorder is classically associated with primary failure of the adrenal cortex, causing deficient cortisol and often aldosterone production?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Graves disease",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Addison disease",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Cushing syndrome",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Diabetes insipidus",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Addison disease is primary adrenal insufficiency. The cortex makes too little cortisol and often too little aldosterone. Graves disease, Cushing syndrome and diabetes insipidus involve different endocrine disturbances.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "6567824e86f3373adb3c586b0b367006c68a1878fda2f7edf40f5a42946af1aa",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "1b3f3d890af0c6088d015caa121353790dd72dfd31b10e6a0cc38787dcfb9ead"
+  },
+  {
+    "QuestionID": "q_chem_mech_1",
+    "OriginalQuestionID": "q_chem_mech_1",
+    "ConceptID": "c_mechanism_of_hormone_action",
+    "OriginalConceptID": "c_mechanism_of_hormone_action",
+    "ChapterID": "chap_chemical_coord",
+    "QuestionType": "mcq",
+    "Prompt": "Which hormone classically changes transcription by binding to an intracellular receptor that regulates gene expression?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Insulin",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Glucagon",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Estrogen",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Follicle-stimulating hormone",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Classical estrogen receptors bind estrogen and regulate transcription. Insulin primarily binds a cell-surface receptor tyrosine kinase, while glucagon and FSH act primarily through membrane G-protein-coupled receptors. These pathways can also affect gene expression indirectly.",
+    "Difficulty": "Hard",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "98c3d41a7ffccf7836c7c9609e621c85b9007fc03e24d8b929ef1031bc5d1c64",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "897fb5e9c96b661a94519bf09a1a37d371bee3fe06a10bea7a557ad1e97b6c72"
+  },
+  {
+    "QuestionID": "q_chem_non_1",
+    "OriginalQuestionID": "q_chem_non_1",
+    "ConceptID": "c_pancreas_gonads_other_tissues",
+    "OriginalConceptID": "c_pancreas_gonads_other_tissues",
+    "ChapterID": "chap_chemical_coord",
+    "QuestionType": "mcq",
+    "Prompt": "When atrial wall stretch increases the release of atrial natriuretic factor (ANF), which response helps counter the increased circulatory load?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Vasoconstriction with sodium retention",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Increased hepatic glycogen breakdown as the principal response",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Increased erythrocyte production as the principal response",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Vasodilation and increased renal sodium excretion",
+        "Correct": true
+      }
+    ],
+    "Explanation": "ANF released from stretched atria promotes vasodilation and renal sodium excretion (natriuresis). These actions help decrease blood volume and pressure.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "bd17e50379e19e7b10405505bf8a2ff3880cb59c967af2938cc44421a189ec9b",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "d691fa1a80b72747b42b6bff76717ca11bb4ea3224f33833b0a0e909ca3ed8d8"
+  },
+  {
+    "QuestionID": "q_chem_thy_1",
+    "OriginalQuestionID": "q_chem_thy_1",
+    "ConceptID": "c_thyroid_parathyroid_adrenal_glands",
+    "OriginalConceptID": "c_thyroid_parathyroid_adrenal_glands",
+    "ChapterID": "chap_chemical_coord",
+    "QuestionType": "mcq",
+    "Prompt": "Which hormone helps restore a low blood calcium concentration by increasing renal calcium reabsorption and promoting bone resorption indirectly?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Parathyroid hormone",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Calcitonin",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Aldosterone",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Insulin",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Parathyroid hormone raises blood calcium. It conserves renal calcium and promotes osteoclast-mediated bone resorption indirectly through osteoblast-lineage signaling, while also increasing formation of active vitamin D. Calcitonin has an opposing effect on bone resorption.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "a3475ed769af1562c37ce5bfa0f0febda366e364f9e8e686891899d0d969feb2",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "1748186dc8ea7dd46f7500e239de0409ec2c309443f4cb740ad3ee8d5ad76f50"
+  },
+  {
+    "QuestionID": "q_eco_1",
+    "OriginalQuestionID": "q_eco_1",
+    "ConceptID": "c_ecological_pyramids",
+    "OriginalConceptID": "c_ecological_pyramids",
+    "ChapterID": "chap_ecology",
+    "QuestionType": "mcq",
+    "Prompt": "Why does a conventional pyramid of energy production remain upright when each trophic level is compared over the same area and time period?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Predators always reproduce faster than their prey",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Only part of each level's production becomes production at the next level because of respiration and incomplete consumption/assimilation",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Oceanic producers always have greater standing biomass than consumers",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Sunlight is reflected equally from every trophic level",
+        "Correct": false
+      }
+    ],
+    "Explanation": "The next trophic level incorporates only a fraction of the preceding level's production. Respiration dissipates energy as heat, and some material is unconsumed or unassimilated. Energy flow therefore decreases upward, whereas standing biomass can be inverted. The 10% rule is an approximation.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "339b80653061fe42bf0fe3dd0836ea4c8aa87f87c2d8164ecd0f2ddabd0573f0",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "a0e2f452f4f21b021daa24d3c9a4c0e215cb4165d6c8193428b372e81dc36cb6"
+  },
+  {
+    "QuestionID": "q_eco_2",
+    "OriginalQuestionID": "q_eco_2",
+    "ConceptID": "c_ecological_pyramids",
+    "OriginalConceptID": "c_ecological_pyramids",
+    "ChapterID": "chap_ecology",
+    "QuestionType": "mcq",
+    "Prompt": "In an ocean sampling area, phytoplankton have less standing biomass than the zooplankton they support, because phytoplankton reproduce rapidly and are consumed rapidly. What does the snapshot demonstrate?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "An inverted pyramid of energy",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "A universally upright pyramid of biomass",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "An inverted producer-to-primary-consumer biomass pyramid",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Equal energy production at both trophic levels",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Standing biomass is the mass present at a particular time. Rapid producer turnover can sustain greater consumer standing biomass despite smaller producer biomass. This is an inverted biomass relationship, not an inverted energy pyramid, and need not occur in every aquatic ecosystem.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "30e96a9325eff482df455a3aeade89327b47308550a09b5d916d533f9bf1f80b",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "fa5bc80217680e1b5847b8b4265aaf5c1b1c6b70b8533787e3103258b5deab7f"
+  }
+]

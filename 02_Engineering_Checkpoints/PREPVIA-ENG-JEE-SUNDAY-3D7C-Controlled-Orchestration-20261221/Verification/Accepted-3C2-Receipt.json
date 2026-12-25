@@ -1,0 +1,1028 @@
+﻿{
+    "Checkpoint":  "ENG-JEE-SUNDAY.3C2",
+    "PriorAccepted":  "ENG-JEE-SUNDAY.3C1",
+    "Status":  "TARGETED_NATIVE_PASS",
+    "GradleExit":  0,
+    "Expected":  166,
+    "Total":  166,
+    "Passed":  166,
+    "Failed":  0,
+    "Skipped":  0,
+    "Missing":  [
+
+                ],
+    "UnexpectedCount":  0,
+    "DuplicateCount":  0,
+    "Cases":  [
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "shortageRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "scopeBindingMismatchRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "syllabusMismatchRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "invalidChoiceKeysRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "missingEvidenceRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "revisionMismatchRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "truncatedBytesRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "changedPolicyChangesDigest",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "optionMutationRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "advancedRoundTrip",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "deterministicBindingOrder",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "invalidSectionOrderRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "lateCaptureRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "payloadMutationRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "mainRoundTrip",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "trailingBytesRejectedEvenWithRehash",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "wrongMainYearRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "advancedPairIsolation",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "numericKeyMutationRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "learnerViewContainsNoKeys",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "mutationIsolation",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "scoringFrozenIds",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "unknownVersionRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "wrongIdentityRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "numericRangeValidation",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "keyMutationRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "invalidFieldLengthRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "changedQuestionOrderChangesDigest",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "tamperedBytesRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeFrozenPaperV2Test",
+                      "Test":  "invalidUnicodeRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "exactRouting",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "wrongSignature",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "unpinnedKeyDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "wrongSignedDigest",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "guestOfflineDevDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "currentIdentityChanged",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "accountProfileNotAuthorized",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "crossExamDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "closingBoundaryUncertain",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "draftHeldRevokedDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "tamperedPaperRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "validAdvancedPaper2",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "noKeyFailsClosed",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "grantMutationIsolation",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "foreignChallengeRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "wrongClaimMetadataRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "beforeOpen",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "atCloseDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "wrongSlotRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "validMainPreview",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "signedButWrongPrincipal",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "openingBoundaryUncertain",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "duplicateAdvancedContentDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "advancedOtherPaperHeld",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "missingAdvancedPair",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "replayDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "slowOrRollbackDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "invalidExpiryDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "nonceMismatch",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayAdmissionTest",
+                      "Test":  "wrongSignerDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayIdentityProjectionTest",
+                      "Test":  "devIdentityDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayIdentityProjectionTest",
+                      "Test":  "suspendedAndMismatchedIdentityDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayIdentityProjectionTest",
+                      "Test":  "guestAndOfflineStayDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayIdentityProjectionTest",
+                      "Test":  "exactProfileScopeNotCoerced",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayIdentityProjectionTest",
+                      "Test":  "missingProfileOrInvalidSessionDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayIdentityProjectionTest",
+                      "Test":  "onlineProjectionHasNoToken",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayPaperContractTest",
+                      "Test":  "shortageRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayPaperContractTest",
+                      "Test":  "mainCalendar",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayPaperContractTest",
+                      "Test":  "examProfileAndIds",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayPaperContractTest",
+                      "Test":  "mismatchedScopeRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayPaperContractTest",
+                      "Test":  "advancedExhaustiveOptionMasks",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayPaperContractTest",
+                      "Test":  "advancedNumericScoring",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayPaperContractTest",
+                      "Test":  "advancedPaperIsolation",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayPaperContractTest",
+                      "Test":  "mainNumericScoring",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayPaperContractTest",
+                      "Test":  "excessRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayPaperContractTest",
+                      "Test":  "mismatchedSectionRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayPaperContractTest",
+                      "Test":  "duplicateIdRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayPaperContractTest",
+                      "Test":  "badMetadataRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayPaperContractTest",
+                      "Test":  "mainRuleTamperRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayPaperContractTest",
+                      "Test":  "mainWindow",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayPaperContractTest",
+                      "Test":  "mainChoiceScoring",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayPaperContractTest",
+                      "Test":  "advancedPartialScoring",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayPaperContractTest",
+                      "Test":  "duplicateRevisionRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayPaperContractTest",
+                      "Test":  "advancedVariableSections",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayPaperContractTest",
+                      "Test":  "advancedWindows",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayPaperContractTest",
+                      "Test":  "mainExact75",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayResultReleaseTest",
+                      "Test":  "canonicalProjectionDeterministic",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayResultReleaseTest",
+                      "Test":  "forgedSignatureDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayResultReleaseTest",
+                      "Test":  "advancedBothRequired",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayResultReleaseTest",
+                      "Test":  "signedTimeAndExpiryDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayResultReleaseTest",
+                      "Test":  "exactBoundaryAllowsOnlyPreview",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayResultReleaseTest",
+                      "Test":  "defaultNoAuthority",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayResultReleaseTest",
+                      "Test":  "projectionChangesForSameMarks",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayResultReleaseTest",
+                      "Test":  "invalidPrincipalDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayResultReleaseTest",
+                      "Test":  "wrongProfileScopeDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayResultReleaseTest",
+                      "Test":  "unknownPinDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayResultReleaseTest",
+                      "Test":  "combinedProjectionBindsBoth",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayResultReleaseTest",
+                      "Test":  "wrongResultAndSlotDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayResultReleaseTest",
+                      "Test":  "authSessionAndUidBound",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayResultReleaseTest",
+                      "Test":  "beforeBoundaryDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayScoringTest",
+                      "Test":  "immutableResults",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayScoringTest",
+                      "Test":  "wrongLearnerOrHashRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayScoringTest",
+                      "Test":  "blankEvidenceDistinguished",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayScoringTest",
+                      "Test":  "mainWrongNegative",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayScoringTest",
+                      "Test":  "mainAllCorrect",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayScoringTest",
+                      "Test":  "clockAndDeadlineRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayScoringTest",
+                      "Test":  "advancedPartialAndPenalty",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayScoringTest",
+                      "Test":  "deterministicResponseOrder",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayScoringTest",
+                      "Test":  "advancedNumericInclusiveAndNoPenalty",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayScoringTest",
+                      "Test":  "foreignResponseRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayScoringTest",
+                      "Test":  "mainCannotCombine",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayScoringTest",
+                      "Test":  "malformedTypedRowsRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayScoringTest",
+                      "Test":  "advancedPairRejectsWrongIdentity",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayScoringTest",
+                      "Test":  "mainAllBlank",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayScoringTest",
+                      "Test":  "advancedCombined",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayScoringTest",
+                      "Test":  "digestChangesWithAnswerAndTime",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayScoringTest",
+                      "Test":  "numericZeroAndNegative",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayScoringTest",
+                      "Test":  "autoSubmitAndBoundary",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayScoringTest",
+                      "Test":  "unknownQuestionRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayScoringTest",
+                      "Test":  "openOrForgedStatusRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.data.repository.JeeSundayScoringTest",
+                      "Test":  "duplicateRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.Phase6CInfrastructureValidationTest",
+                      "Test":  "test07_appDatabaseVersionAndIntegrity",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.Phase6DProductionDatabaseMigrationValidationTest",
+                      "Test":  "test01_databaseVersionAndMigrationRegistration",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaAceAssessmentSnapshotTest",
+                      "Test":  "actualV14MigrationAndReopen",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaAceAssessmentSnapshotTest",
+                      "Test":  "captureIntegrityAndReopen",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaAceSnapshotScoringTest",
+                      "Test":  "frozenPaperScoresOriginalKey",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaAceSnapshotScoringTest",
+                      "Test":  "corruptedSnapshotCannotStart",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaHistoricalFixtureSafetyTest",
+                      "Test":  "historicalFixturesHaveSyntheticMarkersAndNoUnexpectedLearnerIdentifiers",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaJeeResultPersistenceTest",
+                      "Test":  "migrateV16PreservesTypedAndLegacyRows",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaJeeResultPersistenceTest",
+                      "Test":  "advancedAtomicBothFinalizedAndRetry",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaJeeResultPersistenceTest",
+                      "Test":  "releaseRequiresStoredExactProofAndSignedAuthority",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaJeeResultPersistenceTest",
+                      "Test":  "mainWriteOnceAndReopen",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaJeeResultPersistenceTest",
+                      "Test":  "corruptedSealAndChangedSubmissionNeverOverwritten",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaJeeResultPersistenceTest",
+                      "Test":  "unsubmittedAndForeignSessionCannotCreateResult",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaJeeResultPersistenceTest",
+                      "Test":  "incompleteAdvancedRecordFailsClosed",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaJeeScoringPreviewTest",
+                      "Test":  "advancedAggregateRequiresBothFinalized",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaJeeScoringPreviewTest",
+                      "Test":  "submittedPreviewDeterministicAndReadOnly",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaJeeScoringPreviewTest",
+                      "Test":  "unsubmittedNeverScoredOrAutoClosedByPreview",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaJeeScoringPreviewTest",
+                      "Test":  "wrongRequestOwnerClockAndRouteDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaJeeScoringPreviewTest",
+                      "Test":  "tamperedResponseAndPaperDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaJeeScoringPreviewTest",
+                      "Test":  "publishedOrMutatedDefinitionIsRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaJeeTypedPersistenceTest",
+                      "Test":  "advancedAtomicPairAndMultipleChoice",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaJeeTypedPersistenceTest",
+                      "Test":  "reopenAndDeadlineSubmitOnce",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaJeeTypedPersistenceTest",
+                      "Test":  "tamperedOrMissingV2CannotUseLegacyPath",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaJeeTypedPersistenceTest",
+                      "Test":  "migrateV15StageBuiltFromVerifiedV14Fixture",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaJeeTypedPersistenceTest",
+                      "Test":  "freshRoomSchemaAndStagedSnapshotNoLegacyWrites",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.PrepviaJeeTypedPersistenceTest",
+                      "Test":  "ownershipClockAndTypedInputFailClosed",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.StudentExamScopeTest",
+                      "Test":  "assessmentHistoryKeepsTheEnrollmentBoundaryForLegacyJeeAdvancedProfiles",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.StudentExamScopeTest",
+                      "Test":  "curriculumAndTopicsStayWithinTheRegisteredExam",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.ui.components.JeeSundayLibraryComposeTest",
+                      "Test":  "onlyOrdinaryExactPracticeCanLaunchAndHeldRowWins",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.ui.components.JeeSundayLibraryComposeTest",
+                      "Test":  "advancedShowsBothPapersAndOfflineState",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.ui.components.JeeSundayLibraryComposeTest",
+                      "Test":  "mainStatusNeverOffersAnExamStart",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.ui.components.JeeSundayLibraryComposeTest",
+                      "Test":  "unknownProfileDoesNotFallBackToAnotherExam",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.ui.components.JeeSundayLibraryPolicyTest",
+                      "Test":  "unknownProfileDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.ui.components.JeeSundayLibraryPolicyTest",
+                      "Test":  "reservedSundayDeniedEvenIfPublished",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.ui.components.JeeSundayLibraryPolicyTest",
+                      "Test":  "privatePracticeSessionRemainsVisible",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.ui.components.JeeSundayLibraryPolicyTest",
+                      "Test":  "competitiveUnknownCannotUseLegacy",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.ui.components.JeeSundayLibraryPolicyTest",
+                      "Test":  "authMessagesFailClosed",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.ui.components.JeeSundayLibraryPolicyTest",
+                      "Test":  "correctTitles",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.ui.components.JeeSundayLibraryPolicyTest",
+                      "Test":  "neetLegacySundayRetained",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.ui.components.JeeSundayLibraryPolicyTest",
+                      "Test":  "ordinaryPracticeRetained",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.ui.components.JeeSundayLibraryPolicyTest",
+                      "Test":  "unpublishedPracticeDenied",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.ui.components.JeeSundayLibraryPolicyTest",
+                      "Test":  "invalidTitleRejected",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.ui.components.JeeSundayLibraryPolicyTest",
+                      "Test":  "scheduledJeeCannotUseLegacy",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.ui.components.JeeSundayLibraryPolicyTest",
+                      "Test":  "scopeIsolation",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  },
+                  {
+                      "Class":  "com.example.ui.components.JeeSundayLibraryPolicyTest",
+                      "Test":  "exactRoute",
+                      "Outcome":  "PASS",
+                      "ExceptionType":  ""
+                  }
+              ],
+    "AcceptedSourceSealSHA256":  "5B2DB4C37DB9B71754B65E57F197B3128FB1B619840BF5F3D1829A37CA133C78",
+    "SealUnchanged":  true,
+    "BaselineMembers":  403,
+    "CandidateTrackedMembers":  433,
+    "CandidateSourceChanges":  [
+
+                               ],
+    "FixtureChanges":  [
+
+                       ],
+    "SyntheticBlobUnchanged":  true,
+    "SyntheticTemplateSHA256":  "D74E8133981759C7D09B756C9776DED52C2D21D4DE47E5D866B7DC07CF71CA63",
+    "SyntheticTemplateUnchanged":  true,
+    "NoProductionPromotion":  true
+}

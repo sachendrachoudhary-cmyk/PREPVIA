@@ -1,0 +1,542 @@
+[
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_micro_001",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.163934,
+        "SourceType": "7D_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7d_bio_excr_009",
+        "Prompt": "In two idealised models of the same kidney, the medullary gradient and filtered load are identical. In model P, the collecting duct responds normally to increased ADH; model Q lacks that increase in ADH action. Which change is expected in P relative to Q?"
+      },
+      {
+        "LexicalTokenJaccard": 0.163636,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_b2_sickle_1",
+        "Prompt": "In the HbS example of a missense mutation, the coding-strand DNA triplet changes from GAG to GTG. Which corresponding mRNA change and amino acid substitution are correct?"
+      },
+      {
+        "LexicalTokenJaccard": 0.157895,
+        "SourceType": "7D_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7d_bio_excr_007",
+        "Prompt": "In a model kidney, the blood vessels running beside long loops of Henle are arranged as hairpin loops. Which role of these vessels most directly helps preserve the already established medullary osmotic gradient?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_micro_pyq_2 organism-product matching, tests the acidification mechanism within milk.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_micro_002",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.142857,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_micro_pyq_1_replacement_draft_r1",
+        "Prompt": "A microbial fermentation product inhibits HMG-CoA reductase in a laboratory enzyme assay. Which class of bioactive compounds has that characteristic mechanism?"
+      },
+      {
+        "LexicalTokenJaccard": 0.135135,
+        "SourceType": "7E_SIBLING",
+        "Locator": "q_prepvia_3d8c7e_bio_plant_007",
+        "Prompt": "A diagram of a typical homosporous fern shows a small independent green gametophyte bearing sex organs after the spore germinates. Which term identifies this structure?"
+      },
+      {
+        "LexicalTokenJaccard": 0.128205,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_biotech_bio_4",
+        "Prompt": "A diagram of a textbook stirred-tank bioreactor shows a rounded bottom rather than sharp lower corners. Which design objective is most directly served by this shape?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Distinct from the accepted matching item about industrial ethanol and from curd acidification.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_micro_003",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.179487,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_micro_pyq_1_replacement_draft_r1",
+        "Prompt": "A microbial fermentation product inhibits HMG-CoA reductase in a laboratory enzyme assay. Which class of bioactive compounds has that characteristic mechanism?"
+      },
+      {
+        "LexicalTokenJaccard": 0.162791,
+        "SourceType": "7B_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7b_bio_biomol_010",
+        "Prompt": "An enzyme cleaves a glycosidic bond in a disaccharide by using a water molecule in the bond-breaking reaction. Which broad class of enzymes is defined by this kind of catalysis?"
+      },
+      {
+        "LexicalTokenJaccard": 0.145833,
+        "SourceType": "7C_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7c_bio_breath_007",
+        "Prompt": "In a model of blood leaving an active tissue, a tracer labels carbon dioxide-derived carbon. Which transported chemical form is expected to account for the largest share of that carbon under normal physiology?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_micro_pyq_1 statin mechanism and q_micro_pyq_2 organism-product matching; tests enzyme-substrate application.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_micro_004",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.225,
+        "SourceType": "7E_SIBLING",
+        "Locator": "q_prepvia_3d8c7e_bio_micro_009",
+        "Prompt": "A classroom comparison shows a root-zone fungus limiting the growth of a plant-pathogenic fungus. Which textbook biocontrol example best fits the beneficial organism?"
+      },
+      {
+        "LexicalTokenJaccard": 0.181818,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_bc_mon_1",
+        "Prompt": "A bacterial isolate lacks a peptidoglycan cell wall and is not inhibited by an antibiotic whose target is peptidoglycan cross-linking. Which explanation best accounts for this?"
+      },
+      {
+        "LexicalTokenJaccard": 0.177778,
+        "SourceType": "7B_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7b_bio_biomol_010",
+        "Prompt": "An enzyme cleaves a glycosidic bond in a disaccharide by using a water molecule in the bond-breaking reaction. Which broad class of enzymes is defined by this kind of catalysis?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Separate from industrial organic-acid and statin questions; tests antibiotic action in a historical conceptual illustration.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_micro_005",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.170213,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_biotech_vec_5",
+        "Prompt": "A diagram shows a plasmid that contains a selectable marker and a transcription promoter but lacks a compatible replication-origin region. Which ability is directly affected by absence of the origin?"
+      },
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/MathematicsExpandedQuestionLibrary.kt:27",
+        "Prompt": "Let R be an equivalence relation on R defined by a R b if and only if a - b is an integer. The equivalence class [√2] is given by:"
+      },
+      {
+        "LexicalTokenJaccard": 0.152174,
+        "SourceType": "7D_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7d_bio_health_004",
+        "Prompt": "An HIV replication diagram contains an RNA genome followed by a DNA intermediate before incorporation into a host chromosome. Which enzyme catalyses the RNA-to-DNA synthesis step?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_micro_pyq_3 biological secondary treatment; targets the preceding physical stage.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_micro_006",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.153846,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_srp_embryo_sac_filiform",
+        "Prompt": "What is the function of the filiform apparatus in an angiospermic embryo sac?"
+      },
+      {
+        "LexicalTokenJaccard": 0.153846,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/BenchmarkChapterData.kt:398",
+        "Prompt": "What is the function of the filiform apparatus in an angiospermic embryo sac?"
+      },
+      {
+        "LexicalTokenJaccard": 0.152174,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_repro_4",
+        "Prompt": "An embryo produced by in-vitro fertilization is transferred into the uterine cavity. Which term identifies the site of this transfer?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_micro_pyq_3 BOD decrease; tests the process purpose of the recycled sludge stream.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_micro_007",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.190476,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/JeePhysicsExpandedQuestionLibrary.kt:690",
+        "Prompt": "An ideal monoatomic gas (gamma = 5/3) at initial pressure P0 and volume V0 is compressed adiabatically to volume V0 / 8. The final pressure of the gas is:"
+      },
+      {
+        "LexicalTokenJaccard": 0.184211,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_chem_hydro_1",
+        "Prompt": "In the nitration of benzene using a mixture of concentrated HNO3 and concentrated H2SO4, what is the role of Nitric Acid (HNO3)?"
+      },
+      {
+        "LexicalTokenJaccard": 0.184211,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/ChemistryHydrocarbonsChapterData.kt:388",
+        "Prompt": "In the nitration of benzene using a mixture of concentrated HNO3 and concentrated H2SO4, what is the role of Nitric Acid (HNO3)?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_micro_pyq_4 methanogen habitat or anaerobic conditions; tests composition arithmetic.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_micro_008",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.173913,
+        "SourceType": "7D_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7d_bio_excr_010",
+        "Prompt": "A classroom diagram follows the renal hormonal response after aldosterone has already reached its target cells. Which transport tendency is associated with its action in the late distal nephron?"
+      },
+      {
+        "LexicalTokenJaccard": 0.155556,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_b2_ins_1",
+        "Prompt": "In the early recombinant method that produced human insulin as separate A and B polypeptides in bacteria, which step is needed after both chains are isolated?"
+      },
+      {
+        "LexicalTokenJaccard": 0.146341,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_chem_dis_1",
+        "Prompt": "Which endocrine disorder is classically associated with primary failure of the adrenal cortex, causing deficient cortisol and often aldosterone production?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Distinct from q_micro_pyq_4 and the preceding gas composition calculation; concerns reuse of the residue.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_micro_009",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.225,
+        "SourceType": "7E_SIBLING",
+        "Locator": "q_prepvia_3d8c7e_bio_micro_004",
+        "Prompt": "An archived classroom illustration shows a colony of Penicillium surrounded by an area in which nearby bacterial growth is inhibited. Which category of microbial product best explains the inhibition in the classic example?"
+      },
+      {
+        "LexicalTokenJaccard": 0.178571,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_b1_endo_2",
+        "Prompt": "Which pH range best represents the lumen of a typical functional lysosome?"
+      },
+      {
+        "LexicalTokenJaccard": 0.170732,
+        "SourceType": "7B_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7b_bio_anat_008",
+        "Prompt": "A primary vascular section shows xylem patches alternating with phloem patches around the centre, each tissue occupying a different radius. Which descriptive term best fits the arrangement of the conducting tissues?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_micro_pyq_5 baculovirus insect host range; tests fungal antagonist of plant pathogens.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_micro_010",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "7B_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7b_bio_anat_004",
+        "Prompt": "A young root is compared with an otherwise similar root whose absorbing epidermal outgrowths failed to develop. Which immediate anatomical disadvantage is expected in the latter root?"
+      },
+      {
+        "LexicalTokenJaccard": 0.157895,
+        "SourceType": "7B_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7b_bio_anat_007",
+        "Prompt": "Two young roots are examined in transverse section. Root X has three primary xylem poles and a small pith; root Y has numerous primary xylem poles and a conspicuous central pith. Under the usual textbook monocot–dicot comparison, which conclusion is best?"
+      },
+      {
+        "LexicalTokenJaccard": 0.152174,
+        "SourceType": "7E_SIBLING",
+        "Locator": "q_prepvia_3d8c7e_bio_micro_009",
+        "Prompt": "A classroom comparison shows a root-zone fungus limiting the growth of a plant-pathogenic fungus. Which textbook biocontrol example best fits the beneficial organism?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Distinct from insect-specific baculovirus and Trichoderma antagonism; tests symbiotic nutrition.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_plant_001",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.181818,
+        "SourceType": "7E_SIBLING",
+        "Locator": "q_prepvia_3d8c7e_bio_plant_003",
+        "Prompt": "A table compares reproductive cells of textbook green, brown and red algal groups. The red-algal entry has a blank for flagella. Which statement should complete that entry?"
+      },
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "7E_SIBLING",
+        "Locator": "q_prepvia_3d8c7e_bio_plant_002",
+        "Prompt": "A brown-algal model has chlorophylls that appear masked by a dominant brownish accessory pigment. Which pigment principally accounts for this characteristic colour?"
+      },
+      {
+        "LexicalTokenJaccard": 0.162791,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_biomol_1",
+        "Prompt": "A purified sample is identified as HbA, the predominant form of hemoglobin in a healthy adult. Which polypeptide composition represents its quaternary structure?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_plant_king_1 reserve-polysaccharide structure and q_b1_pigm_1 chief photosynthetic pigment; classifies by diagnostic combination.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_plant_002",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.184211,
+        "SourceType": "7E_SIBLING",
+        "Locator": "q_prepvia_3d8c7e_bio_plant_003",
+        "Prompt": "A table compares reproductive cells of textbook green, brown and red algal groups. The red-algal entry has a blank for flagella. Which statement should complete that entry?"
+      },
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "7E_SIBLING",
+        "Locator": "q_prepvia_3d8c7e_bio_plant_001",
+        "Prompt": "A simplified pigment analysis of an algal sample detects chlorophyll a and chlorophyll b as its characteristic chlorophylls. Among the three major textbook algal classes, which class best matches that profile?"
+      },
+      {
+        "LexicalTokenJaccard": 0.153846,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_bc_mon_1",
+        "Prompt": "A bacterial isolate lacks a peptidoglycan cell wall and is not inhibited by an antibiotic whose target is peptidoglycan cross-linking. Which explanation best accounts for this?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Distinct from green-algal chlorophyll combination and accepted red-algal reserve material.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_plant_003",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.186047,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_anat_pyq_5_replacement_draft_r1",
+        "Prompt": "In a young dicot stem, a vascular bundle has phloem toward the outside and xylem toward the pith. A narrow strip of meristematic cells separates them. Which term best describes that vascular bundle?"
+      },
+      {
+        "LexicalTokenJaccard": 0.184211,
+        "SourceType": "7E_SIBLING",
+        "Locator": "q_prepvia_3d8c7e_bio_plant_002",
+        "Prompt": "A brown-algal model has chlorophylls that appear masked by a dominant brownish accessory pigment. Which pigment principally accounts for this characteristic colour?"
+      },
+      {
+        "LexicalTokenJaccard": 0.181818,
+        "SourceType": "7E_SIBLING",
+        "Locator": "q_prepvia_3d8c7e_bio_plant_001",
+        "Prompt": "A simplified pigment analysis of an algal sample detects chlorophyll a and chlorophyll b as its characteristic chlorophylls. Among the three major textbook algal classes, which class best matches that profile?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_plant_king_1 floridean starch, tests a reproductive structural characteristic, not life-cycle pattern matching.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_plant_004",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.2,
+        "SourceType": "7E_SIBLING",
+        "Locator": "q_prepvia_3d8c7e_bio_plant_006",
+        "Prompt": "A terrestrial plant model has true roots, stems and leaves with xylem and phloem, but reproduces using spores rather than seeds. Which textbook group is the best match among the choices?"
+      },
+      {
+        "LexicalTokenJaccard": 0.16129,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/JeeChemistryOrganicChapterData.kt:314",
+        "Prompt": "Which of the following species is non-aromatic rather than antiaromatic due to adopting a non-planar conformation?"
+      },
+      {
+        "LexicalTokenJaccard": 0.157895,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_biotech_bio_4",
+        "Prompt": "A diagram of a textbook stirred-tank bioreactor shows a rounded bottom rather than sharp lower corners. Which design objective is most directly served by this shape?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_plant_king_2 gemmae reproduction; tests vegetative structure and anchorage.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_plant_005",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.152174,
+        "SourceType": "7D_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7d_bio_excr_002",
+        "Prompt": "In a simplified human metabolic diagram, nitrogen released during amino acid breakdown first appears as ammonia. Which organ mainly converts this nitrogen into urea for transport to the kidneys?"
+      },
+      {
+        "LexicalTokenJaccard": 0.137255,
+        "SourceType": "7E_SIBLING",
+        "Locator": "q_prepvia_3d8c7e_bio_micro_006",
+        "Prompt": "In an activated-sludge treatment diagram, settled microbial flocs are split into two streams. One stream is returned to the aeration tank instead of sending all of it to sludge digestion. What is the main purpose of this return stream?"
+      },
+      {
+        "LexicalTokenJaccard": 0.131579,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/JeeChemistryPhysicalChapterData.kt:449",
+        "Prompt": "A first-order reaction is 75% complete in 60 minutes. The time required for the reaction to be 87.5% complete is:"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_plant_king_2 gemmae; asks spore-derived moss development, not general algal life-cycle patterns.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_plant_006",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.2,
+        "SourceType": "7E_SIBLING",
+        "Locator": "q_prepvia_3d8c7e_bio_plant_004",
+        "Prompt": "A model moss gametophyte is anchored by slender rhizoids rather than true roots. Which statement correctly describes those structures?"
+      },
+      {
+        "LexicalTokenJaccard": 0.188679,
+        "SourceType": "7B_NEW_ORIGINAL_DRAFT",
+        "Locator": "q_prepvia_3d8c7b_bio_anat_007",
+        "Prompt": "Two young roots are examined in transverse section. Root X has three primary xylem poles and a small pith; root Y has numerous primary xylem poles and a conspicuous central pith. Under the usual textbook monocot–dicot comparison, which conclusion is best?"
+      },
+      {
+        "LexicalTokenJaccard": 0.177778,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_bc_pro_1_replacement_draft_r1",
+        "Prompt": "A coastal bloom contains motile unicellular protists with two flagella in grooves and rigid plates that contain cellulose. Which group is the best identification?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_plant_king_3 heterosporous species pair; tests group-level vascular and reproductive traits.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_plant_007",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.166667,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_b1_endo_2",
+        "Prompt": "Which pH range best represents the lumen of a typical functional lysosome?"
+      },
+      {
+        "LexicalTokenJaccard": 0.162791,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_biotech_vec_1",
+        "Prompt": "A schematic plasmid has a selectable marker. A diagram after insertion of a DNA fragment shows that the marker's coding region is interrupted. Which inference best describes the principle being illustrated?"
+      },
+      {
+        "LexicalTokenJaccard": 0.162162,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_repro_4",
+        "Prompt": "An embryo produced by in-vitro fertilization is transferred into the uterine cavity. Which term identifies the site of this transfer?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike heterospory identification and moss protonema; concerns the gametophyte of a fern.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_plant_008",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.2,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/PhysicsMotionPlaneChapterData.kt:362",
+        "Prompt": "A particle is projected with kinetic energy K at an angle of 60° with the horizontal. What is its kinetic energy at the highest point of its trajectory?"
+      },
+      {
+        "LexicalTokenJaccard": 0.190476,
+        "SourceType": "TRACKED_KOTLIN_PROMPT_LITERAL",
+        "Locator": "app/src/main/java/com/example/data/seed/JeePhysicsExpandedQuestionLibrary.kt:276",
+        "Prompt": "A solid sphere of mass M and radius R rolls without slipping on a horizontal surface with linear speed v. The fraction of its total kinetic energy that is rotational is:"
+      },
+      {
+        "LexicalTokenJaccard": 0.176471,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_chem_hydro_5",
+        "Prompt": "What is the correct increasing order of stability for the various conformations of n-butane around its C2-C3 bond?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Distinct from q_plant_king_3 heterospory and sibling fern gametophyte identity; tests sporophyte structure.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_plant_009",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.175,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_repro_4",
+        "Prompt": "An embryo produced by in-vitro fertilization is transferred into the uterine cavity. Which term identifies the site of this transfer?"
+      },
+      {
+        "LexicalTokenJaccard": 0.136364,
+        "SourceType": "7E_SIBLING",
+        "Locator": "q_prepvia_3d8c7e_bio_plant_007",
+        "Prompt": "A diagram of a typical homosporous fern shows a small independent green gametophyte bearing sex organs after the spore germinates. Which term identifies this structure?"
+      },
+      {
+        "LexicalTokenJaccard": 0.133333,
+        "SourceType": "6D_ORIGINAL",
+        "Locator": "q_hh_pyq_hiv_macrophage_neet2021",
+        "Prompt": "[NEET-UG 2021] In human body, which of the following acts as an HIV factory by continuously producing virus particles without immediate cell lysis?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_plant_king_4 nutritive female gametophyte ploidy; assesses ovule enclosure.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  },
+  {
+    "QuestionID": "q_prepvia_3d8c7e_bio_plant_010",
+    "ExactPromptMatches": 0,
+    "ExactStructuredContentMatches": 0,
+    "Top3LexicalScreen": [
+      {
+        "LexicalTokenJaccard": 0.162162,
+        "SourceType": "7E_SIBLING",
+        "Locator": "q_prepvia_3d8c7e_bio_plant_007",
+        "Prompt": "A diagram of a typical homosporous fern shows a small independent green gametophyte bearing sex organs after the spore germinates. Which term identifies this structure?"
+      },
+      {
+        "LexicalTokenJaccard": 0.153846,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_bc_fung_1",
+        "Prompt": "A filamentous fungus has septate hyphae. Microscopy shows its sexual spores developing inside specialized sac-like structures. Which group and structure best match these observations?"
+      },
+      {
+        "LexicalTokenJaccard": 0.142857,
+        "SourceType": "6D_PROPOSED",
+        "Locator": "q_biotech_pcr_5",
+        "Prompt": "DNA polymerase requires a suitable divalent metal ion to assist nucleotide addition. Which ion is conventionally associated with this catalytic role?"
+      }
+    ],
+    "AcceptedObjectiveContrast": "Unlike q_plant_king_4 Pinus nutritive tissue and sibling ovule enclosure; assesses a characteristic Cycas root.",
+    "ScreenLimit": "Exact normalization and token Jaccard across supplied structured corpus, sibling drafts and Kotlin prompt literals; not exhaustive semantic, internet or runtime DB uniqueness."
+  }
+]

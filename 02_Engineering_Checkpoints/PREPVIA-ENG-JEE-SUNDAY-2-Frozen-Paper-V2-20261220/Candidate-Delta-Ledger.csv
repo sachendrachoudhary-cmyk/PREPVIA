@@ -1,0 +1,7 @@
+Path,RequiredPreimage,CandidateSHA256,Bytes,Origin
+app/src/main/java/com/example/data/repository/JeeFrozenPaperV2.java,ABSENT,0a73ea895242bea63c96deeda9d3396417ac083fc22ae7f1982600dabbf06169,21345,ENG-JEE-SUNDAY.2 new
+app/src/main/java/com/example/data/repository/JeeSundayPaperContract.java,ABSENT,81b9adda663a63e44cdec222fa4f5a88e5a29661e35f57b63d5c21afffa8ee4f,10228,ENG-JEE-SUNDAY.1 unchanged
+app/src/test/java/com/example/data/repository/JeeFrozenPaperV2Checks.java,ABSENT,c0c5426e9e1b419d5e05f03516d150de983b2e59c2683ce97023075d750c9a99,14604,ENG-JEE-SUNDAY.2 new
+app/src/test/java/com/example/data/repository/JeeFrozenPaperV2Test.java,ABSENT,a3847f7c91d3fdc30c7c11490a212f6babe681f64d846c7707a35adc5a259044,3146,ENG-JEE-SUNDAY.2 new
+app/src/test/java/com/example/data/repository/JeeSundayPaperContractChecks.java,ABSENT,5df8faa4e1d9df7062020aa42fec7b199a289edaf403b4d12125ad6dd721d734,9518,ENG-JEE-SUNDAY.1 unchanged
+app/src/test/java/com/example/data/repository/JeeSundayPaperContractTest.java,ABSENT,ead765b2568f762d7fbd63bbfe0be54bd6081d19a4663206a0aa730752ed71b6,2116,ENG-JEE-SUNDAY.1 unchanged

@@ -1,0 +1,141 @@
+{
+  "Checkpoint": "ENG-JEE-SUNDAY.3D.8C.7E",
+  "Status": "20_NEET_ONLY_ORIGINAL_BIOLOGY_DRAFTS_READY_PENDING_OWNER_VERIFICATION_AND_CTO_ACCEPTANCE",
+  "PriorAcceptedReceiptSHA256": "A546E9CB1FE21D6699757F0C2D1C9FB9B70EDFD69979FDD497BCE9F452383FE7",
+  "PriorManifestSHA256": "5F70AA4E53930C4A49F73F8E4AF6846AEB5534DC1775222D9E0740FAFD08F7BF",
+  "Prior7CReceiptSHA256": "689E6B024BDDE967ED40E441AC005A783E296FC6B9BD77165455AA65CBE36CD1",
+  "Prior7CManifestSHA256": "9745063BCA9E04782BDE190E5BBACF7D7124F5979FCAAF3CA5CE3531D7943650",
+  "Prior7BReceiptSHA256": "86AA5DD1C2EA61C382E3C52F9A2316301E179481709813E460E6548073093EC9",
+  "Prior7BManifestSHA256": "5AD2E7137EAD955D4F6E1CE24284BBEFEDD9C6C4F48F06E10604556D6B5316A5",
+  "Prior7AReceiptSHA256": "E3E6682EC9DED3C02EE9F9E0EB36F29CA3DD18C37AA3AD6A7F3336D16DD44E8F",
+  "Prior7AManifestSHA256": "4AD9D7E53CD3E009E6F87AB27AE200D7C3C645B84D101D0A56116BBE2E06FD32",
+  "Prior6DReceiptSHA256": "409C3531241363139305324A5E57F04CB19133D3BE61F5BAB099BAD9A8CCEEE9",
+  "Prior6DManifestSHA256": "95B76D7038BC6CE0B597AFB5FC4C3735E1BABA72EA07E600258419DDCEAEE493",
+  "Prior6DArtifactHashesVerified": 17,
+  "Prior7AArtifactHashesVerified": 13,
+  "Prior7BArtifactHashesVerified": 13,
+  "Prior7CArtifactHashesVerified": 13,
+  "Prior7DArtifactHashesVerified": 13,
+  "PriorOriginalFingerprintsVerified": 251,
+  "PriorCorrectionDraftFingerprintsVerified": 166,
+  "Prior7AOriginalDraftFingerprintsVerified": 5,
+  "Prior7BOriginalDraftFingerprintsVerified": 20,
+  "Prior7COriginalDraftFingerprintsVerified": 20,
+  "Prior7DOriginalDraftFingerprintsVerified": 16,
+  "PriorStructuredRecordsCompared": 478,
+  "SiblingDraftsComparedPerItem": 19,
+  "TrackedCandidateInventorySHA256": "06134C97FEB66CBFDF00C1F8220C04BC3B504FEF7AFD7A403287372AFFF1F2DB",
+  "TrackedCandidateFilesBeforeAndAfter": 473,
+  "TrackedCandidateMismatches": 0,
+  "KotlinMainFilesScanned": 250,
+  "KotlinPromptLiteralsScanned": 569,
+  "NewOriginalDrafts": 20,
+  "MicrobesDrafts": 10,
+  "PlantKingdomDrafts": 10,
+  "CumulativeNewOriginalDrafts": 81,
+  "UniqueNewFingerprints": 20,
+  "QuestionsWithFourUniqueOptionsOneKey": 20,
+  "NeetOnlyDrafts": 20,
+  "DistractorRationaleKeyAlignments": 20,
+  "DifficultyDistribution": {
+    "Medium": 16,
+    "Easy": 4
+  },
+  "JeeSundayEligibleDrafts": 0,
+  "NeetOnlyAssessmentSeedChecks": {
+    "asmt_anatomy_core": {
+      "Subject": "BIOLOGY",
+      "Exam": "NEET",
+      "AssessmentType": "CHAPTER_TEST"
+    },
+    "asmt_biomolecules_core": {
+      "Subject": "BIOLOGY",
+      "Exam": "NEET",
+      "AssessmentType": "CHAPTER_TEST"
+    },
+    "asmt_breathing_core": {
+      "Subject": "BIOLOGY",
+      "Exam": "NEET",
+      "AssessmentType": "CHAPTER_TEST"
+    },
+    "asmt_cell_cycle_core": {
+      "Subject": "BIOLOGY",
+      "Exam": "NEET",
+      "AssessmentType": "CHAPTER_TEST"
+    },
+    "asmt_excretion_core": {
+      "Subject": "BIOLOGY",
+      "Exam": "NEET",
+      "AssessmentType": "CHAPTER_TEST"
+    },
+    "asmt_human_health_core": {
+      "Subject": "BIOLOGY",
+      "Exam": "NEET",
+      "AssessmentType": "CHAPTER_TEST"
+    },
+    "asmt_microbes_core": {
+      "Subject": "BIOLOGY",
+      "Exam": "NEET",
+      "AssessmentType": "CHAPTER_TEST"
+    },
+    "asmt_plant_kingdom_core": {
+      "Subject": "BIOLOGY",
+      "Exam": "NEET",
+      "AssessmentType": "CHAPTER_TEST"
+    }
+  },
+  "JeeSundayPaperContractPath": "app/src/main/java/com/example/data/repository/JeeSundayPaperContract.java",
+  "JeeSundayPaperContractSHA256": "81B9ADDA663A63E44CDEC222FA4F5A88E5A29661E35F57B63D5C21AFFFA8EE4F",
+  "JeeSundayStaticSubjects": [
+    "PHYSICS",
+    "CHEMISTRY",
+    "MATHEMATICS"
+  ],
+  "JeeSundayFreshEndToEndIsolationTestExecuted": false,
+  "ExactStemCollisions": 0,
+  "ExactStructuredContentCollisions": 0,
+  "NewQuestionIDCollisions": 0,
+  "AnswerKeyDistribution": {
+    "B": 5,
+    "D": 5,
+    "A": 5,
+    "C": 5
+  },
+  "MaximumTokenJaccardObserved": 0.225,
+  "MinimumTechnicalShortfallStillOpen": 91,
+  "BaselineDraftSlotsNotYetAuthored": 10,
+  "RemainingBiologyDraftSlots": 10,
+  "NewCapacityCredited": 0,
+  "PriorConservativeDefinitionLevelShortfallsNotUnique": 124,
+  "GrandCoverageAdditionalPlanningReserveNotApproved": [
+    "chap_neural",
+    "chap_biodiversity"
+  ],
+  "LegacyAssessmentChapterMappingsRemainHeld": {
+    "asmt_anatomy_core": "ch_anatomy_flowering_plants",
+    "asmt_biomolecules_core": "ch_biomolecules",
+    "asmt_breathing_core": "ch_breathing_exchange",
+    "asmt_cell_cycle_core": "ch_cell_cycle",
+    "asmt_excretion_core": "ch_excretory_products",
+    "asmt_human_health_core": "ch_human_health_disease",
+    "asmt_microbes_core": "ch_microbes_human_welfare",
+    "asmt_plant_kingdom_core": "ch_plant_kingdom"
+  },
+  "ScopeBasis": "NEET UG 2026 official Biology U1/U8, provisional for 2027. NMC official notice 22 Dec 2025, https://nmc.org.in/whats-new/download/920; no official 2027 update established in 23 Dec 2026 search. Plant group salient features only; detailed algal life-cycle scope hold preserved. Microbes in human welfare at textbook level.",
+  "RightsClearances": 0,
+  "IndependentTeacherApprovals": 0,
+  "AcademicReleaseApprovals": 0,
+  "Activated": 0,
+  "FreshRegressionExecuted": false,
+  "ComprehensivePassed": 1600,
+  "ComprehensiveExpected": 1602,
+  "ComprehensiveRegressionAccepted": false,
+  "HistoricalFailureIDs": [
+    "com.example.Phase4AChemistryContentAuditTest::test09_chemistry_assessment_core_integration_audit",
+    "com.example.Phase6A5ProductionAISecurityValidationTest::test14_existingAssessmentEngineUntouched"
+  ],
+  "RuntimeSourceModified": false,
+  "AssessmentCountChanged": false,
+  "ProductionPromotion": false,
+  "IndependentCheckLimit": "AI academic desk review, deterministic structure and numeric checks, scoped exact and lexical comparison; not independent teacher review or full bank/internet semantic uniqueness."
+}

@@ -1,0 +1,8 @@
+PASS source audit: exact test scope
+PASS source audit: NEET-only Sunday result and preflight
+PASS source audit: published DB catalog only
+PASS source audit: practice callback filtered
+PASS source audit: no launch callback inside status card
+PASS source audit: home exact route
+PASS source audit: legacy runner visibility guard
+Source-text checks only, not Compose rendering or native runtime tests.

@@ -1,0 +1,23 @@
+# Reference index — final Biology tranche
+Checked 22 Dec 2026. Each record points to scientific/syllabus references here; provenance-reference URLs are separately recorded per item as leads, not ownership or authenticated PYQ claims. Textbooks describe classroom models and are not used as automatic rights grants. 
+- SYL — NTA NEET (UG) 2026 information bulletin, syllabus Biology Units 1–4 and 6, pp. 77–79: https://nta.gov.in/cms/uploads/neet_Information_Bulletin_2026_6aee60b758.pdf#page=77 ; provisional only for 2027.
+- FAQ — historical NTA 2024 syllabus clarification, insect and frog: https://www.nta.ac.in/Download/Notice/Notice_20231201161748.pdf#page=1 ; not a 2027 syllabus authorization.
+- PK — NCERT Class XI Plant Kingdom chapter (legacy textbook mirror, including algal life cycle examples): https://www.drishtiias.com/images/pdf/NCERT-Class-11-Biology.pdf#page=46 ; Delhi education 2025–26 support material: https://edustud.nic.in/edu/SupportMaterial202526/11/Class11_2025_2026_Biology_English_Medium.pdf#page=43 .
+- ENZ — OpenStax Biology 2e, 6.5 Enzymes: https://openstax.org/books/biology-2e/pages/6-5-enzymes ; ideal competitive enzyme model used in review; NCERT Class XI Biomolecules includes malonate example.
+- PHOTO — OpenStax Biology 2e 8.2: https://openstax.org/books/biology-2e/pages/8-2-the-light-dependent-reactions-of-photosynthesis ; NCBI Bookshelf photosynthesis https://www.ncbi.nlm.nih.gov/sites/books/NBK9861/ ; NCERT Photosynthesis in Higher Plants https://www.ncert.nic.in/textbook/pdf/kebo111.pdf .
+- RESP — OpenStax Biology 2e cellular respiration, chapter 7 summary: https://openstax.org/books/biology-2e/pages/7-chapter-summary ; TCA https://openstax.org/books/biology-2e/pages/7-3-oxidation-of-pyruvate-and-the-citric-acid-cycle .
+- IUD — WHO intrauterine devices fact sheet: https://www.who.int/news-room/fact-sheets/detail/intrauterine-devices .
+- MTP — India Code, MTP Act 1971 as amended, section 3, Act 8/2021 footnotes: https://upload.indiacode.nic.in/showfile?actid=AC_CEN_12_13_00006_197134_1517807320428&filename=a1971-34.pdf&type=actfile#page=4 ; Ministry of Health and Family Welfare Amendment Act 2021 https://www.mohfw.gov.in/sites/default/files/MTP%20Amendment%20Act%202021.pdf#page=2 . Educational terminology only.
+- HBV — WHO Hepatitis B: https://www.who.int/news-room/fact-sheets/detail/Hepatitis-b ; acute/chronic distinction.
+- STI — WHO herpes simplex virus: https://www.who.int/news-room/fact-sheets/detail/Herpes-Simplex-Virus ; WHO STI overview https://www.who.int/en/news-room/fact-sheets/detail/sexually-transmitted-infections-%28stis%29 ; distinctions among viruses, bacteria, protozoa and treatment.
+- HIV — CDC HIV overview: https://www.cdc.gov/hiv/about/ .
+- IVF — Review on ART embryo transfer: https://pmc.ncbi.nlm.nih.gov/articles/PMC7083054/ ; classroom terminology distinguishes uterine and fallopian transfer, no fixed universal clinical cutoff.
+- DEM — Demographic transition context https://pmc.ncbi.nlm.nih.gov/articles/PMC6099904/ ; replacement independently computed from hypothetical birth/death rates.
+- SRP — NCERT Class XII Sexual Reproduction in Flowering Plants, NDLI catalogue https://ndl.iitkgp.ac.in/se_document/ncert/ncert/ba01a78ecd61c1059169935075680531 ; textbook mirror https://books.edusaint.in/ncert/class-12/biology/chapter-1.pdf ; embryo sac and pollen, pollination, double fertilization, endosperm, apomixis.
+- APO — Apomixis review: https://pmc.ncbi.nlm.nih.gov/articles/PMC8328115/ .
+- AQUA — Oxford Plants 400 Eichhornia profile: https://herbaria.plants.ox.ac.uk/bol/plants400/Profiles/EF/Eichhornia ; bee pollination.
+- APERT — Pollen aperture development/variation: https://pmc.ncbi.nlm.nih.gov/articles/PMC5965098/ .
+- STRUCT — NCERT XI Structural Organisation in Animals, frog anatomy https://ncert.nic.in/textbook/pdf/kebo107.pdf ; traditional cockroach model in legacy Class XI textbook; historical syllabus clarification above.
+- HIST — OpenStax Anatomy and Physiology 2e, connective tissue https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects ; cardiac muscle https://openstax.org/books/anatomy-and-physiology-2e/pages/19-2-cardiac-muscle-and-electrical-activity .
+- FROG — American Museum of Natural History, Amphibian Species of the World, Hoplobatrachus tigerinus nomenclature: https://amphibiansoftheworld.amnh.org/Amphibia/Anura/Dicroglossidae/Dicroglossinae/Hoplobatrachus/Hoplobatrachus-tigerinus .
+- GAP — Review of gap junctions and molecular permeability https://pmc.ncbi.nlm.nih.gov/articles/PMC8443862/ ; OpenStax cardiac intercalated discs above.

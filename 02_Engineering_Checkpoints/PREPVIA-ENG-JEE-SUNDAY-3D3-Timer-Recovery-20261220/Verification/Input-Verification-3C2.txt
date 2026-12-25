@@ -1,0 +1,3 @@
+3C1 kit 76/76 SHA and size verified. Accepted receipt 145/145 and exact test identities. Receipt SHA be152702d94bde231c04b91875cd6437443782ae9fe78b90a7e6ee3252070818
+38 preexisting candidate entries: 26 unchanged, 12 deliberately revised (AppDatabase, DatabaseMigrations and 10 precise version assertion files).
+Six new files; 44 cumulative deltas = 30 additions + 14 replacements over 403-member seal; 433 expected tracked files. All baseline preimages retained.

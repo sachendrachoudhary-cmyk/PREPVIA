@@ -1,0 +1,1010 @@
+[
+  {
+    "QuestionID": "q_anat_pyq_1",
+    "OriginalQuestionID": "q_anat_pyq_1",
+    "ConceptID": "c_plant_tissues_meristem_complex",
+    "OriginalConceptID": "c_plant_tissues_meristem_complex",
+    "ChapterID": "chap_anatomy",
+    "QuestionType": "mcq",
+    "Prompt": "An investigator examines the conducting phloem of a typical pine stem. Which pair of cell types would be expected in place of the sieve-tube elements and companion cells of a flowering plant?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Sieve-tube elements and guard cells",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Tracheids and vessel elements",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Sieve cells and albuminous cells",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Companion cells and vessel elements",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Typical conifer phloem transports organic solutes through sieve cells, supported by albuminous cells. Tracheids and vessels are xylem elements, and guard cells regulate stomata.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "e67e9f8e1c92cf1a28271ae6c15b39ae66eff9ef9c573bbcaa9d9d219e99ee3c",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "470e4fcbd461ebf4fc16bcd5b92487474d7344998e100eaabf83e7206a4d6727"
+  },
+  {
+    "QuestionID": "q_anat_pyq_2",
+    "OriginalQuestionID": "q_anat_pyq_2",
+    "ConceptID": "c_tissue_systems_epidermal_vascular",
+    "OriginalConceptID": "c_tissue_systems_epidermal_vascular",
+    "ChapterID": "chap_anatomy",
+    "QuestionType": "mcq",
+    "Prompt": "A grass leaf rolls inward in dry air but spreads again after its cells regain water. Which change most directly triggers the rolling phase?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Turgor rises in the bulliform cells",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Water loss decreases turgor in the bulliform cells",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Vessels become permanently blocked by tyloses",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "The bundle sheath replaces the epidermis",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Loss of water reduces bulliform-cell turgor. The resulting change in leaf geometry reduces exposed surface; rehydration restores turgor and can reverse the rolling.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "8f8163305b880d081b04871c289aadb38f5f2040154e3b58c880b3ddc098897d",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "40d9a97fa50e7f7f372230b90d3f1e95565119805622551eb815fdc637bffc1e"
+  },
+  {
+    "QuestionID": "q_anat_pyq_3",
+    "OriginalQuestionID": "q_anat_pyq_3",
+    "ConceptID": "c_anatomy_dicot_monocot_root",
+    "OriginalConceptID": "c_anatomy_dicot_monocot_root",
+    "ChapterID": "chap_anatomy",
+    "QuestionType": "mcq",
+    "Prompt": "In a typical young dicot root, the layer immediately surrounding the stele restricts apoplastic passage of solutes by means of Casparian bands. Which layer is it?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Epidermis",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Pericycle",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Pith",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Endodermis",
+        "Correct": true
+      }
+    ],
+    "Explanation": "The innermost cortical layer is the endodermis. Its lignin-rich Casparian bands restrict movement through cell walls and force controlled membrane crossing before solutes enter the stele. Suberin lamellae are a related but distinct barrier.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "79af5f469450c501314337893feda40c50ce3b1f36fc0d8f4b57ac0d7aa14ee7",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "eabbcc1ea5ce842b397401346823333bcb9462a5a7066eacc769b484e7fa5260"
+  },
+  {
+    "QuestionID": "q_anat_pyq_4_replacement_draft_r1",
+    "OriginalQuestionID": "q_anat_pyq_4",
+    "ConceptID": "c_anatomy_stem_leaf_bulliform",
+    "OriginalConceptID": "c_anatomy_stem_leaf_bulliform",
+    "ChapterID": "chap_anatomy",
+    "QuestionType": "mcq",
+    "Prompt": "A leaf cross-section has stomata on both surfaces and mesophyll that is not clearly separated into palisade and spongy regions. Which interpretation best fits a typical grass leaf?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "A dorsiventral dicot leaf",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "A typical isobilateral monocot leaf",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "A young dicot root",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "A woody dicot stem",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Typical grass leaves are isobilateral: the surfaces are similar in organization, stomata can occur on both sides, and mesophyll is relatively uniform. Roots and stems have different tissue arrangements.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "3a6d906cda159957bfdca72879f4e7d54cb3c43ba1527f1518e5a4b8926738bc",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "103ce32d5191f6ae44389bf34a4c39ff7ee229dc27f809332c66a7856d35ac84"
+  },
+  {
+    "QuestionID": "q_anat_pyq_5_replacement_draft_r1",
+    "OriginalQuestionID": "q_anat_pyq_5",
+    "ConceptID": "c_anatomy_stem_leaf_bulliform",
+    "OriginalConceptID": "c_secondary_growth_wood_periderm",
+    "ChapterID": "chap_anatomy",
+    "QuestionType": "mcq",
+    "Prompt": "In a young dicot stem, a vascular bundle has phloem toward the outside and xylem toward the pith. A narrow strip of meristematic cells separates them. Which term best describes that vascular bundle?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Radial",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Closed collateral",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Open collateral",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Concentric amphivasal",
+        "Correct": false
+      }
+    ],
+    "Explanation": "A collateral bundle contains xylem and phloem side by side along a radius. The cambial layer between them makes it open; a closed bundle lacks this layer.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "c844428e1426b19028ef7cd38ed7d3ffb3ab19dde4596c3cc3c3501827fe316f",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "ba8bb8b013f55f63c7e2fe2908057a97900659b6e7a3ee01bf707d7c0f971646"
+  },
+  {
+    "QuestionID": "q_ak_basis_1",
+    "OriginalQuestionID": "q_ak_basis_1",
+    "ConceptID": "c_animal_classification_basis",
+    "OriginalConceptID": "c_animal_classification_basis",
+    "ChapterID": "chap_animal_king",
+    "QuestionType": "mcq",
+    "Prompt": "A zoologist observes a fluid-filled cavity between the gut and body wall of a roundworm. It is not completely lined by mesoderm. Which classification is justified?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "True coelomate, as in an earthworm",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Pseudocoelomate, as in Ascaris",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Acoelomate, as in a liver fluke",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "A water vascular system, as in a starfish",
+        "Correct": false
+      }
+    ],
+    "Explanation": "A true coelom has a complete mesoderm lining. Ascaris is a nematode with a pseudocoelom; Fasciola lacks a coelom, and the water vascular system is an echinoderm specialization.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "af4cdf36a3fe5c5cdf833957ddd340af86bae2ef89997b682e4a1549533d3226",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "dbe05e84398b3d0387648eeb91573156dab4d5ccb3defbdf6e6f4460facdd06c"
+  },
+  {
+    "QuestionID": "q_ak_chord_1",
+    "OriginalQuestionID": "q_ak_chord_1",
+    "ConceptID": "c_chordata_protochordates_cyclostomes",
+    "OriginalConceptID": "c_chordata_protochordates_cyclostomes",
+    "ChapterID": "chap_animal_king",
+    "QuestionType": "mcq",
+    "Prompt": "A marine filter feeder has a notochord that extends into its anterior region and is retained as an adult, as in lancelets. To which group does this combination point?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Adult ascidian tunicates",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Hemichordates",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Cephalochordates",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Echinoderms",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Lancelets retain their notochord throughout life and it extends far anteriorly. Typical ascidian tunicates possess it in the larval tail, while hemichordates and echinoderms lack a true notochord.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "63339ab91ec205353588590764ef9ab7f114a37a3ad955ec34b83334bdb1f534",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "4ce5bd0d9f5d5286eac03955a28dd4db21c634b3516bdbd62e67b529184e76c6"
+  },
+  {
+    "QuestionID": "q_ak_lower_1",
+    "OriginalQuestionID": "q_ak_lower_1",
+    "ConceptID": "c_non_chordates_lower",
+    "OriginalConceptID": "c_non_chordates_lower",
+    "ChapterID": "chap_animal_king",
+    "QuestionType": "mcq",
+    "Prompt": "Which sequence correctly represents the alternation of forms in the life cycle of Obelia?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Medusa buds polyps, which produce gametes",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Polyp produces gametes and directly becomes a medusa",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Planula produces gametes without a medusa stage",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Polyp buds medusae; medusae produce gametes; the resulting larva develops into a new polyp",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Obelia alternates asexual polyp budding with sexual reproduction by medusae. Fertilization generates a zygote that develops into a planula and establishes a polyp after settlement.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "f30b843ce24c9bd1d28e6da740b91338d42cfd5902c900dcad5a655d246ed2f3",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "f15e185354db7006bc42992cce6485e1543a492f5387378b0f06a6927d4f9975"
+  },
+  {
+    "QuestionID": "q_ak_tetra_1",
+    "OriginalQuestionID": "q_ak_tetra_1",
+    "ConceptID": "c_tetrapoda_amphibia_reptilia_aves_mammalia",
+    "OriginalConceptID": "c_tetrapoda_amphibia_reptilia_aves_mammalia",
+    "ChapterID": "chap_animal_king",
+    "QuestionType": "mcq",
+    "Prompt": "Which group consists entirely of animals from vertebrate classes that are generally endothermic?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Rana, Chameleon, Struthio",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Crocodilus, Chelone, Pavo",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Psittacula, Macropus, Aptenodytes",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Salamandra, Bufo, Ornithorhynchus",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Parrots and penguins are birds; kangaroos are mammals. Birds and mammals generally generate enough metabolic heat to regulate body temperature. The other choices include amphibians or reptiles, which are generally ectothermic.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "445f0c998ed5597722756c25f2056f01da7d0fe679d6786a694c8f6fed26a97f",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "9b6dc8b8d80ed0963877a9c498365d9483b7dc320d9c4cf21feb5f0fc2493a3f"
+  },
+  {
+    "QuestionID": "q_b1_fung_1",
+    "OriginalQuestionID": "q_b1_fung_1",
+    "ConceptID": "c_fungal_classes_reproduction",
+    "OriginalConceptID": "c_fungal_classes_reproduction",
+    "ChapterID": "chap_bio_class",
+    "QuestionType": "mcq",
+    "Prompt": "A fungus has septate hyphae and produces conidia, but no sexual reproductive stage has been identified. In the traditional textbook grouping, where would it provisionally be placed?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Basidiomycetes",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Phycomycetes",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Oomycetes",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Deuteromycetes",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Deuteromycetes was an artificial group used for fungi whose sexual stage was not known. An observed sexual stage or molecular evidence may justify placing the organism in another fungal group.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "35c8feb66ef64d39b6ec540eb28816336320f168cf6504f09e70a5e1fba727eb",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "688e0569321a1b414a1b35508ab11fc989d770a488cbe3a4f4752020fdb5a013"
+  },
+  {
+    "QuestionID": "q_b1_mon_1",
+    "OriginalQuestionID": "q_b1_mon_1",
+    "ConceptID": "c_monera_archaebacteria_eubacteria",
+    "OriginalConceptID": "c_monera_archaebacteria_eubacteria",
+    "ChapterID": "chap_bio_class",
+    "QuestionType": "mcq",
+    "Prompt": "An anaerobic cattle-dung digester produces a combustible gas mixture. Which organisms are principally associated with formation of its methane component?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Photosynthetic chrysophytes",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Methanogenic archaea",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Aerobic cyanobacteria",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Slime moulds",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Methanogenic archaea produce CH4 in oxygen-free environments. The resulting biogas is a mixture, usually with methane and carbon dioxide among its main components.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "0be3f074aebdb0c187e941937a6b1f9741e9c87b86cce4c06edcc4a8feddda19",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "aa114a1894475ea79baacf227558cefba25a999a75e654ac43e7954342c254e3"
+  },
+  {
+    "QuestionID": "q_b1_prot_1",
+    "OriginalQuestionID": "q_b1_prot_1",
+    "ConceptID": "c_protista_groups",
+    "OriginalConceptID": "c_protista_groups",
+    "ChapterID": "chap_bio_class",
+    "QuestionType": "mcq",
+    "Prompt": "A sediment sample contains abundant microscopic, overlapping silica valves left by photosynthetic plankton. Which group most likely produced them?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Euglenoids",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Slime moulds",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Diatoms",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Dinoflagellates",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Diatom cells are enclosed by a siliceous frustule composed of two fitting valves. The relatively persistent silica remains can accumulate in sediment to form diatomaceous deposits.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "f3a8d96378d104d8194a174d813cd3dc052624b122fee8bf3cf1eea74445e573",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "f961678df954065d100fdb5d62d7fbdc6436311280f4e4666918b95719afc679"
+  },
+  {
+    "QuestionID": "q_bc_fivek_1_replacement_draft_r1",
+    "OriginalQuestionID": "q_bc_fivek_1",
+    "ConceptID": "c_five_kingdom_classification_basis",
+    "OriginalConceptID": "c_five_kingdom_classification_basis",
+    "ChapterID": "chap_bio_class",
+    "QuestionType": "mcq",
+    "Prompt": "Two multicellular eukaryotes are heterotrophic. Organism X digests food externally, absorbs nutrients and has chitin-rich cell walls. Organism Y ingests food and lacks a cell wall. Under the five-kingdom approach, which pairing is most appropriate?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "X Animalia; Y Plantae",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "X Fungi; Y Animalia",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "X Protista; Y Monera",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "X Plantae; Y Fungi",
+        "Correct": false
+      }
+    ],
+    "Explanation": "X has an absorptive mode of nutrition and fungal cell walls; Y fits the ingestive, wall-less animal pattern. Both are multicellular eukaryotes, so Monera is excluded.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "6ed69d218a0d11f2dd05f9b9133734222f00026bb7a25ac184287f8157228214",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "0c703aff707ec326988979e76395ff70e76fd98122615311a5152437ceb324ca"
+  },
+  {
+    "QuestionID": "q_bc_fung_1",
+    "OriginalQuestionID": "q_bc_fung_1",
+    "ConceptID": "c_kingdom_fungi_divisions",
+    "OriginalConceptID": "c_kingdom_fungi_divisions",
+    "ChapterID": "chap_bio_class",
+    "QuestionType": "mcq",
+    "Prompt": "A filamentous fungus has septate hyphae. Microscopy shows its sexual spores developing inside specialized sac-like structures. Which group and structure best match these observations?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Basidiomycetes; basidia",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Phycomycetes; zoosporangia",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Deuteromycetes; conidiophores",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Ascomycetes; asci",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Sexual spores formed inside sacs called asci identify ascomycetes. Basidiospores develop externally on basidia; conidia are asexual spores. Some ascomycetes, such as yeasts, are unicellular.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "6965f0e7028cd2b7f5e8148bf8437b988bcc2db615051e90086de35662327fa1",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "ab81e0cf6799aaa9da57e48cd773eeb9610ab18557b877aaab6a4ecc9047e68c"
+  },
+  {
+    "QuestionID": "q_bc_mon_1",
+    "OriginalQuestionID": "q_bc_mon_1",
+    "ConceptID": "c_kingdom_monera_bacteria",
+    "OriginalConceptID": "c_kingdom_monera_bacteria",
+    "ChapterID": "chap_bio_class",
+    "QuestionType": "mcq",
+    "Prompt": "A bacterial isolate lacks a peptidoglycan cell wall and is not inhibited by an antibiotic whose target is peptidoglycan cross-linking. Which explanation best accounts for this?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "The antibiotic's cellular target is absent, as in mycoplasmas",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "The isolate has a thicker peptidoglycan layer than other bacteria",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "The antibiotic requires a silica frustule to act",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "The isolate's cell wall consists entirely of lignin",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Mycoplasmas lack a peptidoglycan wall. A drug that acts by inhibiting peptidoglycan cross-linking cannot act through that target if the target is absent. This does not imply resistance to all antibiotics.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "22073059223057f87c736a966e2268ba30db57342ff6c6bf18c4be7deeb167b7",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "5dfbf10dd180d1df69c5a24c3cb885253819ddc111bf8c8bfb1e7e8913440e35"
+  },
+  {
+    "QuestionID": "q_bc_pro_1_replacement_draft_r1",
+    "OriginalQuestionID": "q_bc_pro_1",
+    "ConceptID": "c_kingdom_protista_groups",
+    "OriginalConceptID": "c_kingdom_protista_groups",
+    "ChapterID": "chap_bio_class",
+    "QuestionType": "mcq",
+    "Prompt": "A coastal bloom contains motile unicellular protists with two flagella in grooves and rigid plates that contain cellulose. Which group is the best identification?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Diatoms",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Euglenoids",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Dinoflagellates",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Slime moulds",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Many dinoflagellates have cellulose-containing surface plates and two flagella with characteristic orientations. Diatoms instead have silica frustules; euglenoids have a pellicle.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "016d9556fe5e01557f3d5e4199d0735c6709f905de1fb06d34042a64a1d1bc46",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "12d24c6b5a3c44121cb3b9241b907f52e4477376d936a8ee6268d5063f60b5d2"
+  },
+  {
+    "QuestionID": "q_bc_vir_1_replacement_draft_r1",
+    "OriginalQuestionID": "q_bc_vir_1",
+    "ConceptID": "c_viruses_viroids_prions",
+    "OriginalConceptID": "c_viruses_viroids_prions",
+    "ChapterID": "chap_bio_class",
+    "QuestionType": "mcq",
+    "Prompt": "An infectious particle contains genetic material within a protein shell. It makes no new particles in a cell-free nutrient solution but multiplies after entering a suitable living cell. What is the best explanation?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Its metabolism is powered by its own chloroplasts",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Its cell division requires a peptidoglycan wall",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "It is a free-living bacterium with its own ribosomes",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "It is a virus that depends on host-cell machinery",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Viruses lack the independent cellular machinery required for reproduction. Their genomes direct the production of new viral components in susceptible host cells, rather than dividing as cells do.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "709b77122035be1d88e66da123f49bb3e2a3d978329c6e10ba496753ca57b929",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "fc96f7d8af298e5d158acc743a211235aa4dadba90dc867026cd7572d85ef8ef"
+  },
+  {
+    "QuestionID": "q_biomol_1",
+    "OriginalQuestionID": "q_biomol_1",
+    "ConceptID": "c_amino_acids_protein_structure",
+    "OriginalConceptID": "c_amino_acids_protein_structure",
+    "ChapterID": "chap_biomolecules",
+    "QuestionType": "mcq",
+    "Prompt": "A purified sample is identified as HbA, the predominant form of hemoglobin in a healthy adult. Which polypeptide composition represents its quaternary structure?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Two alpha and two gamma chains",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Two alpha and two beta chains",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Two alpha and two delta chains",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Four beta chains",
+        "Correct": false
+      }
+    ],
+    "Explanation": "HbA consists of two alpha and two beta polypeptides. HbF contains gamma chains and the minor adult HbA2 contains delta chains instead of beta chains.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "361532cf8a529d81c68d8ae5fa322face5067707e70a0745c8080bb78b0eeaa1",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "9b7e92f76d67503f2de8cd302ff76cbd6b743e27cb991ff0dcd94791bb95fc4e"
+  },
+  {
+    "QuestionID": "q_biomol_2",
+    "OriginalQuestionID": "q_biomol_2",
+    "ConceptID": "c_carbohydrates_polysaccharides",
+    "OriginalConceptID": "c_carbohydrates_polysaccharides",
+    "ChapterID": "chap_biomolecules",
+    "QuestionType": "mcq",
+    "Prompt": "Two glucose polymers are treated with iodine reagent. A solution containing amylose turns blue; a cellulose suspension does not. What structural difference best accounts for the result?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Cellulose is built from amino acids",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Cellulose contains no glycosidic linkages",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Amylose forms helices that accommodate iodine-derived species; cellulose has extended beta-linked chains",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Amylose has a protein coat that reacts with iodine",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Amylose forms helical segments from alpha-linked glucose units. Iodine-derived polyiodide species associate with that helix, producing the characteristic color. Cellulose has beta-linked extended chains and lacks the corresponding helical cavity.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "83423ce3de6553fe37afc0167fdc2370125c73a65bd0624be1929c22bbe25e83",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "58ab0581b145e56430b1711f1b2d852a52a1477195ced919dff432055707a0a3"
+  },
+  {
+    "QuestionID": "q_biomol_4",
+    "OriginalQuestionID": "q_biomol_4",
+    "ConceptID": "c_nucleic_acids_structure",
+    "OriginalConceptID": "c_nucleic_acids_structure",
+    "ChapterID": "chap_biomolecules",
+    "QuestionType": "mcq",
+    "Prompt": "An idealized B-DNA model has ten base pairs per complete turn and an axial rise of 0.34 nm between neighboring base pairs. What is the pitch of one turn?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "0.034 nm",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "0.34 nm",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "34 nm",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "3.4 nm",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Pitch is the axial advance per complete turn. Multiplying ten base pairs per turn by 0.34 nm per base pair gives 3.4 nm. These are approximate textbook parameters for an idealized B-DNA model.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "d8e1659dc89b5e28f4e6f8f81b8f8d7fb3fc331f0d6b008ba4758a5e880a4e32",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "f29b1101ce9e4b75423e44f458b50c348827df03339a3ca7a311dd8955957059"
+  },
+  {
+    "QuestionID": "q_biomol_5",
+    "OriginalQuestionID": "q_biomol_5",
+    "ConceptID": "c_enzyme_mechanism_inhibition",
+    "OriginalConceptID": "c_enzyme_mechanism_inhibition",
+    "ChapterID": "chap_biomolecules",
+    "QuestionType": "mcq",
+    "Prompt": "An enzyme reaches the same maximum reaction rate with and without a reversible inhibitor, but a higher substrate concentration is needed to reach half that rate when the inhibitor is present. Under simple Michaelis-Menten kinetics, which mechanism is most consistent?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Competitive inhibition",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Pure noncompetitive inhibition",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Uncompetitive inhibition",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Irreversible enzyme denaturation",
+        "Correct": false
+      }
+    ],
+    "Explanation": "In classical competitive inhibition the apparent Km rises while Vmax is unchanged. Increasing substrate concentration can overcome the competition. Pure noncompetitive inhibition lowers Vmax with unchanged Km, while simple uncompetitive inhibition lowers both.",
+    "Difficulty": "Hard",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "c5398c050ae3270b8716bec0f8190de818e14668e5aabf7882b6389dcdc8c026",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "be9ce4bfd4e06d5439e89ebc6b123c6e55145e05a442f7f36e896499ad161d2f"
+  },
+  {
+    "QuestionID": "q_b2_bt_1",
+    "OriginalQuestionID": "q_b2_bt_1",
+    "ConceptID": "c_bt_crops_cry_proteins",
+    "OriginalConceptID": "c_bt_crops_cry_proteins",
+    "ChapterID": "chap_biotech_applications",
+    "QuestionType": "mcq",
+    "Prompt": "A susceptible caterpillar ingests a conventional crystalline Cry protoxin. Which sequence best explains its conversion into an active form in the midgut?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Acid precipitation followed by DNA replication",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Alkaline solubilization followed by proteolytic processing",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Cooling followed by disulfide reduction in the hemolymph",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Dehydration followed by cell-wall synthesis",
+        "Correct": false
+      }
+    ],
+    "Explanation": "For classic Cry protoxins in susceptible caterpillars, the alkaline gut environment helps dissolve the crystal, and digestive proteases process the released protoxin to produce an active toxin. Activated protein interacts with susceptible gut cells.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "8cb16151c33317135e39d000d7610bdc15a8afc6a9bbbf989e1541c60563ea0b",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "02c998b586b1c8b33c66bba8e4442c595426ce50ff0da59609304374c5f09d79"
+  },
+  {
+    "QuestionID": "q_b2_ins_1",
+    "OriginalQuestionID": "q_b2_ins_1",
+    "ConceptID": "c_genetically_engineered_insulin_ada",
+    "OriginalConceptID": "c_genetically_engineered_insulin_ada",
+    "ChapterID": "chap_biotech_applications",
+    "QuestionType": "mcq",
+    "Prompt": "In the early recombinant method that produced human insulin as separate A and B polypeptides in bacteria, which step is needed after both chains are isolated?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Adding the C-peptide to form mature insulin",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Joining chains solely by hydrogen bonds",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Forming the appropriate disulfide bonds between chains",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Replacing both chains with a single bacterial enzyme",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Mature insulin has A and B chains connected through disulfide bonds, with an additional intrachain disulfide bond within A. The separated chains must be correctly combined and folded; C-peptide is not part of mature insulin.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "620413f586d003182210975100f481576eac2951e43fb2a6c7fcba2aa84aa450",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "ad7ad9643291831efc51b21d04cf10c693a335e15b0e1ff5f41c50b57ff831da"
+  },
+  {
+    "QuestionID": "q_b2_rnai_1",
+    "OriginalQuestionID": "q_b2_rnai_1",
+    "ConceptID": "c_rna_interference_rnai",
+    "OriginalConceptID": "c_rna_interference_rnai",
+    "ChapterID": "chap_biotech_applications",
+    "QuestionType": "mcq",
+    "Prompt": "A team wants tobacco root cells to express complementary RNAs derived from a nematode target sequence. Which DNA-delivery method is appropriate for the plant transformation step in the textbook RNAi example?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Bacteriophage lambda infection of root cells",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "A mammalian retroviral vector",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "A bacterial cloning plasmid without a plant transfer system",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "An Agrobacterium-based plant transformation vector",
+        "Correct": true
+      }
+    ],
+    "Explanation": "An Agrobacterium-based vector can deliver engineered DNA into plant cells. The expressed complementary RNAs can form double-stranded RNA that leads to sequence-specific silencing of the target nematode mRNA.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "47e7c148cc37a1219a30a983a1452aebc7b286a27e5e2fd37f2a112719662422",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "014aa013c5209a7b01562b31f5227441fde7670a1ac607d53a60c8c3427a3cae"
+  }
+]

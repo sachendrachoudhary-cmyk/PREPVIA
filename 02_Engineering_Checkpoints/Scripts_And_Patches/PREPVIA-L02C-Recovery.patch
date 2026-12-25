@@ -1,0 +1,120 @@
+diff --git a/app/src/main/java/com/example/data/repository/SundayExamService.kt b/app/src/main/java/com/example/data/repository/SundayExamService.kt
+index 916d353..a668fcb 100644
+--- a/app/src/main/java/com/example/data/repository/SundayExamService.kt
++++ b/app/src/main/java/com/example/data/repository/SundayExamService.kt
+@@ -378,6 +378,21 @@ class SundayExamService(
+         sessionState
+     }
+ 
++    /** Reconcile persisted attempts on return to the app, even after the slot has changed. */
++    suspend fun recoverExpiredAttempts(studentId: String, currentTime: Long = System.currentTimeMillis()) {
++        for (part in db.sundayExamDao().getAllParticipationsForStudentSync(studentId)) {
++            if (part.status != StudentExamState.STARTED.name) continue
++            val exam = db.sundayExamDao().getExamById(part.examId) ?: continue
++            if (exam.status == SundayExamPublicationStatus.CANCELLED.name) continue
++            val session = db.assessmentDao().getSessionById(part.sessionId) ?: continue
++            val close = exam.scheduledStartTime + exam.durationSeconds * 1000L
++            if (currentTime >= minOf(close, session.expiresAt) ||
++                session.status in setOf(AssessmentStatus.SUBMITTED.name, AssessmentStatus.AUTO_SUBMITTED.name)) {
++                submitSundayExam(part.sessionId, studentId, true, currentTime)
++            }
++        }
++    }
++
+     /**
+      * Submits Sunday Exam, freezes answers, and triggers ranking calculation.
+      */
+@@ -398,9 +413,10 @@ class SundayExamService(
+             ?: throw IllegalArgumentException("Sunday Exam ${participation.examId} not found.")
+ 
+         // Submit via Assessment Engine (performs scoring, updates mastery, mistakes, and spaced retention)
+-        val evalResult = assessmentEngineService.submitAssessment(sessionId, isAutoSubmit)
++        val effectiveAutoSubmit = isAutoSubmit || currentTime >= exam.scheduledStartTime + exam.durationSeconds * 1000L
++        val evalResult = assessmentEngineService.submitAssessment(sessionId, effectiveAutoSubmit)
+ 
+-        val submissionStatus = if (isAutoSubmit) {
++        val submissionStatus = if (evalResult.session.status == AssessmentStatus.AUTO_SUBMITTED.name) {
+             StudentExamState.AUTO_SUBMITTED.name
+         } else {
+             StudentExamState.SUBMITTED.name
+@@ -408,7 +424,7 @@ class SundayExamService(
+ 
+         val updatedParticipation = participation.copy(
+             status = submissionStatus,
+-            submittedAt = currentTime,
++            submittedAt = evalResult.session.submittedAt ?: currentTime,
+             score = evalResult.session.score,
+             maximumMarks = evalResult.session.maximumMarks,
+             correctCount = evalResult.session.correctCount,
+diff --git a/app/src/main/java/com/example/ui/components/AssessmentComponents.kt b/app/src/main/java/com/example/ui/components/AssessmentComponents.kt
+index 03b3d9f..2b7e39d 100644
+--- a/app/src/main/java/com/example/ui/components/AssessmentComponents.kt
++++ b/app/src/main/java/com/example/ui/components/AssessmentComponents.kt
+@@ -354,7 +354,8 @@ fun AssessmentRunnerView(
+     LaunchedEffect(state.session.id, state.isFinished) {
+         while (!state.isFinished) {
+             val now = System.currentTimeMillis()
+-            val remaining = ((state.session.expiresAt - now) / 1000L).coerceAtLeast(0L)
++            val remainingMillis = (state.session.expiresAt - now).coerceAtLeast(0L)
++            val remaining = remainingMillis / 1000L + if (remainingMillis % 1000L == 0L) 0L else 1L
+             onTimerTick(remaining)
+             if (remaining <= 0L) {
+                 break
+diff --git a/app/src/main/java/com/example/ui/viewmodel/TeachingEngineViewModel.kt b/app/src/main/java/com/example/ui/viewmodel/TeachingEngineViewModel.kt
+index 6e1b972..e3aa0bd 100644
+--- a/app/src/main/java/com/example/ui/viewmodel/TeachingEngineViewModel.kt
++++ b/app/src/main/java/com/example/ui/viewmodel/TeachingEngineViewModel.kt
+@@ -2568,7 +2568,11 @@ class TeachingEngineViewModel(application: Application) : AndroidViewModel(appli
+     fun refreshSundayExamState() {
+         viewModelScope.launch {
+             try {
++                val learnerId = authenticatedLearnerId() ?: return@launch
++                repository.sundayExamService.recoverExpiredAttempts(learnerId)
++                if (authenticatedLearnerId() != learnerId) return@launch
+                 val exam = repository.getOrPrepareFullNeetSundayExam()
++                if (authenticatedLearnerId() != learnerId) return@launch
+                 _uiState.value = _uiState.value.copy(activeSundayExam = exam)
+                 refreshSundayExamParticipation(exam.id)
+             } catch (e: Exception) {
+@@ -2586,6 +2590,7 @@ class TeachingEngineViewModel(application: Application) : AndroidViewModel(appli
+                 _uiState.value = _uiState.value.copy(activeSundayParticipation = part)
+                 if (part != null && (part.status == com.example.data.model.StudentExamState.SUBMITTED.name ||
+                             part.status == com.example.data.model.StudentExamState.AUTO_SUBMITTED.name ||
++                            part.status == com.example.data.model.StudentExamState.RESULT_PENDING.name ||
+                             part.status == com.example.data.model.StudentExamState.RESULT_PUBLISHED.name)) {
+                     loadSundayExamResult(examId)
+                 }
+diff --git a/app/src/test/java/com/example/Phase3ESundayExamValidationTest.kt b/app/src/test/java/com/example/Phase3ESundayExamValidationTest.kt
+index 7c83b23..be3f5ad 100644
+--- a/app/src/test/java/com/example/Phase3ESundayExamValidationTest.kt
++++ b/app/src/test/java/com/example/Phase3ESundayExamValidationTest.kt
+@@ -367,4 +367,29 @@ class Phase3ESundayExamValidationTest {
+             repository.startSundayExam(exam.id, "closed", currentTime = closesAt)
+         }.isSuccess)
+     }
++
++    @Test
++    fun recoversExpiredSundayAttemptWithoutResubmittingOrChangingOtherLearner() = runBlocking {
++        val date = java.time.LocalDate.parse("2026-12-13")
++        val opensAt = java.time.Instant.parse("2026-12-13T05:30:00Z").toEpochMilli()
++        val closesAt = opensAt + 10_800_000L
++        repository.seedPhysicsBatch1OnDemand()
++        val exam = repository.prepareFullNeetSundayExam(date, currentTime = opensAt - 1L)
++        val first = repository.startSundayExam(exam.id, "recover_a", currentTime = opensAt)
++        val resumed = repository.startSundayExam(exam.id, "recover_a", currentTime = opensAt + 60_000L)
++        assertEquals(first.session.id, resumed.session.id)
++        assertEquals(first.session.expiresAt, resumed.session.expiresAt)
++        val other = repository.startSundayExam(exam.id, "recover_b", currentTime = opensAt)
++        sundayExamService.recoverExpiredAttempts("recover_a", closesAt - 1L)
++        assertEquals(StudentExamState.STARTED.name, db.sundayExamDao().getParticipation(exam.id, "recover_a")?.status)
++        sundayExamService.recoverExpiredAttempts("recover_a", closesAt)
++        val recovered = requireNotNull(db.sundayExamDao().getParticipation(exam.id, "recover_a"))
++        assertEquals(StudentExamState.AUTO_SUBMITTED.name, recovered.status)
++        val result = requireNotNull(db.assessmentDao().getResultForSessionSync(first.session.id))
++        sundayExamService.recoverExpiredAttempts("recover_a", closesAt + 60_000L)
++        assertEquals(recovered, db.sundayExamDao().getParticipation(exam.id, "recover_a"))
++        assertEquals(result.id, db.assessmentDao().getResultForSessionSync(first.session.id)?.id)
++        assertEquals(AssessmentStatus.IN_PROGRESS.name, db.assessmentDao().getSessionById(other.session.id)?.status)
++    }
++
+ }

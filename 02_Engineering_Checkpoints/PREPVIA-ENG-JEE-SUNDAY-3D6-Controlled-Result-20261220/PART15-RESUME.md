@@ -1,0 +1,2 @@
+# Continuation
+Verify the owner 3D.6 receipt against the exact 363-ID manifest, raw JUnit XML, source/fixture and baseline seal. Only after 3D.6 is accepted proceed to ENG-JEE-SUNDAY.3D.7 trusted authority and durable recovery/finalization. Preserve prior work, verified policies, no production changes without separate scoped authorization. Read the Controlled-Result-Contract.md, MASTER-HANDOVER.md, Cumulative-Checkpoint.json, and OUTSTANDING-GATES.md.

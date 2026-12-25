@@ -1,0 +1,307 @@
+[
+  {
+    "ConceptID": "c_action_potential",
+    "QuestionIDs": [
+      "q_nerve_1",
+      "q_nerve_2",
+      "q_nerve_3"
+    ],
+    "Count": 3,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_anatomy_stem_leaf_bulliform",
+    "QuestionIDs": [
+      "q_anat_pyq_4",
+      "q_anat_pyq_5"
+    ],
+    "Count": 2,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_bioreactors_downstream",
+    "QuestionIDs": [
+      "q_biotech_bio_1",
+      "q_biotech_bio_2",
+      "q_biotech_bio_3",
+      "q_biotech_bio_4",
+      "q_biotech_bio_5"
+    ],
+    "Count": 5,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_cancer_mechanisms_treatment",
+    "QuestionIDs": [
+      "q_hh_cancer_metastasis_property",
+      "q_hh_pyq_interferon_neet2022"
+    ],
+    "Count": 2,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_cardiac_cycle",
+    "QuestionIDs": [
+      "q_cardiac_1",
+      "q_cardiac_2",
+      "q_cardiac_3"
+    ],
+    "Count": 3,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_cell_division",
+    "QuestionIDs": [
+      "q_cell_1",
+      "q_cell_2",
+      "q_cell_3"
+    ],
+    "Count": 3,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_cellular_respiration",
+    "QuestionIDs": [
+      "q_resp_1",
+      "q_resp_2",
+      "q_resp_3"
+    ],
+    "Count": 3,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_chem_integrated_rate_laws",
+    "QuestionIDs": [
+      "q_chem_kin_01",
+      "q_chem_kin_02"
+    ],
+    "Count": 2,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_chem_mole_concept",
+    "QuestionIDs": [
+      "q_chem_mole_1",
+      "q_chem_mole_2"
+    ],
+    "Count": 2,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_chem_mot_hydrogen_bonding",
+    "QuestionIDs": [
+      "q_chem_bond_3",
+      "q_chem_bond_4"
+    ],
+    "Count": 2,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_chem_purification_qualitative_quantitative_analysis",
+    "QuestionIDs": [
+      "q_chem_goc_1",
+      "q_chem_goc_5"
+    ],
+    "Count": 2,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_cloning_vectors",
+    "QuestionIDs": [
+      "q_biotech_vec_1",
+      "q_biotech_vec_2",
+      "q_biotech_vec_3",
+      "q_biotech_vec_4",
+      "q_biotech_vec_5"
+    ],
+    "Count": 5,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_competent_hosts",
+    "QuestionIDs": [
+      "q_biotech_host_1",
+      "q_biotech_host_2",
+      "q_biotech_host_3",
+      "q_biotech_host_4",
+      "q_biotech_host_5"
+    ],
+    "Count": 5,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_dna_replication",
+    "QuestionIDs": [
+      "q_dna_1",
+      "q_dna_2",
+      "q_dna_3"
+    ],
+    "Count": 3,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_ecological_pyramids",
+    "QuestionIDs": [
+      "q_eco_1",
+      "q_eco_2",
+      "q_eco_3"
+    ],
+    "Count": 3,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_endomembrane_system",
+    "QuestionIDs": [
+      "q_b1_endo_1",
+      "q_b1_endo_2"
+    ],
+    "Count": 2,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_enzyme_kinetics",
+    "QuestionIDs": [
+      "q_enz_1",
+      "q_enz_2",
+      "q_enz_3"
+    ],
+    "Count": 3,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_fluid_mosaic_model",
+    "QuestionIDs": [
+      "q_b1_fm_1",
+      "q_b1_fm_2"
+    ],
+    "Count": 2,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_innate_acquired_immunity",
+    "QuestionIDs": [
+      "q_hh_innate_barriers_interferon",
+      "q_hh_pyq_colostrum_iga_neet2023",
+      "q_hh_pyq_graft_rejection_neet2019"
+    ],
+    "Count": 3,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_mendelian_genetics",
+    "QuestionIDs": [
+      "q_mendel_1",
+      "q_mendel_2",
+      "q_mendel_3"
+    ],
+    "Count": 3,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_microbes_industrial_bioactive",
+    "QuestionIDs": [
+      "q_micro_pyq_1",
+      "q_micro_pyq_2"
+    ],
+    "Count": 2,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_microsporogenesis_pollen",
+    "QuestionIDs": [
+      "q_srp_pyq_pollen_shedding_neet2023",
+      "q_srp_sporopollenin_exine",
+      "q_srp_tapetum_ploidy"
+    ],
+    "Count": 3,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_pathogens_human_diseases",
+    "QuestionIDs": [
+      "q_hh_malaria_hemozoin_paroxysm",
+      "q_hh_pyq_widal_neet2020"
+    ],
+    "Count": 2,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_pcr_amplification",
+    "QuestionIDs": [
+      "q_biotech_pcr_1",
+      "q_biotech_pcr_2",
+      "q_biotech_pcr_3",
+      "q_biotech_pcr_4",
+      "q_biotech_pcr_5"
+    ],
+    "Count": 5,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_photosynthesis_light",
+    "QuestionIDs": [
+      "q_photo_1",
+      "q_photo_2",
+      "q_photo_3"
+    ],
+    "Count": 3,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_pollination_outbreeding",
+    "QuestionIDs": [
+      "q_srp_aquatic_pollination_trap",
+      "q_srp_pyq_cleistogamy_neet2020"
+    ],
+    "Count": 2,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_post_fert_embryo_seed",
+    "QuestionIDs": [
+      "q_srp_coconut_endosperm_nature",
+      "q_srp_pyq_perisperm_neet2021"
+    ],
+    "Count": 2,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_protein_synthesis",
+    "QuestionIDs": [
+      "q_trans_1",
+      "q_trans_2"
+    ],
+    "Count": 2,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_restriction_enzymes",
+    "QuestionIDs": [
+      "q_biotech_re_1",
+      "q_biotech_re_2",
+      "q_biotech_re_3",
+      "q_biotech_re_4",
+      "q_biotech_re_5"
+    ],
+    "Count": 5,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_spermatogenesis_vs_oogenesis",
+    "QuestionIDs": [
+      "q_b1_gam_1",
+      "q_b1_gam_2"
+    ],
+    "Count": 2,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  },
+  {
+    "ConceptID": "c_transcription_prokaryote_eukaryote",
+    "QuestionIDs": [
+      "q_b2_poly_1",
+      "q_trans_3"
+    ],
+    "Count": 2,
+    "Interpretation": "Shared concept only; not proof of duplicate objective"
+  }
+]

@@ -1,0 +1,6 @@
+PASS 33 prior source deltas identical.
+PASS no scoring caller in existing runtime sources.
+PASS read-only adapter has no mutating DAO or raw SQL calls.
+PASS candidate Room version remains 16 with unchanged database/migration source.
+PASS native IDs prior 118 plus 21 Java scorer and 6 Kotlin Room tests.
+Native compilation/runtime pending.

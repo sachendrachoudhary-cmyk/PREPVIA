@@ -1,0 +1,884 @@
+[
+  {
+    "QuestionID": "q_plant_king_4",
+    "OriginalQuestionID": "q_plant_king_4",
+    "ConceptID": "c_gymnosperms_conifers_cycas",
+    "OriginalConceptID": "c_gymnosperms_conifers_cycas",
+    "ChapterID": "chap_plant_king",
+    "QuestionType": "mcq",
+    "Prompt": "In Pinus, a nutritive tissue develops from the functional megaspore before fertilization. What is its identity and ploidy?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Diploid nucellus",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Haploid female gametophyte",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Triploid primary endosperm",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Diploid embryo",
+        "Correct": false
+      }
+    ],
+    "Explanation": "The functional megaspore is haploid and divides to form the female gametophyte, which stores food for the developing embryo. It is not the usually triploid endosperm produced by triple fusion in many angiosperms.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "1ff4b15e63676c428e36ab0b932812bbf11cfa5290f483e93dc71a60eae9d3cd",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "16800f32c313bcebaad200f504c7c2102e7e62942b6f93aff8715874ad454bce"
+  },
+  {
+    "QuestionID": "q_enz_1",
+    "OriginalQuestionID": "q_enz_1",
+    "ConceptID": "c_enzyme_kinetics",
+    "OriginalConceptID": "c_enzyme_kinetics",
+    "ChapterID": "chap_plant_phys",
+    "QuestionType": "mcq",
+    "Prompt": "A simple Michaelis–Menten enzyme is tested with a reversible inhibitor that competes only with substrate for free enzyme. What change should be observed?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Apparent Km falls; Vmax falls",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Apparent Km is unchanged; Vmax falls",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Apparent Km rises; Vmax is unchanged",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Apparent Km rises; Vmax rises",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Competition increases the substrate concentration needed to reach half of the limiting reaction rate. At sufficiently high substrate concentration substrate outcompetes the inhibitor, so the limiting Vmax is unchanged.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "ba45426081a605fe0de48e7a925e7b7d629e960180070a8d45ed9288ca2ec7d1",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "8d1d758b05fe18f64df25aeeb3bc1cb2afa19f4db6fca972270b5c738d18141d"
+  },
+  {
+    "QuestionID": "q_photo_1_replacement_draft_r1",
+    "OriginalQuestionID": "q_photo_1",
+    "ConceptID": "c_photosynthesis_light",
+    "OriginalConceptID": "c_photosynthesis_light",
+    "ChapterID": "chap_plant_phys",
+    "QuestionType": "mcq",
+    "Prompt": "At photosystem II, water supplies electrons to replace those lost by its reaction centre. For each molecule of O2 released, how many electrons are extracted from water?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "One",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Two",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Three",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Four",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Oxidation of two water molecules yields O2, four protons and four electrons (2H2O → O2 + 4H+ + 4e−). The four electrons replace electrons lost during successive PSII charge separations.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "0f988a256005828c899246b174af702427ff7f4765ec5671aa35e06e097300c6",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "cf258fea4e70482ea6c6a736c1070480827e98e5f64129841ed8d7957e8df79d"
+  },
+  {
+    "QuestionID": "q_resp_1",
+    "OriginalQuestionID": "q_resp_1",
+    "ConceptID": "c_cellular_respiration",
+    "OriginalConceptID": "c_cellular_respiration",
+    "ChapterID": "chap_plant_phys",
+    "QuestionType": "mcq",
+    "Prompt": "At the end of the aerobic mitochondrial electron transport chain, which substance accepts electrons and is reduced to water?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Molecular oxygen",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "NAD+",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Cytochrome c",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Pyruvate",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Complex IV transfers electrons to oxygen. Oxygen combines with the accepted electrons and protons to form water; for one O2, four electrons and four protons yield two H2O.",
+    "Difficulty": "Easy",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "9d60a4de558f6f3168027b8f08e2c98f50d13d1574611f40696d7db4de44fc99",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "1405d9554acb3069e915a9f29e2f08d7c17757a5cc1a259eb36b22fa0cc8b277"
+  },
+  {
+    "QuestionID": "q_repro_2_replacement_draft_r1",
+    "OriginalQuestionID": "q_repro_2",
+    "ConceptID": "c_mtp_amniocentesis_legal",
+    "OriginalConceptID": "c_mtp_amniocentesis_legal",
+    "ChapterID": "chap_repro_health",
+    "QuestionType": "mcq",
+    "Prompt": "Which statement correctly distinguishes medical termination of pregnancy (MTP) from contraception?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Both describe preventing ovulation before conception",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "MTP describes prevention of sperm entry into the reproductive tract",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "MTP refers to ending an established pregnancy; contraception aims to prevent pregnancy",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "MTP refers to transferring a fertilized embryo into the uterus",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Contraception aims to prevent pregnancy, whereas MTP refers to medical or surgical termination of an existing pregnancy. Actual care and eligibility are governed by applicable law and clinical assessment; this question tests terminology only.",
+    "Difficulty": "Easy",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "9e0d15eed6add21a21f410252ac4fc532f083a253ac80a6efe38c34facacae10",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "da09d596ba252dbd2b1ec49e4a362101770894e2e9027d9394372b767bafe193"
+  },
+  {
+    "QuestionID": "q_repro_3_replacement_draft_r1",
+    "OriginalQuestionID": "q_repro_3",
+    "ConceptID": "c_sti_transmission_prevention",
+    "OriginalConceptID": "c_sti_transmission_prevention",
+    "ChapterID": "chap_repro_health",
+    "QuestionType": "mcq",
+    "Prompt": "Which pair comprises viral sexually transmissible infections for which routine treatment can control disease but does not ordinarily eliminate the underlying virus from the body?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Syphilis and chlamydia",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "HIV infection and genital herpes",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Gonorrhoea and trichomoniasis",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Chlamydia and trichomoniasis",
+        "Correct": false
+      }
+    ],
+    "Explanation": "HIV and herpes simplex virus persist in the body; existing routine therapies can suppress infection or reduce symptoms but do not provide a routinely available eradication cure. The other pairs contain bacteria or protozoa rather than these persistent viruses.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "c1d2a30197b3aa548c8e90a47a6882a86b79682005e538c70ffadaa0990f7f76",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "ac3d981bc266ee7c6437f198265b6af41859aab2b7ab248a34c0ce30516e49b2"
+  },
+  {
+    "QuestionID": "q_repro_4",
+    "OriginalQuestionID": "q_repro_4",
+    "ConceptID": "c_infertility_art_ivf_icsi",
+    "OriginalConceptID": "c_infertility_art_ivf_icsi",
+    "ChapterID": "chap_repro_health",
+    "QuestionType": "mcq",
+    "Prompt": "An embryo produced by in-vitro fertilization is transferred into the uterine cavity. Which term identifies the site of this transfer?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "GIFT",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "ICSI",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "ZIFT",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Intrauterine transfer (IUT)",
+        "Correct": true
+      }
+    ],
+    "Explanation": "IUT denotes embryo transfer into the uterus. ZIFT refers to transfer to a fallopian tube, GIFT transfers gametes to a tube, and ICSI is fertilization by injecting a sperm into an oocyte. The site, not a universally mandatory blastomere cutoff, defines IUT.",
+    "Difficulty": "Easy",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "a01f128b2cba0beb7e81b592f9fe68fc957856fe7f4e9ba07a40986642cc81c2",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "ade02299abad76787fd1aee16fb3c4457b2265d8e5747911b1071ab5c6435e60"
+  },
+  {
+    "QuestionID": "q_repro_5",
+    "OriginalQuestionID": "q_repro_5",
+    "ConceptID": "c_population_explosion_measures",
+    "OriginalConceptID": "c_population_explosion_measures",
+    "ChapterID": "chap_repro_health",
+    "QuestionType": "mcq",
+    "Prompt": "A population has 30 births per 1,000 people each year. Its annual death rate falls from 20 to 10 per 1,000 while the birth rate is unchanged and net migration is zero. How does the annual natural growth rate change?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "It falls from 20 to 10 per 1,000",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "It rises from 10 to 20 per 1,000",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "It stays at 30 per 1,000",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "It becomes zero",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Natural increase is births minus deaths. Initially it is 30−20=10 per 1,000; afterward it is 30−10=20 per 1,000, assuming the stated rates and zero net migration. Declining mortality can accelerate growth while births remain high.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "035f31ed25af3ee650b2889ab16c5c8cded3ba9783739ed27d710143af138ca3",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "00f3634688a9e2003eff9cff85e621d6ae1bdf2f79a4d83767db4d54186d846b"
+  },
+  {
+    "QuestionID": "q_srp_apomixis_hybrid_significance",
+    "OriginalQuestionID": "q_srp_apomixis_hybrid_significance",
+    "ConceptID": "c_apomixis_polyembryony",
+    "OriginalConceptID": "c_apomixis_polyembryony",
+    "ChapterID": "chap_sexual_repro_plants",
+    "QuestionType": "mcq",
+    "Prompt": "A plant breeder develops a hybrid whose seeds form clonal embryos through obligate apomixis. Ignoring new mutations, what outcome is expected for the embryo genotype?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "It becomes triploid because every embryo is endosperm",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "It segregates 1:2:1 at every heterozygous locus",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "It retains the maternal hybrid genotype without ordinary sexual segregation",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "It can no longer grow into a photosynthetic plant",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Clonal apomixis produces embryos genetically matching the maternal hybrid without ordinary sexual segregation. This could help maintain hybrid genotypes in seed progeny, but does not guarantee uniform seed viability or agronomic performance.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "094d86ab1b86e9abaea3e98a37461fedfc07d20f36b462d235ca90afe416abd7",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "2f5e0c265f053866241343ff5e86669869a4faa4d1f70b4d72f39ecf6264a33a"
+  },
+  {
+    "QuestionID": "q_srp_aquatic_pollination_trap",
+    "OriginalQuestionID": "q_srp_aquatic_pollination_trap",
+    "ConceptID": "c_pollination_outbreeding",
+    "OriginalConceptID": "c_pollination_outbreeding",
+    "ChapterID": "chap_sexual_repro_plants",
+    "QuestionType": "mcq",
+    "Prompt": "In a pond, a botanist observes bees carrying pollen between emergent water-hyacinth flowers. What type of pollination is demonstrated?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Entomophily",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "Epihydrophily",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Hypohydrophily",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Cleistogamy",
+        "Correct": false
+      }
+    ],
+    "Explanation": "The observed pollen vector is an insect, so the pollination is entomophilous. Merely growing in water does not make a plant hydrophilous; hydrophily specifically requires water to carry the pollen.",
+    "Difficulty": "Easy",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "f58db711cbd3e92ae780ef5dbafe4d4467e1e42a8d061f39981629d5005f011a",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "2318061fb9c7b0f2dbf60295547ffe0d676343dde114b80ef6ab9b22faa5839b"
+  },
+  {
+    "QuestionID": "q_srp_coconut_endosperm_nature",
+    "OriginalQuestionID": "q_srp_coconut_endosperm_nature",
+    "ConceptID": "c_post_fert_embryo_seed",
+    "OriginalConceptID": "c_post_fert_embryo_seed",
+    "ChapterID": "chap_sexual_repro_plants",
+    "QuestionType": "mcq",
+    "Prompt": "In an early developing coconut seed, repeated nuclear division in the endosperm precedes cell-wall formation. What type of development does this illustrate?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Cellular endosperm from the first division",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Formation of perisperm from integuments",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Degeneration of the zygote",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Free-nuclear endosperm development",
+        "Correct": true
+      }
+    ],
+    "Explanation": "In the nuclear type, the primary endosperm nucleus divides repeatedly before walls separate daughter nuclei. Coconut endosperm later cellularizes at the periphery, forming the solid kernel; the liquid phase varies with development.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "52397f6c17f48ca570c3a12b72254caa2a06204e860e566c61befcad33b95dc3",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "9facbb5ece27e811f936c26fe4bbd17beaad3653687dd89f1bb70476f2b9ab8e"
+  },
+  {
+    "QuestionID": "q_srp_pyq_cleistogamy_neet2020",
+    "OriginalQuestionID": "q_srp_pyq_cleistogamy_neet2020",
+    "ConceptID": "c_pollination_outbreeding",
+    "OriginalConceptID": "c_pollination_outbreeding",
+    "ChapterID": "chap_sexual_repro_plants",
+    "QuestionType": "pyq",
+    "Prompt": "A plant produces some flowers that never open. Pollen released within each such flower reaches its own stigma, and seeds are formed without external pollinators. What is the best explanation?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Dichogamy enforces cross-pollination",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Cleistogamy enables assured self-pollination",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Self-incompatibility prevents fertilization",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Hydrophily carries pollen between submerged flowers",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Cleistogamous flowers remain closed, and their anthers and stigma can permit self-pollination. The closed-flower condition avoids dependence on external pollen transport; it is not a mechanism enforcing outcrossing.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "957177d6efe76f3470b619ddbc792fbbf4624f469c81f9de5ab242624b1b52e2",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "1b62f04224af26519a93be5e927b3d4deb2baea64d19d8b821588583eeb915e6"
+  },
+  {
+    "QuestionID": "q_srp_pyq_double_fert_neet2019_replacement_draft_r1",
+    "OriginalQuestionID": "q_srp_pyq_double_fert_neet2019",
+    "ConceptID": "c_pollen_pistil_double_fert",
+    "OriginalConceptID": "c_pollen_pistil_double_fert",
+    "ChapterID": "chap_sexual_repro_plants",
+    "QuestionType": "pyq",
+    "Prompt": "A diploid flowering plant has haploid egg and sperm nuclei. Before fertilization the two haploid polar nuclei have already fused. After normal double fertilization, what are the ploidies of the zygote and primary endosperm nucleus, respectively?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "n and 2n",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "2n and 2n",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "3n and 3n",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "2n and 3n",
+        "Correct": true
+      }
+    ],
+    "Explanation": "One haploid sperm fuses with the haploid egg to form a diploid zygote. The other haploid sperm fuses with the diploid secondary nucleus derived from the two haploid polar nuclei, forming a triploid primary endosperm nucleus.",
+    "Difficulty": "Medium",
+    "DraftKind": "REPLACEMENT_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "f5f3e30db9d8b208faecda15255ec6ce1db75714ea261efaded4d2a59c93232c",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "2d71950fb9f0fcafcd43e1e976ae25eba5a232f800ee84386d7fef272d01e2f3"
+  },
+  {
+    "QuestionID": "q_srp_pyq_perisperm_neet2021",
+    "OriginalQuestionID": "q_srp_pyq_perisperm_neet2021",
+    "ConceptID": "c_post_fert_embryo_seed",
+    "OriginalConceptID": "c_post_fert_embryo_seed",
+    "ChapterID": "chap_sexual_repro_plants",
+    "QuestionType": "pyq",
+    "Prompt": "Microscopy of a mature seed from a diploid plant shows a persistent layer of maternal nucellar cells storing food. What is this tissue?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Triploid endosperm",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Haploid female gametophyte",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Diploid perisperm",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Diploid embryo",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Persistent nucellar tissue in a seed is called perisperm. Because it derives from the maternal diploid sporophyte, it is diploid in this example, unlike the typically triploid endosperm of a normal Polygonum-type embryo sac.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "39c21bd56ccb42c0f6284828252b014625544af38c61519213ad5c9acfbe9a31",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "8b5df035ec206297a0645786b573f3d28751c24fe2fb9e7e5ceb434882530f65"
+  },
+  {
+    "QuestionID": "q_srp_pyq_pollen_shedding_neet2023",
+    "OriginalQuestionID": "q_srp_pyq_pollen_shedding_neet2023",
+    "ConceptID": "c_microsporogenesis_pollen",
+    "OriginalConceptID": "c_microsporogenesis_pollen",
+    "ChapterID": "chap_sexual_repro_plants",
+    "QuestionType": "pyq",
+    "Prompt": "A pollen grain is shed with one large vegetative cell and one smaller generative cell. Which event normally produces the two male gametes?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Meiosis of the vegetative cell",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Mitosis of the generative cell",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Fusion of two vegetative nuclei",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Meiosis of the pollen-tube nucleus",
+        "Correct": false
+      }
+    ],
+    "Explanation": "The two-celled pollen grain contains a vegetative cell and a generative cell. The generative cell divides mitotically to produce the two male gametes; timing varies among angiosperms.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "51f9da82a056bb4fdbc1bbefd355941c88ecdcbdcf3d22efd405be883888b40f",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "f6d0fe01fba8598e0609325c1764af5c419b29179814939c6728a405f096c0a0"
+  },
+  {
+    "QuestionID": "q_srp_sporopollenin_exine",
+    "OriginalQuestionID": "q_srp_sporopollenin_exine",
+    "ConceptID": "c_microsporogenesis_pollen",
+    "OriginalConceptID": "c_microsporogenesis_pollen",
+    "ChapterID": "chap_sexual_repro_plants",
+    "QuestionType": "mcq",
+    "Prompt": "A pollen grain germinates through an aperture where its resistant outer exine is markedly reduced or absent. What is the functional significance of this region?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "It provides a site for pollen-tube emergence",
+        "Correct": true
+      },
+      {
+        "Label": "B",
+        "Text": "It prevents hydration of the pollen grain",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "It is the site of meiotic division of the microspore mother cell",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "It forms the egg cell of the embryo sac",
+        "Correct": false
+      }
+    ],
+    "Explanation": "A germinal aperture is a differentiated region of the pollen wall. Reduced or absent sporopollenin-rich exine allows germination and pollen-tube emergence through the aperture; intine contributes to the emerging tube wall.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "315bb59cef3da4a6484864e2fa2a68e16e2105d28a3d7198e653107ca2835ed4",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "20fa5ad1b6e3324859558ee84c2d7b974ea365186ab8f4143aec407992311751"
+  },
+  {
+    "QuestionID": "q_srp_tapetum_ploidy",
+    "OriginalQuestionID": "q_srp_tapetum_ploidy",
+    "ConceptID": "c_microsporogenesis_pollen",
+    "OriginalConceptID": "c_microsporogenesis_pollen",
+    "ChapterID": "chap_sexual_repro_plants",
+    "QuestionType": "mcq",
+    "Prompt": "Which pairing of anther wall layer and principal function is correct?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Tapetum — mechanical opening through hygroscopic fibrous bands",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Endothecium — production of the embryo sac",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Epidermis — formation of male gametes by meiosis",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Tapetum — nourishment and support of developing microspores",
+        "Correct": true
+      }
+    ],
+    "Explanation": "The tapetum is the innermost wall layer of the microsporangium and supports developing microspores, including providing materials for pollen-wall formation. Endothecial thickenings and the stomium contribute to dehiscence.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "12a63965a5d4b19ebf059b38442b4bbe42329dba1cbd16f0193e085e18102ef9",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "c068ae68941fc201e5d428326737af2353eedc7451a0d665101ac7f6a253ff28"
+  },
+  {
+    "QuestionID": "q_so_conn_1",
+    "OriginalQuestionID": "q_so_conn_1",
+    "ConceptID": "c_connective_tissues_types",
+    "OriginalConceptID": "c_connective_tissues_types",
+    "ChapterID": "chap_struct_org_animals",
+    "QuestionType": "mcq",
+    "Prompt": "A histological section of a typical tendon shows closely packed, parallel collagen bundles with elongated fibroblasts interspersed between them. Which tissue is represented?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Dense irregular connective tissue",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Dense regular connective tissue",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Loose areolar connective tissue",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Fluid connective tissue",
+        "Correct": false
+      }
+    ],
+    "Explanation": "In a typical tendon the collagen bundles are aligned with the predominant direction of tensile load. Fibroblasts lie between the bundles and maintain the extracellular matrix. This organization is dense regular connective tissue.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "eb3c6c721425125ad4caf64d5a37e7583e53234e408f85b7314e3792e0009bd6",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "1f61afc5ca8f506e80099e97f162055feff5b45711779a287aa74288cf44b386"
+  },
+  {
+    "QuestionID": "q_so_frog_1",
+    "OriginalQuestionID": "q_so_frog_1",
+    "ConceptID": "c_frog_earthworm_comparative",
+    "OriginalConceptID": "c_frog_earthworm_comparative",
+    "ChapterID": "chap_struct_org_animals",
+    "QuestionType": "mcq",
+    "Prompt": "In the standard school anatomy model of the male Indian bullfrog (Hoplobatrachus tigerinus, historically Rana tigrina), vasa efferentia enter which organ containing Bidder's canal?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Testis",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Cloaca",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Kidney",
+        "Correct": true
+      },
+      {
+        "Label": "D",
+        "Text": "Sinus venosus",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Vasa efferentia from each testis enter the associated kidney and communicate with Bidder's canal, which leads to the urinogenital duct. Sperm ultimately passes into the cloaca.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "c40c14465d7b6ef9a54b58616dbb0e089ee0b5eb88fced3144172798a7cd9db5",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "74ef7432c577fddae0a4667be1b5020e2a0fd7d268f85ce6085c54ed66f7f648"
+  },
+  {
+    "QuestionID": "q_so_junc_1",
+    "OriginalQuestionID": "q_so_junc_1",
+    "ConceptID": "c_epithelial_tissues_junctions",
+    "OriginalConceptID": "c_epithelial_tissues_junctions",
+    "ChapterID": "chap_struct_org_animals",
+    "QuestionType": "mcq",
+    "Prompt": "Two adjacent epithelial cells transfer ions and selected small solutes directly through channels joining their cytoplasms. Which junction provides this route?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Desmosome",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Tight junction",
+        "Correct": false
+      },
+      {
+        "Label": "C",
+        "Text": "Adherens junction",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Gap junction",
+        "Correct": true
+      }
+    ],
+    "Explanation": "Gap junctions form intercellular channels that permit electrically and chemically coupled cells to exchange ions and selected small molecules. Tight junctions seal the paracellular space; adherens junctions and desmosomes mainly provide mechanical adhesion.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "a4d683aae1d97377835b1f4776c79053e2d187449c64cc131a1aeac843cc17e3",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "60472925d8d0913647c173ed477ea8f38f73b27bb46c66509ae75c357875ee00"
+  },
+  {
+    "QuestionID": "q_so_musc_1",
+    "OriginalQuestionID": "q_so_musc_1",
+    "ConceptID": "c_muscular_neural_tissues",
+    "OriginalConceptID": "c_muscular_neural_tissues",
+    "ChapterID": "chap_struct_org_animals",
+    "QuestionType": "mcq",
+    "Prompt": "A tissue section contains branched striated cells connected end-to-end by intercalated discs with mechanical adhesion and electrical coupling structures. Which tissue is shown?",
+    "Options": [
+      {
+        "Label": "A",
+        "Text": "Smooth muscle",
+        "Correct": false
+      },
+      {
+        "Label": "B",
+        "Text": "Cardiac muscle",
+        "Correct": true
+      },
+      {
+        "Label": "C",
+        "Text": "Skeletal muscle",
+        "Correct": false
+      },
+      {
+        "Label": "D",
+        "Text": "Peripheral nervous tissue",
+        "Correct": false
+      }
+    ],
+    "Explanation": "Cardiac muscle cells are branched and striated, and their intercalated discs combine mechanical junctions with gap junctions. Together these help transmit force and coordinate electrical activity between cells.",
+    "Difficulty": "Medium",
+    "DraftKind": "REVISION_DRAFT",
+    "OriginalRuntimeFingerprintSHA256": "8e0d95bcb630bffd6f35b4622408d794dc729a84f8bd857ebb8d8bd665184c6a",
+    "AttributionStatus": "NOT_A_VERIFIED_PYQ",
+    "RightsClearance": "PENDING_ORIGIN_AND_RIGHTS_REVIEW",
+    "IndependentTeacherApproval": false,
+    "PublicationAuthorized": false,
+    "Activated": false,
+    "CapacityCredit": 0,
+    "ProposedFingerprintSHA256": "fcd1501d40d07419038d70366e287dab64a80b06a234f6893d990d5bd2b41c1b"
+  }
+]

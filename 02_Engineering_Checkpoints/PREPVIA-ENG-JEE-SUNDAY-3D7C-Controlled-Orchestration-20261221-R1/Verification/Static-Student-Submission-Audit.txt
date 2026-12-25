@@ -1,0 +1,6 @@
+ENG-JEE-SUNDAY.3D.4
+59 predecessor delta members unchanged by SHA256 and size.
+Five additive source/test files, 64 cumulative delta members.
+Host cumulative 236/236 PASS (204 prior +32 new). Native 283 expected; 6 new Compose tests require owner native execution.
+Static review: preview is disconnected; controller observes supplied synthetic clock before action, blocks invalid manual submission, makes deadline exclusions explicit, retains stable answer/review evidence, locks uncertain clock. Local immutable finalization only. No real credentials, learner data, production routing, schema change, network, scoring or release.
+No claim of production-authoritative or durable submission. Native compilation, device and full regression pending.

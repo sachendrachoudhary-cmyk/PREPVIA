@@ -1,0 +1,195 @@
+diff --git a/app/src/main/java/com/example/data/local/AssessmentDao.kt b/app/src/main/java/com/example/data/local/AssessmentDao.kt
+index cc4f809..653fa83 100644
+--- a/app/src/main/java/com/example/data/local/AssessmentDao.kt
++++ b/app/src/main/java/com/example/data/local/AssessmentDao.kt
+@@ -21,16 +21,16 @@ interface AssessmentDao {
+     // ==========================================
+     // Assessment Definitions
+     // ==========================================
+-    @Query("SELECT * FROM assessment_definitions WHERE isPublished = 1 ORDER BY createdAt DESC")
++    @Query("SELECT * FROM assessment_definitions WHERE isPublished = 1 AND NOT EXISTS (SELECT 1 FROM sunday_exam_definitions e WHERE e.assessmentDefinitionId = assessment_definitions.id) ORDER BY createdAt DESC")
+     fun getAllPublishedAssessments(): Flow<List<AssessmentDefinitionEntity>>
+ 
+-    @Query("SELECT * FROM assessment_definitions WHERE isPublished = 1 ORDER BY createdAt DESC")
++    @Query("SELECT * FROM assessment_definitions WHERE isPublished = 1 AND NOT EXISTS (SELECT 1 FROM sunday_exam_definitions e WHERE e.assessmentDefinitionId = assessment_definitions.id) ORDER BY createdAt DESC")
+     suspend fun getAllPublishedAssessmentsSync(): List<AssessmentDefinitionEntity>
+ 
+-    @Query("SELECT * FROM assessment_definitions WHERE subjectId = :subjectId AND isPublished = 1 ORDER BY createdAt DESC")
++    @Query("SELECT * FROM assessment_definitions WHERE subjectId = :subjectId AND isPublished = 1 AND NOT EXISTS (SELECT 1 FROM sunday_exam_definitions e WHERE e.assessmentDefinitionId = assessment_definitions.id) ORDER BY createdAt DESC")
+     fun getAssessmentsForSubject(subjectId: String): Flow<List<AssessmentDefinitionEntity>>
+ 
+-    @Query("SELECT * FROM assessment_definitions WHERE chapterId = :chapterId AND isPublished = 1 ORDER BY createdAt DESC")
++    @Query("SELECT * FROM assessment_definitions WHERE chapterId = :chapterId AND isPublished = 1 AND NOT EXISTS (SELECT 1 FROM sunday_exam_definitions e WHERE e.assessmentDefinitionId = assessment_definitions.id) ORDER BY createdAt DESC")
+     fun getAssessmentsForChapter(chapterId: String): Flow<List<AssessmentDefinitionEntity>>
+ 
+     @Query("SELECT * FROM assessment_definitions WHERE id = :assessmentId LIMIT 1")
+@@ -77,10 +77,10 @@ interface AssessmentDao {
+     @Query("SELECT * FROM assessment_sessions WHERE assessmentId = :assessmentId AND studentId = :studentId ORDER BY startedAt DESC LIMIT 1")
+     suspend fun getLatestSessionForAssessment(assessmentId: String, studentId: String = "default_learner"): AssessmentSessionEntity?
+ 
+-    @Query("SELECT * FROM assessment_sessions WHERE studentId = :studentId ORDER BY startedAt DESC")
++    @Query("SELECT * FROM assessment_sessions WHERE studentId = :studentId AND NOT EXISTS (SELECT 1 FROM sunday_exam_definitions e WHERE e.assessmentDefinitionId = assessment_sessions.assessmentId AND e.resultReleaseTime > CAST(strftime('%s', 'now') AS INTEGER) * 1000) ORDER BY startedAt DESC")
+     fun getAllSessionsForStudent(studentId: String = "default_learner"): Flow<List<AssessmentSessionEntity>>
+ 
+-    @Query("SELECT * FROM assessment_sessions WHERE studentId = :studentId ORDER BY startedAt DESC")
++    @Query("SELECT * FROM assessment_sessions WHERE studentId = :studentId AND NOT EXISTS (SELECT 1 FROM sunday_exam_definitions e WHERE e.assessmentDefinitionId = assessment_sessions.assessmentId AND e.resultReleaseTime > CAST(strftime('%s', 'now') AS INTEGER) * 1000) ORDER BY startedAt DESC")
+     suspend fun getAllSessionsForStudentSync(studentId: String = "default_learner"): List<AssessmentSessionEntity>
+ 
+     // ==========================================
+@@ -133,12 +133,12 @@ interface AssessmentDao {
+     @Query("SELECT * FROM assessment_results WHERE sessionId = :sessionId LIMIT 1")
+     suspend fun getResultForSessionSync(sessionId: String): AssessmentResultEntity?
+ 
+-    @Query("SELECT * FROM assessment_results WHERE studentId = :studentId ORDER BY evaluatedAt DESC")
++    @Query("SELECT * FROM assessment_results WHERE studentId = :studentId AND NOT EXISTS (SELECT 1 FROM sunday_exam_definitions e WHERE e.assessmentDefinitionId = assessment_results.assessmentId AND e.resultReleaseTime > CAST(strftime('%s', 'now') AS INTEGER) * 1000) ORDER BY evaluatedAt DESC")
+     fun getAllResultsForStudent(studentId: String = "default_learner"): Flow<List<AssessmentResultEntity>>
+ 
+-    @Query("SELECT * FROM assessment_results WHERE studentId = :studentId ORDER BY evaluatedAt DESC")
++    @Query("SELECT * FROM assessment_results WHERE studentId = :studentId AND NOT EXISTS (SELECT 1 FROM sunday_exam_definitions e WHERE e.assessmentDefinitionId = assessment_results.assessmentId AND e.resultReleaseTime > CAST(strftime('%s', 'now') AS INTEGER) * 1000) ORDER BY evaluatedAt DESC")
+     suspend fun getAllResultsForStudentSync(studentId: String = "default_learner"): List<AssessmentResultEntity>
+ 
+-    @Query("SELECT * FROM assessment_results WHERE studentId = :studentId ORDER BY evaluatedAt DESC LIMIT :limit")
++    @Query("SELECT * FROM assessment_results WHERE studentId = :studentId AND NOT EXISTS (SELECT 1 FROM sunday_exam_definitions e WHERE e.assessmentDefinitionId = assessment_results.assessmentId AND e.resultReleaseTime > CAST(strftime('%s', 'now') AS INTEGER) * 1000) ORDER BY evaluatedAt DESC LIMIT :limit")
+     suspend fun getRecentResults(studentId: String = "default_learner", limit: Int = 10): List<AssessmentResultEntity>
+ }
+diff --git a/app/src/main/java/com/example/data/local/SundayExamDao.kt b/app/src/main/java/com/example/data/local/SundayExamDao.kt
+index d4e38d8..e6b5b49 100644
+--- a/app/src/main/java/com/example/data/local/SundayExamDao.kt
++++ b/app/src/main/java/com/example/data/local/SundayExamDao.kt
+@@ -48,6 +48,9 @@ interface SundayExamDao {
+     // ==========================================
+     // Student Participations
+     // ==========================================
++    @Query("SELECT * FROM sunday_exam_definitions WHERE assessmentDefinitionId = :assessmentId LIMIT 1")
++    suspend fun getExamForAssessment(assessmentId: String): SundayExamDefinitionEntity?
++
+     @Insert(onConflict = OnConflictStrategy.REPLACE)
+     suspend fun insertOrUpdateParticipation(participation: SundayExamParticipationEntity)
+ 
+diff --git a/app/src/main/java/com/example/data/repository/AssessmentEngineService.kt b/app/src/main/java/com/example/data/repository/AssessmentEngineService.kt
+index 535c685..ed8d23e 100644
+--- a/app/src/main/java/com/example/data/repository/AssessmentEngineService.kt
++++ b/app/src/main/java/com/example/data/repository/AssessmentEngineService.kt
+@@ -442,6 +442,9 @@ class AssessmentEngineService(
+         )
+         db.assessmentDao().insertResult(resultEntity)
+ 
++        // Sunday scores must not feed learner-facing derived data before publication.
++        // Deferred replay requires an idempotent publication job (not implemented here).
++        if (db.sundayExamDao().getExamForAssessment(definition.id) == null) {
+         // 5. Integrate with Adaptive Mastery, Mistake Book, and Spaced Repetition
+         val conceptIdsAttempted = mutableSetOf<String>()
+ 
+@@ -512,6 +515,8 @@ class AssessmentEngineService(
+             }
+         }
+ 
++        }
++
+         // 7. Build review items
+         val pyqMappings = db.pyqMappingDao().getAllMappingsSync().associateBy { it.questionId }
+         val questionDisplays = assessmentQuestions.mapIndexed { index, aq ->
+diff --git a/app/src/main/java/com/example/data/repository/SundayExamService.kt b/app/src/main/java/com/example/data/repository/SundayExamService.kt
+index 9763911..916d353 100644
+--- a/app/src/main/java/com/example/data/repository/SundayExamService.kt
++++ b/app/src/main/java/com/example/data/repository/SundayExamService.kt
+@@ -611,7 +611,7 @@ class SundayExamService(
+         }.sortedBy { it.accuracyPct }
+ 
+         // 3. Previous Sunday Comparison
+-        val comparison = getPreviousSundayComparison(studentId, exam.id)
++        val comparison = getPreviousSundayComparison(studentId, exam.id, currentTime)
+ 
+         // 4. Next Best Action Recommendation
+         val nextBestAction = if (attentionConcepts.isNotEmpty()) {
+@@ -645,11 +645,14 @@ class SundayExamService(
+      */
+     suspend fun getPreviousSundayComparison(
+         studentId: String,
+-        currentExamId: String
++        currentExamId: String,
++        currentTime: Long = System.currentTimeMillis()
+     ): SundayExamComparison = withContext(Dispatchers.IO) {
+         val currentExam = db.sundayExamDao().getExamById(currentExamId)
+             ?: return@withContext SundayExamComparison()
+ 
++        if (currentTime < currentExam.resultReleaseTime) return@withContext SundayExamComparison()
++
+         val allParticipations = db.sundayExamDao().getSubmittedParticipationsForStudent(studentId, 10)
+         val currentPart = allParticipations.firstOrNull { it.examId == currentExamId }
+             ?: return@withContext SundayExamComparison()
+@@ -658,7 +661,7 @@ class SundayExamService(
+         val currentExamTime = currentExam.scheduledStartTime
+ 
+         val previousPart = allParticipations
+-            .filter { it.examId != currentExamId }
++            .filter { it.examId != currentExamId && (allExams[it.examId]?.resultReleaseTime ?: Long.MAX_VALUE) <= currentTime }
+             .filter {
+                 val pExamTime = allExams[it.examId]?.scheduledStartTime ?: (it.submittedAt ?: it.createdAt)
+                 pExamTime < currentExamTime
+diff --git a/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt b/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt
+index 296e306..c6a4bfb 100644
+--- a/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt
++++ b/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt
+@@ -1981,6 +1981,9 @@ fun getStudentSundayParticipations(
+         assessmentId: String,
+         studentId: String = "default_learner"
+     ): AssessmentSessionState {
++        require(db.sundayExamDao().getExamForAssessment(assessmentId) == null) {
++            "Open Sunday exams through Weekly Challenge."
++        }
+         return assessmentEngineService.startOrResumeSession(assessmentId, studentId)
+     }
+ 
+@@ -2035,6 +2038,9 @@ fun getStudentSundayParticipations(
+     }
+ 
+     suspend fun getAssessmentResult(sessionId: String): AssessmentResultEntity? {
++        val session = db.assessmentDao().getSessionById(sessionId) ?: return null
++        val exam = db.sundayExamDao().getExamForAssessment(session.assessmentId)
++        if (exam != null && System.currentTimeMillis() < exam.resultReleaseTime) return null
+         return db.assessmentDao().getResultForSessionSync(sessionId)
+     }
+ 
+diff --git a/app/src/main/java/com/example/data/repository/UnifiedLearningPriorityService.kt b/app/src/main/java/com/example/data/repository/UnifiedLearningPriorityService.kt
+index a9ff82c..6afa70b 100644
+--- a/app/src/main/java/com/example/data/repository/UnifiedLearningPriorityService.kt
++++ b/app/src/main/java/com/example/data/repository/UnifiedLearningPriorityService.kt
+@@ -1648,6 +1648,10 @@ class UnifiedLearningPriorityService(
+         sessionId: String
+     ): MixedAssessmentResultBreakdown = withContext(Dispatchers.IO) {
+         val session = db.assessmentDao().getSessionById(sessionId)
++        val sundayExam = session?.let { db.sundayExamDao().getExamForAssessment(it.assessmentId) }
++        require(sundayExam == null || System.currentTimeMillis() >= sundayExam.resultReleaseTime) {
++            "Sunday results are not available yet."
++        }
+         val attempts = db.assessmentDao().getAttemptsForSessionSync(sessionId)
+         val allQuestions = db.questionDao().getAllQuestionsSync().associateBy { it.id }
+         val allConcepts = db.conceptDao().getAllConceptsSync().associateBy { it.id }
+@@ -1731,6 +1735,10 @@ class UnifiedLearningPriorityService(
+         sessionId: String
+     ): UnifiedNeet720AssessmentBreakdown = withContext(Dispatchers.IO) {
+         val session = db.assessmentDao().getSessionById(sessionId)
++        val sundayExam = session?.let { db.sundayExamDao().getExamForAssessment(it.assessmentId) }
++        require(sundayExam == null || System.currentTimeMillis() >= sundayExam.resultReleaseTime) {
++            "Sunday results are not available yet."
++        }
+         val attempts = db.assessmentDao().getAttemptsForSessionSync(sessionId)
+         val allQuestions = db.questionDao().getAllQuestionsSync().associateBy { it.id }
+         val allConcepts = db.conceptDao().getAllConceptsSync().associateBy { it.id }
+diff --git a/app/src/main/java/com/example/ui/viewmodel/TeachingEngineViewModel.kt b/app/src/main/java/com/example/ui/viewmodel/TeachingEngineViewModel.kt
+index ccf1e00..6e1b972 100644
+--- a/app/src/main/java/com/example/ui/viewmodel/TeachingEngineViewModel.kt
++++ b/app/src/main/java/com/example/ui/viewmodel/TeachingEngineViewModel.kt
+@@ -2827,7 +2827,11 @@ class TeachingEngineViewModel(application: Application) : AndroidViewModel(appli
+     fun loadMixedAssessmentBreakdown(sessionId: String) {
+         viewModelScope.launch {
+             try {
++                val learnerId = authenticatedLearnerId() ?: return@launch
++                val session = db.assessmentDao().getSessionById(sessionId) ?: return@launch
++                if (session.studentId != learnerId) return@launch
+                 val breakdown = repository.unifiedLearningPriorityService.generateAssessmentBreakdown(sessionId)
++                if (authenticatedLearnerId() != learnerId) return@launch
+                 _uiState.value = _uiState.value.copy(
+                     selectedMixedBreakdownSessionId = sessionId,
+                     activeMixedBreakdown = breakdown

@@ -1,0 +1,205 @@
+& {
+$ErrorActionPreference = 'Stop'
+$Kit = (Get-Location).Path
+$Root = 'D:\PREPVIA\02_Engineering_Checkpoints'
+$Project = Join-Path $env:USERPROFILE 'Downloads\PREPVIA-Sunday-Dev-20261208-175609'
+$Baseline = Join-Path $Root 'ENG-RESUME-1R-20261219-220354-206a5436\Candidate'
+$FixtureRoot = Join-Path $env:USERPROFILE 'Downloads\PREPVIA-Launch-Backups\ACE-Core10J-20261214-185524'
+$jbr = 'C:\Program Files\Android\Android Studio\jbr'
+$sdk = Join-Path $env:LOCALAPPDATA 'Android\Sdk'
+$cache = Join-Path $env:LOCALAPPDATA 'PREPVIA-C8-Restore-8d464dc4d86f\gradle-home'
+function Hash([string]$p) { (Get-FileHash -LiteralPath $p -Algorithm SHA256).Hash }
+function Rel([string]$p) {
+    if ($p -notmatch '^[A-Za-z0-9._/-]+$' -or $p -match '(^|/)\.\.(/|$)' -or $p.StartsWith('/')) { throw 'Unsafe manifest path' }
+    $p.Replace('/','\')
+}
+foreach ($p in @($Root,$Project,$Baseline,$FixtureRoot,$jbr,$sdk,$cache)) {
+    if (!(Test-Path -LiteralPath $p -PathType Container)) { throw "Required directory missing: $p" }
+}
+foreach ($r in Import-Csv -LiteralPath (Join-Path $Kit 'Artifact-Inventory-SHA256.csv')) {
+    if ((Hash (Join-Path $Kit (Rel $r.Path))) -ne $r.SHA256) { throw "Kit hash mismatch: $($r.Path)" }
+}
+
+$src=@(Import-Csv -LiteralPath (Join-Path $Kit 'Source-Preimage.csv'))
+$extras=@(Import-Csv -LiteralPath (Join-Path $Kit 'Probe-Manifest.csv'))
+$fixtures=@(Import-Csv -LiteralPath (Join-Path $Kit 'Fixture-Candidates.csv'))
+$prior=@(Import-Csv -LiteralPath (Join-Path $Kit 'Original-Full-Run.csv'))
+$projected=@(Import-Csv -LiteralPath (Join-Path $Kit 'Projected-Test-IDs.csv'))
+if ($src.Count -ne 398 -or $extras.Count -ne 5 -or $fixtures.Count -ne 5 -or $prior.Count -ne 1084 -or $projected.Count -ne 1108 -or @($projected|Where-Object Outcome -eq FAIL).Count -ne 2 -or @($prior|Where-Object Outcome -eq FAIL).Count -ne 45) {throw 'Manifest count mismatch'}
+foreach ($r in $src) {
+    if ((Hash (Join-Path $Project (Rel $r.Path))) -ne $r.SHA256 -or (Hash (Join-Path $Baseline (Rel $r.Path))) -ne $r.CloneSHA256) {throw "Source preimage mismatch: $($r.Path)"}
+}
+foreach ($r in $extras) {
+    if ((Hash (Join-Path $Baseline (Rel $r.Path))) -ne $r.SHA256) {throw "Probe mismatch: $($r.Path)"}
+}
+$patch=@(Import-Csv -LiteralPath (Join-Path $Kit 'Patch-Manifest.csv'))
+if($patch.Count -ne 9 -or @($patch|Where-Object Kind -eq TEST).Count -ne 1 -or @($patch|Where-Object Kind -eq RUNTIME).Count -ne 8){throw 'Unexpected patch manifest'}
+$redReceipt=Get-Content -LiteralPath (Join-Path $Kit 'Accepted-1R-Red-Receipt.json') -Raw | ConvertFrom-Json
+if ($redReceipt.Checkpoint -ne 'ENG-RESUME-PREFLIGHT.1R' -or $redReceipt.RuntimeCandidateApplied -ne $false -or $null -ne $redReceipt.Retest -or $redReceipt.Red.GradleExit -ne 1 -or $redReceipt.Red.Total -ne 2 -or $redReceipt.Red.Failed -ne 2 -or $redReceipt.Red.Skipped -ne 0 -or @($redReceipt.OriginalChanged).Count -ne 0 -or @($redReceipt.BaselineCloneChanged).Count -ne 0 -or @($redReceipt.CandidateUnexpectedChanges).Count -ne 0) {throw 'Prior red evidence not accepted'}
+$redTypes=@{'test13b_availabilityMessageDoesNotCertifySourceOrScope'='java.lang.AssertionError';'test13c_searchMappingDoesNotClaimIndependentVerification'='org.junit.ComparisonFailure'}
+$redLines=@{'test13b_availabilityMessageDoesNotCertifySourceOrScope'=542;'test13c_searchMappingDoesNotClaimIndependentVerification'=567}
+$redSeen=@{}
+foreach($c in $redReceipt.Red.Cases) {
+    if ($c.Class -ne 'com.example.Phase3GBiologyReadinessAuditTest' -or !$redTypes.ContainsKey($c.Test) -or $redSeen.ContainsKey($c.Test) -or $c.Outcome -ne 'FAIL' -or $c.ExceptionType -ne $redTypes[$c.Test] -or !$c.ProjectFrames.Contains("Phase3GBiologyReadinessAuditTest.kt:$($redLines[$c.Test]))")) {throw 'Prior red test/exception/line mismatch'}
+    $redSeen[$c.Test]=$true
+}
+if($redSeen.Count -ne 2 -or @($redReceipt.CandidatePatch).Count -ne 9){throw 'Prior red identity mismatch'}
+$patchSeen=@{}
+foreach($r in $patch) {
+    if($r.Path -notin @('app/src/test/java/com/example/Phase3GBiologyReadinessAuditTest.kt','app/src/main/java/com/example/data/repository/SundayExamService.kt','app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt','app/src/main/java/com/example/ui/components/AssessmentComponents.kt','app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt','app/src/main/java/com/example/ui/components/StudentProgressIntelligenceScreen.kt','app/src/main/java/com/example/ui/components/UnifiedNeet540DashboardView.kt','app/src/main/java/com/example/ui/screens/AITeacherSessionScreen.kt','app/src/main/java/com/example/ui/screens/LearnerPortalScreen.kt') -or $patchSeen.ContainsKey($r.Path)) {throw 'Unexpected patch path'}
+    $patchSeen[$r.Path]=$true
+    $p=@($redReceipt.CandidatePatch|Where-Object Path -eq $r.Path)
+    $m=@($src|Where-Object Path -eq $r.Path)
+    if($p.Count -ne 1 -or $m.Count -ne 1 -or $p[0].Before -ne $r.Before -or $p[0].After -ne $r.After -or $p[0].Kind -ne $r.Kind -or (Hash (Join-Path (Join-Path $Kit 'patch') (Rel $r.Path))) -ne $r.After) {throw 'Prior patch integrity mismatch'}
+    $expected=if($r.Kind -eq 'TEST'){$r.After}else{$r.Before}
+    if($m[0].CloneSHA256 -ne $expected) {throw 'Test-only candidate preimage mismatch'}
+}
+$redEvidenceAccepted=$true
+function FixtureMatches($root,$r) {
+    $p=Join-Path $root $r.Name
+    (Test-Path -LiteralPath $p -PathType Leaf) -and ((Get-Item -LiteralPath $p).Length -eq [long]$r.Bytes) -and ((Hash $p) -eq $r.SHA256) -and !(Test-Path -LiteralPath ($p+'-wal')) -and !(Test-Path -LiteralPath ($p+'-shm'))
+}
+foreach ($r in $fixtures) {
+    if ($r.Version -notin @('10','11','12','13','14') -or $r.Name -ne "Synthetic-V$($r.Version).db" -or !(FixtureMatches $FixtureRoot $r)) {throw 'Previously confirmed synthetic fixture mismatch'}
+}
+$stamp=(Get-Date -Format 'yyyyMMdd-HHmmss')+'-'+([guid]::NewGuid().ToString('N').Substring(0,8))
+$work=Join-Path $Root "ENG-RESUME-1R1-$stamp"
+$Clone=Join-Path $work 'Candidate'
+$fixtureCopy=Join-Path $work 'Synthetic-Fixture-Copies'
+New-Item -ItemType Directory -Path $Clone,$fixtureCopy | Out-Null
+foreach ($r in $src) {
+    $dest=Join-Path $Clone (Rel $r.Path)
+    New-Item -ItemType Directory -Path (Split-Path -Parent $dest) -Force | Out-Null
+    Copy-Item -LiteralPath (Join-Path $Baseline (Rel $r.Path)) -Destination $dest
+    if ((Hash $dest) -ne $r.CloneSHA256) {throw 'Isolated copy mismatch'}
+}
+foreach ($r in $extras) {
+    $dest=Join-Path $Clone (Rel $r.Path)
+    Copy-Item -LiteralPath (Join-Path $Baseline (Rel $r.Path)) -Destination $dest
+    if ((Hash $dest) -ne $r.SHA256) {throw 'Isolated probe copy mismatch'}
+}
+$template=Join-Path $Baseline '.env.example'
+$templateHash=$null
+if (Test-Path -LiteralPath $template -PathType Leaf) {
+    $templateHash=Hash $template
+    Copy-Item -LiteralPath $template -Destination (Join-Path $Clone '.env.example')
+    if ((Hash (Join-Path $Clone '.env.example')) -ne $templateHash) {throw 'Template copy mismatch'}
+}
+foreach($r in $fixtures) {
+    Copy-Item -LiteralPath (Join-Path $FixtureRoot $r.Name) -Destination (Join-Path $fixtureCopy $r.Name)
+    if (!(FixtureMatches $FixtureRoot $r) -or !(FixtureMatches $fixtureCopy $r)) {throw 'Fixture copy mismatch'}
+}
+# Prior red evidence accepted; apply only eight unchanged runtime files to the new clone.
+foreach($r in ($patch|Where-Object Kind -eq RUNTIME)) {
+    $target=Join-Path $Clone (Rel $r.Path)
+    if((Hash $target) -ne $r.Before){throw 'Runtime preimage mismatch'}
+    Copy-Item -LiteralPath (Join-Path (Join-Path $Kit 'patch') (Rel $r.Path)) -Destination $target -Force
+    if((Hash $target) -ne $r.After){throw 'Runtime postimage mismatch'}
+}
+$applied=$true
+$names = @('JAVA_HOME','ANDROID_HOME','ANDROID_SDK_ROOT','GRADLE_USER_HOME','KEYSTORE_PATH','STORE_PASSWORD','KEY_ALIAS','KEY_PASSWORD','ACE_V10_FIXTURE','ACE_V11_FIXTURE','ACE_V12_FIXTURE','ACE_V13_FIXTURE','ACE_V14_FIXTURE')
+$old = @{}; foreach ($n in $names) { $old[$n] = [Environment]::GetEnvironmentVariable($n,'Process') }
+$env:JAVA_HOME=$jbr; $env:ANDROID_HOME=$sdk; $env:ANDROID_SDK_ROOT=$sdk; $env:GRADLE_USER_HOME=$cache
+foreach ($n in ($names | Select-Object -Skip 4)) { [Environment]::SetEnvironmentVariable($n,$null,'Process') }
+foreach($r in $fixtures) {
+    [Environment]::SetEnvironmentVariable("ACE_V$($r.Version)_FIXTURE",(Join-Path $fixtureCopy $r.Name),'Process')
+}
+function Run-Tests([string]$label,[string[]]$filters) {
+    $argsList = @(':app:testDebugUnitTest','--offline','--rerun-tasks','--console=plain','--no-configuration-cache','--no-daemon')
+    foreach($t in $filters) { $argsList += @('--tests',$t) }
+    $started = [DateTime]::UtcNow
+    $ErrorActionPreference = 'Continue'
+    & .\gradlew.bat @argsList 2>&1 | Tee-Object -FilePath (Join-Path $work "$label-Local-Only.log") | Out-Host
+    $exitCode = $LASTEXITCODE
+    $ErrorActionPreference = 'Stop'
+    $cases = @()
+    $testDir = Join-Path $Clone 'app\build\test-results\testDebugUnitTest'
+    if (Test-Path -LiteralPath $testDir) {
+        foreach ($f in Get-ChildItem -LiteralPath $testDir -Filter 'TEST-*.xml' -File | Where-Object {$_.LastWriteTimeUtc -ge $started}) {
+            [xml]$x = Get-Content -LiteralPath $f.FullName -Raw
+            foreach ($tc in $x.SelectNodes('//testcase')) {
+                $bad = $tc.SelectSingleNode('failure')
+                if (!$bad) { $bad = $tc.SelectSingleNode('error') }
+                $state = if ($bad) {'FAIL'} elseif ($tc.SelectSingleNode('skipped')) {'SKIP'} else {'PASS'}
+                # Avoid copying arbitrary failure messages or database contents out of the local log.
+                $frames = if ($bad) { @(([string]$bad.InnerText -split '\r?\n') | Where-Object {$_ -match '^\s*at com\.example\.'} | Select-Object -First 4) -join ' | ' } else {''}
+                $cases += [pscustomobject]@{Class=[string]$tc.classname;Test=[string]$tc.name;Outcome=$state;ExceptionType=if($bad){[string]$bad.GetAttribute('type')}else{''};ProjectFrames=$frames}
+            }
+        }
+    }
+    [pscustomobject]@{GradleExit=$exitCode;Total=$cases.Count;Passed=@($cases|Where-Object Outcome -eq 'PASS').Count;Failed=@($cases|Where-Object Outcome -eq 'FAIL').Count;Cases=$cases;Skipped=@($cases|Where-Object Outcome -eq 'SKIP').Count}
+}
+
+
+$gate=$null;$full=$null;$gateAccepted=$false
+Push-Location $Clone
+try {
+    $gate=Run-Tests 'FixtureSafety' @('com.example.PrepviaHistoricalFixtureSafetyTest.historicalFixturesHaveSyntheticMarkersAndNoUnexpectedLearnerIdentifiers')
+    $gateAccepted=($gate.GradleExit -eq 0 -and $gate.Total -eq 1 -and $gate.Passed -eq 1 -and $gate.Cases[0].Class -eq 'com.example.PrepviaHistoricalFixtureSafetyTest' -and $gate.Cases[0].Test -eq 'historicalFixturesHaveSyntheticMarkersAndNoUnexpectedLearnerIdentifiers')
+    if ($gateAccepted) {
+        foreach($r in $fixtures) {if (!(FixtureMatches $FixtureRoot $r) -or !(FixtureMatches $fixtureCopy $r)) {throw 'Fixture changed during safety gate'}}
+        # No test filter: execute full candidate unit-test task.
+        $full=Run-Tests 'FullRegression' @()
+    } else {Write-Host 'Synthetic safety gate not accepted. Full suite not executed.' -ForegroundColor Yellow}
+} finally {
+    Pop-Location
+    foreach($n in $names) {[Environment]::SetEnvironmentVariable($n,$old[$n],'Process')}
+}
+$originalChanged=@();$baselineChanged=@();$candidateChanged=@();$fixtureChanged=@()
+foreach($r in $src) {
+    if ((Hash (Join-Path $Project (Rel $r.Path))) -ne $r.SHA256) {$originalChanged += $r.Path}
+    if ((Hash (Join-Path $Baseline (Rel $r.Path))) -ne $r.CloneSHA256) {$baselineChanged += $r.Path}
+    $p=@($patch|Where-Object Path -eq $r.Path)
+    $expected=if($p.Count -eq 1){$p[0].After}else{$r.CloneSHA256}
+    if ((Hash (Join-Path $Clone (Rel $r.Path))) -ne $expected) {$candidateChanged += $r.Path}
+}
+foreach($r in $extras) {
+    if ((Hash (Join-Path $Baseline (Rel $r.Path))) -ne $r.SHA256) {$baselineChanged += $r.Path}
+    if ((Hash (Join-Path $Clone (Rel $r.Path))) -ne $r.SHA256) {$candidateChanged += $r.Path}
+}
+if ($templateHash) {
+    if ((Hash $template) -ne $templateHash) {$baselineChanged += '.env.example'}
+    if ((Hash (Join-Path $Clone '.env.example')) -ne $templateHash) {$candidateChanged += '.env.example'}
+}
+foreach($r in $fixtures) {
+    if (!(FixtureMatches $FixtureRoot $r)) {$fixtureChanged += "ORIGINAL:$($r.Name)"}
+    if (!(FixtureMatches $fixtureCopy $r)) {$fixtureChanged += "COPY:$($r.Name)"}
+}
+$comparison=$null;$projectionComparison=$null
+if ($full -and $full.Total -gt 0) {
+    $prev=@{}; $curr=@{}; $duplicates=@()
+    foreach($r in $prior) {$prev[$r.Class+'|'+$r.Test]=$r.Outcome}
+    foreach($r in $full.Cases) {
+        $id=$r.Class+'|'+$r.Test
+        if ($curr.ContainsKey($id)) {$duplicates += $id}
+        $curr[$id]=$r.Outcome
+    }
+    $repaired=@();$stillFailed=@();$newlyFailed=@();$missing=@();$newIds=@();$skippedPrior=@()
+    foreach($id in $prev.Keys) {
+        if (!$curr.ContainsKey($id)) {$missing += [pscustomobject]@{ID=$id;Previous=$prev[$id]};continue}
+        if ($curr[$id] -eq 'SKIP') {$skippedPrior += $id}
+        if ($prev[$id] -eq 'FAIL' -and $curr[$id] -eq 'PASS') {$repaired += $id}
+        if ($prev[$id] -eq 'FAIL' -and $curr[$id] -eq 'FAIL') {$stillFailed += $id}
+        if ($prev[$id] -eq 'PASS' -and $curr[$id] -eq 'FAIL') {$newlyFailed += $id}
+    }
+    foreach($id in $curr.Keys) {if (!$prev.ContainsKey($id)) {$newIds += [pscustomobject]@{ID=$id;Outcome=$curr[$id]}}}
+    $comparison=[ordered]@{BaselineCount=$prev.Count;CurrentDistinctCount=$curr.Count;RepairedOriginal=$repaired;StillFailedOriginal=$stillFailed;NewlyFailedPreviouslyPassed=$newlyFailed;MissingOriginal=$missing;PreviouslyPresentNowSkipped=$skippedPrior;NewTestIDs=$newIds;DuplicateCurrentIDs=$duplicates}
+    $forecast=@{};$forecastDuplicates=@()
+    foreach($r in $projected) {
+        $id=$r.Class+'|'+$r.Test
+        if ($forecast.ContainsKey($id)) {$forecastDuplicates += $id}
+        $forecast[$id]=$r.Outcome
+    }
+    $notObserved=@();$outcomeDiff=@();$unexpectedIDs=@()
+    foreach($id in $forecast.Keys) {
+        if (!$curr.ContainsKey($id)) {$notObserved += $id;continue}
+        if ($curr[$id] -ne $forecast[$id]) {$outcomeDiff += [pscustomobject]@{ID=$id;Projected=$forecast[$id];Actual=$curr[$id]}}
+    }
+    foreach($id in $curr.Keys) {if (!$forecast.ContainsKey($id)) {$unexpectedIDs += [pscustomobject]@{ID=$id;Outcome=$curr[$id]}}}
+    $projectionComparison=[ordered]@{ProjectedCount=$forecast.Count;ActualDistinctCount=$curr.Count;MissingProjectedIDs=$notObserved;ChangedOutcomes=$outcomeDiff;UnexpectedIDs=$unexpectedIDs;DuplicateProjectedIDs=$forecastDuplicates;DuplicateActualIDs=$duplicates;ExactMatch=($notObserved.Count -eq 0 -and $outcomeDiff.Count -eq 0 -and $unexpectedIDs.Count -eq 0 -and $forecastDuplicates.Count -eq 0 -and $duplicates.Count -eq 0)}
+}
+$receipt=Join-Path $work "PREPVIA-ENG-1R1-FullRegression-$stamp.json"
+[ordered]@{Checkpoint='ENG-RESUME-PREFLIGHT.1R1';RedEvidenceAccepted=$redEvidenceAccepted;RuntimeCandidateApplied=$applied;CandidatePatch=$patch;FixtureSafetyGateAccepted=$gateAccepted;FixtureSafety=$gate;Full=$full;Comparison=$comparison;ProjectionComparison=$projectionComparison;OriginalChanged=$originalChanged;BaselineCloneChanged=$baselineChanged;CandidateUnexpectedChanges=$candidateChanged;FixtureChanged=$fixtureChanged;Notes='Exact prior 1R red evidence accepted including JUnit ComparisonFailure; eight previously prepared runtime files applied in fresh clone. Unfiltered debug unit-test task in isolated clone only. Prior accepted fixture hashes + safety check, original historical manifest unavailable. No raw logs, database, signing, APK, academic activation or publication.'} | ConvertTo-Json -Depth 10 | Set-Content -LiteralPath $receipt -Encoding UTF8
+[pscustomobject]@{FixtureSafety=$gateAccepted;Total=if($full){$full.Total}else{0};Passed=if($full){$full.Passed}else{0};Failed=if($full){$full.Failed}else{0};Skipped=if($full){$full.Skipped}else{0};OriginalChanged=$originalChanged.Count;BaselineChanged=$baselineChanged.Count;CandidateChanged=$candidateChanged.Count;FixtureChanged=$fixtureChanged.Count;Receipt=$receipt}|Format-List
+Write-Host 'Review and upload only receipt JSON. Retain logs, fixtures and clone locally.' -ForegroundColor Green
+}

@@ -1,0 +1,27 @@
+{
+  "SyntheticFixturesPassed": 21,
+  "Results": {
+    "empty intake held with no decisions": "PASS",
+    "complete synthetic intake remains held": "PASS",
+    "changed fingerprint": "PASS",
+    "duplicated identity": "PASS",
+    "changed reviewer": "PASS",
+    "wrong role assignment": "PASS",
+    "attachment hash mismatch": "PASS",
+    "path traversal": "PASS",
+    "missing attachment": "PASS",
+    "self approval field": "PASS",
+    "claimed PYQ from pilot": "PASS",
+    "unresolved origin approval": "PASS",
+    "lost blind recording": "PASS",
+    "unblinded attestation": "PASS",
+    "academic decision predates blind": "PASS",
+    "wrong blind hash": "PASS",
+    "wrong assessment": "PASS",
+    "academic reviewer not independent": "PASS",
+    "same reviewer origin and academic": "PASS",
+    "reused signed decision": "PASS",
+    "missing reasoning": "PASS"
+  },
+  "ActualApprovalsGranted": 0
+}

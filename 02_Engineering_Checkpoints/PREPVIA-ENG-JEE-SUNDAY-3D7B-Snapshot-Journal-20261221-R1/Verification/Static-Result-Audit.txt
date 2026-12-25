@@ -1,0 +1,6 @@
+PASS old migration bodies through 15->16 byte-identical after version constant normalization.
+PASS candidate Room 17 registers new MIGRATION_16_17, two entities and DAO.
+PASS no new runtime app caller, no legacy assessment DAO writes, no @Update/@Delete/raw SQL in result store.
+PASS 26 prior deltas unchanged; 12 explicitly revised; six new files.
+PASS accepted handover 8/8 inventory.
+Native Kotlin/Room compilation and actual result UI not verified.

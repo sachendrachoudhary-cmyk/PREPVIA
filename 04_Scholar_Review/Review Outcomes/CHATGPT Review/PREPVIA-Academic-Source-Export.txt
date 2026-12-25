@@ -1,0 +1,90 @@
+PREPVIA | PRIVATE ACADEMIC SOURCE SNAPSHOT
+18 December 2026
+
+PURPOSE
+Capture the current Windows project's academic material for conversion into
+subject-wise NEET/JEE expert review HTML files. This is NOT a scholar-facing
+package. Upload the resulting ZIP here privately, not to reviewers.
+No production file is edited. No phone, APK install, database copy, password,
+signing key, Firebase configuration, student data, or credentials are requested.
+The export captures authored source, not a live database snapshot. A later
+comparison against the actual installed build will be necessary if they differ.
+
+INSTRUCTIONS
+1. Open normal PowerShell (not Administrator).
+2. Copy only the PowerShell block between BEGIN and END and paste it into
+   PowerShell. It requires no execution-policy change.
+3. If the current project is in a different folder, edit only $Project.
+4. Upload the resulting ZIP to this PREPVIA chat.
+
+--- BEGIN POWERSHELL ---
+$ErrorActionPreference = 'Stop'
+$Project = Join-Path $env:USERPROFILE 'Downloads\PREPVIA-Sunday-Dev-20261208-175609'
+$Main = Join-Path $Project 'app\src\main'
+$Java = Join-Path $Main 'java\com\example'
+$Seed = Join-Path $Java 'data\seed'
+if (!(Test-Path -LiteralPath $Seed -PathType Container)) {
+    throw "Academic seed directory not found. Set Project to the CURRENT PREPVIA Android project root."
+}
+$Stamp = Get-Date -Format 'yyyyMMdd-HHmmss'
+$Base = Join-Path $env:USERPROFILE 'Downloads'
+$Name = "PREPVIA-Academic-Source-Snapshot-$Stamp-$([guid]::NewGuid().ToString('N').Substring(0,8))"
+$Stage = Join-Path $Base $Name
+$Zip = "$Stage.zip"
+New-Item -ItemType Directory -Path $Stage | Out-Null
+$Dirs = @('java\com\example\data\seed','java\com\example\data\model','java\com\example\data\local','res\drawable-nodpi')
+$Items = @(
+    'java\com\example\data\repository\TeachingEngineRepository.kt',
+    'java\com\example\data\repository\AssessmentEngineService.kt',
+    'java\com\example\data\repository\AssessmentQuestionSelectionService.kt',
+    'java\com\example\ui\components\PhysicsLessonVisual.kt',
+    'java\com\example\ui\components\VisualSpecDiagramViewer.kt',
+    'java\com\example\ui\components\AcademicPilot.kt',
+    'java\com\example\ui\components\AcademicPilotEquations.kt',
+    'java\com\example\ui\components\AcademicText.kt',
+    'java\com\example\ui\screens\LearnerPortalScreen.kt'
+)
+$Files = @(
+    foreach ($Dir in $Dirs) {
+        $P = Join-Path $Main $Dir
+        if (Test-Path -LiteralPath $P -PathType Container) {
+            Get-ChildItem -LiteralPath $P -File -Recurse | Where-Object {
+                $_.Extension -in '.kt','.java','.png','.webp','.jpg','.jpeg','.xml'
+            }
+        }
+    }
+    foreach ($Item in $Items) {
+        $P = Join-Path $Main $Item
+        if (Test-Path -LiteralPath $P -PathType Leaf) { Get-Item -LiteralPath $P }
+    }
+) | Sort-Object FullName -Unique
+if (@($Files).Count -eq 0) { throw 'No academic source files found.' }
+$Manifest = @(
+    foreach ($F in $Files) {
+        $Rel = $F.FullName.Substring($Main.Length).TrimStart('\')
+        $Dest = Join-Path $Stage $Rel
+        New-Item -ItemType Directory -Path (Split-Path $Dest) -Force | Out-Null
+        $Before = (Get-FileHash -LiteralPath $F.FullName -Algorithm SHA256).Hash
+        Copy-Item -LiteralPath $F.FullName -Destination $Dest
+        $Copied = (Get-FileHash -LiteralPath $Dest -Algorithm SHA256).Hash
+        $After = (Get-FileHash -LiteralPath $F.FullName -Algorithm SHA256).Hash
+        if ($Before -ne $Copied -or $Before -ne $After) { throw "Source changed or copy mismatch: $Rel" }
+        [pscustomobject]@{Path=$Rel.Replace('\','/'); Bytes=$F.Length; SHA256=$Copied}
+    }
+)
+$Manifest | Export-Csv -LiteralPath (Join-Path $Stage 'Academic-Inventory-SHA256.csv') -NoTypeInformation -Encoding UTF8
+Compress-Archive -Path (Join-Path $Stage '*') -DestinationPath $Zip -CompressionLevel Optimal
+Write-Host "Verified source copies: $($Manifest.Count)" -ForegroundColor Green
+Write-Host "ZIP: $Zip" -ForegroundColor Cyan
+Get-FileHash -LiteralPath $Zip -Algorithm SHA256
+Write-Host "Upload the ZIP to this chat ONLY. Do not distribute the source ZIP to scholars."
+--- END POWERSHELL ---
+
+LIMITATIONS
+This intentionally scoped collector captures the academic seed directory,
+selected repository and presentation code, database schema sources and
+drawable-nodpi images from the current project. It does not guarantee every
+runtime-generated lesson, dynamically imported question or image resource in
+other folders is captured. An exact review corpus will be reconciled against
+the latest accepted inventory and additional academic-only files requested
+if the source reveals missing material. Nothing is marked approved.

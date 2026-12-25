@@ -1,0 +1,256 @@
+﻿SourceLocation,FileName,ExpectedBytes,InventoryDate,Action,DestinationFolder,Reason
+Desktop,PREPVIA - UI_UX DESIGN.pdf,319825,06-10-2026,MOVE,06_Project_Documentation\Design_And_Media\Desktop,UI and media evidence; separate Desktop/Downloads copies
+Desktop,Prepvia_AI-Teacher.jpeg,36262,27-11-2026,MOVE,06_Project_Documentation\Design_And_Media\Desktop,UI and media evidence; separate Desktop/Downloads copies
+Desktop,PREPVIA_Assessment_Complete_Methods.txt,9501,23-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Desktop,PREPVIA_Assessment_Models_Audit.txt,25119,23-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Desktop,PREPVIA_Assessment_Repair_Path_Audit.txt,82527,23-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Desktop,PREPVIA_Assessment_Source_Audit.zip,34447,23-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Desktop,PREPVIA_DB_Audit_Copy.zip,1350692,23-11-2026,MOVE,04_Database_Recovery\Diagnostics,"Database diagnostic archive, not a confirmed full DB backup"
+Desktop,PREPVIA_DB_Diagnostic.zip,1275243,25-10-2026,MOVE,04_Database_Recovery\Diagnostics,"Database diagnostic archive, not a confirmed full DB backup"
+Desktop,Prepvia_Home.jpeg,67397,27-11-2026,MOVE,06_Project_Documentation\Design_And_Media\Desktop,UI and media evidence; separate Desktop/Downloads copies
+Desktop,Prepvia_Learn.jpeg,65765,27-11-2026,MOVE,06_Project_Documentation\Design_And_Media\Desktop,UI and media evidence; separate Desktop/Downloads copies
+Desktop,Prepvia_Login.jpeg,37909,27-11-2026,MOVE,06_Project_Documentation\Design_And_Media\Desktop,UI and media evidence; separate Desktop/Downloads copies
+Desktop,PREPVIA_Physics_Source_Audit.zip,1699691,23-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Desktop,Prepvia_Practice.jpeg,71330,27-11-2026,MOVE,06_Project_Documentation\Design_And_Media\Desktop,UI and media evidence; separate Desktop/Downloads copies
+Desktop,Prepvia_Progress.jpeg,76334,27-11-2026,MOVE,06_Project_Documentation\Design_And_Media\Desktop,UI and media evidence; separate Desktop/Downloads copies
+Desktop,Prepvia_Register.jpeg,42970,27-11-2026,MOVE,06_Project_Documentation\Design_And_Media\Desktop,UI and media evidence; separate Desktop/Downloads copies
+Desktop,PREPVIA_Repair_Method_Actual_Source.txt,6321,23-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Desktop,Prepvia_Search.jpeg,32603,27-11-2026,MOVE,06_Project_Documentation\Design_And_Media\Desktop,UI and media evidence; separate Desktop/Downloads copies
+Desktop,PREPVIA-Grounded-Tutor-Learner-Isolation-Patch.zip,44767,22-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs\Desktop,"Named project audit, build log or engineering patch archive"
+Desktop,PREPVIA-Tutor-Patch-Review.zip,42699,22-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,ACE-Core07A-Discovery-20261213-210857.zip,1095883,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,ACE-Core10K-FIX2CD-Discovery-20261215-124720.zip,281555,15-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,Artifact-Inventory-SHA256 (1).csv,8529,15-12-2026,HOLD,,Generic filename not bound to a specific checkpoint; preserve original until content verification
+Downloads,Artifact-Inventory-SHA256.csv,8529,15-12-2026,HOLD,,Generic filename not bound to a specific checkpoint; preserve original until content verification
+Downloads,Home Screen - Prepvia Dev.jpeg,68843,12-12-2026,MOVE,06_Project_Documentation\Design_And_Media\Downloads,UI and media evidence; separate Desktop/Downloads copies
+Downloads,PREPVIA_Academic_Resource_Collection_Checklist.pdf,46175,13-12-2026,MOVE,03_Academic_Development\Reference_Inventory,Academic reference inventory
+Downloads,PREPVIA_Ad_15s_9x16.mp4,2542386,03-12-2026,MOVE,06_Project_Documentation\Design_And_Media\Downloads,UI and media evidence; separate Desktop/Downloads copies
+Downloads,Prepvia_Home.jpeg,63179,27-11-2026,MOVE,06_Project_Documentation\Design_And_Media\Downloads,UI and media evidence; separate Desktop/Downloads copies
+Downloads,Prepvia_Learn.jpeg,51005,27-11-2026,MOVE,06_Project_Documentation\Design_And_Media\Downloads,UI and media evidence; separate Desktop/Downloads copies
+Downloads,PREPVIA_New_Chat_Handover_2026-11-27.md,6610,27-11-2026,MOVE,06_Project_Documentation\Handovers_And_Guides,General project handover or guide
+Downloads,Prepvia_Practice.jpeg,67195,27-11-2026,MOVE,06_Project_Documentation\Design_And_Media\Downloads,UI and media evidence; separate Desktop/Downloads copies
+Downloads,Prepvia_Profile_Login.jpeg,35569,27-11-2026,MOVE,06_Project_Documentation\Design_And_Media\Downloads,UI and media evidence; separate Desktop/Downloads copies
+Downloads,Prepvia_Progress.jpeg,57431,27-11-2026,MOVE,06_Project_Documentation\Design_And_Media\Downloads,UI and media evidence; separate Desktop/Downloads copies
+Downloads,PREPVIA_Script_and_QA.md,1670,03-12-2026,MOVE,06_Project_Documentation\Handovers_And_Guides,General project handover or guide
+Downloads,Prepvia_Search.jpeg,44884,27-11-2026,MOVE,06_Project_Documentation\Design_And_Media\Downloads,UI and media evidence; separate Desktop/Downloads copies
+Downloads,PREPVIA_thumbnail.png,238989,03-12-2026,MOVE,06_Project_Documentation\Design_And_Media\Downloads,UI and media evidence; separate Desktop/Downloads copies
+Downloads,PREPVIA-Academic-Quality-Build.txt,41543,28-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-ACE001A-Batch01-DRAFT.zip,7567,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001A-Batch02-DRAFT.zip,11621,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001A-Batch03-DRAFT.zip,10328,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001A-Batch04-DRAFT.zip,6868,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001-ACCEPT2C1-Supplemental.zip,92110,16-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C2-Detailed.zip,58086,16-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C2-Partial.zip,42173,16-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C3-Detailed.zip,64333,16-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C3-Partial (1).zip,61036,16-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C3-Partial.zip,61036,16-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C4-Detailed.zip,72346,16-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C4-Preflight-Tranche1.zip,41533,16-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C4-Tranche2.zip,40802,16-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C4-Tranche3.zip,46841,16-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C4-Tranche4.zip,53587,16-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C4-Tranche5.zip,67018,16-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C5-Detailed-20261217.zip,75298,17-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C5-Tranche1.zip,77256,16-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C5-Tranche2.zip,45843,16-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C5-Tranche3.zip,53617,16-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C5-Tranche4 (1).zip,60788,17-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C5-Tranche4.zip,60788,16-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C6-Detailed-20261217.zip,180814,17-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C6-Tranche1-20261217.zip,106697,17-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C6-Tranche2-20261217.zip,135742,17-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C6-Tranche3-20261217.zip,151766,17-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C6-Tranche4-20261217.zip,172312,17-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2C7-Consolidated-20261217.zip,12871665,17-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2D1-ReverseCoverage-20261217.zip,23743273,17-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2D2-TargetedGapVerification-20261217.zip,23819350,17-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2D3-DraftAddenda-20261217.zip,23888174,17-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2D4-AuthorQA-20261217 (1).zip,23954504,17-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT2D4-AuthorQA-20261217.zip,23954504,17-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT3-2-EditorialProposals-20261217.zip,24819110,17-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT3-3-ReviewerIntake-20261217 (1).zip,26314896,17-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001-ACCEPT3-3-ReviewerIntake-20261217.zip,26314896,17-12-2026,MOVE,03_Academic_Development\ACE-001\Acceptance,Academic acceptance checkpoint
+Downloads,PREPVIA-ACE001A-Consolidated-REVIEW.zip,46969,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001A-Refined-R1-DRAFT.zip,50340,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001B-Batch01-DRAFT.zip,7876,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001B-Batch02-DRAFT.zip,8382,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001B-Batch03-DRAFT.zip,8645,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001B-Batch04-DRAFT.zip,8441,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001B-Batch05-DRAFT.zip,8481,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001B-Consolidated-REVIEW.zip,52004,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001B-Refined-R1-DRAFT.zip,57354,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001C.1-Batch01-DRAFT.zip,11084,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001C.2-Batch02-DRAFT.zip,17025,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001C.3-Batch03-DRAFT.zip,17298,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001C.4-Batch04-DRAFT.zip,17030,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001C.5-Batch05-DRAFT (1).zip,17807,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001C.5-Batch05-DRAFT (2).zip,17807,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001C.5-Batch05-DRAFT.zip,17807,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001C.6-Batch06-DRAFT (1).zip,15494,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001C.6-Batch06-DRAFT.zip,15494,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001C.7B-AK27-Replacement-DRAFT (1).zip,16909,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001C.7B-AK27-Replacement-DRAFT (2).zip,16909,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001C.7B-AK27-Replacement-DRAFT.zip,16909,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001C.7C-Consolidated-DRAFT (1).zip,72257,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001C.7C-Consolidated-DRAFT.zip,72257,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001C-Refined-R1-PARTIAL-DRAFT.zip,73909,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001D.1-Batch01-DRAFT.zip,15661,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001D.2-Batch02-DRAFT.zip,19203,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001D.3-Batch03-DRAFT.zip,15706,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001D.4-Batch04-DRAFT.zip,19171,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001D.5-Batch05-DRAFT.zip,31202,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001D.6-Consolidated-DRAFT.zip,76290,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001D.7-Canonical-Assessments-DRAFT.zip,85424,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001D-R1-Supplemental-EDITORIAL-DRAFT.zip,82085,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001D-Refined-R1-EDITORIAL-CANDIDATE-DRAFT.zip,87684,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E2-Batch01-DRAFT (1).zip,13278,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E2-Batch01-DRAFT.zip,13278,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E3-Batch02-DRAFT.zip,13191,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E4-Batch03-DRAFT.zip,13211,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E5-Batch04-DRAFT.zip,12924,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E6-Batch05-DRAFT.zip,10644,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E7-Consolidated-DRAFT (1).zip,50992,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E7-Consolidated-DRAFT.zip,50992,15-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E8-AssessmentBlueprints-DRAFT.zip,6106,16-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E9B-Corrected-DRAFT.zip,60163,16-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E9C1-Enhancement-PARTIAL-DRAFT.zip,72184,16-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E9C1-V4-Refinement-DRAFT (1).zip,78495,16-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E9C1-V4-Refinement-DRAFT.zip,78495,16-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E9C1-V5-Contextual-DRAFT (1).zip,77147,16-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E9C1-V5-Contextual-DRAFT (2).zip,77147,16-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E9C1-V5-Contextual-DRAFT (3).zip,77147,16-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E9C1-V5-Contextual-DRAFT.zip,77147,16-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E9C-Difficulty-Review-DRAFT (1).zip,21455,16-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E9C-Difficulty-Review-DRAFT (2).zip,21455,16-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E9C-Difficulty-Review-DRAFT.zip,21455,16-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E9D-Reconciled-Assessments-DRAFT.zip,9943,16-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E9-Editorial-Audit-DRAFT.zip,29349,16-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE001E9E-Final-Structural-QA-DRAFT.zip,9044,16-12-2026,MOVE,03_Academic_Development\ACE-001\Drafts,Draft-only academic authoring and refinement
+Downloads,PREPVIA-ACE-Core03.zip,7338,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core04.zip,8533,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core05BD.zip,19045,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core05EG.zip,7641,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core05H.zip,4611,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core05H-Final.zip,6663,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core05H-Fix.zip,8099,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core06BD.zip,22800,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core06EF.zip,27805,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core06EF-R1.zip,28595,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core06GH.zip,54775,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core06GH2.zip,56151,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core06GH-R1.zip,54862,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core06I.zip,62470,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core06JK.zip,8217,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core07CE.zip,31013,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core07FI.zip,22025,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core07JK.zip,8201,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core08CF.zip,8522,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core08GI.zip,10528,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core08JK (1).zip,8601,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core08JK.zip,8601,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core09AD.zip,9229,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core09EH.zip,11303,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core09IJ.zip,9574,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core09K.zip,8871,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core10BC.zip,29790,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core10DE.zip,53451,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core10FG.zip,54384,14-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core10HA.zip,32868,14-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core10HB.zip,35202,14-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core10I.zip,47416,14-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core10J.zip,8188,14-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-ACE-Core-Prototype.zip,5665,13-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PrepviaAceFoundationTest.kt,9253,13-12-2026,COPY,02_Engineering_Checkpoints\Scripts_And_Patches,Preserve original path for possible engineering commands
+Downloads,PrepviaAiTeacherPublishedContentIntegrationTest.kt,18407,17-10-2026,COPY,02_Engineering_Checkpoints\Scripts_And_Patches,Preserve original path for possible engineering commands
+Downloads,PREPVIA-Android-Coupon-Integration.zip,14826,26-11-2026,MOVE,02_Engineering_Checkpoints\Coupon_Development,Private coupon engineering artifacts (no credential archive movement)
+Downloads,PREPVIA-App-Overview.pdf,1111296,05-12-2026,MOVE,06_Project_Documentation\Handovers_And_Guides,General project handover or guide
+Downloads,PREPVIA-Complimentary-Coupon-Encrypted-20261127-121916-b70cb263.7z,1889600,27-11-2026,HOLD,,Protected encrypted coupon archive; do not relocate automatically
+Downloads,PREPVIA-Connect-Firebase-Login (1).ps1,14620,20-10-2026,COPY,02_Engineering_Checkpoints\Scripts_And_Patches,Preserve original path for possible engineering commands
+Downloads,PREPVIA-Connect-Firebase-Login (2).ps1,14620,20-10-2026,COPY,02_Engineering_Checkpoints\Scripts_And_Patches,Preserve original path for possible engineering commands
+Downloads,PREPVIA-Connect-Firebase-Login.ps1,14620,20-10-2026,COPY,02_Engineering_Checkpoints\Scripts_And_Patches,Preserve original path for possible engineering commands
+Downloads,PREPVIA-Consolidated-ACE001-ACCEPT2B2-T9-20261216.zip,11802063,16-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Coupon-Admin-Local.zip,40273,26-11-2026,MOVE,02_Engineering_Checkpoints\Coupon_Development,Private coupon engineering artifacts (no credential archive movement)
+Downloads,PREPVIA-Coupon-Admin-V2.zip,42780,26-11-2026,MOVE,02_Engineering_Checkpoints\Coupon_Development,Private coupon engineering artifacts (no credential archive movement)
+Downloads,PREPVIA-Coupon-Backend-Local.zip,15493,26-11-2026,MOVE,02_Engineering_Checkpoints\Coupon_Development,Private coupon engineering artifacts (no credential archive movement)
+Downloads,PREPVIA-Coupon-Device-Test-Runner.zip,28631,26-11-2026,MOVE,02_Engineering_Checkpoints\Coupon_Development,Private coupon engineering artifacts (no credential archive movement)
+Downloads,PREPVIA-Current-AuthIdentityDialog.kt,25869,27-11-2026,COPY,02_Engineering_Checkpoints\Scripts_And_Patches,Preserve original path for possible engineering commands
+Downloads,PREPVIA-Current-build.gradle.kts,7089,27-11-2026,COPY,02_Engineering_Checkpoints\Scripts_And_Patches,Preserve original path for possible engineering commands
+Downloads,PREPVIA-Exam-Enrollment-Build.txt,18734,27-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-Exam-Enrollment-Build-Fixed.txt,21558,27-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-Firebase-Backend-Stage1.ps1,11349,20-10-2026,COPY,02_Engineering_Checkpoints\Scripts_And_Patches,Preserve original path for possible engineering commands
+Downloads,PREPVIA-FIX2AB.zip,31710,15-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-FIX2CD.zip,48387,15-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-FIX2EF.zip,48914,15-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-FIX2GI.zip,8288,15-12-2026,MOVE,02_Engineering_Checkpoints\ACE-Core,"Engineering discovery, patch or checkpoint archive"
+Downloads,PREPVIA-FIX3-Coverage-Matrix.xlsx,54830,15-12-2026,MOVE,02_Engineering_Checkpoints\Coverage_Audits,Engineering coverage evidence
+Downloads,PREPVIA-FullCoverageAudit.zip,6318,15-12-2026,MOVE,02_Engineering_Checkpoints\Coverage_Audits,Engineering coverage evidence
+Downloads,PREPVIA-Google-Sign-In-Build.txt,37607,04-12-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-Google-Sign-In-Build-Exact.txt,43681,04-12-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-Grounded-Tutor-Learner-Isolation-Patch.zip,44767,22-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs\Downloads,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-Handover-20261215.zip,236846,15-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Handover-ACE001-ACCEPT1-20261216.zip,93560,16-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Handover-ACE001-ACCEPT2A-20261216 (1).zip,80230,16-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Handover-ACE001-ACCEPT2A-20261216.zip,80230,16-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Handover-ACE001-ACCEPT2B1-20261216.zip,175460,16-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Handover-ACE001-ACCEPT2B2-T1-20261216.zip,21661,16-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Handover-ACE001-ACCEPT2B2-T2-20261216.zip,23433,16-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Handover-ACE001-ACCEPT2B2-T3-20261216.zip,29262,16-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Handover-ACE001-ACCEPT2B2-T4-20261216.zip,39030,16-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Handover-ACE001-ACCEPT2B2-T5-20261216.zip,77049,16-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Handover-ACE001-ACCEPT2B2-T6-20261216 (1).zip,97933,16-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Handover-ACE001-ACCEPT2B2-T6-20261216 (2).zip,97933,16-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Handover-ACE001-ACCEPT2B2-T6-20261216.zip,97933,16-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Handover-ACE001-ACCEPT2B2-T7-20261216 (1).zip,117276,16-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Handover-ACE001-ACCEPT2B2-T7-20261216.zip,117276,16-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Handover-ACE001-ACCEPT2B2-T8-20261216 (1).zip,129826,16-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Handover-ACE001-ACCEPT2B2-T8-20261216.zip,129826,16-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Handover-ACE001C8-20261215-New.zip,4402272,15-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Handover-ACE001D8-Supplemental-20261215.zip,10301511,15-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Handover-ACE001E10-20261216 (1).zip,10796902,16-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Handover-ACE001E10-20261216.zip,10796902,16-12-2026,MOVE,03_Academic_Development\ACE-001\Handovers,Academic recovery handover
+Downloads,PREPVIA-Internal-1.1.1-3.aab,19713408,04-12-2026,MOVE,03_Release_Backups\Play_Internal,"Existing internal release bundle, not final release"
+Downloads,PREPVIA-JEE-Question-Link-Repair-Patch.zip,22085,24-10-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-L02A-Weekly-Challenge.patch,20020,12-12-2026,COPY,02_Engineering_Checkpoints\Scripts_And_Patches,Preserve original path for possible engineering commands
+Downloads,PREPVIA-L02B-Result-Protection.patch,13765,12-12-2026,COPY,02_Engineering_Checkpoints\Scripts_And_Patches,Preserve original path for possible engineering commands
+Downloads,PREPVIA-L02C-Recovery (1).patch,7741,12-12-2026,COPY,02_Engineering_Checkpoints\Scripts_And_Patches,Preserve original path for possible engineering commands
+Downloads,PREPVIA-L02C-Recovery.patch,7741,12-12-2026,COPY,02_Engineering_Checkpoints\Scripts_And_Patches,Preserve original path for possible engineering commands
+Downloads,PREPVIA-L02E-Readiness-UI.patch,5550,12-12-2026,COPY,02_Engineering_Checkpoints\Scripts_And_Patches,Preserve original path for possible engineering commands
+Downloads,PREPVIA-L02E-Weekly-Test-UI-Combined.patch,28657,12-12-2026,COPY,02_Engineering_Checkpoints\Scripts_And_Patches,Preserve original path for possible engineering commands
+Downloads,PREPVIA-Launch-Checklist-and-New-Chat-Handover.md,14993,12-12-2026,MOVE,06_Project_Documentation\Handovers_And_Guides,General project handover or guide
+Downloads,PREPVIA-Learner-Data-Isolation-Implementation.zip,120525,22-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-NCERT-Resource-Inventory-20261213-175516.csv,21997,13-12-2026,MOVE,03_Academic_Development\Reference_Inventory,Academic reference inventory
+Downloads,PREPVIA-Physics-Content-Review-Build.txt,16177,28-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-Physics-Visuals-Build.txt,167819,28-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-Physics-Visuals-JEE-Fix-Build.txt,57929,28-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-Play-Internal-Bundle-Build.txt,9724,04-12-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-Play-Internal-Bundle-Build-Updated.txt,10138,04-12-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PrepviaRuntimeAcademicInventoryTest.kt,7908,13-12-2026,COPY,02_Engineering_Checkpoints\Scripts_And_Patches,Preserve original path for possible engineering commands
+Downloads,PREPVIA-Scholar-Review-All.html,3345526,17-12-2026,MOVE,04_Scholar_Review,Scholar review material
+Downloads,PREPVIA-Scholar-Review-Pilot.html,44124,17-12-2026,MOVE,04_Scholar_Review,Scholar review material
+Downloads,PREPVIA-Source-20261208-174603.zip,2099034,08-12-2026,MOVE,02_Engineering_Checkpoints\Source_Archives,Loose source archive; not classified as complete Windows backup
+Downloads,PREPVIA-Student-Account-UI-Build (1).txt,38698,03-12-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-Student-Account-UI-Build (2).txt,38698,03-12-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-Student-Account-UI-Build (3).txt,38698,03-12-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-Student-Account-UI-Build.txt,38698,03-12-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-Student-Account-UI-Build-Exact.txt,50503,03-12-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-Student-Account-UI-Build-Fixed.txt,40659,03-12-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-Student-UI-Build.txt,19401,27-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-Sunday-Full-NEET-Integration.patch,13031,08-12-2026,COPY,02_Engineering_Checkpoints\Scripts_And_Patches,Preserve original path for possible engineering commands
+Downloads,PREPVIA-Sunday-Pending-Results.patch,4884,08-12-2026,COPY,02_Engineering_Checkpoints\Scripts_And_Patches,Preserve original path for possible engineering commands
+Downloads,PREPVIA-Sunday-Schedule-1.1.1.patch,9403,08-12-2026,COPY,02_Engineering_Checkpoints\Scripts_And_Patches,Preserve original path for possible engineering commands
+Downloads,PREPVIA-Test-Rotation-Build.txt,17036,28-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-Typesetting-Pilot-Build.txt,17926,28-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-UI-Preview.txt,28541,27-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-UI-Preview-V2.txt,40813,27-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-Whole-App-Audit (1).zip,87943,28-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-Whole-App-Audit (2).zip,87943,28-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,PREPVIA-Whole-App-Audit.zip,87493,28-11-2026,MOVE,02_Engineering_Checkpoints\Audits_And_Build_Logs,"Named project audit, build log or engineering patch archive"
+Downloads,question-review.csv,27866,15-12-2026,HOLD,,Generic filename not bound to a specific checkpoint; preserve original until content verification
+Downloads,question-review-1.csv,17996,15-12-2026,HOLD,,Generic filename not bound to a specific checkpoint; preserve original until content verification
+Downloads,question-review-2.csv,18572,15-12-2026,HOLD,,Generic filename not bound to a specific checkpoint; preserve original until content verification
+Downloads,REEL-Prepvia files.zip,2747984,03-12-2026,MOVE,06_Project_Documentation\Design_And_Media\Downloads,UI and media evidence; separate Desktop/Downloads copies
+Downloads,Run-PREPVIA-ACE-Core.ps1,5464,13-12-2026,COPY,02_Engineering_Checkpoints\Scripts_And_Patches,Preserve original path for possible engineering commands
+Downloads,Run-PREPVIA-L10A4.ps1,5729,13-12-2026,COPY,02_Engineering_Checkpoints\Scripts_And_Patches,Preserve original path for possible engineering commands
+Downloads,START-HERE.md,13032,15-12-2026,HOLD,,Generic filename not bound to a specific checkpoint; preserve original until content verification
+Downloads,Weekly Challenge - Prepvia Dev.jpeg,69957,12-12-2026,MOVE,06_Project_Documentation\Design_And_Media\Downloads,UI and media evidence; separate Desktop/Downloads copies

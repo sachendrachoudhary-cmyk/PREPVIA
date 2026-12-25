@@ -1,0 +1,1828 @@
+{
+  "phase": "C.6",
+  "decision": "Hold migration for CTO review. Category A is the current candidate inventory.",
+  "proposedRepository": {
+    "owner": "sachendrachoudhary-cmyk",
+    "name": "PREPVIA-Android",
+    "visibility": "Private",
+    "defaultBranch": "main",
+    "firstCommitMessage": "Establish PREPVIA Android source baseline"
+  },
+  "integrity": {
+    "acceptedBaselineSHA256": "889EE094D2761476A0EED34359EA1B2C2A7746B176E782DBA4E50387899D457F",
+    "recoveryManifestSHA256": "22D74F85961C18D4519A05D38E0DA7151DE0C207D8263C65D0FBF52F7CC166E4",
+    "activeFilesMatched": 394,
+    "protectedManifestEntriesReverified": 65,
+    "originalC4FilesReverified": 26,
+    "originalC41FilesReverified": 44,
+    "archivedSuites": 11,
+    "passed": 191,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "snapshot": {
+    "enumeratedFiles": 7555,
+    "approvedCandidates": 302,
+    "excludedFiles": 7231,
+    "heldForReview": 22,
+    "candidateBytes": 7461558,
+    "scope": "Snapshot before report output. Exclusion categories are mutually exclusive. Generated and recovery directories are counted by location before individual file type."
+  },
+  "approvedIncludedFiles": [
+    {
+      "relativePath": "AI_QUALITY_GUIDELINES.md",
+      "bytes": 1793,
+      "sha256": "B4D076209A85F0C9CD6A882ADB85271D48AFB7A2A676C06884D94AAFD7F71CC4"
+    },
+    {
+      "relativePath": "app/.gitignore",
+      "bytes": 7,
+      "sha256": "5B46EB48D96E8571E8C93E4EF4F6FFBE6807B6D7350664A36A064E1167A32718"
+    },
+    {
+      "relativePath": "app/proguard-rules.pro",
+      "bytes": 751,
+      "sha256": "1CF8C57E8F79C250B0AF9C1A5A4EDAD71A5C348A79AB70243B6BAE086C150AD2"
+    },
+    {
+      "relativePath": "app/src/androidTest/java/com/example/ExampleInstrumentedTest.kt",
+      "bytes": 643,
+      "sha256": "C6EF958CAFB00DBEC798A71F5BE604E9CF56189676312BEA40F63DD07CA0D674"
+    },
+    {
+      "relativePath": "app/src/debug/res/xml/network_security_config.xml",
+      "bytes": 694,
+      "sha256": "71DB33EE8696E49351D04691BFB18EB58A1B8FDA039F452FAE5FC260266A597A"
+    },
+    {
+      "relativePath": "app/src/main/AndroidManifest.xml",
+      "bytes": 1146,
+      "sha256": "B94F5AF6333BE69616B398AA72D1314504992CEC6B79AB1CA9E587749FC05796"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/auth/AuthenticationService.kt",
+      "bytes": 10474,
+      "sha256": "3A9EE725E3331AB5DE51E7123AC3EF6288D95F1E88B428B72CD94D8D487A7ED6"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/auth/AuthProvider.kt",
+      "bytes": 1252,
+      "sha256": "415D8E5E128FC86E0C4C0DF5442E921E1D81795396BD041F13FFE779B303E7A9"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/auth/AuthSessionStorage.kt",
+      "bytes": 9706,
+      "sha256": "6D7647C2EB797B8534B92CC4D485ECF2CC1A8A86F56F36E24187AF0DA3B24B72"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/auth/FirebaseAuthAdapter.kt",
+      "bytes": 7742,
+      "sha256": "B9C230DE444837EAA5A290CACB7A9EC925142728667472CD3964AE177C03EADA"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/auth/UserIdentity.kt",
+      "bytes": 3815,
+      "sha256": "59BA89280E36D45E4331CCED49C6783C3771A1BD90ECFA0BA6BD0E5C92422B3D"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/billing/BackendPurchaseValidationContract.kt",
+      "bytes": 3306,
+      "sha256": "1F8D3E5214E057455078E3BAE541A2398F9767E876070521D7F295FD32C0FD07"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/billing/BillingManager.kt",
+      "bytes": 4459,
+      "sha256": "D81C1A6F13A6B740409EB2A0A0AD84A7395479CF60FFF0AABF1E91F10F1E585B"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/billing/BillingModels.kt",
+      "bytes": 5992,
+      "sha256": "0F952D0427E933E61DC42B3834A0E76A87197FD343E86D470D7149072AB39F0D"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/billing/ProductionBillingSecurityValidator.kt",
+      "bytes": 7351,
+      "sha256": "AEACE0B40D6B7103E8E496C01A3E7D7B0BE2EB9E9D5920596A6DCD553A71C9AB"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/billing/PurchaseReconciliationService.kt",
+      "bytes": 3894,
+      "sha256": "1BA892E2687EA6D9D925E7FB05BA36EEA5D4628F0A76F0B967853404DF5BA682"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/billing/SubscriptionLifecycleManager.kt",
+      "bytes": 8019,
+      "sha256": "F47C2D4FA2FC727F51EBB758C37F314EDC793A8ECC8CED8C3021C2DBD25B93E6"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/billing/SubscriptionLifecycleModels.kt",
+      "bytes": 5415,
+      "sha256": "CB5741CE181FDD8134B0C1763D7612B869771A3CB832AA93760F169413A1352B"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/entitlement/EntitlementModels.kt",
+      "bytes": 7022,
+      "sha256": "D5941F9F6A9E13654EAA0752DF54AFBF213D77DC359C6DC0676099DE4A01CC07"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/entitlement/EntitlementService.kt",
+      "bytes": 15787,
+      "sha256": "207B7FD76C32B7742266EFB101D6395D5F5557D7518CAB63EBE58F2F8663CE98"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/entitlement/EntitlementStorage.kt",
+      "bytes": 6693,
+      "sha256": "15E431EEC6D7C8816699F5238ED2A1C0F5D32A301FB19C83557B11F6E53D1585"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/local/AdaptiveDaos.kt",
+      "bytes": 8661,
+      "sha256": "E2A888C491FD50B294BB85E7E564C10D1103A231CDA85CDBF20DF58BB5D10327"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/local/AppDatabase.kt",
+      "bytes": 7524,
+      "sha256": "19DA2013B0ABBC4BF711A7FD83A0E66203E70A0B9B758ED50EA3CECEB9B7B12B"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/local/AssessmentDao.kt",
+      "bytes": 6468,
+      "sha256": "9108596B78411A7E4916C338ED05E47FCE6331A66352C52A381F3F3FBCC8D1B9"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/local/Converters.kt",
+      "bytes": 816,
+      "sha256": "008D1B7A19F1F8BC62CC1D3B7B341BEB0078A33280471241EDDFB70D4091A032"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/local/Daos.kt",
+      "bytes": 16812,
+      "sha256": "0930A92FE6D0661CB9D6CF14DD2D3FE1706F0681BB338242B00AAFD0A3D1F93A"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/local/DatabaseMigrations.kt",
+      "bytes": 6098,
+      "sha256": "ADE865934EA9C839B569499A5EB42806CC1773BDE5C53151BC127999B70E793D"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/local/Phase3ADaos.kt",
+      "bytes": 4110,
+      "sha256": "BF9E4FEA42AF06EFF318CA40AD83CDE6644D92B1BEF42435E8716CD746FA6538"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/local/QualityIntelligenceDaos.kt",
+      "bytes": 7958,
+      "sha256": "86BBB537A76B5F5C9E17D8B3AA17FFC98E26458C98B3284B78B054BD85695DB6"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/local/SundayExamDao.kt",
+      "bytes": 4299,
+      "sha256": "737C9C140C572FC1D9D60CB76FD0CF9F7F42B6CD098E8BE7FD721CE8B1B99DBD"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/local/TeacherAgentDaos.kt",
+      "bytes": 3629,
+      "sha256": "220A4FE7ACB29BBD117EE1E1FA4EBF55E14900B243849D2F374B33A30A4A5FB8"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/model/AdaptiveModels.kt",
+      "bytes": 13689,
+      "sha256": "EF0AF088CB390EDAC775C3AC60FC5C4B1F3681E811AB77BDD74D6D7D9170ABF7"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/model/AssessmentModels.kt",
+      "bytes": 8863,
+      "sha256": "C9C2EB3CA8424807F98B007E9E66D39441EBCAA269169FCD21B8DB7A8DF99573"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/model/ChemistryLearningModels.kt",
+      "bytes": 8908,
+      "sha256": "F39E7F901CCA9AF7E8B5098CBC083E6A9A0D9DCA96AE2F0F26D41BC75572D680"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/model/JeeChemistryLearningModels.kt",
+      "bytes": 12431,
+      "sha256": "C492EBAC97C3E20F073F20EBBD43E4E906A99D1B7AC244B0DF8F444E9A2B612E"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/model/JeePhysicsLearningModels.kt",
+      "bytes": 12669,
+      "sha256": "C9585C8BCCC0D4FFB7DB9E37701C7055460A85BE9F5BB1DE3EBF1EE47C107AB7"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/model/MathematicsLearningModels.kt",
+      "bytes": 12996,
+      "sha256": "9366009798CA2B52A7A1820AA52C85DB6F6A57AB5D7360279E3F0C89880F8D09"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/model/Models.kt",
+      "bytes": 15462,
+      "sha256": "DEA83A814031832E12F152149E90BE19AC3E40438B40ADC6F967ED3D3806C2E0"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/model/Phase3AModels.kt",
+      "bytes": 6982,
+      "sha256": "1A0B42B5B6FE6C400670B12720CD8CF8FA7A872C90144509AAA22237A59754B2"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/model/PhysicsLearningModels.kt",
+      "bytes": 27171,
+      "sha256": "EC7D12939FC170C32FFD80C2E30900E39E7D7699D60ADE85D136CBF36012B0B8"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/model/ProgressModels.kt",
+      "bytes": 3413,
+      "sha256": "9E93DE0E45F7E3609EB8BCC0C9DAC91BA2250705957754F0AB9B7325257A092B"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/model/PyqProvenance.kt",
+      "bytes": 829,
+      "sha256": "2D48573BDFAFB8D6B07E5C0CB4242AACB4BAAD324B2786A7623ED1F4B07DEA1B"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/model/QualityIntelligenceModels.kt",
+      "bytes": 11908,
+      "sha256": "89E105AA8E49CBD7DE2E3DCDABCD93D6E1BA70248595229266B28D3E2B6070A6"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/model/StudentCommandCenterModels.kt",
+      "bytes": 4584,
+      "sha256": "BD5591AAC52DDCC5BE1EE03E1E5C23580B7A9F4FE5F8902EDC86CFC37A8E745A"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/model/SundayExamModels.kt",
+      "bytes": 5938,
+      "sha256": "678F7C75BEA4DD620FE33327DB6355760FFE715060C0F058255C7198E20EA1C7"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/model/TeacherAgentModels.kt",
+      "bytes": 9911,
+      "sha256": "8766A67926EF50DF4068C9B4F090B59B674FCB0D26E53D304C5978830B454950"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/model/UnifiedLearningModels.kt",
+      "bytes": 12341,
+      "sha256": "F5500D797620435BFEF860A1FA95402A5F30AFBC2E5C0A82E35313F0D7DCE358"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/remote/gateway/AiTeacherGateway.kt",
+      "bytes": 2986,
+      "sha256": "CF659A788E537B7780A567E83F3F52DAA11B8107FF10B0A20E7F71420CB4C3BB"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/remote/gateway/AiTeacherGatewayConfig.kt",
+      "bytes": 3702,
+      "sha256": "CD2F707BF872F1409560497AB0656E364C7B4183C6AFD12BA9380EA097B1CEC1"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/remote/gateway/AiTeacherGatewayContracts.kt",
+      "bytes": 2010,
+      "sha256": "D759CA868CB65613EC28B588EAA8CED43B8E64E0ACA290F5A2155151ACF6A81E"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/remote/gateway/DevelopmentSafeGateway.kt",
+      "bytes": 3800,
+      "sha256": "746F26F42EC8DE6A7F6474C1A5D0212D63680A4CF2CB8E64F02CB74ADD154A7F"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/remote/gateway/ProductionAiTeacherGateway.kt",
+      "bytes": 16896,
+      "sha256": "21DD6E63D473CF8C35099E3C7E4E9BFF5E48BE86566C876DA4E888860248287E"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/remote/GeminiClient.kt",
+      "bytes": 11689,
+      "sha256": "C9FB5A3BAF6383309D2BE337BD7D74C89D78A47B843BFFAFD97DBA434375C82E"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/remote/security/AsymmetricSecurityContracts.kt",
+      "bytes": 4545,
+      "sha256": "C7A73B2F2AA087CD9D3DE8D950AB73C8DD20C53C07424B555B98187924A7D7C6"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/remote/security/BackendSecurityContractProvider.kt",
+      "bytes": 10080,
+      "sha256": "D650B98AB6EA8C84C93125FD46B08DA870A315AB37C764A414FF80A1D2329ABF"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/remote/security/EntitlementSyncContract.kt",
+      "bytes": 3795,
+      "sha256": "5F2BF299664E8296A35E08733CDA9056972B2768C10387AAA508EA443FFA9535"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/AdaptiveLearningSessionService.kt",
+      "bytes": 13624,
+      "sha256": "5C91F832ED5D2A9110E05E396F57020F2D3061692AF2C75C38878DEFA314F5F3"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/AdaptiveMasteryService.kt",
+      "bytes": 8647,
+      "sha256": "A6F03C1844F929AF6BF31E48A2C42B550378530A085AF972D52DF3C98FE79308"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/AdaptiveMistakeDiagnosisService.kt",
+      "bytes": 17125,
+      "sha256": "0B97A4731D6815A9E703D539C9BECEC37DB444E2C9671E32C0B5AC0CB31FA20F"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/AdaptivePrerequisiteService.kt",
+      "bytes": 4822,
+      "sha256": "A56D09ADF66A26A88A63A0DF0478409F2B177B1B7D04A4257EF4D00F138F5880"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/AdaptiveQuestionSelectionService.kt",
+      "bytes": 6576,
+      "sha256": "AFA5E925FC949B6760E00D1918C88359213D89CAA9B25A8479E5C39BE5C4474D"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/AdaptiveReadinessService.kt",
+      "bytes": 10722,
+      "sha256": "5EFCE0F47C95F9A252D621E60EF20DE004191D28A59402D6CB380B95DB0BA1CA"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/AdaptiveSpacedRepetitionService.kt",
+      "bytes": 4975,
+      "sha256": "967B253D4AE4D9FB103B3BF74602335AD8F90958B7874084486AFAD990A2218E"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/AITeacherAgent.kt",
+      "bytes": 48246,
+      "sha256": "B4526E22F45A2F62A6D62B9EC72BFD061F81C94F22F31C32BCE462C6A92213C9"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/AssessmentEngineService.kt",
+      "bytes": 26306,
+      "sha256": "55FFCC5CD5918B48D64D1DFA518583A8D4FE345D0B475F86C41D6801F05BB51B"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/AssessmentQuestionSelectionService.kt",
+      "bytes": 14613,
+      "sha256": "131F6C4EE2A974A466180612EBC814C885F871F563516448E62E1B030575B6C3"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/AssessmentScoringService.kt",
+      "bytes": 25758,
+      "sha256": "E5ACDADB6ED986102523E965823D3CCE404F2BC67B3CC085693DDA8C7AFD14E4"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/ChemistryNumericalLearningEngine.kt",
+      "bytes": 20864,
+      "sha256": "38028AE1DE0D25AD301804926184FBEA0C8EB114CCD366266C6E85B878BF7E56"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/ChemistryQualityIntelligenceService.kt",
+      "bytes": 3390,
+      "sha256": "0FBE37F70D601D29A869C67CFFC42B03555B71136C13A9C159FCF1200E062CC0"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/JeeChemistryVerificationEngine.kt",
+      "bytes": 11957,
+      "sha256": "D8BCA6AF085F348099EF0139517AD71A4F7D83AA0E476A92BAA39CBCA6E1A686"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/JeePhysicsVerificationEngine.kt",
+      "bytes": 12470,
+      "sha256": "7F163AF53E62D96D4CFC1E8DA821BA826F45573DF1CA88B67A61099A2F2DBA76"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/MathematicsVerificationEngine.kt",
+      "bytes": 14308,
+      "sha256": "76A51E4BF1173EFEA4C4EB7A1C71DD523785818B1F77B71FCBCD43F72D9EA47F"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/NextBestActionService.kt",
+      "bytes": 12763,
+      "sha256": "5C99C73B5BA41F2F68114C3692CB0F264FE8B19AC7599308E4AB76F1DC7B8B55"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/QualityIntelligenceService.kt",
+      "bytes": 7555,
+      "sha256": "F36EC96B252FDAC0E2A9A142680A09061989B7F01337704D35DE12F59D77FB9A"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/StudentCommandCenterService.kt",
+      "bytes": 34846,
+      "sha256": "3946126154AFC352DF973BEB60738847487F7D5A244385906837CDA39E405EF8"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/StudentProgressIntelligenceService.kt",
+      "bytes": 47430,
+      "sha256": "340819DEDA501D25CE1FEC7ACC460DD9C7813A252CC825E897532B1CC7ECAD98"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/SundayExamService.kt",
+      "bytes": 30276,
+      "sha256": "DF6BA4B02F023FC84DB867A75347D9A0531A6F8E43CBF18949BC1B12D1C4928B"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt",
+      "bytes": 100927,
+      "sha256": "2A2FD18729D98F835CF46B7579D51BC6675858F11CF129E1999AEC7D23336E5A"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/TeachingStrategyService.kt",
+      "bytes": 6464,
+      "sha256": "1645EA33A5699C89361AEE83A2A0DB74F9B850FD11C277249273CA797A50BA6B"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/repository/UnifiedLearningPriorityService.kt",
+      "bytes": 111252,
+      "sha256": "2721CC7CC1D22D29F4B0E37BAF15EFC913AD1F848408E560A748222E41255E4F"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/security/ProductionSecurityHardening.kt",
+      "bytes": 5194,
+      "sha256": "C47A1D128C99A5B89041CB3B385467B6F4419F0B2498C17E9BD1000F3407F663"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/AnatomyChapterData.kt",
+      "bytes": 49885,
+      "sha256": "238F8581FE3EEF46059FC16389EE0365A4500311D3106B27A9E936921B73D36C"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/AnimalKingdomChapterData.kt",
+      "bytes": 55111,
+      "sha256": "F5E10197437E8A9C756BB6E78E3B71FFA3E14D116A27254DA11C135916D8E44C"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/AssessmentSeedData.kt",
+      "bytes": 10598,
+      "sha256": "AECCBB2D2463C269CD66C814859EE615F366D5E52B8B7457C6BA3F91E91F2198"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/Batch1ExpansionData.kt",
+      "bytes": 130322,
+      "sha256": "1E38AECCBB304789DE27C7C5CE2933A9910CB491D297C60759A3C79C3FDB569B"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/Batch2ExpansionContents.kt",
+      "bytes": 108322,
+      "sha256": "495E1E1F9E5781487B93916897D8D0EB9F22652262AFC7F455F8B5721A9224B7"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/Batch2ExpansionData.kt",
+      "bytes": 31500,
+      "sha256": "F18198F11F6CDFC3C114CF14F9FD11B7FF3BB8977F23C98D4E8CD6851096FEB4"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/Batch2QualityData.kt",
+      "bytes": 16097,
+      "sha256": "C94CF45040716448AA8435ADE2AAB37F3A8FE4CC4AD051A897EB8838030842FE"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/BenchmarkChapterData.kt",
+      "bytes": 66138,
+      "sha256": "F38878916E123A7DE066AC38F5285D842014D64D26619B743B4C3BCCD55017CF"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/BenchmarkChapterQualityData.kt",
+      "bytes": 15324,
+      "sha256": "FB24694572AC2E9CDA04A7028C8BAC75C36896B52E909CB3A6EFE4D570FA9537"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/BiologicalClassificationChapterData.kt",
+      "bytes": 53182,
+      "sha256": "0618FEA744F135EDA2D12FD1F6F24E1D3B5730700B5E48D70FA172327D49EFD3"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/BiomoleculesChapterData.kt",
+      "bytes": 48979,
+      "sha256": "70668A1CDA4D7E973070AF48F7C0AE4658F3C4E446078AB1A8CC8575DC69EE03"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/BiotechPilotData.kt",
+      "bytes": 72575,
+      "sha256": "46F0FF48F6F9042BE792F8A4FCBB6762E2CC63FF35DFD1236175680A437E377A"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/BreathingChapterData.kt",
+      "bytes": 48313,
+      "sha256": "56F1268EC25AC6C8D8098BF600378372CD4390A4FFEBB07200550E31F7344F01"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/CellCycleChapterData.kt",
+      "bytes": 50674,
+      "sha256": "E6C8F4EEC53ED46592CEAE3F84CC2C79AE6217C502237D1504C2B167DAEC2F28"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ChemicalCoordinationChapterData.kt",
+      "bytes": 50494,
+      "sha256": "2AA2D923930BC56D7F658EEEB426A82CEB5497EACAFAA79DB655FE5EEBE9D3DD"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ChemistryAtomicStructureChapterData.kt",
+      "bytes": 36988,
+      "sha256": "E86C382F09D55F0F2EB4A0A18AFC0383E173DEA418EF3E578810175BA97E0714"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ChemistryBasicConceptsChapterData.kt",
+      "bytes": 38723,
+      "sha256": "A8C9EE3204013DBA3F65E986F11260B4E6A173CEA7EAB5642BE008AB0470748A"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ChemistryBatch1SeedData.kt",
+      "bytes": 11767,
+      "sha256": "F1EEDD231823AD5D74B56570E20BA8BC134239996BA7188FB906F75B1A3F9F7F"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ChemistryBatch2SeedData.kt",
+      "bytes": 11151,
+      "sha256": "A015E367F85F883B861DA5B666729221587234461112C276F7A1C8E4685B3B71"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ChemistryBatch3SeedData.kt",
+      "bytes": 11430,
+      "sha256": "2A97B554309C35AE6525523F3AC2CE044D7D4603A73078D31BCFED277DEB8EF6"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ChemistryChemicalBondingChapterData.kt",
+      "bytes": 40864,
+      "sha256": "73F7D1AB81098CCFE95BB02B67B3FAD07EEF2A9E075EC86F2A12F1800F499EF3"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ChemistryChemicalKineticsChapterData.kt",
+      "bytes": 35481,
+      "sha256": "0029E3BCEDFD3E710D6029CD6D54C978AAC296DFB462A632E2052F20A57823AE"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ChemistryCoordinationCompoundsChapterData.kt",
+      "bytes": 41434,
+      "sha256": "F48B77E5746D3915B8EB4FBF21A654152AA4A533ED2C7C77A22FC32AE2919D69"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ChemistryDfBlockChapterData.kt",
+      "bytes": 44821,
+      "sha256": "2480C22A56111DEF3B8B2A6E95C331EF0D600A58AC87B5F97D2C682608DCBAB4"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ChemistryElectrochemistryChapterData.kt",
+      "bytes": 36999,
+      "sha256": "F9E3B72AA2A4E605FEDDD467E827B834C8D8839C71BC4715AAA7ADA27565121C"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ChemistryEquilibriumChapterData.kt",
+      "bytes": 44527,
+      "sha256": "7011CC7A6426A7DF6DCAE2ABFC025CE668E158A4B948B96EC7ECCB699B6476C9"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ChemistryFormulaCatalog.kt",
+      "bytes": 24282,
+      "sha256": "08CD8F835CC6EE8DD3A563FB784E0151D0ED2BAC28B55C9470B530054F262F3D"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ChemistryHydrocarbonsChapterData.kt",
+      "bytes": 54830,
+      "sha256": "E773E1DE4120489A4B692F0DFE02A1444EC87F9BD707B85DAFEA9CC6E6E0E049"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ChemistryOrganicBasicPrinciplesChapterData.kt",
+      "bytes": 52028,
+      "sha256": "B4BDB006D166AC9910E4351F74CC213F9329AFFA744C7495B0B2C6F892A18E3D"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ChemistryPeriodicTableChapterData.kt",
+      "bytes": 32085,
+      "sha256": "E382CA33334F5038D63BE33526CB7B18ED8209626D2F3A922948CEE2D18F3844"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ChemistryRedoxReactionsChapterData.kt",
+      "bytes": 47167,
+      "sha256": "7DDFA7678863B50EE7F74CC7AC7C0B75A87577A061F2C4F31E8A0FA4425E2098"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ChemistrySolutionsChapterData.kt",
+      "bytes": 42734,
+      "sha256": "454CFC56E4773DA749703B71620A50464B68958E6F4E754043A34A526700AD4F"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ChemistryStatesOfMatterChapterData.kt",
+      "bytes": 44544,
+      "sha256": "A15C833771332C266B88BBFA35790E2C26C3DFBA1D4683A16C73C1EC40203CDE"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ChemistryThermodynamicsChapterData.kt",
+      "bytes": 40551,
+      "sha256": "A05DB6190CF9D6D77554B771D6C4CD5CF29448FEF2DC7F941276264CB9D3F041"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ChemistryVisualKnowledge.kt",
+      "bytes": 20013,
+      "sha256": "B73E48F95C2AF8F820EF9B73F9451B89775EDD220980E694C38F808B4EDAF4A7"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/CurriculumData.kt",
+      "bytes": 5585,
+      "sha256": "65696F2EAD9A367703D0F43BA18BBC204E93CE2B38BD1C05360CA9D1C7699919"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ExcretionChapterData.kt",
+      "bytes": 45813,
+      "sha256": "1DBD62CF3BEA2C87C3E797249B2B64046B5C32BDBE9CF6FA52B5FA9491C03081"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/HumanHealthChapterData.kt",
+      "bytes": 64912,
+      "sha256": "62994585F1FBB725DECEEA0C75C781066532101AB45DC0D8C1BE76E620E94DB5"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/HumanHealthChapterQualityData.kt",
+      "bytes": 12724,
+      "sha256": "315EAC8CDA2D2E012C3824CE06E2BB1D1D6233232A29783C6EFDC28FACA4757E"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/JeeChemistryCurriculumFoundation.kt",
+      "bytes": 6439,
+      "sha256": "6D8CB3680AE32EF0E76566A3807084AF5FC136538DB56C540B25A57AB4B0593C"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/JeeChemistryExpandedQuestionLibrary.kt",
+      "bytes": 101967,
+      "sha256": "972B8A42EFB32590D034EF1052079D3ABC90579E4317A0354FC7460F5FAFBC78"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/JeeChemistryFormulaCatalog.kt",
+      "bytes": 16328,
+      "sha256": "8FDCBB0E3EF2733555464644313D362D9ED1257743B644851C1697CC6D39F6D0"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/JeeChemistryInorganicChapterData.kt",
+      "bytes": 25214,
+      "sha256": "FC7EC4179F2EC9E9A6E96A24082AAA472D7DF34294122E616EC456FE2A9A19BA"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/JeeChemistryOrganicChapterData.kt",
+      "bytes": 33423,
+      "sha256": "B1C6B848BDE4E1AC2715A80E28F2C320EC9032C11154EE40CB66EDF2E678DF77"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/JeeChemistryPhysicalChapterData.kt",
+      "bytes": 39010,
+      "sha256": "0D51C7EC9255A3597376F0E5B078DD275336D3E47A2FA5C7DDCA0D0AA39699CE"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/JeePhysicsCurriculumFoundation.kt",
+      "bytes": 5604,
+      "sha256": "3100471BCFB0AAACD538BF87E02A0086BCDDD5589A70EBD371F43605980BA2EF"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/JeePhysicsElectrodynamicsChapterData.kt",
+      "bytes": 29114,
+      "sha256": "6E08FACC70E1DA451299E55DA44E8E9E19A77DE1AD5B41ACA4BE4B0BB13C5203"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/JeePhysicsExpandedQuestionLibrary.kt",
+      "bytes": 101907,
+      "sha256": "9F936028F7A4980B5E8C9D41CEF7FB7C9FE93D0D655F9C0965839B27FAFA9122"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/JeePhysicsFormulaCatalog.kt",
+      "bytes": 17225,
+      "sha256": "6ED7EEC46883944AFB6EBBCA08C68AEF9508D349FA7C23455EAB8E538B8CB0EF"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/JeePhysicsMechanicsChapterData.kt",
+      "bytes": 33838,
+      "sha256": "FE6EADEBCCE3AAF46717915D8B3669D635C1C0B1C90BFD2E3A7C2EF6F70AAC58"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/JeePhysicsWavesOpticsModernChapterData.kt",
+      "bytes": 29412,
+      "sha256": "8C12BAE3990339C2D1D569807A220FD0BEDCAA927DD5C910EFD2B63A67673887"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/LivingWorldChapterData.kt",
+      "bytes": 48668,
+      "sha256": "754CF4A1760E0B304FDBDBB8D8B3725A0E0CF73AA7AED2B590181B1C091FFEF2"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/LocomotionChapterData.kt",
+      "bytes": 47103,
+      "sha256": "26C4275CCCBE75A13E4DDD0111E9D5332CA1E1105AB4453EAFD0C8B71111B1B4"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/MathApplicationsDerivativesChapterData.kt",
+      "bytes": 22593,
+      "sha256": "26D12031545628F6FA3F09C8B62325617D9BD1C12931147FF008DF5D4BD0E1A3"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/MathBinomialSequencesChapterData.kt",
+      "bytes": 21483,
+      "sha256": "D218403C5FEE39C3CD0CD7BA34AB7D7FC0D0B287A82EEB78CABC68AE500A49CB"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/MathComplexQuadraticChapterData.kt",
+      "bytes": 22768,
+      "sha256": "936837978380C7D994DBF73919C0068DCBDC2103560070CCEE9FD332A6067960"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/MathCoordinateGeometryChapterData.kt",
+      "bytes": 22765,
+      "sha256": "DE646A7327B5E3CB4D26481C2B467DCD606A2B2F3F4CAC393473FB8C329E71F5"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/MathDifferentialEquationsChapterData.kt",
+      "bytes": 22672,
+      "sha256": "3CF3AE6E1D6D2F41D292C711934B0EF2382778BD154B94034EFA588A3E59A25A"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/MathematicsCurriculumFoundation.kt",
+      "bytes": 14667,
+      "sha256": "366BEE5314F1240944BD5BB2E77630E131BF17F5FECB34369E44318C5558AB8B"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/MathematicsExpandedQuestionLibrary.kt",
+      "bytes": 67578,
+      "sha256": "D5B143EB442B38BC7AA12E3182CA595ED3219C21C8B3A0FECFE2B322758B7C2D"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/MathematicsFormulaCatalog.kt",
+      "bytes": 84242,
+      "sha256": "0E7B04CFC7B26633AB7E5CF6A190DDB48C2D0F32450C9DE6A102D98E0B2CC884"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/MathIntegralCalculusChapterData.kt",
+      "bytes": 22467,
+      "sha256": "1D74BB911FE6074E4FD2A2ADD95AB315F035CD97A1FEA8E4E8EB823251B1667A"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/MathLimitsContinuityChapterData.kt",
+      "bytes": 22007,
+      "sha256": "2A3511559344E632DD5DA8F3961499EB46E782C2FFEA84CF65C964020B5A8A48"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/MathMatricesDeterminantsChapterData.kt",
+      "bytes": 22080,
+      "sha256": "19D8389B6EBE5D7B7B0B5F0652672C8C8005C64BF35442B90E964C8E6154ED4A"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/MathPermutationsCombinationsChapterData.kt",
+      "bytes": 21754,
+      "sha256": "4A9E354766F9EADB9A4B31959117EA0435483FFEBC647CD79C1C7B136642894B"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/MathProbabilityStatisticsChapterData.kt",
+      "bytes": 19024,
+      "sha256": "F3F8CD07C847CA098201007C5F630727DE7AF7829F409FF7E0AB38D1D0B1C812"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/MathSetsRelationsFunctionsChapterData.kt",
+      "bytes": 23443,
+      "sha256": "DFED45C86C3B23A4DB3567898FFD7EA153732DF68B25CB1CDD650A8A038E9270"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/MathTrigonometryChapterData.kt",
+      "bytes": 19856,
+      "sha256": "DD3C2F1F4C98276BC84CBC3369BF80E7F466A616E390C2D864AB5C8F71BCE89A"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/MathVectors3DChapterData.kt",
+      "bytes": 19979,
+      "sha256": "88840DBCD9295BA047684AA3731911F4A86655FD8102BE312C2C1D56C41F88F0"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/MicrobesChapterData.kt",
+      "bytes": 48060,
+      "sha256": "01672214B2FECC19045B563B4CCA9217304754468EC2580786A1BF86EE392374"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/MorphologyChapterData.kt",
+      "bytes": 56139,
+      "sha256": "9413BECF30F86D11FD534F83CB97BB7724F1CEEB65BEB2BD0848B5A9647EB437"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsAlternatingCurrentChapterData.kt",
+      "bytes": 25880,
+      "sha256": "EEF5BF13C14A3CCFE35BF1185946C4731D176B43E2FC8EF89D606156708EC242"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsAtomsChapterData.kt",
+      "bytes": 22667,
+      "sha256": "89841925056BD55967DB77AC51E7EAA2E40DCD6996C9C5F6A8F7D151161475EA"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsBatch1SeedData.kt",
+      "bytes": 13469,
+      "sha256": "EF3FD359490726FA816A89B9C32C334BC060269EF25A7427A1996688C93B0905"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsBatch2SeedData.kt",
+      "bytes": 10456,
+      "sha256": "ED22E4CA475C9E19BCC3C6B824192B7B91F5165CA0F4F6F15BB3B79454A9A17C"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsBatch3SeedData.kt",
+      "bytes": 15865,
+      "sha256": "FB653EC16158A4BF21B082A8FA142805C30054BD9EE2BE5360A510E01FB5DC5A"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsBulkMatterChapterData.kt",
+      "bytes": 26295,
+      "sha256": "5B921E0D71208A7E1107D108B9AAA771E0B7794CB3018B6EF691748FEF32FDAF"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsCurrentElectricityChapterData.kt",
+      "bytes": 26927,
+      "sha256": "4BCEC885AF310F5A732A7EB626CFBCA6CACDC3BE85276AA896569724880CD622"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsCurriculumFoundation.kt",
+      "bytes": 32108,
+      "sha256": "7FB507A74FA7DE78134394240AB27F663D93354E1FC6628E7C643F333969588F"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsDualNatureChapterData.kt",
+      "bytes": 22444,
+      "sha256": "ED5951C48ABBCFDA0E5244BEE977009BBD65AF97ACBD59F9212B090F8F196B37"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsElectrostaticsChapterData.kt",
+      "bytes": 28904,
+      "sha256": "DC9749182A66E98A6D1E51921CF1AA1FF85ACFA477E27503E4E547191FF9D2AD"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsEmiChapterData.kt",
+      "bytes": 26638,
+      "sha256": "331370E503242FF3B8AC2070F9D780BCF7EF0E62D1D475A4939F10664DFA7209"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsEmWavesChapterData.kt",
+      "bytes": 23608,
+      "sha256": "17D1D26F8131FCDA827735991DD453C61CC42323C01585AE8F6B21138B08FD4F"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsGravitationChapterData.kt",
+      "bytes": 29545,
+      "sha256": "8026BA15E42125EDFEE772C272FE73C6441C1AA647A1F1D19012B36950050431"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsKineticTheoryChapterData.kt",
+      "bytes": 24925,
+      "sha256": "CD4DE0C096AE49A36E7F97A6529F00DE044C86E9A875D4307AB4ADB2F68C0B6B"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsLawsMotionChapterData.kt",
+      "bytes": 34755,
+      "sha256": "BDBA64C8C2D76E0BD70A606A866C5EEA16739E47CC2FDE93C801F40BDB61F078"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsMagnetismChapterData.kt",
+      "bytes": 26800,
+      "sha256": "7D546F04DBE3D906EB80D8BDAD8D9BF5689F1D57F0497EE8387DAE06ACAE5348"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsMotionPlaneChapterData.kt",
+      "bytes": 32551,
+      "sha256": "8182AF3FAC01DED5F1CA743FA1250E7982FBE80A382139E7FB3F6862219C64AB"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsMotionStraightLineChapterData.kt",
+      "bytes": 32312,
+      "sha256": "B8514E58F4E94FE15A18E3E65075CB2CD75965E506468B344980A96445E2F27F"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsNucleiChapterData.kt",
+      "bytes": 26519,
+      "sha256": "675B4F7EAD723FE1FA007C3D042D979B86328FBD0B09FF5E579CCA23836ACB6F"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsOpticsChapterData.kt",
+      "bytes": 33013,
+      "sha256": "ACA64F952DA5CB629997F7F057F53FF60F99BDD2FE0E789FA37EE83A01A3EBD6"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsOscillationsChapterData.kt",
+      "bytes": 25007,
+      "sha256": "8E2D87772B8B11C0E76285D271C9378DC5968D34CA1F3B74F46006A5C6E659AC"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsRotationalMotionChapterData.kt",
+      "bytes": 35120,
+      "sha256": "AF9F63AF910211FDCDCB62163575A6D8153BC0AEE6741D0F52A6DAFF8295B77C"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsSemiconductorsChapterData.kt",
+      "bytes": 28539,
+      "sha256": "829C1DCA3DCBDBC2B1160BFDA1FF4F524023FAA770F40F4AE3EAF5CD402D7E76"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsThermodynamicsChapterData.kt",
+      "bytes": 26318,
+      "sha256": "F347E9C621015E07B52672DD406D4FCEC89D5DD99D951B8C5C4DB67EBD5A84CD"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsUnitsMeasurementsChapterData.kt",
+      "bytes": 38740,
+      "sha256": "896DE3A87E29147690C46066344D8A54C14CFF96F120E42C8F11972277AF66F5"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsWavesChapterData.kt",
+      "bytes": 26356,
+      "sha256": "3341BFE6890AA50DCB169B9BB09BAEA88D4C35F3EA15DD187ABA9C64034A2066"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PhysicsWorkEnergyPowerChapterData.kt",
+      "bytes": 33476,
+      "sha256": "456FE9EA1D64A6BE39C735A9088E18B8314BE543F44DF8B57C6FE8F43EEB3040"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PilotData.kt",
+      "bytes": 87259,
+      "sha256": "4DFAA96800502BE5BE5218DC1633021352A1B6A567EA7C2C5B0AAB79C602588B"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PlantGrowthChapterData.kt",
+      "bytes": 53437,
+      "sha256": "00F3902324D95837886F14F10B2ABF95A3E723B2597D88DCCC03445A2388723E"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/PlantKingdomChapterData.kt",
+      "bytes": 49559,
+      "sha256": "A7B28E1EF780C3C2C5ECA8E745C5C6B87E0ABCF6B74422C76A6C32A40B10D0C0"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/QualityIntelligenceSeedData.kt",
+      "bytes": 24233,
+      "sha256": "85DC664F1294FA472BD332459A271B8FF8B50831EC14BEF049414697F21CC75F"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/ReproductiveHealthChapterData.kt",
+      "bytes": 51931,
+      "sha256": "FC8CE7828CCC155A54E12A522F00C793AFA2B7DEFAFE527F450391EDD4984FBA"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/seed/StructuralOrganisationChapterData.kt",
+      "bytes": 52805,
+      "sha256": "25E2B10B31C6BB5CF33533ACF743C5FA358E73FA4EEB080E28F9C28165206B1D"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/validation/DeviceReleaseValidation.kt",
+      "bytes": 6900,
+      "sha256": "9AB07C8D9146821D2705AA3BFDCC460BCD20B245FD6A8D9D6D1F91D3EF3B6B67"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/MainActivity.kt",
+      "bytes": 9581,
+      "sha256": "A8B0BB35138847AE1B3A9626366A8C65C7E31D54991A1011E55220D805CD1BA1"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/components/AssessmentComponents.kt",
+      "bytes": 76594,
+      "sha256": "31995B1F8590511DF5B01D71695540296A312FD92FCB02626D8DFAA88E13EC8D"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/components/AuthIdentityDialog.kt",
+      "bytes": 25162,
+      "sha256": "58F91D9E76C98F1AC6172D3ADF7416CCABD8F17AC449E48177812FCE56C688CE"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/components/BiologyTestLibraryComponents.kt",
+      "bytes": 87362,
+      "sha256": "1E74D27E059EF0E8ABF11D7CFCE0E10E7FBBF4BC404C7B35CB9B4122F34619B0"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/components/CommonComponents.kt",
+      "bytes": 14156,
+      "sha256": "88F5985850BD5FCBF8EFA6C9BCF9DB40C48478F964DB2CB2F816B8CA84C0BFB2"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/components/CurriculumAndQueueComposables.kt",
+      "bytes": 34656,
+      "sha256": "80B36053DA02BC92466D2242D0F8873B9E2963668DC74917D26497B030993CBA"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/components/DiagnosticAssessmentView.kt",
+      "bytes": 24020,
+      "sha256": "D660B5742D1213A64DA814AF2B7530791BB04D0399E3F9FA2C977276EA89DC10"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/components/ExamSelectorDialog.kt",
+      "bytes": 9634,
+      "sha256": "D1EC5A29E9AEE941AC16D125948F8AE224D9CEA7EF42C66A7212275DF2891B86"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/components/JeeTestLibraryView.kt",
+      "bytes": 5323,
+      "sha256": "44D55A13A3CD51FF031497734226F3F6846EAB497B4EAFC7AF3F3C39C3225DFD"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/components/MistakeBookView.kt",
+      "bytes": 30772,
+      "sha256": "DA1221AFA52EEDD7BFAD125A143941D4D7FA1808205F14C248C4586379364339"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/components/NeetCommercialPaywallView.kt",
+      "bytes": 22141,
+      "sha256": "17067E08DF4EE94A111B0FB43E57B79EA8AAD0BBFB018410A23A5DE4EDE884F6"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/components/NeetStudentDashboardView.kt",
+      "bytes": 40342,
+      "sha256": "FF2859300B0EB68AB72A0B4DC3E2A571B8824A5954B90DD4B26A1B71D09978FB"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/components/OLD_UnifiedStudentDashboardView.kt",
+      "bytes": 27631,
+      "sha256": "1D55C7CC5519A72A8D8FD939036FFA3702AF6A672F2CCF72497709314ECF6774"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/components/StudentCommandCenterView.kt",
+      "bytes": 33547,
+      "sha256": "ABCB028C09F0D91B2F0828F246641E50212FAFA6E98B081898CE3DF4BA23A5FC"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/components/StudentProgressIntelligenceScreen.kt",
+      "bytes": 50492,
+      "sha256": "B08A4128603F58A1B4B6FFE50E0154BA6E042EEC68520689B054D18EA40E8BC2"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/components/SundayExamComponents.kt",
+      "bytes": 47790,
+      "sha256": "FA01B7021B0B28C87276334731C24F8250964A431F792537B27DEDDEF4E527E2"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/components/UnifiedNeet540DashboardView.kt",
+      "bytes": 119066,
+      "sha256": "90EF508BF5BBD1CC1CED0A0497E610F87D6DADBAA9C572DFC4A12E9EFFB9F46A"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/components/UnifiedStudentDashboardView.kt",
+      "bytes": 27809,
+      "sha256": "AB4528AF8CA7816E5EEA7CB08238597BB1BC261AF775420B922C265014F3DB40"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/components/VisualSpecDiagramViewer.kt",
+      "bytes": 18706,
+      "sha256": "EACA2293DE17D29CD31E19557E9DB6BB8A16B7F52DA7541E90A60C7AE90692A5"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/screens/AdaptiveLearningScreen.kt",
+      "bytes": 64335,
+      "sha256": "CDF1D373E41E9764DF8F5B9C13220383C74B9E98C4C0E588FD646AAF2FA1E923"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/screens/AITeacherSessionScreen.kt",
+      "bytes": 44889,
+      "sha256": "260DEC1B7C15BB743A329F0CE15AB10ECC3E65174F695F1117BBEF7D154BE9C2"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/screens/AiUsageDashboardScreen.kt",
+      "bytes": 14877,
+      "sha256": "9D4D1D6C99243D73BAA098D3B993DD0423C369A7E0BFB87CD3666739E670A455"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/screens/ContentStudioScreen.kt",
+      "bytes": 45747,
+      "sha256": "0CCC0DE162B67628A2E30923D697484D523EBA1B44D39D23E9BB4E9E72FFC7E4"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/screens/LearnerPortalScreen.kt",
+      "bytes": 101228,
+      "sha256": "84827255D045DA17D3A92F2889C2BE90D1DF69FCE267249FF0F0EEEE4D9F469E"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/screens/QualityIntelligenceScreen.kt",
+      "bytes": 66798,
+      "sha256": "DCDE1309357E4B9A65B730A08FBEAC6F1D28357B2013EA102DDE469CE321F658"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/theme/Color.kt",
+      "bytes": 2066,
+      "sha256": "0D35A82A161AA2E9598E767DFB9A332C51AABCFDD1C04B0286C55BBAE04E483E"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/theme/Theme.kt",
+      "bytes": 2713,
+      "sha256": "50ED12A8A263C7FFBA623CC75AF3FEB4FD49E26B51DFF4792FF610B59F15AB0A"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/theme/Type.kt",
+      "bytes": 994,
+      "sha256": "4D1ED9437091DD4506AA51C0E040B7E0168BF90F3B0A1E7C266AC362E6C89D69"
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/ui/viewmodel/TeachingEngineViewModel.kt",
+      "bytes": 134477,
+      "sha256": "67FBCF4F2241317B0D9AED96BC07271A740CAEEFACEE5522DB1E10C62E4F0E22"
+    },
+    {
+      "relativePath": "app/src/main/res/drawable/ic_launcher_background.xml",
+      "bytes": 1210,
+      "sha256": "D09F47098D6624CE3BA9463CA463B0EAB2D2CEB8E58EF182A8647DFBBC7698B2"
+    },
+    {
+      "relativePath": "app/src/main/res/drawable/ic_launcher_foreground.xml",
+      "bytes": 1269,
+      "sha256": "BDEDADB7353D1874B43D6E4F7153C61683C9F94F3DD5BDB7C404B86F1A427FC2"
+    },
+    {
+      "relativePath": "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+      "bytes": 344,
+      "sha256": "6D0988175971F41BDC83EADB144AF3D84C40052FA125E90EDBE7D89227BE4B25"
+    },
+    {
+      "relativePath": "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "bytes": 344,
+      "sha256": "6D0988175971F41BDC83EADB144AF3D84C40052FA125E90EDBE7D89227BE4B25"
+    },
+    {
+      "relativePath": "app/src/main/res/values/colors.xml",
+      "bytes": 379,
+      "sha256": "57681038AFD005DCD260EABDD6D16619709C4A3FE20324362EA00E093E85B5FD"
+    },
+    {
+      "relativePath": "app/src/main/res/values/strings.xml",
+      "bytes": 70,
+      "sha256": "0D3BA3388BC786D744EB8491A8A74559F4957BB677B5840D641AF47E50182714"
+    },
+    {
+      "relativePath": "app/src/main/res/values/themes.xml",
+      "bytes": 349,
+      "sha256": "EF665D14A3FC28DC39BC81121BD3B305A333E85D7E2031BDBC232214B164E611"
+    },
+    {
+      "relativePath": "app/src/main/res/xml/backup_rules.xml",
+      "bytes": 479,
+      "sha256": "173C90CBEB773E6A65B430581A85720DC5C7DDBA17D543CFEFE3D2AED9B9A7A4"
+    },
+    {
+      "relativePath": "app/src/main/res/xml/data_extraction_rules.xml",
+      "bytes": 552,
+      "sha256": "30AE995624FD57D839BF0D638900F8D2C17C703D6E7D6C8640708A8A7CAC2402"
+    },
+    {
+      "relativePath": "app/src/main/res/xml/network_security_config.xml",
+      "bytes": 347,
+      "sha256": "3EA643543DC4767FF3EB2B36D29EB194BF54CD486AC5BE14D07F315E5F10ED4F"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/BiologyInventoryDiagnosticTest.kt",
+      "bytes": 9090,
+      "sha256": "1DF69B25F59B6FA4B2B39D6CD8FFCD9E271748642A618EF02D0269A62C48838D"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/data/auth/DevelopmentSafeAuthProvider.kt",
+      "bytes": 5198,
+      "sha256": "95B718886CFBDCE35ADC06FE140BFAE4AC447DD35C46C824A0F2CF7E73E77AA8"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/data/billing/CommercialProductionGatekeeper.kt",
+      "bytes": 5265,
+      "sha256": "46AE49CF6ED8BCDEC04D3D3A9E78525B854AFCC5E06464293CFC772EF21BF418"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/data/billing/LocalPurchaseVerifiers.kt",
+      "bytes": 6213,
+      "sha256": "CF272F2828F77510077AA7A8ACE361C75F4EA5A4BA532F16C9F723AAD8BFF9D9"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/data/billing/MockBillingManager.kt",
+      "bytes": 8750,
+      "sha256": "FA515DA3B23B585F50006A46297D7640E36EE1EB6BA848A6D6E02BE88C2CE43C"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/data/billing/SubscriptionSigningTestSupport.kt",
+      "bytes": 659,
+      "sha256": "E6C37571DCD4FE6555BFF17411A741DC166F95DB935D454E1B2FBC561367AC69"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/data/remote/security/AsymmetricSigningTestSupport.kt",
+      "bytes": 3549,
+      "sha256": "011AB02E53BF5C2C1C6C1D94B22B1EF356054AF1362EB07F1EB80916EBEA9607"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/data/remote/security/TestHmacGrantSignature.kt",
+      "bytes": 822,
+      "sha256": "85B8987D9491C8E76ABB6562A897FA60D1C82B3AAC43FF0EE001232D8F0EFE8A"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/data/remote/security/TestPayloadIntegrity.kt",
+      "bytes": 3285,
+      "sha256": "F5A8BEF117E81F7B43A557F41AD145E201CA5C13E6DF0CF222D6497E3BA85862"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/ExampleRobolectricTest.kt",
+      "bytes": 585,
+      "sha256": "14D253D4A2A970346C857C368A4C3364F60F538C15CADA3A77DE59833E0E1C28"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/ExampleUnitTest.kt",
+      "bytes": 31061,
+      "sha256": "DA7673A852A190E2AC64BB4F6A9BA08E51432AAD8423DFD148EB3958E6492CA2"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/FullSystemIntegrationAuditTest.kt",
+      "bytes": 26465,
+      "sha256": "EFC2E7DB8CAE425697F6E94051F5C6862C7ADCC4A21FAC5F2E6706198E926ECF"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/GreetingScreenshotTest.kt",
+      "bytes": 1150,
+      "sha256": "DD3AF66E60845E7EAA246F8C0972774B6416280DD58F83B70A94CD53DD340799"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/JeeMathematicsContentDepthValidationTest.kt",
+      "bytes": 23685,
+      "sha256": "17E0A5DA7548850C410A56F86AC5FBB27AAD44BEE036A81D32A74FC4B390249E"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/JeeMathematicsEvidenceAuditTest.kt",
+      "bytes": 13884,
+      "sha256": "10F53B9836BB6501A3CB801598DB5502286CB2AA999218082019C22CBB5873B3"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/JeeMathematicsMasterValidationTest.kt",
+      "bytes": 28423,
+      "sha256": "56D3826F7397D12356D9D480E91533CA722C2B5674E1A65D6AD995D99166EF4C"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/JeePhysicsChemistryEvidenceAuditTest.kt",
+      "bytes": 18761,
+      "sha256": "CBB85ADF7F3E2F9E1780DCC45010CEB77CC6C789ACC3783578BA3319E35B0DBF"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/LearnerDataIsolationRegressionTest.kt",
+      "bytes": 6776,
+      "sha256": "C3FE2A43D5F952D40C9C5848FB388398713630639A9BE0540A8200804BE50886"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase2AcceptanceTest.kt",
+      "bytes": 26415,
+      "sha256": "5A5422664E1CDCC64D8B1CC65A805EEC985283674A373C02853D6C8A2AD6177B"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase2BAdaptiveAcceptanceTest.kt",
+      "bytes": 28654,
+      "sha256": "B84311E14DF4837952641231D75E2F79A396486FA23C6874AF9CD43D098E2CF0"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase2CTeacherAgentAcceptanceTest.kt",
+      "bytes": 28410,
+      "sha256": "91FAFABEF33678DB5B174516B2E38E7FD0D800C8BE926EB3F075647033DAAAE1"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase3D1AssessmentValidationTest.kt",
+      "bytes": 20789,
+      "sha256": "DB460E84A42DB9D594B5855C23CD3E81F5C90A00DEE43EE25C1B24689F8F82FF"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase3D2BiologyTestLibraryValidationTest.kt",
+      "bytes": 10051,
+      "sha256": "1AF5BB553760CD0783A72351F3909C7A016F7D8C319A05EE1E0C31F120FFF10E"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase3D3ProgressIntelligenceValidationTest.kt",
+      "bytes": 19562,
+      "sha256": "BF0C9ED105065866673F2B41B3628A6906ECB5C389F1923EF076A4A36BF3FF3D"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase3ESundayExamValidationTest.kt",
+      "bytes": 12130,
+      "sha256": "32F652A798B800D1CC93B4FE99A9792DBE6EAB9F813E6EB638536A1808832A8F"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase3FContentExpansionValidationTest.kt",
+      "bytes": 23737,
+      "sha256": "C2DF4A9A382AA14D8FFF3FCA6952E451380BFED8641141AEAD70789B017E55AC"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase3GBiologyReadinessAuditTest.kt",
+      "bytes": 29434,
+      "sha256": "2A45F08285047D189131B0BF1143130B86DFD1F05678E7F4E027FC7BE68CCB21"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase4AChemistryContentAuditTest.kt",
+      "bytes": 20316,
+      "sha256": "D69163AE354465D66FA2CE6CECE9EA81B3D349D6F15BB45F5CE83E484E0CB88B"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase4D_ChemistryLearningIntelligenceValidationTest.kt",
+      "bytes": 25495,
+      "sha256": "D2ACCC5C7720348B19319C38C200D154DA29B9445D61B93B53CB3DEE19D44AED"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase4EUnifiedLearningIntelligenceValidationTest.kt",
+      "bytes": 32690,
+      "sha256": "89084DDBF76CAC086F2CB271F1B6FC9010AB48649F40973BC1D33CD144722E2D"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase4FUnifiedNEET540DashboardValidationTest.kt",
+      "bytes": 28550,
+      "sha256": "20EC2FC4FA14C9C93968F193170F54175F36B12F9F5063D35E47D29FA6D1C54B"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase4GMixedAssessmentPlayerValidationTest.kt",
+      "bytes": 31749,
+      "sha256": "C1B232B0D9CC45843F671A0B900BC0941D2B58D13DFC0CEC64BB421FB501E186"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase5APhysicsArchitectureValidationTest.kt",
+      "bytes": 28206,
+      "sha256": "703194D1DF587806EC6468BB35956A422BB9CB44CC67A7217AEB42CEEE2F3496"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase5BPhysicsBatch1ContentAuditTest.kt",
+      "bytes": 13139,
+      "sha256": "1B63B846E3EFC746FD0FA2716F1F20377CB43C2DCC24F775B29A03541EC9FDDA"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase5BPhysicsFinalScopeAuditTest.kt",
+      "bytes": 31643,
+      "sha256": "2A36EB2652569ED5B7B6025C0F62CAE102EC023504284B364144EBA6978F89B3"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase5CPhysicsContentTruthAuditTest.kt",
+      "bytes": 36557,
+      "sha256": "5A614CAC80F43ADCC91B570706A5BF83C39CF251153AF574A7800B95821A0B01"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase5DPhysicsAssessmentScoringAndDiagnosisTest.kt",
+      "bytes": 23398,
+      "sha256": "57C897163407AFEE1C13C687DB6EEEC78584ACE849016120823581135AA8B93C"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase5EPhysicsLearningIntelligenceValidationTest.kt",
+      "bytes": 17687,
+      "sha256": "9F10E720645A37C277F96293CC2E9DCE83BE8C74C0C507ED5E3BE6D1A5A343FC"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase5FUnifiedNEET720DashboardValidationTest.kt",
+      "bytes": 28668,
+      "sha256": "B5B436F798F6476457F8FFE997A2D6443AD63F45869011E21B1AD035E98053F0"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase5GFullNEET720AssessmentIntegrationValidationTest.kt",
+      "bytes": 30198,
+      "sha256": "C4BD6AC1A6AA11627FCFE725597CBCA76D9F2B3B040D0B89A48148E13037EBD5"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase5HPhysicsBatch2ContentValidationTest.kt",
+      "bytes": 47546,
+      "sha256": "27A9A81B39D6C92A4DAE5D95E2C0F5FF76F80359660644BAE4247FD07CA7B34A"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase5IFinalIntegrationValidationTest.kt",
+      "bytes": 31430,
+      "sha256": "7FA5FF542E3F9D777F866A7D0BBF044992282E0CD3A2BA6C1AA14D7394AB265D"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase5JPhysicsClass12ContentValidationTest.kt",
+      "bytes": 33658,
+      "sha256": "387B760610B00385E95317A728A134353B5B7F0FAF9B9D5129062112CFDCD063"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase5KUnifiedNEETLearningEcosystemValidationTest.kt",
+      "bytes": 45340,
+      "sha256": "7286B0CB92D2010DA309A19855BCC0D6203A37D0802B69A408AA08024F017FD6"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase5LStudentCommandCenterValidationTest.kt",
+      "bytes": 33861,
+      "sha256": "FC1FD73EC17151DAA97858B879BF599F80F0F9F774FEC2907E248E128C121FC7"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase5MStudentCommandCenterIntelligenceHardeningValidationTest.kt",
+      "bytes": 26734,
+      "sha256": "7347EFA9F073E0C30B604504A87B81A0FDEA6A7B77D19A32B5F1B9088DB97C87"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase5NProductionReadinessAuditTest.kt",
+      "bytes": 27855,
+      "sha256": "E23AD15D3BCAEF57A6A97298736CE64DB97AA2B66D7B881143255F4674E7567E"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase6A4TargetedHardeningValidationTest.kt",
+      "bytes": 14221,
+      "sha256": "9FD52E3F31E9291A7C39CB37BB2FEA1B372FCB1123C05DB7E4A80DBC82671DF3"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase6A5ProductionAISecurityValidationTest.kt",
+      "bytes": 26744,
+      "sha256": "04870C767921E92756B81E23A513DB5BC78851C674CA7AFD9D870750392FD32A"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase6CInfrastructureValidationTest.kt",
+      "bytes": 13049,
+      "sha256": "248D4F3953ADF91B70C801F69C172D6144BE085F8B2E8240ADAA21520F4C255D"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase6DProductionDatabaseMigrationValidationTest.kt",
+      "bytes": 24549,
+      "sha256": "E62C6DE71552EE7B189AEB48CDF86E8BDFBC19993ED4F9B38376894CA29C8BBE"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase7AAuthenticationSecurityValidationTest.kt",
+      "bytes": 23168,
+      "sha256": "AC8C7FCD425B8AE9730F644B92C3ECEE67A7EFEF92F0C1643D5F98FCF47C7B57"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase7BEntitlementAccessControlValidationTest.kt",
+      "bytes": 28353,
+      "sha256": "EAD2A253BAFCD2417B4206C96E2A58FCD878313AEF0725C732AA73A9483E73CC"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase7DGooglePlayBillingValidationTest.kt",
+      "bytes": 26568,
+      "sha256": "46DA636A6ED5EB1E9583812288398F541BDC64EEB82E2D87F663826F57297A85"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase7EAsymmetricSecurityValidationTest.kt",
+      "bytes": 29781,
+      "sha256": "53491FCDDAA4F411F55E35871860F1DDBBCD8D0E77B1309113F0057D6F57AE99"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase7FSubscriptionLifecycleValidationTest.kt",
+      "bytes": 24825,
+      "sha256": "F8899A730542DEBD109830F30786CFE460864A41311A11A8A85E0F7318AABA64"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase7GBSecurityBillingPreparationTest.kt",
+      "bytes": 13990,
+      "sha256": "E06E9B6DA7E5DE4D466DB73A79BBF9C4FF8FC7A3EDCAE5C7E617E8AEAA76C918"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase7GCDeviceReleaseValidationTest.kt",
+      "bytes": 9570,
+      "sha256": "95217161C57FB269D27640E8D3C76AAC80EF824A2C098EE44DFD7035241B5606"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase8B_JeeMathematicsMasterValidationTest.kt",
+      "bytes": 24549,
+      "sha256": "54374D3A515420EFA46B4871EF11C178166B8BE77C9125126E114DC0945A09C2"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase8C_JeePhysicsAndChemistryMasterValidationTest.kt",
+      "bytes": 32181,
+      "sha256": "7857E6643F0949EC3C02EF405758EA5E94647A60BC5DE5F8F929B6C3536B526C"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/PrepviaAcademicCorrectionAuditTest.kt",
+      "bytes": 14517,
+      "sha256": "89402498F839DFA9B91F9E5F4D34B6DAF20DB38A7807979ADB7DDE1DF53CB80C"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/PrepviaAiTeacherPublishedContentIntegrationTest.kt",
+      "bytes": 21129,
+      "sha256": "D6FDADBB1C2A6E2DD97AF98385E48E5FBC957450E01272DFBD4283BB0C3A34AC"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/PrepviaFinalMvpAuditTest.kt",
+      "bytes": 30982,
+      "sha256": "B385D02A777BEABCE30B5EC7F8AF590C8F315239EA1265F62C40A1F191A6F3CC"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/PrepviaPublishedContentDaoRegressionTest.kt",
+      "bytes": 4500,
+      "sha256": "D503D35C023B6D683647F5ACEB9860505E39BA9361781FAC09402A722FD50410"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/PrepviaPyqProvenanceTest.kt",
+      "bytes": 2347,
+      "sha256": "D64CD98099EB3A0401B384762F00EC048F6966D217408E5EB2E1FAB0B1F594DB"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/PrepviaStudentOnlyNavigationAuditTest.kt",
+      "bytes": 10207,
+      "sha256": "6A1BA770D994BABB863C2699B61730A361214E29E9DF917F4E59EEF07CD814F7"
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Version8SchemaFixture.kt",
+      "bytes": 40205,
+      "sha256": "2151AA42FACB9A3065D1D45A77271A2F973284397AEDEB22E6ED76B585419CE5"
+    },
+    {
+      "relativePath": "ARCHITECTURE.md",
+      "bytes": 7164,
+      "sha256": "793EFC3A6740FAF8996D40AB9B897B1DC68A237F1879ABE5DD5C1A4998F19A6D"
+    },
+    {
+      "relativePath": "build.gradle.kts",
+      "bytes": 405,
+      "sha256": "2D3C2B9E7E2CF6A7EEDE8C67899769FF7D5C1810D29797B74D584F0253DF851A"
+    },
+    {
+      "relativePath": "gradle.properties",
+      "bytes": 1620,
+      "sha256": "3BEA65A20748078BCEDD7E157F77B97842564261E06E2A69B1A7BA76B3077AFE"
+    },
+    {
+      "relativePath": "gradle/gradle-daemon-jvm.properties",
+      "bytes": 1138,
+      "sha256": "6C13AA5BA36690CCFBBB25A8807D01D98C15833E446D7AE82DDC726472CB8EF7"
+    },
+    {
+      "relativePath": "gradle/libs.versions.toml",
+      "bytes": 7333,
+      "sha256": "A76FEC3B13BE3B2842CEA55D78A6D5F386C6C3A22AC40C6C8139DE51F92A585E"
+    },
+    {
+      "relativePath": "gradle/wrapper/gradle-wrapper.jar",
+      "bytes": 46175,
+      "sha256": "B3A875DDC1F044746E1B1A55F645584505F4A10438C1AFEA9F15E92A7C42EC13"
+    },
+    {
+      "relativePath": "gradle/wrapper/gradle-wrapper.properties",
+      "bytes": 252,
+      "sha256": "A180163249C7252412DDAEE1C7ADCF59F6494B1183136F690FBD9A3B8AAED00E"
+    },
+    {
+      "relativePath": "gradlew",
+      "bytes": 8618,
+      "sha256": "FB68DEBC1B1ACF8EC55DC0D5E5495E1DEDD0BD6B61F304BEE61613EEB2BD9B92"
+    },
+    {
+      "relativePath": "gradlew.bat",
+      "bytes": 2896,
+      "sha256": "FEDAD02C18E266EC094995A5751B7FE1EB6E74F66BF75DB64FAE2E50EB22C234"
+    },
+    {
+      "relativePath": "settings.gradle.kts",
+      "bytes": 547,
+      "sha256": "1BA6698222392B6007DBE7CA5F572AE1BC7F0EF7D4E5F58D6DCF614FF7049F51"
+    }
+  ],
+  "excludedCategories": [
+    {
+      "category": "Backups, checkpoints and archived source or test evidence",
+      "count": 2200
+    },
+    {
+      "category": "Database analysis and recovery working copies",
+      "count": 9
+    },
+    {
+      "category": "Generated build outputs and caches",
+      "count": 4884
+    },
+    {
+      "category": "IDE or local tool metadata",
+      "count": 16
+    },
+    {
+      "category": "Internal reports, logs, deployment records and diagnostics",
+      "count": 53
+    },
+    {
+      "category": "Local configuration, signing and credentials",
+      "count": 4
+    },
+    {
+      "category": "Other files outside the curated allowlist",
+      "count": 5
+    },
+    {
+      "category": "Release packages and archive files",
+      "count": 3
+    },
+    {
+      "category": "Temporary work and local audit artifacts",
+      "count": 57
+    }
+  ],
+  "filesRequiringCtoReview": [
+    {
+      "relativePath": ".env.example",
+      "bytes": 390,
+      "sha256": "BCE2E1B6680937785BE8A3645B20E8EE75039EF3C2C2855750F0E7F3C6C4298D",
+      "reason": "Comment-only legacy client Gemini key guidance. Approve a backend-owned configuration template before inclusion."
+    },
+    {
+      "relativePath": ".gitignore",
+      "bytes": 253,
+      "sha256": "DA91B936C6F9F6050067712AB64AA13281D90717F8D1B9A596EF09170F1AFDD6",
+      "reason": "Review the new root ignore proposal. The existing rules leave sensitive and local classes insufficiently covered."
+    },
+    {
+      "relativePath": "app/build.gradle.kts",
+      "bytes": 6158,
+      "sha256": "7D99E4C259CA51CBE5ADDA58CE58D85D4541FCC0EC78CF4C64C30C7ED59EF01A",
+      "reason": "Requires a locally named debug keystore and includes fixed debug signing defaults. Approve a portable debug signing approach and protected release provisioning."
+    },
+    {
+      "relativePath": "app/src/main/java/com/example/data/remote/security/BackendSecurityContracts.kt",
+      "bytes": 7368,
+      "sha256": "AA7F92C3F85B96782A94F34AB1A2C043658B096FDC53A4F31821ABAB3CAA9FCD",
+      "reason": "Firebase issuer includes a hardcoded project-scoped identifier. Confirm an approved placeholder or explicit configuration before inclusion."
+    },
+    {
+      "relativePath": "app/src/main/res/mipmap-hdpi/ic_launcher_round.webp",
+      "bytes": 4305,
+      "sha256": "7C93F81DE792B7216B0DB55C1471ABE5FCCBBCDE8278A25264D83EBF8464F498",
+      "reason": "WebP container validation failed. Verify an original asset copy before inclusion."
+    },
+    {
+      "relativePath": "app/src/main/res/mipmap-hdpi/ic_launcher.webp",
+      "bytes": 2096,
+      "sha256": "99221F2905AF79868986B0DD1701EA91A5387146BA701C18B2EE2252A67BE481",
+      "reason": "WebP container validation failed. Verify an original asset copy before inclusion."
+    },
+    {
+      "relativePath": "app/src/main/res/mipmap-mdpi/ic_launcher_round.webp",
+      "bytes": 2634,
+      "sha256": "943BD647827E0E7F0FA51BE8164F9F1835202D90AF6D95FFAE44DBB094F44060",
+      "reason": "WebP container validation failed. Verify an original asset copy before inclusion."
+    },
+    {
+      "relativePath": "app/src/main/res/mipmap-mdpi/ic_launcher.webp",
+      "bytes": 1485,
+      "sha256": "B9089FE59F9049E993F92646161E0723496224A44436A2500087E2D05409E8F7",
+      "reason": "WebP container validation failed. Verify an original asset copy before inclusion."
+    },
+    {
+      "relativePath": "app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp",
+      "bytes": 5934,
+      "sha256": "2DF674233ECC4E9FE6C8D4DFCEB6C3257995E6613B0447B93C4A4893FF61C675",
+      "reason": "WebP container validation failed. Verify an original asset copy before inclusion."
+    },
+    {
+      "relativePath": "app/src/main/res/mipmap-xhdpi/ic_launcher.webp",
+      "bytes": 2854,
+      "sha256": "B3A0802C4FC82B3FD796CC2D57C0C1EA93E64FDFC46AAB1E74A0BFA45FCEF4F4",
+      "reason": "WebP container validation failed. Verify an original asset copy before inclusion."
+    },
+    {
+      "relativePath": "app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp",
+      "bytes": 8887,
+      "sha256": "CB1B8197FA5009F511A5E9AEA71E2EFF952355CADAF776A83AB99DB28FADB24F",
+      "reason": "WebP container validation failed. Verify an original asset copy before inclusion."
+    },
+    {
+      "relativePath": "app/src/main/res/mipmap-xxhdpi/ic_launcher.webp",
+      "bytes": 4360,
+      "sha256": "B479B07551EE8FD8BA4F96DC0E5D34AE675D485D8A341C369443B397A2DEFDBF",
+      "reason": "WebP container validation failed. Verify an original asset copy before inclusion."
+    },
+    {
+      "relativePath": "app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp",
+      "bytes": 11709,
+      "sha256": "4D95C8CB035A1827EEF9C0CF065E4BE0F8FC0B86D6C420E9F3BCCC366FBA921D",
+      "reason": "WebP container validation failed. Verify an original asset copy before inclusion."
+    },
+    {
+      "relativePath": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+      "bytes": 5743,
+      "sha256": "FE039E8AFF6718652748D5D2DAA5743CBF38759392A7FEB723E7C032349B6E81",
+      "reason": "WebP container validation failed. Verify an original asset copy before inclusion."
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/AssessmentSeedingDataPreservationTest.kt",
+      "bytes": 28751,
+      "sha256": "B1C429183279E2297F05CC360C3DC4D0A9F2C01329C9CBB585FF44F5146BB850",
+      "reason": "Requires separately provisioned disposable database fixtures under PREPVIA_VALIDATION_ROOT."
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/data/remote/security/LocalAndAsymmetricSecurityProviders.kt",
+      "bytes": 19329,
+      "sha256": "B58E544B57FB4DFB3026B2CB6EA84A4A0F710D41BB3C97A422ECC477753E3BDD",
+      "reason": "Non-reserved email-domain literals in synthetic auth fixtures. Confirm provenance or use reserved fixture domains."
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase6BComprehensiveReleaseValidationTest.kt",
+      "bytes": 35536,
+      "sha256": "6292C53702C23C7936E319050D9553BEE5869A0382ADDA85F7AEB505E9077E02",
+      "reason": "Legacy network-failure fixture uses a local/internal-style host. Use a reserved or intercepted endpoint."
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/Phase7CBackendSecurityContractsValidationTest.kt",
+      "bytes": 34497,
+      "sha256": "C9254BF58EC33A78F5DBB6E202FEB5F8D6DCF2B160374B6409DE67EB796532F7",
+      "reason": "Unconfigured-server fixture uses a non-reserved host. Approve an isolated reserved or intercepted test endpoint."
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/PhysicsAssessmentRepairPhase2Test.kt",
+      "bytes": 16990,
+      "sha256": "BD020D775A8780CAA5039E66D6E0F1B61D2B9E464C273CCF655E185C475B7C89",
+      "reason": "Requires separately provisioned disposable database fixtures under PREPVIA_VALIDATION_ROOT."
+    },
+    {
+      "relativePath": "app/src/test/java/com/example/PrepviaUnifiedNeetJeeIntegrationTest.kt",
+      "bytes": 30701,
+      "sha256": "FDAAD646B2ADC7E86DB9FF81ECB3C4321147E76058FEA17783B70885F1344763",
+      "reason": "Named learner test literals require provenance confirmation or anonymization."
+    },
+    {
+      "relativePath": "app/src/test/screenshots/greeting.png",
+      "bytes": 2868,
+      "sha256": "08B77A026D9F6BC52B9404021E164EAF16D033701DDC0CDB1CAABE6F5E7ED01B",
+      "reason": "PNG signature mismatch. Reacquire and verify the intended synthetic screenshot."
+    },
+    {
+      "relativePath": "README.md",
+      "bytes": 1148,
+      "sha256": "36EC5C92A3C1A3F4A792CA4DD904CBD5B2600B0535856178512B7CFF9DFDCC46",
+      "reason": "AI Studio project link and legacy setup guidance. Replace with a sanitized PREPVIA setup guide."
+    }
+  ],
+  "screening": {
+    "method": "Read-only pattern screening of the complete curated candidate pool plus context review of flagged literals and type and container checks on binaries. Values from matches were suppressed.",
+    "poolFiles": 324,
+    "approvedDisposition": "No credential signatures, embedded private-key markers, confirmed learner data or production purchase tokens were identified in the approved candidates. Synthetic account and receipt fixtures use test scope. Recognized public documentation and service hosts and expected debug loopback were reviewed by purpose.",
+    "binaryDisposition": "The Gradle wrapper JAR is the only approved binary. Its ZIP opened, its wrapper entry point was present and its entry names did not show embedded archives or key bundles. Ten WebP resources and one screenshot are held. The WebP files fail header or container-length checks and the screenshot fails the PNG signature check.",
+    "heldDisposition": "Review the source-default Firebase issuer path, non-reserved fixture domains, named learner fixtures, signing setup, legacy Gemini setup comments, project-specific README link and the external database-fixture dependencies."
+  },
+  "proposedGitignore": {
+    "filename": "PREPVIA-Phase-C6-proposed-gitignore-20261124.txt",
+    "currentRulesApplied": false,
+    "reportPatternCheckCount": 7544,
+    "limitation": "Path policy tested using a local pattern model. The approved inventory supplies the content-level gate for Category C. Sanitized replacements may keep their original paths. Actual Git behavior should be checked after authorization.",
+    "lines": [
+      "# Default deny at the root. Add reviewed project files explicitly.",
+      "/*",
+      "!/.gitignore",
+      "!/.env.example",
+      "!/README.md",
+      "!/ARCHITECTURE.md",
+      "!/AI_QUALITY_GUIDELINES.md",
+      "!/build.gradle.kts",
+      "!/settings.gradle.kts",
+      "!/gradle.properties",
+      "!/gradlew",
+      "!/gradlew.bat",
+      "",
+      "!/app/",
+      "/app/*",
+      "!/app/.gitignore",
+      "!/app/build.gradle.kts",
+      "!/app/proguard-rules.pro",
+      "!/app/src/",
+      "/app/src/**",
+      "!/app/src/**/",
+      "!/app/src/**/*.kt",
+      "!/app/src/**/*.xml",
+      "!/app/src/**/*.png",
+      "!/app/src/**/*.webp",
+      "",
+      "!/gradle/",
+      "/gradle/**",
+      "!/gradle/libs.versions.toml",
+      "!/gradle/gradle-daemon-jvm.properties",
+      "!/gradle/wrapper/",
+      "!/gradle/wrapper/gradle-wrapper.properties",
+      "!/gradle/wrapper/gradle-wrapper.jar",
+      "",
+      "# Apply these safeguards inside allowed source directories as well.",
+      ".git/",
+      ".idea/",
+      ".vscode/",
+      ".gradle/",
+      ".kotlin/",
+      "build/",
+      "out/",
+      "tmp/",
+      "temp/",
+      "captures/",
+      ".cxx/",
+      ".externalNativeBuild/",
+      ".aistudio/",
+      "local.properties",
+      "google-services.json",
+      ".env",
+      ".env.*",
+      "!/.env.example",
+      "*.iml",
+      "*.log",
+      "*.bak",
+      "*.bak-*",
+      "*.backup*",
+      "*.before-*",
+      "*.apk",
+      "*.aab",
+      "*.apks",
+      "*.zip",
+      "*.7z",
+      "*.rar",
+      "*.jks",
+      "*.keystore",
+      "*.p12",
+      "*.pfx",
+      "*.pem",
+      "*.key",
+      "*.db",
+      "*.db-*",
+      "*.sqlite",
+      "*.sqlite-*",
+      "*.sqlite3",
+      "*.sqlite3-*",
+      "*service-account*.json",
+      "*service_account*.json",
+      ""
+    ]
+  },
+  "portability": {
+    "runtime": "Gradle daemon pins JDK 25. Installed Android Studio JBR was 25.0.3. Java source and target compatibility are 11.",
+    "sdk": "Install Android SDK platform 36.1. Target SDK 36 and minimum SDK 24. Generate SDK settings on the destination.",
+    "wrapper": "Use checked-in Gradle 9.3.1 launcher scripts, wrapper JAR and properties, plus Android Gradle Plugin 9.1.1, version catalogue and daemon JVM settings. Provide authorized dependency repositories or a validated offline cache. Wrapper properties currently contain no distribution SHA-256 pin.",
+    "firebase": "Provision a separately approved google-services.json for the relevant environment. Missing file currently warns in Gradle. Live Firebase behavior requires a real approved configuration and backend validation.",
+    "gateway": "Supply approved HTTPS staging and production gateway properties locally or in authorized build infrastructure. Keep provider credentials on the backend.",
+    "trust": "Provision trusted asymmetric public verification keys and rotation policy after approval. The production service starts with an empty trust list. Keep signing private keys on the backend.",
+    "signing": "Approve a portable debug signing path or provision an authorized disposable debug keystore. Supply release signing through a protected keystore and environment or CI secrets. Never add the signing files or passwords to the source inventory.",
+    "fixture": "Two database regression tests require PREPVIA_VALIDATION_ROOT and sanitized fixture copies outside GitHub. Define setup, provenance and disposal. Resolve held shared fixtures before checking full test compilation.",
+    "paths": "No confirmed machine-specific absolute Windows paths were identified in the approved source. Some Windows-like hits came from educational notation. Use separately supplied SDK, signing and fixture paths.",
+    "status": "Portability remains unverified. Resolve held required Gradle files, source dependencies and resources, then restore and verify a build on a separate authorized machine."
+  },
+  "freshBackupRecommendation": [
+    "After review, create a complete timestamped backup outside the active tree on approved encrypted storage. Include the accepted source, build inputs, validated resources, local provisioning state and the evidence needed to reconstruct the app.",
+    "Keep signing material and live configuration in separately access-controlled recovery storage. Treat learner data as a separate protected backup scope with approval and retention controls.",
+    "Record the source and destination paths, timestamp, file count and bytes, SHA-256 manifest and any access errors or exclusions. Verify the full copy and perform a restore and build drill using disposable data before migration."
+  ]
+}

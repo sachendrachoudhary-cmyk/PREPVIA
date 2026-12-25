@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.Phase6A5ProductionAISecurityValidationTest" tests="20" skipped="0" failures="0" errors="0" timestamp="2026-11-24T15:57:17.110Z" hostname="NB90178" time="73.315">
+  <properties/>
+  <testcase name="test01_noHardcodedGeminiApiKeyOrAizaInCodebase" classname="com.example.Phase6A5ProductionAISecurityValidationTest" time="24.723"/>
+  <testcase name="test02_androidAiTeacherPathDoesNotDependOnBuildConfigApiKey" classname="com.example.Phase6A5ProductionAISecurityValidationTest" time="3.419"/>
+  <testcase name="test03_productionGatewayDirectsToAiGatewayEndpointNotGoogleDirect" classname="com.example.Phase6A5ProductionAISecurityValidationTest" time="2.601"/>
+  <testcase name="test04_aiTeacherDependsOnGatewayAbstraction" classname="com.example.Phase6A5ProductionAISecurityValidationTest" time="2.393"/>
+  <testcase name="test05_offlineRefusalBehaviorRemainsIntact" classname="com.example.Phase6A5ProductionAISecurityValidationTest" time="2.507"/>
+  <testcase name="test06_noFabricatedOfflineQuestionsOrClaims" classname="com.example.Phase6A5ProductionAISecurityValidationTest" time="2.36"/>
+  <testcase name="test07_verifiedCurriculumGroundingPreserved" classname="com.example.Phase6A5ProductionAISecurityValidationTest" time="2.433"/>
+  <testcase name="test08_domainSpecificPromptsRetainSubjectAwareRules" classname="com.example.Phase6A5ProductionAISecurityValidationTest" time="2.454"/>
+  <testcase name="test09_networkFailuresAndMalformedJsonHandledDeterministically" classname="com.example.Phase6A5ProductionAISecurityValidationTest" time="2.952"/>
+  <testcase name="test10_gatewayRequestContractPreservesNecessaryContextOnly" classname="com.example.Phase6A5ProductionAISecurityValidationTest" time="2.286"/>
+  <testcase name="test11_authenticationHooksPreservedWithoutFakingImplementation" classname="com.example.Phase6A5ProductionAISecurityValidationTest" time="2.348"/>
+  <testcase name="test12_unverifiedPurchasesCannotEnablePremiumAccess" classname="com.example.Phase6A5ProductionAISecurityValidationTest" time="2.475"/>
+  <testcase name="test13_singleUnifiedAiTeacherEngineArchitecture" classname="com.example.Phase6A5ProductionAISecurityValidationTest" time="2.311"/>
+  <testcase name="test14_existingAssessmentEngineUntouched" classname="com.example.Phase6A5ProductionAISecurityValidationTest" time="2.383"/>
+  <testcase name="test15_neet540ArchitectureIntact" classname="com.example.Phase6A5ProductionAISecurityValidationTest" time="2.374"/>
+  <testcase name="test16_neet720ArchitectureIntact" classname="com.example.Phase6A5ProductionAISecurityValidationTest" time="2.542"/>
+  <testcase name="test17_physicsRemainsActive21Chapters" classname="com.example.Phase6A5ProductionAISecurityValidationTest" time="2.673"/>
+  <testcase name="test18_jeeAndNeetRespectPublicationAndAccessRules" classname="com.example.Phase6A5ProductionAISecurityValidationTest" time="2.43"/>
+  <testcase name="test19_existingRepositoryContentPreservationOnOfflineRefusal" classname="com.example.Phase6A5ProductionAISecurityValidationTest" time="2.44"/>
+  <testcase name="test20_safeLoggingAndZeroSecretExposure" classname="com.example.Phase6A5ProductionAISecurityValidationTest" time="2.193"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

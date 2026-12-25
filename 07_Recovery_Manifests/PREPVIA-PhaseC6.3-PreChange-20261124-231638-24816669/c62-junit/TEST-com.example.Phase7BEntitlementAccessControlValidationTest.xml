@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.Phase7BEntitlementAccessControlValidationTest" tests="22" skipped="0" failures="0" errors="0" timestamp="2026-11-24T17:34:14.399Z" hostname="NB90178" time="7.272">
+  <properties/>
+  <testcase name="test09_revokedAccessIsNotTreatedAsActive" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="0.303"/>
+  <testcase name="test18_learningDataIsPreservedWhenAccessChanges" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="1.965"/>
+  <testcase name="test01_entitlementModelExists" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="0.115"/>
+  <testcase name="test10_userIdentityUsesStableCanonicalId" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="0.136"/>
+  <testcase name="test03_noPaymentProcessingImplemented" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="0.286"/>
+  <testcase name="test11_localStateCannotIndependentlyAuthorizePaidAccess" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="0.152"/>
+  <testcase name="test21_untrustedMalformedAndInapplicableGrantsCannotUnlockPremium" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="0.411"/>
+  <testcase name="test20_existingLearningEngineBehaviorRemainsIntact" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="0.231"/>
+  <testcase name="test14_noPaymentSecretsStoredLocally" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="0.3"/>
+  <testcase name="test06_entitlementStatusIsExplicit" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="0.143"/>
+  <testcase name="test16_geminiCredentialsRemainServerSide" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="0.188"/>
+  <testcase name="test17_offlineBehaviorIsExplicitAndHonest" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="0.136"/>
+  <testcase name="test02_identityAndEntitlementRemainSeparate" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="0.181"/>
+  <testcase name="test12_adminAccessCannotBeEnabledByUntrustedClientField" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="0.071"/>
+  <testcase name="test05_freePaidAdminTypesRepresentedAppropriately" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="0.347"/>
+  <testcase name="test13_noPlaintextCredentialsIntroduced" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="1.018"/>
+  <testcase name="test04_noSubscriptionBillingImplemented" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="0.186"/>
+  <testcase name="test15_aiGatewayBoundaryRemainsIntact" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="0.149"/>
+  <testcase name="test19_existingAuthenticationBehaviorRemainsIntact" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="0.22"/>
+  <testcase name="test07_startAndExpiryTimestampsHandledConsistently" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="0.212"/>
+  <testcase name="test08_expiredAccessIsNotTreatedAsActive" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="0.224"/>
+  <testcase name="test22_signedOfflineCacheIsReverifiedAndUnsignedCacheCannotUnlockPremium" classname="com.example.Phase7BEntitlementAccessControlValidationTest" time="0.284"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

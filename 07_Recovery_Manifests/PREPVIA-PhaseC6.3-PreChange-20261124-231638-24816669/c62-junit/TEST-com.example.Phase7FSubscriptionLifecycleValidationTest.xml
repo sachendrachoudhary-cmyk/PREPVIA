@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.Phase7FSubscriptionLifecycleValidationTest" tests="20" skipped="0" failures="0" errors="0" timestamp="2026-11-24T17:34:43.957Z" hostname="NB90178" time="5.592">
+  <properties/>
+  <testcase name="test11_rtdn_subscriptionRecovered_resumesActiveAccess" classname="com.example.Phase7FSubscriptionLifecycleValidationTest" time="0.306"/>
+  <testcase name="test02_subscriptionLifecycle_activeStateGrantsPaidAccess" classname="com.example.Phase7FSubscriptionLifecycleValidationTest" time="0.111"/>
+  <testcase name="test19_roomDatabase_100PercentPreservedAcrossLifecycleAndReconciliation" classname="com.example.Phase7FSubscriptionLifecycleValidationTest" time="0.943"/>
+  <testcase name="test16_purchaseReconciliationService_noPurchasesFound_returnsGracefully" classname="com.example.Phase7FSubscriptionLifecycleValidationTest" time="0.275"/>
+  <testcase name="test18_playStoreSubscriptionManageUrl_generatesCompliantDeepLink" classname="com.example.Phase7FSubscriptionLifecycleValidationTest" time="0.175"/>
+  <testcase name="test17_commercialProductionGatekeeper_conductComprehensiveAudit" classname="com.example.Phase7FSubscriptionLifecycleValidationTest" time="0.125"/>
+  <testcase name="test08_rtdn_subscriptionRenewed_extendsExpirationDate" classname="com.example.Phase7FSubscriptionLifecycleValidationTest" time="0.219"/>
+  <testcase name="test03_subscriptionLifecycle_inGracePeriodGrantsAccessWithWarning" classname="com.example.Phase7FSubscriptionLifecycleValidationTest" time="0.223"/>
+  <testcase name="test09_rtdn_subscriptionInGracePeriod_transitionsAndSetsGracePeriodLimit" classname="com.example.Phase7FSubscriptionLifecycleValidationTest" time="0.22"/>
+  <testcase name="test12_rtdn_subscriptionRevoked_immediatelyExpiresAccess" classname="com.example.Phase7FSubscriptionLifecycleValidationTest" time="0.203"/>
+  <testcase name="test14_subscriptionManager_rejectsTamperedGrant" classname="com.example.Phase7FSubscriptionLifecycleValidationTest" time="0.473"/>
+  <testcase name="test05_subscriptionLifecycle_pausedSuspendsAccess" classname="com.example.Phase7FSubscriptionLifecycleValidationTest" time="0.208"/>
+  <testcase name="test10_rtdn_subscriptionOnHold_transitionsAndSuspendsAccess" classname="com.example.Phase7FSubscriptionLifecycleValidationTest" time="0.183"/>
+  <testcase name="test13_subscriptionManager_createAndApplyAuthoritativeSignedGrant" classname="com.example.Phase7FSubscriptionLifecycleValidationTest" time="0.189"/>
+  <testcase name="test04_subscriptionLifecycle_onHoldSuspendsAccess" classname="com.example.Phase7FSubscriptionLifecycleValidationTest" time="0.193"/>
+  <testcase name="test15_purchaseReconciliationService_restorePurchasesSuccess" classname="com.example.Phase7FSubscriptionLifecycleValidationTest" time="0.167"/>
+  <testcase name="test20_regression_phase7A_7B_7C_7D_7E_allSuitesRemainIntact" classname="com.example.Phase7FSubscriptionLifecycleValidationTest" time="0.814"/>
+  <testcase name="test07_rtdn_subscriptionPurchased_createsActiveSubscription" classname="com.example.Phase7FSubscriptionLifecycleValidationTest" time="0.265"/>
+  <testcase name="test01_deploymentStatus_remainsYellowUntilExternalIntegrationComplete" classname="com.example.Phase7FSubscriptionLifecycleValidationTest" time="0.135"/>
+  <testcase name="test06_subscriptionLifecycle_canceledMaintainsAccessUntilExpiry" classname="com.example.Phase7FSubscriptionLifecycleValidationTest" time="0.157"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

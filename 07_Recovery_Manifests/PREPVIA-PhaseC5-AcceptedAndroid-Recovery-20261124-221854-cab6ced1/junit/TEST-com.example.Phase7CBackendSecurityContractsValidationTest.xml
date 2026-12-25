@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.Phase7CBackendSecurityContractsValidationTest" tests="24" skipped="0" failures="0" errors="0" timestamp="2026-11-24T16:00:11.412Z" hostname="NB90178" time="16.292">
+  <properties/>
+  <testcase name="test08_excessiveClockSkewInPast_isRejected" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.724"/>
+  <testcase name="test03_expiredToken_isRejectedWithExpiredTokenError" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.943"/>
+  <testcase name="test16_tamperedEntitlementGrant_isRejectedByGrantVerifier" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.634"/>
+  <testcase name="test04_invalidSignature_isRejectedWithInvalidSignatureError" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.525"/>
+  <testcase name="test19_entitlementSync_immediatelyAppliesServerRevocation" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.313"/>
+  <testcase name="test09_excessiveClockSkewInFuture_isRejected" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.488"/>
+  <testcase name="test18_entitlementSync_updatesLocalCacheWhenServerHasNewerGrant" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.434"/>
+  <testcase name="test06_audienceMismatch_isRejectedWithAudienceMismatchError" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.455"/>
+  <testcase name="test24_remoteSyncRequiresIdentityAndRejectsMalformedGrantResponses" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.567"/>
+  <testcase name="test15_entitlementGrantSignature_signsAndVerifiesAuthoritativeGrant" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.362"/>
+  <testcase name="test21_learningDataInRoom_preserved100PercentAcrossTokenAndEntitlementEvents" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="3.964"/>
+  <testcase name="test02_validTokenVerification_returnsVerifiedClaims" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.552"/>
+  <testcase name="test23_upToDateResponseDoesNotPromoteAnUnsignedPaidCache" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.686"/>
+  <testcase name="test17_entitlementSync_upToDateWhenClientMatchesServer" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.446"/>
+  <testcase name="test10_validClockSkewWindow_isAccepted" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.371"/>
+  <testcase name="test13_tamperedPayload_failsHmacVerification" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.387"/>
+  <testcase name="test12_payloadIntegrity_hmacSha256MatchesExpected" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.419"/>
+  <testcase name="test01_verificationBoundaryCatalog_correctlyClassifiesAllCapabilities" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.528"/>
+  <testcase name="test05_issuerMismatch_isRejectedWithIssuerMismatchError" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.467"/>
+  <testcase name="test20_entitlementSyncFailure_preservesLocalCachedStateHonestly" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.484"/>
+  <testcase name="test11_replayAttack_rejectedWhenNonceReused" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.224"/>
+  <testcase name="test22_remoteBackendProvider_declaresExternalVerificationBoundary" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.432"/>
+  <testcase name="test07_blankOrMalformedToken_isRejectedWithMalformedTokenError" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="0.485"/>
+  <testcase name="test14_backendSecurityHeaders_buildsCompleteHeaderMap" classname="com.example.Phase7CBackendSecurityContractsValidationTest" time="1.381"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

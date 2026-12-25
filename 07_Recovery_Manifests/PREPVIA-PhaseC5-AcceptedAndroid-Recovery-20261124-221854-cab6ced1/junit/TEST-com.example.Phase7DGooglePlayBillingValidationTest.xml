@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.Phase7DGooglePlayBillingValidationTest" tests="20" skipped="0" failures="0" errors="0" timestamp="2026-11-24T16:00:27.814Z" hostname="NB90178" time="15.057">
+  <properties/>
+  <testcase name="test20_regression_phase7APhase7BPhase7CInvariantsRemainIntact" classname="com.example.Phase7DGooglePlayBillingValidationTest" time="0.552"/>
+  <testcase name="test10_acknowledgePurchase_acknowledgesTokenSuccessfully" classname="com.example.Phase7DGooglePlayBillingValidationTest" time="0.81"/>
+  <testcase name="test06_launchPurchaseFlow_successfulPurchaseGeneratesValidRecord" classname="com.example.Phase7DGooglePlayBillingValidationTest" time="0.209"/>
+  <testcase name="test08_launchPurchaseFlow_simulatedUserCancel_returnsUserCanceled" classname="com.example.Phase7DGooglePlayBillingValidationTest" time="0.621"/>
+  <testcase name="test02_productCatalog_containsAllNeetOfferings" classname="com.example.Phase7DGooglePlayBillingValidationTest" time="1.088"/>
+  <testcase name="test14_purchaseAndVerify_endToEndSuccessFlow" classname="com.example.Phase7DGooglePlayBillingValidationTest" time="0.405"/>
+  <testcase name="test17_purchaseAndVerify_tamperedSignature_failsClientVerification" classname="com.example.Phase7DGooglePlayBillingValidationTest" time="2.202"/>
+  <testcase name="test05_queryProductDetails_returnsFilteredOrCompleteCatalog" classname="com.example.Phase7DGooglePlayBillingValidationTest" time="0.843"/>
+  <testcase name="test03_billingConnectionStateMachine_transitionsCorrectly" classname="com.example.Phase7DGooglePlayBillingValidationTest" time="0.26"/>
+  <testcase name="test16_purchaseAndVerify_verificationRejection_doesNotGrantPaidAccess" classname="com.example.Phase7DGooglePlayBillingValidationTest" time="0.228"/>
+  <testcase name="test01_deploymentStatus_isYellowLocallyPrepared" classname="com.example.Phase7DGooglePlayBillingValidationTest" time="0.648"/>
+  <testcase name="test19_learningDataInRoom_preserved100PercentAcrossPurchaseAndUpgrade" classname="com.example.Phase7DGooglePlayBillingValidationTest" time="2.824"/>
+  <testcase name="test11_clientNonAuthorityRule_directPurchaseDoesNotAuthorizeEntitlementWithoutBackend" classname="com.example.Phase7DGooglePlayBillingValidationTest" time="0.782"/>
+  <testcase name="test15_purchaseAndVerify_userCancellation_preservesExistingFreeEntitlement" classname="com.example.Phase7DGooglePlayBillingValidationTest" time="0.678"/>
+  <testcase name="test12_backendPurchaseVerifier_validatesValidReceiptAndGeneratesSignedGrant" classname="com.example.Phase7DGooglePlayBillingValidationTest" time="0.599"/>
+  <testcase name="test09_launchPurchaseFlow_alreadyOwnedItem_returnsItemAlreadyOwned" classname="com.example.Phase7DGooglePlayBillingValidationTest" time="0.27"/>
+  <testcase name="test18_productionBillingAdapter_declaresYellowStatusAndHandlesMissingPlayServices" classname="com.example.Phase7DGooglePlayBillingValidationTest" time="0.596"/>
+  <testcase name="test13_backendPurchaseVerifier_rejectsFraudulentPurchaseToken" classname="com.example.Phase7DGooglePlayBillingValidationTest" time="0.471"/>
+  <testcase name="test04_connectionFailureSimulation_setsUnavailable" classname="com.example.Phase7DGooglePlayBillingValidationTest" time="0.235"/>
+  <testcase name="test07_launchPurchaseFlow_whenDisconnectedFailsWithServiceDisconnected" classname="com.example.Phase7DGooglePlayBillingValidationTest" time="0.709"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

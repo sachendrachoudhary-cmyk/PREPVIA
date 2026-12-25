@@ -1,0 +1,69 @@
+{
+  "snapshot_sha256": "a05d16305a3722b7856caf3ae5fdf27ae18bc7e55c89cf7970751457a402098a",
+  "scope": "Existing source-derived content; not independently approved or live APK extraction",
+  "input_manifest_verified": 144,
+  "subjects": [
+    {
+      "subject": "NEET Biology",
+      "chapters": 32,
+      "topics": 149,
+      "stored_questions": 195,
+      "historical_eligible_mcqs": 195,
+      "review_records": 675,
+      "unmapped_supplementary": 0
+    },
+    {
+      "subject": "NEET Chemistry",
+      "chapters": 15,
+      "topics": 66,
+      "stored_questions": 61,
+      "historical_eligible_mcqs": 61,
+      "review_records": 322,
+      "unmapped_supplementary": 14
+    },
+    {
+      "subject": "NEET Physics",
+      "chapters": 22,
+      "topics": 73,
+      "stored_questions": 102,
+      "historical_eligible_mcqs": 102,
+      "review_records": 382,
+      "unmapped_supplementary": 0
+    },
+    {
+      "subject": "JEE Mathematics",
+      "chapters": 13,
+      "topics": 39,
+      "stored_questions": 81,
+      "historical_eligible_mcqs": 78,
+      "review_records": 247,
+      "unmapped_supplementary": 0
+    },
+    {
+      "subject": "JEE Chemistry",
+      "chapters": 13,
+      "topics": 13,
+      "stored_questions": 64,
+      "historical_eligible_mcqs": 64,
+      "review_records": 105,
+      "unmapped_supplementary": 2
+    },
+    {
+      "subject": "JEE Physics",
+      "chapters": 12,
+      "topics": 13,
+      "stored_questions": 65,
+      "historical_eligible_mcqs": 65,
+      "review_records": 111,
+      "unmapped_supplementary": 1
+    }
+  ],
+  "totals": {
+    "chapters": 107,
+    "topics": 353,
+    "stored_questions": 568,
+    "historical_eligible_mcqs": 565,
+    "review_records": 1842,
+    "unmapped_supplementary": 17
+  }
+}

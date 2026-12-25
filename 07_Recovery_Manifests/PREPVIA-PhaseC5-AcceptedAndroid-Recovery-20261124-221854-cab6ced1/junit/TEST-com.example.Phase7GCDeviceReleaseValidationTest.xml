@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.Phase7GCDeviceReleaseValidationTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-11-24T16:01:01.048Z" hostname="NB90178" time="2.132">
+  <properties/>
+  <testcase name="test06_manifestAudit_targetSdkCompliant" classname="com.example.Phase7GCDeviceReleaseValidationTest" time="0.458"/>
+  <testcase name="test04_tier3ExternalProduction_reportsYellowExternalPending" classname="com.example.Phase7GCDeviceReleaseValidationTest" time="0.153"/>
+  <testcase name="test08_manifestAudit_flagsRestrictedPermissionsIfPresent" classname="com.example.Phase7GCDeviceReleaseValidationTest" time="0.117"/>
+  <testcase name="test01_tierDistinction_separatesAutomatedPhysicalAndExternalTiers" classname="com.example.Phase7GCDeviceReleaseValidationTest" time="0.161"/>
+  <testcase name="test09_roomDatabase_persistsStudentDataUnderReleaseAudits" classname="com.example.Phase7GCDeviceReleaseValidationTest" time="0.295"/>
+  <testcase name="test02_tier1Automated_reportsGreenPassed" classname="com.example.Phase7GCDeviceReleaseValidationTest" time="0.219"/>
+  <testcase name="test07_manifestAudit_leastPrivilegePermissions" classname="com.example.Phase7GCDeviceReleaseValidationTest" time="0.097"/>
+  <testcase name="test05_overallReadiness_isYellowNotGreen" classname="com.example.Phase7GCDeviceReleaseValidationTest" time="0.243"/>
+  <testcase name="test03_tier2PhysicalDevice_reportsPendingHardwareRequired" classname="com.example.Phase7GCDeviceReleaseValidationTest" time="0.201"/>
+  <testcase name="test10_billingValidatorAndAsymmetricCrypto_functionalInTier1" classname="com.example.Phase7GCDeviceReleaseValidationTest" time="0.182"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

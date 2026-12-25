@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.PrepviaUnifiedNeetJeeIntegrationTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-11-24T17:35:06.553Z" hostname="NB90178" time="12.581">
+  <properties/>
+  <testcase name="test01_ExamSelectorControlsSubjectDisplayAndIsolation" classname="com.example.PrepviaUnifiedNeetJeeIntegrationTest" time="1.198"/>
+  <testcase name="test02_NeetBiologyNeverAppearsInJeeCurriculumOrQuestions" classname="com.example.PrepviaUnifiedNeetJeeIntegrationTest" time="1.304"/>
+  <testcase name="test03_JeeMathematicsNeverEntersNeetPhysicsOrAssessments" classname="com.example.PrepviaUnifiedNeetJeeIntegrationTest" time="1.356"/>
+  <testcase name="test04_AssessmentMarkingRulesPreservedWithoutContamination" classname="com.example.PrepviaUnifiedNeetJeeIntegrationTest" time="1.324"/>
+  <testcase name="test05_JeeDifficultyClassificationsDoNotContaminateNeet" classname="com.example.PrepviaUnifiedNeetJeeIntegrationTest" time="1.349"/>
+  <testcase name="test06_CompleteUnifiedLearningLoopEndToEnd" classname="com.example.PrepviaUnifiedNeetJeeIntegrationTest" time="1.198"/>
+  <testcase name="test07_AiTeacherStrictlyGuardsExamBoundaries" classname="com.example.PrepviaUnifiedNeetJeeIntegrationTest" time="1.305"/>
+  <testcase name="test08_DatabaseIntegrityAndZeroOrphanAudit" classname="com.example.PrepviaUnifiedNeetJeeIntegrationTest" time="1.164"/>
+  <testcase name="test09_ColdLaunchAndProcessRestartPreservesLearnerState" classname="com.example.PrepviaUnifiedNeetJeeIntegrationTest" time="1.252"/>
+  <testcase name="test10_PlatformOperatesFullyOfflineWithZeroNetworkDependencies" classname="com.example.PrepviaUnifiedNeetJeeIntegrationTest" time="1.123"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

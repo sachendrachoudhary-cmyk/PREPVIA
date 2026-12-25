@@ -1,0 +1,1098 @@
+{
+  "checkpoint": "D:\\AI Learning\\AI_PROJECTS\\AI_Teaching_Engine (PREPVIA)\\Final APP (As on 04.10.2026)\\PREPVIA-Phase2-Recovery-Backup-20261017-103837\\tmp\\PREPVIA-PhaseC4.1-PreChange-20261124-210622",
+  "checkpointManifestSha256": "6BCB3FDA84973053B4DC5476EB88B250ECB6A2EE9527D608A3836762CB9600B1",
+  "verifiedCheckpointCopies": 44,
+  "movePairs": [
+    {
+      "to": "app/src/test/java/com/example/data/auth/DevelopmentSafeAuthProvider.kt",
+      "from": "app/src/main/java/com/example/data/auth/DevelopmentSafeAuthProvider.kt"
+    },
+    {
+      "to": "app/src/test/java/com/example/data/billing/CommercialProductionGatekeeper.kt",
+      "from": "app/src/main/java/com/example/data/billing/CommercialProductionGatekeeper.kt"
+    }
+  ],
+  "sourceChanges": [
+    {
+      "path": "app/build.gradle.kts",
+      "status": "modified",
+      "beforeSha256": "B33304A5BA551BD8895226A2DBEFA0AE803BD6A87435B1302EB6D1445E5C5545",
+      "afterSha256": "7D99E4C259CA51CBE5ADDA58CE58D85D4541FCC0EC78CF4C64C30C7ED59EF01A"
+    },
+    {
+      "path": "app/src/main/res/xml/network_security_config.xml",
+      "status": "modified",
+      "beforeSha256": "71DB33EE8696E49351D04691BFB18EB58A1B8FDA039F452FAE5FC260266A597A",
+      "afterSha256": "3EA643543DC4767FF3EB2B36D29EB194BF54CD486AC5BE14D07F315E5F10ED4F"
+    },
+    {
+      "path": "app/src/debug/res/xml/network_security_config.xml",
+      "status": "added",
+      "beforeSha256": null,
+      "afterSha256": "71DB33EE8696E49351D04691BFB18EB58A1B8FDA039F452FAE5FC260266A597A"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/entitlement/EntitlementService.kt",
+      "status": "modified",
+      "beforeSha256": "C4F0FA2749BA3568DD789296BF54A05E4A4EABEC5F135FAD5E3B97444FED7A8D",
+      "afterSha256": "207B7FD76C32B7742266EFB101D6395D5F5557D7518CAB63EBE58F2F8663CE98"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/entitlement/EntitlementModels.kt",
+      "status": "modified",
+      "beforeSha256": "E32EA659FBB1D8219DD4DDDF1DD3405830301E75EEB49D393CCEC18C174515DB",
+      "afterSha256": "D5941F9F6A9E13654EAA0752DF54AFBF213D77DC359C6DC0676099DE4A01CC07"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/entitlement/EntitlementStorage.kt",
+      "status": "modified",
+      "beforeSha256": "593684A1CD40AD0C4831775B275AEF99104D6D8EB8F4F13D10AB2283B3B5B672",
+      "afterSha256": "15E431EEC6D7C8816699F5238ED2A1C0F5D32A301FB19C83557B11F6E53D1585"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/billing/BillingManager.kt",
+      "status": "modified",
+      "beforeSha256": "81DBD294430BC93B25BCD7595B1E7266C69ED67E53120EB2B7CC686B5114B93B",
+      "afterSha256": "D81C1A6F13A6B740409EB2A0A0AD84A7395479CF60FFF0AABF1E91F10F1E585B"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/billing/PurchaseReconciliationService.kt",
+      "status": "modified",
+      "beforeSha256": "DF3FACEABB18C22EA9FF8EABF51DBFABEA7AB4EEE50AE356F579445D53BE40EC",
+      "afterSha256": "1BA892E2687EA6D9D925E7FB05BA36EEA5D4628F0A76F0B967853404DF5BA682"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/billing/SubscriptionLifecycleManager.kt",
+      "status": "modified",
+      "beforeSha256": "81289555A9296702A921AA9BFFEBEECEDA5B48B8765B4EC8F6E7C9C41BACE690",
+      "afterSha256": "F47C2D4FA2FC727F51EBB758C37F314EDC793A8ECC8CED8C3021C2DBD25B93E6"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/billing/CommercialProductionGatekeeper.kt",
+      "status": "moved-from",
+      "beforeSha256": "46AE49CF6ED8BCDEC04D3D3A9E78525B854AFCC5E06464293CFC772EF21BF418",
+      "afterSha256": null
+    },
+    {
+      "path": "app/src/main/java/com/example/data/auth/DevelopmentSafeAuthProvider.kt",
+      "status": "moved-from",
+      "beforeSha256": "95B718886CFBDCE35ADC06FE140BFAE4AC447DD35C46C824A0F2CF7E73E77AA8",
+      "afterSha256": null
+    },
+    {
+      "path": "app/src/main/java/com/example/data/auth/AuthenticationService.kt",
+      "status": "modified",
+      "beforeSha256": "45098B4770E96E739ED3C3CA33ED3CA95F0D5EFD90BA8BC02B51E2F879FD5387",
+      "afterSha256": "3A9EE725E3331AB5DE51E7123AC3EF6288D95F1E88B428B72CD94D8D487A7ED6"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/remote/security/AsymmetricSecurityContracts.kt",
+      "status": "modified",
+      "beforeSha256": "26B9BC13D1F2900E4AF9D764ED5D9CBB4ABA503F685CF5856AB000B68B2EC413",
+      "afterSha256": "C7A73B2F2AA087CD9D3DE8D950AB73C8DD20C53C07424B555B98187924A7D7C6"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/remote/security/BackendSecurityContracts.kt",
+      "status": "modified",
+      "beforeSha256": "17BA45B7C746538E7555BB8ED76F74F6EF472635A8BA9763263E62115E69A86A",
+      "afterSha256": "AA7F92C3F85B96782A94F34AB1A2C043658B096FDC53A4F31821ABAB3CAA9FCD"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/remote/security/BackendSecurityContractProvider.kt",
+      "status": "modified",
+      "beforeSha256": "2FE4F183774BCB7114979BA07815173FBD46E526C7CB7D4D72C37E970CD1FCD1",
+      "afterSha256": "D650B98AB6EA8C84C93125FD46B08DA870A315AB37C764A414FF80A1D2329ABF"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/remote/security/EntitlementSyncContract.kt",
+      "status": "modified",
+      "beforeSha256": "C91B409F74453BCABC3CDD351BB0B18CBDEAEA225D3E746D8A8EC14463383B1C",
+      "afterSha256": "5F2BF299664E8296A35E08733CDA9056972B2768C10387AAA508EA443FFA9535"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/remote/gateway/AiTeacherGatewayConfig.kt",
+      "status": "modified",
+      "beforeSha256": "8D7A3B19714AA97DAC29051F65A20AEB95D9214D5E4B3CE5063DFEC459F5D8F7",
+      "afterSha256": "CD2F707BF872F1409560497AB0656E364C7B4183C6AFD12BA9380EA097B1CEC1"
+    },
+    {
+      "path": "app/src/main/java/com/example/data/remote/gateway/ProductionAiTeacherGateway.kt",
+      "status": "modified",
+      "beforeSha256": "D89537B2F80299021B52591FA336D0B2F7E2B6EE0A69E1FEA323E04B588D2964",
+      "afterSha256": "21DD6E63D473CF8C35099E3C7E4E9BFF5E48BE86566C876DA4E888860248287E"
+    },
+    {
+      "path": "app/src/test/java/com/example/Phase6A5ProductionAISecurityValidationTest.kt",
+      "status": "modified",
+      "beforeSha256": "142004CBE64D7B47B3118147EB134E588226FCD62313F12C030FBD62AAA19AED",
+      "afterSha256": "04870C767921E92756B81E23A513DB5BC78851C674CA7AFD9D870750392FD32A"
+    },
+    {
+      "path": "app/src/test/java/com/example/Phase6CInfrastructureValidationTest.kt",
+      "status": "modified",
+      "beforeSha256": "D7213F56E827C54E0D356344CB96C534F030ABCCC6E673DBD9D03067DB09DEBD",
+      "afterSha256": "248D4F3953ADF91B70C801F69C172D6144BE085F8B2E8240ADAA21520F4C255D"
+    },
+    {
+      "path": "app/src/test/java/com/example/Phase7BEntitlementAccessControlValidationTest.kt",
+      "status": "modified",
+      "beforeSha256": "45ECC6C55720D425D76754FC3D88409150DD7048BA17273508C688416F0AFC4D",
+      "afterSha256": "EAD2A253BAFCD2417B4206C96E2A58FCD878313AEF0725C732AA73A9483E73CC"
+    },
+    {
+      "path": "app/src/test/java/com/example/Phase7CBackendSecurityContractsValidationTest.kt",
+      "status": "modified",
+      "beforeSha256": "B8A47835A1149741262E8FE5361881CA245D050B754C158E28F2A7D344E9D04C",
+      "afterSha256": "C9254BF58EC33A78F5DBB6E202FEB5F8D6DCF2B160374B6409DE67EB796532F7"
+    },
+    {
+      "path": "app/src/test/java/com/example/Phase7DGooglePlayBillingValidationTest.kt",
+      "status": "modified",
+      "beforeSha256": "C86A89A0CA4917458B20A1857914C27775F7AAFFFD4209206F978D0A8CF27715",
+      "afterSha256": "46DA636A6ED5EB1E9583812288398F541BDC64EEB82E2D87F663826F57297A85"
+    },
+    {
+      "path": "app/src/test/java/com/example/Phase7EAsymmetricSecurityValidationTest.kt",
+      "status": "modified",
+      "beforeSha256": "43DA75C4450E97075DF08565E01FB40A36DE5170EF7DEAA5C7D022D5AF070756",
+      "afterSha256": "53491FCDDAA4F411F55E35871860F1DDBBCD8D0E77B1309113F0057D6F57AE99"
+    },
+    {
+      "path": "app/src/test/java/com/example/Phase7FSubscriptionLifecycleValidationTest.kt",
+      "status": "modified",
+      "beforeSha256": "83FA9C58D788489C174CCAB1E7BDE99D1E909960584704E846DED150D0DD5B22",
+      "afterSha256": "F8899A730542DEBD109830F30786CFE460864A41311A11A8A85E0F7318AABA64"
+    },
+    {
+      "path": "app/src/test/java/com/example/Phase7GBSecurityBillingPreparationTest.kt",
+      "status": "modified",
+      "beforeSha256": "EC660AE52249F4051A7E71905CAB7F36DDE6D0086D3363E5C7E64F68C1A1C6C3",
+      "afterSha256": "E06E9B6DA7E5DE4D466DB73A79BBF9C4FF8FC7A3EDCAE5C7E617E8AEAA76C918"
+    },
+    {
+      "path": "app/src/test/java/com/example/data/auth/DevelopmentSafeAuthProvider.kt",
+      "status": "moved-to",
+      "beforeSha256": null,
+      "afterSha256": "95B718886CFBDCE35ADC06FE140BFAE4AC447DD35C46C824A0F2CF7E73E77AA8"
+    },
+    {
+      "path": "app/src/test/java/com/example/data/billing/MockBillingManager.kt",
+      "status": "added",
+      "beforeSha256": null,
+      "afterSha256": "FA515DA3B23B585F50006A46297D7640E36EE1EB6BA848A6D6E02BE88C2CE43C"
+    },
+    {
+      "path": "app/src/test/java/com/example/data/billing/CommercialProductionGatekeeper.kt",
+      "status": "moved-to",
+      "beforeSha256": null,
+      "afterSha256": "46AE49CF6ED8BCDEC04D3D3A9E78525B854AFCC5E06464293CFC772EF21BF418"
+    },
+    {
+      "path": "app/src/test/java/com/example/data/remote/security/TestPayloadIntegrity.kt",
+      "status": "added",
+      "beforeSha256": null,
+      "afterSha256": "F5A8BEF117E81F7B43A557F41AD145E201CA5C13E6DF0CF222D6497E3BA85862"
+    }
+  ],
+  "networkEvidence": {
+    "releaseMergedManifest": "app/build/intermediates/merged_manifest/release/processReleaseMainManifest/AndroidManifest.xml",
+    "releaseNetworkResource": "app/build/intermediates/merged_res/release/mergeReleaseResources/xml_network_security_config.xml.flat",
+    "debugNetworkResource": "app/build/intermediates/merged_res/debug/mergeDebugResources/xml_network_security_config.xml.flat",
+    "releaseNetworkResourceSha256": "F745836E337FDCE9F4A1F6BCA194C4BAC9F7DD37F7E61375176EA51E642082AC",
+    "debugNetworkResourceSha256": "680874D634C2FE14BBB24D3A2ECA1E375769B9B1919C0579737C2A1FD6BA4CD7"
+  },
+  "testTotals": {
+    "tests": 191,
+    "passed": 191,
+    "failures": 0,
+    "skipped": 0,
+    "errors": 0
+  },
+  "suites": [
+    {
+      "suite": "com.example.Phase6A5ProductionAISecurityValidationTest",
+      "startedUtc": "2026-11-24T15:57:17.110Z",
+      "tests": 20,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0,
+      "passed": 20,
+      "caseResults": [
+        {
+          "name": "test01_noHardcodedGeminiApiKeyOrAizaInCodebase",
+          "status": "passed"
+        },
+        {
+          "name": "test02_androidAiTeacherPathDoesNotDependOnBuildConfigApiKey",
+          "status": "passed"
+        },
+        {
+          "name": "test03_productionGatewayDirectsToAiGatewayEndpointNotGoogleDirect",
+          "status": "passed"
+        },
+        {
+          "name": "test04_aiTeacherDependsOnGatewayAbstraction",
+          "status": "passed"
+        },
+        {
+          "name": "test05_offlineRefusalBehaviorRemainsIntact",
+          "status": "passed"
+        },
+        {
+          "name": "test06_noFabricatedOfflineQuestionsOrClaims",
+          "status": "passed"
+        },
+        {
+          "name": "test07_verifiedCurriculumGroundingPreserved",
+          "status": "passed"
+        },
+        {
+          "name": "test08_domainSpecificPromptsRetainSubjectAwareRules",
+          "status": "passed"
+        },
+        {
+          "name": "test09_networkFailuresAndMalformedJsonHandledDeterministically",
+          "status": "passed"
+        },
+        {
+          "name": "test10_gatewayRequestContractPreservesNecessaryContextOnly",
+          "status": "passed"
+        },
+        {
+          "name": "test11_authenticationHooksPreservedWithoutFakingImplementation",
+          "status": "passed"
+        },
+        {
+          "name": "test12_unverifiedPurchasesCannotEnablePremiumAccess",
+          "status": "passed"
+        },
+        {
+          "name": "test13_singleUnifiedAiTeacherEngineArchitecture",
+          "status": "passed"
+        },
+        {
+          "name": "test14_existingAssessmentEngineUntouched",
+          "status": "passed"
+        },
+        {
+          "name": "test15_neet540ArchitectureIntact",
+          "status": "passed"
+        },
+        {
+          "name": "test16_neet720ArchitectureIntact",
+          "status": "passed"
+        },
+        {
+          "name": "test17_physicsRemainsActive21Chapters",
+          "status": "passed"
+        },
+        {
+          "name": "test18_jeeAndNeetRespectPublicationAndAccessRules",
+          "status": "passed"
+        },
+        {
+          "name": "test19_existingRepositoryContentPreservationOnOfflineRefusal",
+          "status": "passed"
+        },
+        {
+          "name": "test20_safeLoggingAndZeroSecretExposure",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "suite": "com.example.Phase6BComprehensiveReleaseValidationTest",
+      "startedUtc": "2026-11-24T15:58:30.517Z",
+      "tests": 18,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0,
+      "passed": 18,
+      "caseResults": [
+        {
+          "name": "test01_databaseInitializationAndSeedingIntegrity",
+          "status": "passed"
+        },
+        {
+          "name": "test02_appLaunchDefaultStateIntegrity",
+          "status": "passed"
+        },
+        {
+          "name": "test03_navigationAndRoleTransitions",
+          "status": "passed"
+        },
+        {
+          "name": "test04_studentCommandCenterStateTransitions",
+          "status": "passed"
+        },
+        {
+          "name": "test05_commandCenterMissionIntegrityAndRouting",
+          "status": "passed"
+        },
+        {
+          "name": "test06_unifiedNeetDashboardReadinessComputation",
+          "status": "passed"
+        },
+        {
+          "name": "test07_assessmentPlayerLifecycleAndTimerPersistence",
+          "status": "passed"
+        },
+        {
+          "name": "test08_authoritativeScoringAndSubmissionIdempotency",
+          "status": "passed"
+        },
+        {
+          "name": "test09_mistakeBookClosedLoopWorkflow",
+          "status": "passed"
+        },
+        {
+          "name": "test10_spacedRepetitionQueueLifecycle",
+          "status": "passed"
+        },
+        {
+          "name": "test11_aiTeacherGatewayFallbackSafety",
+          "status": "passed"
+        },
+        {
+          "name": "test12_aiTeacherCrossSubjectRouting",
+          "status": "passed"
+        },
+        {
+          "name": "test13_chemicalCoordinationStrictSubjectIsolation",
+          "status": "passed"
+        },
+        {
+          "name": "test14_physicsCanonicalCurriculumFoundation",
+          "status": "passed"
+        },
+        {
+          "name": "test15_securityReleaseVerification",
+          "status": "passed"
+        },
+        {
+          "name": "test16_zeroMisleadingClaimsAudit",
+          "status": "passed"
+        },
+        {
+          "name": "test17_sundayExamEngineLifecycle",
+          "status": "passed"
+        },
+        {
+          "name": "test18_processDeathSessionStateRestoration",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "suite": "com.example.Phase6CInfrastructureValidationTest",
+      "startedUtc": "2026-11-24T15:59:33.246Z",
+      "tests": 10,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0,
+      "passed": 10,
+      "caseResults": [
+        {
+          "name": "test01_networkSecurityConfigEnforcesNoCleartextTraffic",
+          "status": "passed"
+        },
+        {
+          "name": "test08_rootProjectNameAndMetadataConsistency",
+          "status": "passed"
+        },
+        {
+          "name": "test06_dataExtractionAndBackupRulesConfigured",
+          "status": "passed"
+        },
+        {
+          "name": "test10_gatewayLoggingIsSanitizedAndFreeOfPromptPayloads",
+          "status": "passed"
+        },
+        {
+          "name": "test03_productionGatewayDegradesSafelyWithoutThrowing",
+          "status": "passed"
+        },
+        {
+          "name": "test09_productionSigningVariablesConfiguredWithoutHardcodedPasswords",
+          "status": "passed"
+        },
+        {
+          "name": "test07_appDatabaseVersionAndIntegrity",
+          "status": "passed"
+        },
+        {
+          "name": "test04_noApiKeysOrSecretsInSourceOrResourceFiles",
+          "status": "passed"
+        },
+        {
+          "name": "test02_gatewayEnvironmentsDefinedWithHttpsTargets",
+          "status": "passed"
+        },
+        {
+          "name": "test05_manifestEnforcesMinimalPermissionsAndSecurityConfig",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "suite": "com.example.Phase7AAuthenticationSecurityValidationTest",
+      "startedUtc": "2026-11-24T15:59:34.525Z",
+      "tests": 15,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0,
+      "passed": 15,
+      "caseResults": [
+        {
+          "name": "test14_transientNetworkFailure_fallsBackToAuthenticatedOffline",
+          "status": "passed"
+        },
+        {
+          "name": "test07_existingRoomLearningData_remainsIntactWithAuth",
+          "status": "passed"
+        },
+        {
+          "name": "test01_userIdentityAbstractionExists_andHasImmutableCanonicalFields",
+          "status": "passed"
+        },
+        {
+          "name": "test08_aiTeacherGateway_remainsSoleAiBoundary_geminiKeyServerSide",
+          "status": "passed"
+        },
+        {
+          "name": "test06_logoutClearsSession_withoutDestroyingLearningData",
+          "status": "passed"
+        },
+        {
+          "name": "test03_noPlaintextPasswordsInIdentityModelsOrStorage",
+          "status": "passed"
+        },
+        {
+          "name": "test10_firebaseAuthAdapter_failsGracefullyWithoutCrashing_whenUnconfigured",
+          "status": "passed"
+        },
+        {
+          "name": "test04_tokensAreProtectedInSessionAndStorage",
+          "status": "passed"
+        },
+        {
+          "name": "test12_sessionRestorationOnColdRestart_worksSeamlessly",
+          "status": "passed"
+        },
+        {
+          "name": "test05_secureSessionStorage_savesAndLoadsSafelyInSandbox",
+          "status": "passed"
+        },
+        {
+          "name": "test13_expiredSession_automaticallyRefreshesOrRevokesGracefully",
+          "status": "passed"
+        },
+        {
+          "name": "test11_noUnnecessaryPermissionsInManifest",
+          "status": "passed"
+        },
+        {
+          "name": "test15_authenticatedIdentityProvidesBearerToken_forOutboundAiRequests",
+          "status": "passed"
+        },
+        {
+          "name": "test02_userIdentityAndSession_strictlySeparateFromEntitlementAndPayments",
+          "status": "passed"
+        },
+        {
+          "name": "test09_guestMode_operatesCleanlyWithoutFakeServerAccount",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "suite": "com.example.Phase7BEntitlementAccessControlValidationTest",
+      "startedUtc": "2026-11-24T15:59:52.774Z",
+      "tests": 22,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0,
+      "passed": 22,
+      "caseResults": [
+        {
+          "name": "test09_revokedAccessIsNotTreatedAsActive",
+          "status": "passed"
+        },
+        {
+          "name": "test18_learningDataIsPreservedWhenAccessChanges",
+          "status": "passed"
+        },
+        {
+          "name": "test01_entitlementModelExists",
+          "status": "passed"
+        },
+        {
+          "name": "test10_userIdentityUsesStableCanonicalId",
+          "status": "passed"
+        },
+        {
+          "name": "test03_noPaymentProcessingImplemented",
+          "status": "passed"
+        },
+        {
+          "name": "test11_localStateCannotIndependentlyAuthorizePaidAccess",
+          "status": "passed"
+        },
+        {
+          "name": "test21_untrustedMalformedAndInapplicableGrantsCannotUnlockPremium",
+          "status": "passed"
+        },
+        {
+          "name": "test20_existingLearningEngineBehaviorRemainsIntact",
+          "status": "passed"
+        },
+        {
+          "name": "test14_noPaymentSecretsStoredLocally",
+          "status": "passed"
+        },
+        {
+          "name": "test06_entitlementStatusIsExplicit",
+          "status": "passed"
+        },
+        {
+          "name": "test16_geminiCredentialsRemainServerSide",
+          "status": "passed"
+        },
+        {
+          "name": "test17_offlineBehaviorIsExplicitAndHonest",
+          "status": "passed"
+        },
+        {
+          "name": "test02_identityAndEntitlementRemainSeparate",
+          "status": "passed"
+        },
+        {
+          "name": "test12_adminAccessCannotBeEnabledByUntrustedClientField",
+          "status": "passed"
+        },
+        {
+          "name": "test05_freePaidAdminTypesRepresentedAppropriately",
+          "status": "passed"
+        },
+        {
+          "name": "test13_noPlaintextCredentialsIntroduced",
+          "status": "passed"
+        },
+        {
+          "name": "test04_noSubscriptionBillingImplemented",
+          "status": "passed"
+        },
+        {
+          "name": "test15_aiGatewayBoundaryRemainsIntact",
+          "status": "passed"
+        },
+        {
+          "name": "test19_existingAuthenticationBehaviorRemainsIntact",
+          "status": "passed"
+        },
+        {
+          "name": "test07_startAndExpiryTimestampsHandledConsistently",
+          "status": "passed"
+        },
+        {
+          "name": "test08_expiredAccessIsNotTreatedAsActive",
+          "status": "passed"
+        },
+        {
+          "name": "test22_signedOfflineCacheIsReverifiedAndUnsignedCacheCannotUnlockPremium",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "suite": "com.example.Phase7CBackendSecurityContractsValidationTest",
+      "startedUtc": "2026-11-24T16:00:11.412Z",
+      "tests": 24,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0,
+      "passed": 24,
+      "caseResults": [
+        {
+          "name": "test08_excessiveClockSkewInPast_isRejected",
+          "status": "passed"
+        },
+        {
+          "name": "test03_expiredToken_isRejectedWithExpiredTokenError",
+          "status": "passed"
+        },
+        {
+          "name": "test16_tamperedEntitlementGrant_isRejectedByGrantVerifier",
+          "status": "passed"
+        },
+        {
+          "name": "test04_invalidSignature_isRejectedWithInvalidSignatureError",
+          "status": "passed"
+        },
+        {
+          "name": "test19_entitlementSync_immediatelyAppliesServerRevocation",
+          "status": "passed"
+        },
+        {
+          "name": "test09_excessiveClockSkewInFuture_isRejected",
+          "status": "passed"
+        },
+        {
+          "name": "test18_entitlementSync_updatesLocalCacheWhenServerHasNewerGrant",
+          "status": "passed"
+        },
+        {
+          "name": "test06_audienceMismatch_isRejectedWithAudienceMismatchError",
+          "status": "passed"
+        },
+        {
+          "name": "test24_remoteSyncRequiresIdentityAndRejectsMalformedGrantResponses",
+          "status": "passed"
+        },
+        {
+          "name": "test15_entitlementGrantSignature_signsAndVerifiesAuthoritativeGrant",
+          "status": "passed"
+        },
+        {
+          "name": "test21_learningDataInRoom_preserved100PercentAcrossTokenAndEntitlementEvents",
+          "status": "passed"
+        },
+        {
+          "name": "test02_validTokenVerification_returnsVerifiedClaims",
+          "status": "passed"
+        },
+        {
+          "name": "test23_upToDateResponseDoesNotPromoteAnUnsignedPaidCache",
+          "status": "passed"
+        },
+        {
+          "name": "test17_entitlementSync_upToDateWhenClientMatchesServer",
+          "status": "passed"
+        },
+        {
+          "name": "test10_validClockSkewWindow_isAccepted",
+          "status": "passed"
+        },
+        {
+          "name": "test13_tamperedPayload_failsHmacVerification",
+          "status": "passed"
+        },
+        {
+          "name": "test12_payloadIntegrity_hmacSha256MatchesExpected",
+          "status": "passed"
+        },
+        {
+          "name": "test01_verificationBoundaryCatalog_correctlyClassifiesAllCapabilities",
+          "status": "passed"
+        },
+        {
+          "name": "test05_issuerMismatch_isRejectedWithIssuerMismatchError",
+          "status": "passed"
+        },
+        {
+          "name": "test20_entitlementSyncFailure_preservesLocalCachedStateHonestly",
+          "status": "passed"
+        },
+        {
+          "name": "test11_replayAttack_rejectedWhenNonceReused",
+          "status": "passed"
+        },
+        {
+          "name": "test22_remoteBackendProvider_declaresExternalVerificationBoundary",
+          "status": "passed"
+        },
+        {
+          "name": "test07_blankOrMalformedToken_isRejectedWithMalformedTokenError",
+          "status": "passed"
+        },
+        {
+          "name": "test14_backendSecurityHeaders_buildsCompleteHeaderMap",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "suite": "com.example.Phase7DGooglePlayBillingValidationTest",
+      "startedUtc": "2026-11-24T16:00:27.814Z",
+      "tests": 20,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0,
+      "passed": 20,
+      "caseResults": [
+        {
+          "name": "test20_regression_phase7APhase7BPhase7CInvariantsRemainIntact",
+          "status": "passed"
+        },
+        {
+          "name": "test10_acknowledgePurchase_acknowledgesTokenSuccessfully",
+          "status": "passed"
+        },
+        {
+          "name": "test06_launchPurchaseFlow_successfulPurchaseGeneratesValidRecord",
+          "status": "passed"
+        },
+        {
+          "name": "test08_launchPurchaseFlow_simulatedUserCancel_returnsUserCanceled",
+          "status": "passed"
+        },
+        {
+          "name": "test02_productCatalog_containsAllNeetOfferings",
+          "status": "passed"
+        },
+        {
+          "name": "test14_purchaseAndVerify_endToEndSuccessFlow",
+          "status": "passed"
+        },
+        {
+          "name": "test17_purchaseAndVerify_tamperedSignature_failsClientVerification",
+          "status": "passed"
+        },
+        {
+          "name": "test05_queryProductDetails_returnsFilteredOrCompleteCatalog",
+          "status": "passed"
+        },
+        {
+          "name": "test03_billingConnectionStateMachine_transitionsCorrectly",
+          "status": "passed"
+        },
+        {
+          "name": "test16_purchaseAndVerify_verificationRejection_doesNotGrantPaidAccess",
+          "status": "passed"
+        },
+        {
+          "name": "test01_deploymentStatus_isYellowLocallyPrepared",
+          "status": "passed"
+        },
+        {
+          "name": "test19_learningDataInRoom_preserved100PercentAcrossPurchaseAndUpgrade",
+          "status": "passed"
+        },
+        {
+          "name": "test11_clientNonAuthorityRule_directPurchaseDoesNotAuthorizeEntitlementWithoutBackend",
+          "status": "passed"
+        },
+        {
+          "name": "test15_purchaseAndVerify_userCancellation_preservesExistingFreeEntitlement",
+          "status": "passed"
+        },
+        {
+          "name": "test12_backendPurchaseVerifier_validatesValidReceiptAndGeneratesSignedGrant",
+          "status": "passed"
+        },
+        {
+          "name": "test09_launchPurchaseFlow_alreadyOwnedItem_returnsItemAlreadyOwned",
+          "status": "passed"
+        },
+        {
+          "name": "test18_productionBillingAdapter_declaresYellowStatusAndHandlesMissingPlayServices",
+          "status": "passed"
+        },
+        {
+          "name": "test13_backendPurchaseVerifier_rejectsFraudulentPurchaseToken",
+          "status": "passed"
+        },
+        {
+          "name": "test04_connectionFailureSimulation_setsUnavailable",
+          "status": "passed"
+        },
+        {
+          "name": "test07_launchPurchaseFlow_whenDisconnectedFailsWithServiceDisconnected",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "suite": "com.example.Phase7EAsymmetricSecurityValidationTest",
+      "startedUtc": "2026-11-24T16:00:42.958Z",
+      "tests": 21,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0,
+      "passed": 21,
+      "caseResults": [
+        {
+          "name": "test16_billingManager_purchaseAndVerifyAsymmetric_unauthorizedServerSignatureRejected",
+          "status": "passed"
+        },
+        {
+          "name": "test07_unauthorizedPrivateKey_failsVerificationAgainstLegitimatePublicKey",
+          "status": "passed"
+        },
+        {
+          "name": "test17_roomLearningDatabase_preserved100PercentAcrossAsymmetricSyncAndPurchase",
+          "status": "passed"
+        },
+        {
+          "name": "test10_entitlementService_syncWithBackendAsymmetric_upgradesUserToPaidAuthoritatively",
+          "status": "passed"
+        },
+        {
+          "name": "test21_regression_phase7D_productCatalogAndBillingStateRemainIntact",
+          "status": "passed"
+        },
+        {
+          "name": "test13_billingManager_purchaseAndVerifyAsymmetric_endToEndSuccess",
+          "status": "passed"
+        },
+        {
+          "name": "test20_regression_phase7C_backendSecurityContractsRemainIntact",
+          "status": "passed"
+        },
+        {
+          "name": "test08_zeroClientHeldSecret_clientVerifierRequiresOnlyPublicKey",
+          "status": "passed"
+        },
+        {
+          "name": "test18_regression_phase7A_authentication_remainsIntact",
+          "status": "passed"
+        },
+        {
+          "name": "test05_tamperedEntitlement_failsAsymmetricVerification",
+          "status": "passed"
+        },
+        {
+          "name": "test19_regression_phase7B_entitlement_accessDecisionsRemainIntact",
+          "status": "passed"
+        },
+        {
+          "name": "test11_entitlementService_syncWithBackendAsymmetric_rejectsForgedGrantFromRogueServer",
+          "status": "passed"
+        },
+        {
+          "name": "test06_corruptedSignature_failsAsymmetricVerification",
+          "status": "passed"
+        },
+        {
+          "name": "test04_asymmetricGrantSignerAndVerifier_ecSuccessFlow",
+          "status": "passed"
+        },
+        {
+          "name": "test09_rotatedPublicKeyProvider_supportsKeyRotationFallback",
+          "status": "passed"
+        },
+        {
+          "name": "test15_billingManager_purchaseAndVerifyAsymmetric_userCancel_preservesExistingState",
+          "status": "passed"
+        },
+        {
+          "name": "test02_asymmetricKeyUtils_generatesValidRsaAndEcKeyPairs",
+          "status": "passed"
+        },
+        {
+          "name": "test01_deploymentStatus_remainsYellowUntilExternalIntegrationComplete",
+          "status": "passed"
+        },
+        {
+          "name": "test12_entitlementService_syncWithBackendAsymmetric_enforcesImmediateRevocation",
+          "status": "passed"
+        },
+        {
+          "name": "test03_asymmetricGrantSignerAndVerifier_rsaSuccessFlow",
+          "status": "passed"
+        },
+        {
+          "name": "test14_billingManager_purchaseAndVerifyAsymmetric_fraudulentTokenRejected",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "suite": "com.example.Phase7FSubscriptionLifecycleValidationTest",
+      "startedUtc": "2026-11-24T16:00:53.892Z",
+      "tests": 20,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0,
+      "passed": 20,
+      "caseResults": [
+        {
+          "name": "test11_rtdn_subscriptionRecovered_resumesActiveAccess",
+          "status": "passed"
+        },
+        {
+          "name": "test02_subscriptionLifecycle_activeStateGrantsPaidAccess",
+          "status": "passed"
+        },
+        {
+          "name": "test19_roomDatabase_100PercentPreservedAcrossLifecycleAndReconciliation",
+          "status": "passed"
+        },
+        {
+          "name": "test16_purchaseReconciliationService_noPurchasesFound_returnsGracefully",
+          "status": "passed"
+        },
+        {
+          "name": "test18_playStoreSubscriptionManageUrl_generatesCompliantDeepLink",
+          "status": "passed"
+        },
+        {
+          "name": "test17_commercialProductionGatekeeper_conductComprehensiveAudit",
+          "status": "passed"
+        },
+        {
+          "name": "test08_rtdn_subscriptionRenewed_extendsExpirationDate",
+          "status": "passed"
+        },
+        {
+          "name": "test03_subscriptionLifecycle_inGracePeriodGrantsAccessWithWarning",
+          "status": "passed"
+        },
+        {
+          "name": "test09_rtdn_subscriptionInGracePeriod_transitionsAndSetsGracePeriodLimit",
+          "status": "passed"
+        },
+        {
+          "name": "test12_rtdn_subscriptionRevoked_immediatelyExpiresAccess",
+          "status": "passed"
+        },
+        {
+          "name": "test14_subscriptionManager_rejectsTamperedGrant",
+          "status": "passed"
+        },
+        {
+          "name": "test05_subscriptionLifecycle_pausedSuspendsAccess",
+          "status": "passed"
+        },
+        {
+          "name": "test10_rtdn_subscriptionOnHold_transitionsAndSuspendsAccess",
+          "status": "passed"
+        },
+        {
+          "name": "test13_subscriptionManager_createAndApplyAuthoritativeSignedGrant",
+          "status": "passed"
+        },
+        {
+          "name": "test04_subscriptionLifecycle_onHoldSuspendsAccess",
+          "status": "passed"
+        },
+        {
+          "name": "test15_purchaseReconciliationService_restorePurchasesSuccess",
+          "status": "passed"
+        },
+        {
+          "name": "test20_regression_phase7A_7B_7C_7D_7E_allSuitesRemainIntact",
+          "status": "passed"
+        },
+        {
+          "name": "test07_rtdn_subscriptionPurchased_createsActiveSubscription",
+          "status": "passed"
+        },
+        {
+          "name": "test01_deploymentStatus_remainsYellowUntilExternalIntegrationComplete",
+          "status": "passed"
+        },
+        {
+          "name": "test06_subscriptionLifecycle_canceledMaintainsAccessUntilExpiry",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "suite": "com.example.Phase7GBSecurityBillingPreparationTest",
+      "startedUtc": "2026-11-24T16:00:59.154Z",
+      "tests": 11,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0,
+      "passed": 11,
+      "caseResults": [
+        {
+          "name": "test06_orderIdValidation_validatesStandardGpaFormat",
+          "status": "passed"
+        },
+        {
+          "name": "test08_billingValidator_pendingPurchaseState_rejected",
+          "status": "passed"
+        },
+        {
+          "name": "test11_roomDatabase_preservedDuringSecurityEvaluations",
+          "status": "passed"
+        },
+        {
+          "name": "test04_replayMitigation_staleTimestampRejected",
+          "status": "passed"
+        },
+        {
+          "name": "test03_replayMitigation_duplicatedNonceRejected",
+          "status": "passed"
+        },
+        {
+          "name": "test01_deviceIntegrityAssessment_evaluatesCleanly",
+          "status": "passed"
+        },
+        {
+          "name": "test10_billingValidator_forgedSignature_rejected",
+          "status": "passed"
+        },
+        {
+          "name": "test09_billingValidator_accountBindingMismatch_rejected",
+          "status": "passed"
+        },
+        {
+          "name": "test05_obfuscatedAccountIdHasher_hashesAndVerifies",
+          "status": "passed"
+        },
+        {
+          "name": "test07_billingValidator_validPurchaseAndGrant_passes",
+          "status": "passed"
+        },
+        {
+          "name": "test02_replayMitigation_freshNonceSucceeds",
+          "status": "passed"
+        }
+      ]
+    },
+    {
+      "suite": "com.example.Phase7GCDeviceReleaseValidationTest",
+      "startedUtc": "2026-11-24T16:01:01.048Z",
+      "tests": 10,
+      "failures": 0,
+      "skipped": 0,
+      "errors": 0,
+      "passed": 10,
+      "caseResults": [
+        {
+          "name": "test06_manifestAudit_targetSdkCompliant",
+          "status": "passed"
+        },
+        {
+          "name": "test04_tier3ExternalProduction_reportsYellowExternalPending",
+          "status": "passed"
+        },
+        {
+          "name": "test08_manifestAudit_flagsRestrictedPermissionsIfPresent",
+          "status": "passed"
+        },
+        {
+          "name": "test01_tierDistinction_separatesAutomatedPhysicalAndExternalTiers",
+          "status": "passed"
+        },
+        {
+          "name": "test09_roomDatabase_persistsStudentDataUnderReleaseAudits",
+          "status": "passed"
+        },
+        {
+          "name": "test02_tier1Automated_reportsGreenPassed",
+          "status": "passed"
+        },
+        {
+          "name": "test07_manifestAudit_leastPrivilegePermissions",
+          "status": "passed"
+        },
+        {
+          "name": "test05_overallReadiness_isYellowNotGreen",
+          "status": "passed"
+        },
+        {
+          "name": "test03_tier2PhysicalDevice_reportsPendingHardwareRequired",
+          "status": "passed"
+        },
+        {
+          "name": "test10_billingValidatorAndAsymmetricCrypto_functionalInTier1",
+          "status": "passed"
+        }
+      ]
+    }
+  ]
+}

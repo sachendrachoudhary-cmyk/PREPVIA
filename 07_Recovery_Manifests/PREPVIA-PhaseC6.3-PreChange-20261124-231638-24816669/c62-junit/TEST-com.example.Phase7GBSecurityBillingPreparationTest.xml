@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.Phase7GBSecurityBillingPreparationTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-11-24T17:34:49.579Z" hostname="NB90178" time="3.367">
+  <properties/>
+  <testcase name="test06_orderIdValidation_validatesStandardGpaFormat" classname="com.example.Phase7GBSecurityBillingPreparationTest" time="0.216"/>
+  <testcase name="test08_billingValidator_pendingPurchaseState_rejected" classname="com.example.Phase7GBSecurityBillingPreparationTest" time="0.23"/>
+  <testcase name="test11_roomDatabase_preservedDuringSecurityEvaluations" classname="com.example.Phase7GBSecurityBillingPreparationTest" time="0.661"/>
+  <testcase name="test04_replayMitigation_staleTimestampRejected" classname="com.example.Phase7GBSecurityBillingPreparationTest" time="0.165"/>
+  <testcase name="test03_replayMitigation_duplicatedNonceRejected" classname="com.example.Phase7GBSecurityBillingPreparationTest" time="0.318"/>
+  <testcase name="test01_deviceIntegrityAssessment_evaluatesCleanly" classname="com.example.Phase7GBSecurityBillingPreparationTest" time="0.172"/>
+  <testcase name="test10_billingValidator_forgedSignature_rejected" classname="com.example.Phase7GBSecurityBillingPreparationTest" time="0.326"/>
+  <testcase name="test09_billingValidator_accountBindingMismatch_rejected" classname="com.example.Phase7GBSecurityBillingPreparationTest" time="0.171"/>
+  <testcase name="test05_obfuscatedAccountIdHasher_hashesAndVerifies" classname="com.example.Phase7GBSecurityBillingPreparationTest" time="0.348"/>
+  <testcase name="test07_billingValidator_validPurchaseAndGrant_passes" classname="com.example.Phase7GBSecurityBillingPreparationTest" time="0.499"/>
+  <testcase name="test02_replayMitigation_freshNonceSucceeds" classname="com.example.Phase7GBSecurityBillingPreparationTest" time="0.253"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

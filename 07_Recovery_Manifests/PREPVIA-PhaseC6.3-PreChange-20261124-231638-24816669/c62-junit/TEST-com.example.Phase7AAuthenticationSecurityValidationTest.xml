@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.Phase7AAuthenticationSecurityValidationTest" tests="15" skipped="0" failures="0" errors="0" timestamp="2026-11-24T17:34:13.476Z" hostname="NB90178" time="0.868">
+  <properties/>
+  <testcase name="test14_transientNetworkFailure_fallsBackToAuthenticatedOffline" classname="com.example.Phase7AAuthenticationSecurityValidationTest" time="0.138"/>
+  <testcase name="test07_existingRoomLearningData_remainsIntactWithAuth" classname="com.example.Phase7AAuthenticationSecurityValidationTest" time="0.078"/>
+  <testcase name="test01_userIdentityAbstractionExists_andHasImmutableCanonicalFields" classname="com.example.Phase7AAuthenticationSecurityValidationTest" time="0.033"/>
+  <testcase name="test08_aiTeacherGateway_remainsSoleAiBoundary_geminiKeyServerSide" classname="com.example.Phase7AAuthenticationSecurityValidationTest" time="0.033"/>
+  <testcase name="test06_logoutClearsSession_withoutDestroyingLearningData" classname="com.example.Phase7AAuthenticationSecurityValidationTest" time="0.111"/>
+  <testcase name="test03_noPlaintextPasswordsInIdentityModelsOrStorage" classname="com.example.Phase7AAuthenticationSecurityValidationTest" time="0.034"/>
+  <testcase name="test10_firebaseAuthAdapter_failsGracefullyWithoutCrashing_whenUnconfigured" classname="com.example.Phase7AAuthenticationSecurityValidationTest" time="0.04"/>
+  <testcase name="test04_tokensAreProtectedInSessionAndStorage" classname="com.example.Phase7AAuthenticationSecurityValidationTest" time="0.032"/>
+  <testcase name="test12_sessionRestorationOnColdRestart_worksSeamlessly" classname="com.example.Phase7AAuthenticationSecurityValidationTest" time="0.057"/>
+  <testcase name="test05_secureSessionStorage_savesAndLoadsSafelyInSandbox" classname="com.example.Phase7AAuthenticationSecurityValidationTest" time="0.066"/>
+  <testcase name="test13_expiredSession_automaticallyRefreshesOrRevokesGracefully" classname="com.example.Phase7AAuthenticationSecurityValidationTest" time="0.082"/>
+  <testcase name="test11_noUnnecessaryPermissionsInManifest" classname="com.example.Phase7AAuthenticationSecurityValidationTest" time="0.032"/>
+  <testcase name="test15_authenticatedIdentityProvidesBearerToken_forOutboundAiRequests" classname="com.example.Phase7AAuthenticationSecurityValidationTest" time="0.051"/>
+  <testcase name="test02_userIdentityAndSession_strictlySeparateFromEntitlementAndPayments" classname="com.example.Phase7AAuthenticationSecurityValidationTest" time="0.032"/>
+  <testcase name="test09_guestMode_operatesCleanlyWithoutFakeServerAccount" classname="com.example.Phase7AAuthenticationSecurityValidationTest" time="0.039"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

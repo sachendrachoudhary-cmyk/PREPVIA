@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.Phase7EAsymmetricSecurityValidationTest" tests="21" skipped="0" failures="0" errors="0" timestamp="2026-11-24T17:34:35.703Z" hostname="NB90178" time="8.198">
+  <properties/>
+  <testcase name="test16_billingManager_purchaseAndVerifyAsymmetric_unauthorizedServerSignatureRejected" classname="com.example.Phase7EAsymmetricSecurityValidationTest" time="0.803"/>
+  <testcase name="test07_unauthorizedPrivateKey_failsVerificationAgainstLegitimatePublicKey" classname="com.example.Phase7EAsymmetricSecurityValidationTest" time="0.515"/>
+  <testcase name="test17_roomLearningDatabase_preserved100PercentAcrossAsymmetricSyncAndPurchase" classname="com.example.Phase7EAsymmetricSecurityValidationTest" time="1.121"/>
+  <testcase name="test10_entitlementService_syncWithBackendAsymmetric_upgradesUserToPaidAuthoritatively" classname="com.example.Phase7EAsymmetricSecurityValidationTest" time="0.271"/>
+  <testcase name="test21_regression_phase7D_productCatalogAndBillingStateRemainIntact" classname="com.example.Phase7EAsymmetricSecurityValidationTest" time="0.183"/>
+  <testcase name="test13_billingManager_purchaseAndVerifyAsymmetric_endToEndSuccess" classname="com.example.Phase7EAsymmetricSecurityValidationTest" time="0.373"/>
+  <testcase name="test20_regression_phase7C_backendSecurityContractsRemainIntact" classname="com.example.Phase7EAsymmetricSecurityValidationTest" time="0.177"/>
+  <testcase name="test08_zeroClientHeldSecret_clientVerifierRequiresOnlyPublicKey" classname="com.example.Phase7EAsymmetricSecurityValidationTest" time="0.113"/>
+  <testcase name="test18_regression_phase7A_authentication_remainsIntact" classname="com.example.Phase7EAsymmetricSecurityValidationTest" time="0.098"/>
+  <testcase name="test05_tamperedEntitlement_failsAsymmetricVerification" classname="com.example.Phase7EAsymmetricSecurityValidationTest" time="0.221"/>
+  <testcase name="test19_regression_phase7B_entitlement_accessDecisionsRemainIntact" classname="com.example.Phase7EAsymmetricSecurityValidationTest" time="0.106"/>
+  <testcase name="test11_entitlementService_syncWithBackendAsymmetric_rejectsForgedGrantFromRogueServer" classname="com.example.Phase7EAsymmetricSecurityValidationTest" time="0.486"/>
+  <testcase name="test06_corruptedSignature_failsAsymmetricVerification" classname="com.example.Phase7EAsymmetricSecurityValidationTest" time="0.226"/>
+  <testcase name="test04_asymmetricGrantSignerAndVerifier_ecSuccessFlow" classname="com.example.Phase7EAsymmetricSecurityValidationTest" time="0.495"/>
+  <testcase name="test09_rotatedPublicKeyProvider_supportsKeyRotationFallback" classname="com.example.Phase7EAsymmetricSecurityValidationTest" time="1.125"/>
+  <testcase name="test15_billingManager_purchaseAndVerifyAsymmetric_userCancel_preservesExistingState" classname="com.example.Phase7EAsymmetricSecurityValidationTest" time="0.239"/>
+  <testcase name="test02_asymmetricKeyUtils_generatesValidRsaAndEcKeyPairs" classname="com.example.Phase7EAsymmetricSecurityValidationTest" time="0.534"/>
+  <testcase name="test01_deploymentStatus_remainsYellowUntilExternalIntegrationComplete" classname="com.example.Phase7EAsymmetricSecurityValidationTest" time="0.115"/>
+  <testcase name="test12_entitlementService_syncWithBackendAsymmetric_enforcesImmediateRevocation" classname="com.example.Phase7EAsymmetricSecurityValidationTest" time="0.226"/>
+  <testcase name="test03_asymmetricGrantSignerAndVerifier_rsaSuccessFlow" classname="com.example.Phase7EAsymmetricSecurityValidationTest" time="0.584"/>
+  <testcase name="test14_billingManager_purchaseAndVerifyAsymmetric_fraudulentTokenRejected" classname="com.example.Phase7EAsymmetricSecurityValidationTest" time="0.178"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

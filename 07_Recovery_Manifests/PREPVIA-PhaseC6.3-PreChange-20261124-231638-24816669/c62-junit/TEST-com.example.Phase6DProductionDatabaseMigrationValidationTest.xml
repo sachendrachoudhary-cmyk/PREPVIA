@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.Phase6DProductionDatabaseMigrationValidationTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2026-11-24T17:34:10.512Z" hostname="NB90178" time="2.919">
+  <properties/>
+  <testcase name="test01_databaseVersionAndMigrationRegistration" classname="com.example.Phase6DProductionDatabaseMigrationValidationTest" time="0.035"/>
+  <testcase name="test03_migrationFromVersion8ToVersion9PreservesAllStudentData" classname="com.example.Phase6DProductionDatabaseMigrationValidationTest" time="0.298"/>
+  <testcase name="test05_databaseReopenAndColdRestartIntegrity" classname="com.example.Phase6DProductionDatabaseMigrationValidationTest" time="0.308"/>
+  <testcase name="test09_offlineDataSafetyAndAIKeyIsolation" classname="com.example.Phase6DProductionDatabaseMigrationValidationTest" time="0.275"/>
+  <testcase name="test07_seedDataIdempotencyOnMigratedDatabase" classname="com.example.Phase6DProductionDatabaseMigrationValidationTest" time="1.078"/>
+  <testcase name="test06_foreignKeyConstraintsEnforcedAfterMigration" classname="com.example.Phase6DProductionDatabaseMigrationValidationTest" time="0.26"/>
+  <testcase name="test10_releaseConfigAndSecretAudit" classname="com.example.Phase6DProductionDatabaseMigrationValidationTest" time="0.04"/>
+  <testcase name="test08_commandCenterIntegrityWithMigratedData" classname="com.example.Phase6DProductionDatabaseMigrationValidationTest" time="0.315"/>
+  <testcase name="test02_noDestructiveMigrationInProduction" classname="com.example.Phase6DProductionDatabaseMigrationValidationTest" time="0.042"/>
+  <testcase name="test04_newSchemaFunctionalityWorksAfterMigration" classname="com.example.Phase6DProductionDatabaseMigrationValidationTest" time="0.26"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

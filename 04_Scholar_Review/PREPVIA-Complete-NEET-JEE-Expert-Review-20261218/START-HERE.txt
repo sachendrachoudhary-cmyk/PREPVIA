@@ -1,0 +1,54 @@
+PREPVIA — EXISTING CONTENT: INDEPENDENT EDUCATIONAL EXPERT REVIEW
+18 December 2026 | Confidential | Not for public distribution
+
+FOR THE OWNER / COORDINATOR
+The six standalone HTML files separate NEET Biology, Chemistry, Physics and
+JEE Mathematics, Chemistry, Physics. Give each qualified reviewer only the
+file for the relevant subject. The existing-content corpus is extracted from
+the owner's 18 December source snapshot; 144 listed SHA-256 entries passed.
+The source records reconcile topic-by-topic to the historical fresh-init audit:
+107 chapter containers (105 with content, 2 empty Biology chapters),
+353 notes, 568 questions, 2,272 options, 565 historical practice-eligible
+questions. The 3 non-MCQ JEE Mathematics items remain visible for review.
+There are 17 unmapped supplementary entries, separately labeled; they are
+not treated as active content. Nine source-coded lesson corrections, two
+standard-lesson typesetting overrides, two question-presentation overrides
+and three worked illustrations used across both physics pathways are included.
+The seed source notes, historical PYQ attributions and evidence statements
+are claims, not independently verified source rights. Historical reviewer
+names/ratings do not constitute approval and are not included as endorsements.
+A source snapshot plus historical inventory cannot prove the live device's
+database state, runtime UI or dynamically generated content. Structured
+diagram specs are presented as reviewable labels/relationships; they are
+not all reproduced with the exact Android rendering. Formula markup is
+presented in readable source notation, not necessarily the original UI.
+No academic correction was authored; no production source or database altered.
+
+NEW DRAFTS (SEPARATE)
+PREPVIA-Scholar-Review-All.html is the previous 1,363-record Chemistry draft
+and alternative-revision review corpus (122 notes, 1,220 MCQs, plus proposals).
+It is not imported into the Android application and must not be treated
+as approved. Use its separate original feedback/export process. The new
+existing-content feedback format is not the ACE draft intake schema.
+Do not mix the two submissions. Never publish either package on a public website.
+
+FOR THE SCHOLAR
+1. Extract the ZIP if needed. Open your assigned HTML in a modern browser.
+2. Fill in name, relevant qualifications and independence declaration.
+3. Open topics, assess each record and choose the academic recommendation.
+4. Separately check syllabus scope (NEET or JEE Main and Advanced) and rights.
+5. Give exact correction, rationale, supporting reference, edition and page.
+6. Export feedback JSON periodically, then return it privately to the owner
+   with dated, attributable evidence. Local browser storage can be cleared
+   or unavailable; export before closing.
+7. Do not assume a correct-answer marker, claimed NCERT/PYQ source or a
+   historical publication status means academic or copyright approval.
+8. Do not send identity documents or unrelated personal information.
+The owner must confirm external-sharing rights and confidentiality before
+distribution. Source references alone are not rights clearance.
+
+Coordinator inventory: Review-Record-Inventory.csv ties each individual
+existing-content review record to its exported revision SHA-256. These
+hashes identify this review representation, not a release approval hash.
+Coverage-Summary.json provides counts. Bundle-Inventory-SHA256.csv covers
+each packaged file other than itself. No approval, publication or activation.

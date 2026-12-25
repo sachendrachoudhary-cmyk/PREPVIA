@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.Phase6CInfrastructureValidationTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-11-24T17:34:09.742Z" hostname="NB90178" time="0.736">
+  <properties/>
+  <testcase name="test01_networkSecurityConfigEnforcesNoCleartextTraffic" classname="com.example.Phase6CInfrastructureValidationTest" time="0.038"/>
+  <testcase name="test08_rootProjectNameAndMetadataConsistency" classname="com.example.Phase6CInfrastructureValidationTest" time="0.035"/>
+  <testcase name="test06_dataExtractionAndBackupRulesConfigured" classname="com.example.Phase6CInfrastructureValidationTest" time="0.03"/>
+  <testcase name="test10_gatewayLoggingIsSanitizedAndFreeOfPromptPayloads" classname="com.example.Phase6CInfrastructureValidationTest" time="0.035"/>
+  <testcase name="test03_productionGatewayDegradesSafelyWithoutThrowing" classname="com.example.Phase6CInfrastructureValidationTest" time="0.089"/>
+  <testcase name="test09_productionSigningVariablesConfiguredWithoutHardcodedPasswords" classname="com.example.Phase6CInfrastructureValidationTest" time="0.034"/>
+  <testcase name="test07_appDatabaseVersionAndIntegrity" classname="com.example.Phase6CInfrastructureValidationTest" time="0.062"/>
+  <testcase name="test04_noApiKeysOrSecretsInSourceOrResourceFiles" classname="com.example.Phase6CInfrastructureValidationTest" time="0.291"/>
+  <testcase name="test11_launcherFallbacksAreLosslessWebpAndAdaptiveReferencesRemainPresent" classname="com.example.Phase6CInfrastructureValidationTest" time="0.048"/>
+  <testcase name="test02_gatewayEnvironmentsDefinedWithHttpsTargets" classname="com.example.Phase6CInfrastructureValidationTest" time="0.034"/>
+  <testcase name="test05_manifestEnforcesMinimalPermissionsAndSecurityConfig" classname="com.example.Phase6CInfrastructureValidationTest" time="0.033"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

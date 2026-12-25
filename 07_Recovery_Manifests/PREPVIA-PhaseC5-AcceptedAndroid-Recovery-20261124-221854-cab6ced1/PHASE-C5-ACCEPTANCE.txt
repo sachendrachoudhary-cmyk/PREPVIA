@@ -1,0 +1,47 @@
+PREPVIA Phase C.5
+Android security acceptance and recovery checkpoint protection
+
+Status
+Accepted as the local Android source baseline for CTO review. Phase C.6, GitHub migration and production activation remain pending.
+
+Evidence
+The 394-file baseline covers Android source and build inputs with path, size and SHA-256. Local service and signing configuration, build outputs and learner data are outside this inventory. The full backup manifest records 7,242 verified files. C.5 checked that manifest digest and used the recorded hashes to corroborate the active source. A full restore drill remains pending.
+The original C.4 checkpoint has 26 verified files. Its historical evidence records 185 passes and two failures across 187 tests. C.4.1 has 44 verified pre-change copies and five intended absent paths. The accepted delta is 23 modified files, three additions, two byte-identical whole-file moves into test source and zero standalone deletions.
+All 11 C.4.1 JUnit XML reports matched the evidence case by case. They record 191 passes and zero failures, errors or skips. C.5 reused that run. This directory contains 63 verified copies. SHA256-MANIFEST.csv covers the copies, the accepted baseline CSV and this record. The manifest SHA-256 is reported separately.
+The destination uses the previously accepted D: BitLocker condition. C.5 performed no encryption changes or independent volume reattestation.
+
+Security corrections accepted
+C.4 introduced public-key grant verification and separated signing support. C.4.1 eliminated unsigned entitlement persistence and centralized verification of trusted keys, issuer, audience, account, grant identity and validity. Offline cache restoration verifies signatures. Legacy unsigned paid entries require a fresh signed grant. Firebase-authenticated sync rejects malformed or unsigned updates. UP_TO_DATE cannot promote unverified cache state.
+Synthetic auth, mock billing, HMAC and signing fixtures are isolated to test output. Release selects production mode, requires approved HTTPS for online operation and preserves explicit offline fallback. The merged release resource excludes debug loopback cleartext.
+The billing regression checks refusal of unverified purchases and unauthorized grants. The JEE regression covers approved NEET and JEE catalogue entries, publication and access. Focused tests cover free access and learner data preservation.
+
+Outstanding requirements register
+1. Verify live Firebase backend token validation, subject binding and revocation.
+2. Verify live Google Play purchase ownership, purchase verification and grant issuance.
+3. Configure and verify the production AI gateway.
+4. Confirm the signed entitlement contract, provision trusted public keys and exercise rotation. Production Android starts with an empty trust set.
+5. Complete assessment transaction rollback coverage deferred from Phase A.3.
+6. Improve automated cleanup of disposable test directories.
+7. Resolve prior PhysicsRepair checkpoint integrity limitations before relying on those historical checkpoints. C.5 does not attest them.
+8. Conduct and record a backup restore drill in a separate disposable destination.
+9. Complete the comprehensive pre-launch app audit, including deferred release, device and live-service checks.
+10. Complete Android acceptance before beginning PREPVIA Web Platform development.
+
+Rollback
+Obtain CTO approval and work in an isolated copy. Preserve the active project, learner data and original checkpoints. Verify the consolidated manifest against its separately reported digest and confirm its listed files.
+To roll back C.4.1, restore all Present files from checkpoint/SHA256-MANIFEST.csv to their original relative paths in that isolated copy. Remove only the five recorded Absent paths from the isolated copy. This removes the additions and move destinations while restoring the two earlier file locations. Verify paths and digests against the pre-change manifest.
+For earlier rollback, use the original C.4 checkpoint or a separately verified full backup restore. Validate recovery before considering replacement of the active project.
+
+Phase C.6 recommendation
+After CTO approval, prepare a reviewed source-only inventory. Exclude signing material, local and deployment settings, recovery material, retained reports, sensitive identifiers, generated artifacts and learner data. Scan the resulting inventory before requesting any Git or GitHub action.
+
+Reference locations
+Active project: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837
+Protected full backup: D:\PREPVIA\01_Full_Project_Backups\PREPVIA-Full-Backup-20261124-140635
+Full backup manifest SHA-256: 65456D021009B7A0ACDCBA88F16CAD8BA1EE5B2D9F13534FA102F2C872AE05E6
+Original C.4 checkpoint: D:\PREPVIA\07_Recovery_Manifests\PREPVIA-PhaseC4-PreChange-20261124-151559
+Original C.4.1 checkpoint: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\tmp\PREPVIA-PhaseC4.1-PreChange-20261124-210622
+C.4.1 checkpoint manifest SHA-256: 6BCB3FDA84973053B4DC5476EB88B250ECB6A2EE9527D608A3836762CB9600B1
+C.5 recovery directory: D:\PREPVIA\07_Recovery_Manifests\PREPVIA-PhaseC5-AcceptedAndroid-Recovery-20261124-221854-cab6ced1
+Accepted Android inventory SHA-256: 889EE094D2761476A0EED34359EA1B2C2A7746B176E782DBA4E50387899D457F
+Acceptance timestamp: 2026-11-24 22:18:54 +05:30

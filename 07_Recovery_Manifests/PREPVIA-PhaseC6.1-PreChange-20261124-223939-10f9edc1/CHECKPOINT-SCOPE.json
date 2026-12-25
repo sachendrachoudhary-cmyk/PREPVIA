@@ -1,0 +1,101 @@
+{
+  "baselineFilesVerified": 394,
+  "heldFiles": [
+    ".env.example",
+    ".gitignore",
+    "app/build.gradle.kts",
+    "app/src/main/java/com/example/data/remote/security/BackendSecurityContracts.kt",
+    "app/src/main/res/mipmap-hdpi/ic_launcher_round.webp",
+    "app/src/main/res/mipmap-hdpi/ic_launcher.webp",
+    "app/src/main/res/mipmap-mdpi/ic_launcher_round.webp",
+    "app/src/main/res/mipmap-mdpi/ic_launcher.webp",
+    "app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp",
+    "app/src/main/res/mipmap-xhdpi/ic_launcher.webp",
+    "app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp",
+    "app/src/main/res/mipmap-xxhdpi/ic_launcher.webp",
+    "app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp",
+    "app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp",
+    "app/src/test/java/com/example/AssessmentSeedingDataPreservationTest.kt",
+    "app/src/test/java/com/example/data/remote/security/LocalAndAsymmetricSecurityProviders.kt",
+    "app/src/test/java/com/example/Phase6BComprehensiveReleaseValidationTest.kt",
+    "app/src/test/java/com/example/Phase7CBackendSecurityContractsValidationTest.kt",
+    "app/src/test/java/com/example/PhysicsAssessmentRepairPhase2Test.kt",
+    "app/src/test/java/com/example/PrepviaUnifiedNeetJeeIntegrationTest.kt",
+    "app/src/test/screenshots/greeting.png",
+    "README.md"
+  ],
+  "checkpointFiles": 75,
+  "dependencyGroups": {
+    "assets": [
+      "app/src/main/AndroidManifest.xml",
+      "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+      "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+      "app/src/main/res/drawable/ic_launcher_background.xml",
+      "app/src/main/res/drawable/ic_launcher_foreground.xml",
+      "app/src/test/java/com/example/GreetingScreenshotTest.kt"
+    ],
+    "build": [
+      "settings.gradle.kts",
+      "build.gradle.kts",
+      "gradle.properties",
+      "gradle/libs.versions.toml",
+      "gradle/gradle-daemon-jvm.properties",
+      "gradle/wrapper/gradle-wrapper.properties",
+      "gradle/wrapper/gradle-wrapper.jar",
+      "gradlew",
+      "gradlew.bat",
+      "app/proguard-rules.pro",
+      "app/.gitignore",
+      "app/src/main/res/xml/network_security_config.xml",
+      "app/src/debug/res/xml/network_security_config.xml"
+    ],
+    "auth": [
+      "app/src/main/java/com/example/data/auth/FirebaseAuthAdapter.kt",
+      "app/src/main/java/com/example/data/auth/AuthenticationService.kt",
+      "app/src/main/java/com/example/data/remote/security/BackendSecurityContractProvider.kt",
+      "app/src/main/java/com/example/data/remote/security/EntitlementSyncContract.kt",
+      "app/src/main/java/com/example/data/remote/gateway/AiTeacherGatewayConfig.kt",
+      "app/src/main/java/com/example/data/remote/gateway/ProductionAiTeacherGateway.kt",
+      "app/src/main/java/com/example/data/entitlement/EntitlementService.kt",
+      "app/src/test/java/com/example/data/auth/DevelopmentSafeAuthProvider.kt"
+    ],
+    "data": [
+      "app/src/main/java/com/example/data/local/AppDatabase.kt",
+      "app/src/main/java/com/example/data/local/DatabaseMigrations.kt",
+      "app/src/main/java/com/example/data/local/AssessmentDao.kt",
+      "app/src/main/java/com/example/data/model/AssessmentModels.kt",
+      "app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt",
+      "app/src/main/java/com/example/data/repository/AssessmentQuestionSelectionService.kt",
+      "app/src/main/java/com/example/data/repository/AssessmentEngineService.kt",
+      "app/src/main/java/com/example/data/seed/AssessmentSeedData.kt",
+      "app/src/main/java/com/example/data/seed/PilotData.kt",
+      "app/src/main/java/com/example/data/seed/PhysicsBatch3SeedData.kt",
+      "app/src/main/java/com/example/data/seed/JeePhysicsCurriculumFoundation.kt",
+      "app/src/main/java/com/example/data/seed/JeeChemistryCurriculumFoundation.kt",
+      "app/src/main/java/com/example/data/seed/MathematicsCurriculumFoundation.kt",
+      "app/src/test/java/com/example/Version8SchemaFixture.kt",
+      "app/src/test/java/com/example/Phase6DProductionDatabaseMigrationValidationTest.kt"
+    ],
+    "securityRegression": [
+      "app/src/test/java/com/example/Phase7AAuthenticationSecurityValidationTest.kt",
+      "app/src/test/java/com/example/Phase7BEntitlementAccessControlValidationTest.kt",
+      "app/src/test/java/com/example/Phase7CBackendSecurityContractsValidationTest.kt",
+      "app/src/test/java/com/example/Phase7DGooglePlayBillingValidationTest.kt",
+      "app/src/test/java/com/example/Phase7EAsymmetricSecurityValidationTest.kt",
+      "app/src/test/java/com/example/Phase7FSubscriptionLifecycleValidationTest.kt",
+      "app/src/test/java/com/example/Phase7GBSecurityBillingPreparationTest.kt",
+      "app/src/test/java/com/example/Phase7GCDeviceReleaseValidationTest.kt",
+      "app/src/test/java/com/example/Phase6A5ProductionAISecurityValidationTest.kt",
+      "app/src/test/java/com/example/Phase6BComprehensiveReleaseValidationTest.kt",
+      "app/src/test/java/com/example/Phase6CInfrastructureValidationTest.kt"
+    ],
+    "evidence": [
+      "tmp/PREPVIA-Phase-C6-source-inventory-20261124.json",
+      "tmp/PREPVIA-Phase-C6-proposed-gitignore-20261124.txt"
+    ]
+  },
+  "intendedNewSourcePaths": [],
+  "plannedPathStatus": "No source additions are specified at this checkpoint. Asset recovery requires CTO review before implementation, and any new fixture or documentation paths must be recorded before editing.",
+  "baselineSHA256": "889EE094D2761476A0EED34359EA1B2C2A7746B176E782DBA4E50387899D457F",
+  "assetGate": "Existing copies share invalid encoded bytes. No replacement has been approved."
+}

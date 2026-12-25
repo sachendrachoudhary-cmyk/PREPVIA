@@ -1,0 +1,689 @@
+﻿===== AuthenticationService.kt =====
+package com.example.data.auth
+
+import android.content.Context
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+
+/**
+ * PHASE 7A: Central Authentication & Identity Service.
+ *
+ * Coordinates authentication state, session storage, token refresh, and guest mode.
+ *
+ * Invariants:
+ * 1. Strictly separate identity from entitlement (zero billing/subscription fields).
+ * 2. Tokens are stored only in secure session storage, never logged or stored in Room.
+ * 3. Logout clears session tokens but NEVER destroys learner database records.
+ * 4. In Guest mode (SignedOut), all local learning features remain functional.
+ * 5. Returns bearer tokens for secure AI Gateway proxying without leaking server keys.
+ */
+class AuthenticationService(
+    private val sessionStorage: AuthSessionStorage,
+    private val provider: AuthenticationProvider,
+    private val scope: CoroutineScope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
+) {
+    private val mutex = Mutex()
+
+    private val _authState = MutableStateFlow<AuthenticationState>(AuthenticationState.SignedOut)
+    val authState: StateFlow<AuthenticationState> = _authState.asStateFlow()
+
+    val currentIdentity: UserIdentity?
+        get() = when (val s = _authState.value) {
+            is AuthenticationState.Authenticated -> s.identity
+            is AuthenticationState.AuthenticatedOffline -> s.identity
+            else -> null
+        }
+
+    val currentSession: UserSession?
+        get() = when (val s = _authState.value) {
+            is AuthenticationState.Authenticated -> s.session
+            is AuthenticationState.AuthenticatedOffline -> s.session
+            else -> null
+        }
+
+    val isGuest: Boolean
+        get() = _authState.value is AuthenticationState.SignedOut
+
+    /**
+     * Initializes session on application startup or cold restart.
+     */
+    suspend fun initialize(): Unit = mutex.withLock {
+        _authState.value = AuthenticationState.Authenticating
+        val loaded = sessionStorage.loadSession()
+        if (loaded == null) {
+            _authState.value = AuthenticationState.SignedOut
+            return
+        }
+
+        val (identity, session) = loaded
+        if (session.isExpired) {
+            // Attempt automatic token refresh
+            when (val refreshResult = provider.refreshSession(session)) {
+                is AuthResult.Success -> {
+                    sessionStorage.saveSession(refreshResult.identity, refreshResult.session)
+                    _authState.value = AuthenticationState.Authenticated(
+                        identity = refreshResult.identity,
+                        session = refreshResult.session
+                    )
+                }
+                is AuthResult.Error -> {
+                    if (refreshResult.error.type == AuthErrorType.NETWORK_UNAVAILABLE) {
+                        // Keep as offline authenticated session during transient disconnection
+                        _authState.value = AuthenticationState.AuthenticatedOffline(
+                            identity = identity,
+                            session = session
+                        )
+                    } else {
+                        // Revoked or invalid -> sign out
+                        sessionStorage.clearSession()
+                        _authState.value = AuthenticationState.SignedOut
+                    }
+                }
+            }
+        } else {
+            // Session is unexpired. Validate or mark authenticated.
+            val isValid = provider.validateSession(session)
+            if (isValid) {
+                _authState.value = AuthenticationState.Authenticated(identity, session)
+            } else {
+                // If validation failed due to network or offline mode, fall back to offline
+                _authState.value = AuthenticationState.AuthenticatedOffline(identity, session)
+            }
+        }
+    }
+
+    /**
+     * Sign in using safe development identity (local testing & development).
+     */
+    suspend fun signInDevelopment(
+        userId: String = "",
+        displayName: String = "NEET Aspirant",
+        email: String? = null
+    ): AuthResult = mutex.withLock {
+        _authState.value = AuthenticationState.Authenticating
+        val result = provider.signInDevelopment(userId, displayName, email)
+        when (result) {
+            is AuthResult.Success -> {
+                sessionStorage.saveSession(result.identity, result.session)
+                _authState.value = AuthenticationState.Authenticated(
+                    identity = result.identity,
+                    session = result.session
+                )
+            }
+            is AuthResult.Error -> {
+                _authState.value = AuthenticationState.AuthErrorState(result.error)
+            }
+        }
+        return result
+    }
+
+    /**
+     * Sign in using external identity provider token.
+     */
+    suspend fun signInWithToken(token: String): AuthResult = mutex.withLock {
+        _authState.value = AuthenticationState.Authenticating
+        val result = provider.signInWithToken(token)
+        when (result) {
+            is AuthResult.Success -> {
+                sessionStorage.saveSession(result.identity, result.session)
+                _authState.value = AuthenticationState.Authenticated(
+                    identity = result.identity,
+                    session = result.session
+                )
+            }
+            is AuthResult.Error -> {
+                _authState.value = AuthenticationState.AuthErrorState(result.error)
+            }
+        }
+        return result
+    }
+
+    /**
+     * Signs out the user, clearing local session credentials from secure storage.
+     * CRITICAL: Existing Room database learning data is NOT touched or deleted.
+     */
+    suspend fun signOut(): Unit = mutex.withLock {
+        currentSession?.let { session ->
+            try {
+                provider.signOut(session)
+            } catch (_: Exception) {}
+        }
+        sessionStorage.clearSession()
+        _authState.value = AuthenticationState.SignedOut
+    }
+
+    /**
+     * Clears error state and returns to SignedOut.
+     */
+    fun clearError() {
+        if (_authState.value is AuthenticationState.AuthErrorState) {
+            _authState.value = AuthenticationState.SignedOut
+        }
+    }
+
+    /**
+     * Retrieves the active Bearer token for outbound AI Gateway requests.
+     * Returns null if unauthenticated or expired.
+     */
+    fun getCurrentBearerToken(): String? {
+        val session = currentSession ?: return null
+        return if (!session.isExpired) session.accessToken else null
+    }
+
+    companion object {
+        @Volatile
+        private var instance: AuthenticationService? = null
+
+        fun getInstance(context: Context): AuthenticationService {
+            return instance ?: synchronized(this) {
+                instance ?: run {
+                    val storage = EncryptedAuthSessionStorage(context.applicationContext)
+                    val provider = DevelopmentSafeAuthProvider()
+                    AuthenticationService(storage, provider).also { instance = it }
+                }
+            }
+        }
+
+        fun createForTesting(
+            storage: AuthSessionStorage,
+            provider: AuthenticationProvider
+        ): AuthenticationService {
+            return AuthenticationService(storage, provider)
+        }
+    }
+}
+
+===== AuthIdentityDialog.kt =====
+package com.example.ui.components
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.AccountCircle
+import androidx.compose.material.icons.filled.CheckCircle
+import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.CloudDone
+import androidx.compose.material.icons.filled.CloudOff
+import androidx.compose.material.icons.filled.ErrorOutline
+import androidx.compose.material.icons.filled.Info
+import androidx.compose.material.icons.filled.Lock
+import androidx.compose.material.icons.filled.Logout
+import androidx.compose.material.icons.filled.Person
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.Divider
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.compose.ui.window.Dialog
+import com.example.data.auth.AccountStatus
+import com.example.data.auth.AuthenticationState
+
+/**
+ * PHASE 7A: Student Account & Identity Dialog.
+ *
+ * Provides a clean, accessible interface for:
+ * 1. Viewing current authentication state (Guest vs. Authenticated vs. Offline).
+ * 2. Authenticating via development identity or external token.
+ * 3. Signing out (clearing session tokens while safely preserving learning history).
+ * 4. Verifying token protection and security boundaries.
+ */
+@Composable
+fun AuthIdentityDialog(
+    authState: AuthenticationState,
+    entitlement: com.example.data.entitlement.UserEntitlement? = null,
+    onDismiss: () -> Unit,
+    onSignInDevelopment: (name: String, email: String) -> Unit,
+    onSignOut: () -> Unit,
+    onClearError: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    var devName by remember { mutableStateOf("Aspirant Rahul") }
+    var devEmail by remember { mutableStateOf("rahul@neet.ai") }
+
+    Dialog(onDismissRequest = onDismiss) {
+        Surface(
+            modifier = modifier
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(16.dp))
+                .testTag("auth_identity_dialog"),
+            color = MaterialTheme.colorScheme.surface,
+            tonalElevation = 6.dp
+        ) {
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(20.dp)
+            ) {
+                // Header
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Box(
+                            modifier = Modifier
+                                .size(36.dp)
+                                .clip(CircleShape)
+                                .background(MaterialTheme.colorScheme.primaryContainer),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            Icon(
+                                imageVector = Icons.Default.AccountCircle,
+                                contentDescription = "Account Identity",
+                                tint = MaterialTheme.colorScheme.onPrimaryContainer,
+                                modifier = Modifier.size(24.dp)
+                            )
+                        }
+                        Spacer(modifier = Modifier.width(10.dp))
+                        Column {
+                            Text(
+                                text = "Student Identity",
+                                style = MaterialTheme.typography.titleMedium,
+                                fontWeight = FontWeight.Bold
+                            )
+                            Text(
+                                text = "Authentication Foundation",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        }
+                    }
+                    IconButton(
+                        onClick = onDismiss,
+                        modifier = Modifier.testTag("auth_dialog_close")
+                    ) {
+                        Icon(Icons.Default.Close, contentDescription = "Close")
+                    }
+                }
+
+                Spacer(modifier = Modifier.height(16.dp))
+                Divider()
+                Spacer(modifier = Modifier.height(16.dp))
+
+                // Content based on AuthenticationState
+                when (authState) {
+                    is AuthenticationState.SignedOut -> {
+                        GuestModeView(
+                            devName = devName,
+                            onNameChange = { devName = it },
+                            devEmail = devEmail,
+                            onEmailChange = { devEmail = it },
+                            entitlement = entitlement,
+                            onSignIn = { onSignInDevelopment(devName, devEmail) }
+                        )
+                    }
+
+                    is AuthenticationState.Authenticating -> {
+                        Box(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(vertical = 32.dp),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                                CircularProgressIndicator(modifier = Modifier.size(36.dp))
+                                Spacer(modifier = Modifier.height(12.dp))
+                                Text(
+                                    text = "Securing authentication session...",
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                                )
+                            }
+                        }
+                    }
+
+                    is AuthenticationState.Authenticated -> {
+                        AuthenticatedUserView(
+                            identity = authState.identity,
+                            session = authState.session,
+                            isOffline = false,
+                            entitlement = entitlement,
+                            onSignOut = onSignOut
+                        )
+                    }
+
+                    is AuthenticationState.AuthenticatedOffline -> {
+                        AuthenticatedUserView(
+                            identity = authState.identity,
+                            session = authState.session,
+                            isOffline = true,
+                            entitlement = entitlement,
+                            onSignOut = onSignOut
+                        )
+                    }
+
+                    is AuthenticationState.AuthErrorState -> {
+                        Column(modifier = Modifier.fillMaxWidth()) {
+                            Card(
+                                modifier = Modifier.fillMaxWidth(),
+                                colors = CardDefaults.cardColors(
+                                    containerColor = MaterialTheme.colorScheme.errorContainer
+                                )
+                            ) {
+                                Row(
+                                    modifier = Modifier.padding(14.dp),
+                                    verticalAlignment = Alignment.CenterVertically
+                                ) {
+                                    Icon(
+                                        imageVector = Icons.Default.ErrorOutline,
+                                        contentDescription = null,
+                                        tint = MaterialTheme.colorScheme.onErrorContainer
+                                    )
+                                    Spacer(modifier = Modifier.width(10.dp))
+                                    Column {
+                                        Text(
+                                            text = "Authentication Error",
+                                            fontWeight = FontWeight.Bold,
+                                            color = MaterialTheme.colorScheme.onErrorContainer,
+                                            fontSize = 13.sp
+                                        )
+                                        Text(
+                                            text = authState.error.userMessage,
+                                            style = MaterialTheme.typography.bodySmall,
+                                            color = MaterialTheme.colorScheme.onErrorContainer
+                                        )
+                                    }
+                                }
+                            }
+                            Spacer(modifier = Modifier.height(14.dp))
+                            Button(
+                                onClick = onClearError,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .testTag("auth_error_dismiss_button")
+                            ) {
+                                Text("Try Again")
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun GuestModeView(
+    devName: String,
+    onNameChange: (String) -> Unit,
+    devEmail: String,
+    onEmailChange: (String) -> Unit,
+    entitlement: com.example.data.entitlement.UserEntitlement? = null,
+    onSignIn: () -> Unit
+) {
+    Column(modifier = Modifier.fillMaxWidth()) {
+        // Status Badge
+        Card(
+            modifier = Modifier.fillMaxWidth(),
+            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
+        ) {
+            Row(
+                modifier = Modifier.padding(12.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Icon(
+                    imageVector = Icons.Default.CloudOff,
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.primary,
+                    modifier = Modifier.size(20.dp)
+                )
+                Spacer(modifier = Modifier.width(10.dp))
+                Column {
+                    Text(
+                        text = "Guest Mode (Local Only)",
+                        fontWeight = FontWeight.Bold,
+                        style = MaterialTheme.typography.bodyMedium
+                    )
+                    Text(
+                        text = "Studying locally under ${entitlement?.accessType?.name ?: "FREE"} tier. All diagnostics and question history are saved safely on this device.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
+            }
+        }
+
+        Spacer(modifier = Modifier.height(16.dp))
+        Text(
+            text = "Sign In (Development Identity)",
+            fontWeight = FontWeight.SemiBold,
+            style = MaterialTheme.typography.titleSmall
+        )
+        Spacer(modifier = Modifier.height(8.dp))
+
+        OutlinedTextField(
+            value = devName,
+            onValueChange = onNameChange,
+            label = { Text("Student Name") },
+            modifier = Modifier
+                .fillMaxWidth()
+                .testTag("auth_name_input"),
+            singleLine = true
+        )
+
+        Spacer(modifier = Modifier.height(8.dp))
+
+        OutlinedTextField(
+            value = devEmail,
+            onValueChange = onEmailChange,
+            label = { Text("Email (Optional)") },
+            modifier = Modifier
+                .fillMaxWidth()
+                .testTag("auth_email_input"),
+            singleLine = true
+        )
+
+        Spacer(modifier = Modifier.height(16.dp))
+
+        Button(
+            onClick = onSignIn,
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(48.dp)
+                .testTag("auth_sign_in_button")
+        ) {
+            Icon(Icons.Default.Person, contentDescription = null, modifier = Modifier.size(18.dp))
+            Spacer(modifier = Modifier.width(8.dp))
+            Text("Sign In as Student")
+        }
+
+        Spacer(modifier = Modifier.height(12.dp))
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Icon(
+                imageVector = Icons.Default.Info,
+                contentDescription = null,
+                modifier = Modifier.size(14.dp),
+                tint = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+            Spacer(modifier = Modifier.width(6.dp))
+            Text(
+                text = "Production Firebase Auth will connect when google-services.json is installed.",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                fontSize = 10.sp
+            )
+        }
+    }
+}
+
+@Composable
+private fun AuthenticatedUserView(
+    identity: com.example.data.auth.UserIdentity,
+    session: com.example.data.auth.UserSession,
+    isOffline: Boolean,
+    entitlement: com.example.data.entitlement.UserEntitlement? = null,
+    onSignOut: () -> Unit
+) {
+    Column(modifier = Modifier.fillMaxWidth()) {
+        Card(
+            modifier = Modifier.fillMaxWidth(),
+            colors = CardDefaults.cardColors(
+                containerColor = if (isOffline) MaterialTheme.colorScheme.surfaceVariant else MaterialTheme.colorScheme.primaryContainer
+            )
+        ) {
+            Column(modifier = Modifier.padding(14.dp)) {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Text(
+                        text = identity.displayName ?: "NEET Aspirant",
+                        style = MaterialTheme.typography.titleMedium,
+                        fontWeight = FontWeight.Bold
+                    )
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Icon(
+                             imageVector = if (isOffline) Icons.Default.CloudOff else Icons.Default.CloudDone,
+                            contentDescription = null,
+                            modifier = Modifier.size(16.dp),
+                            tint = if (isOffline) MaterialTheme.colorScheme.onSurfaceVariant else MaterialTheme.colorScheme.primary
+                        )
+                        Spacer(modifier = Modifier.width(4.dp))
+                        Text(
+                            text = if (isOffline) "Offline Session" else "Active",
+                            style = MaterialTheme.typography.bodySmall,
+                            fontWeight = FontWeight.SemiBold,
+                            color = if (isOffline) MaterialTheme.colorScheme.onSurfaceVariant else MaterialTheme.colorScheme.primary
+                        )
+                    }
+                }
+
+                identity.email?.let { email ->
+                    Text(
+                        text = email,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
+
+                Spacer(modifier = Modifier.height(8.dp))
+                Divider()
+                Spacer(modifier = Modifier.height(8.dp))
+
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween
+                ) {
+                    Text(
+                        text = "Provider: ${identity.provider.name}",
+                        style = MaterialTheme.typography.bodySmall,
+                        fontSize = 11.sp,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                    Text(
+                        text = "Status: ${identity.accountStatus.name}",
+                        style = MaterialTheme.typography.bodySmall,
+                        fontSize = 11.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = MaterialTheme.colorScheme.primary
+                    )
+                }
+
+                entitlement?.let { ent ->
+                    Spacer(modifier = Modifier.height(4.dp))
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween
+                    ) {
+                        Text(
+                            text = "Access Tier: ${ent.accessType.name}",
+                            style = MaterialTheme.typography.bodySmall,
+                            fontSize = 11.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = MaterialTheme.colorScheme.tertiary
+                        )
+                        Text(
+                            text = "Plan: ${ent.planId ?: "free_tier"}",
+                            style = MaterialTheme.typography.bodySmall,
+                            fontSize = 11.sp,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                }
+
+                Spacer(modifier = Modifier.height(4.dp))
+                Text(
+                    text = "User ID: ${identity.userId.take(16)}...",
+                    style = MaterialTheme.typography.bodySmall,
+                    fontSize = 10.sp,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+            }
+        }
+
+        Spacer(modifier = Modifier.height(16.dp))
+
+        OutlinedButton(
+            onClick = onSignOut,
+            colors = ButtonDefaults.outlinedButtonColors(
+                contentColor = MaterialTheme.colorScheme.error
+            ),
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(48.dp)
+                .testTag("auth_sign_out_button")
+        ) {
+            Icon(Icons.Default.Logout, contentDescription = null, modifier = Modifier.size(18.dp))
+            Spacer(modifier = Modifier.width(8.dp))
+            Text("Sign Out")
+        }
+
+        Spacer(modifier = Modifier.height(10.dp))
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Icon(
+                imageVector = Icons.Default.Lock,
+                contentDescription = null,
+                modifier = Modifier.size(13.dp),
+                tint = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+            Spacer(modifier = Modifier.width(6.dp))
+            Text(
+                text = "Sign out clears session tokens. Local learning data remains safe.",
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                fontSize = 10.sp
+            )
+        }
+    }
+}

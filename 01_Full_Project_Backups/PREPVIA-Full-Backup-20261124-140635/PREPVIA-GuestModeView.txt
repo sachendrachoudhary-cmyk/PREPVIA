@@ -1,0 +1,123 @@
+﻿private fun GuestModeView(
+    devName: String,
+    onNameChange: (String) -> Unit,
+    devEmail: String,
+    onEmailChange: (String) -> Unit,
+    password: String,
+    onPasswordChange: (String) -> Unit,
+    isRegisterMode: Boolean,
+    onModeChange: (Boolean) -> Unit,
+    entitlement: com.example.data.entitlement.UserEntitlement? = null,
+    onRegister: () -> Unit,
+    onSignIn: () -> Unit
+) {
+    Column(modifier = Modifier.fillMaxWidth()) {
+        Card(
+            modifier = Modifier.fillMaxWidth(),
+            colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
+        ) {
+            Row(
+                modifier = Modifier.padding(12.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Icon(
+                    imageVector = Icons.Default.Lock,
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.primary,
+                    modifier = Modifier.size(20.dp)
+                )
+                Spacer(modifier = Modifier.width(10.dp))
+                Column {
+                    Text(
+                        text = "PREPVIA Student Account",
+                        fontWeight = FontWeight.Bold,
+                        style = MaterialTheme.typography.bodyMedium
+                    )
+                    Text(
+                        text = "Your account is authenticated with Firebase. Learning progress synchronization is configured separately.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                    entitlement?.let {
+                        Text(
+                            text = "Current access: ${it.accessType.name}",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                }
+            }
+        }
+
+        Spacer(modifier = Modifier.height(16.dp))
+        Text(
+            text = if (isRegisterMode) "Create your student account" else "Log in to PREPVIA",
+            fontWeight = FontWeight.SemiBold,
+            style = MaterialTheme.typography.titleSmall
+        )
+        Spacer(modifier = Modifier.height(8.dp))
+
+        if (isRegisterMode) {
+            OutlinedTextField(
+                value = devName,
+                onValueChange = onNameChange,
+                label = { Text("Student Name") },
+                modifier = Modifier.fillMaxWidth().testTag("auth_name_input"),
+                singleLine = true
+            )
+            Spacer(modifier = Modifier.height(8.dp))
+        }
+
+        OutlinedTextField(
+            value = devEmail,
+            onValueChange = onEmailChange,
+            label = { Text("Email Address") },
+            modifier = Modifier.fillMaxWidth().testTag("auth_email_input"),
+            singleLine = true,
+            keyboardOptions = androidx.compose.foundation.text.KeyboardOptions(
+                keyboardType = androidx.compose.ui.text.input.KeyboardType.Email
+            )
+        )
+
+        Spacer(modifier = Modifier.height(8.dp))
+        OutlinedTextField(
+            value = password,
+            onValueChange = onPasswordChange,
+            label = { Text("Password (minimum 6 characters)") },
+            modifier = Modifier.fillMaxWidth().testTag("auth_password_input"),
+            singleLine = true,
+            visualTransformation = androidx.compose.ui.text.input.PasswordVisualTransformation(),
+            keyboardOptions = androidx.compose.foundation.text.KeyboardOptions(
+                keyboardType = androidx.compose.ui.text.input.KeyboardType.Password
+            )
+        )
+
+        Spacer(modifier = Modifier.height(16.dp))
+        Button(
+            onClick = { if (isRegisterMode) onRegister() else onSignIn() },
+            enabled = devEmail.isNotBlank() && password.length >= 6 && (!isRegisterMode || devName.isNotBlank()),
+            modifier = Modifier.fillMaxWidth().height(48.dp).testTag("auth_sign_in_button")
+        ) {
+            Icon(Icons.Default.Person, contentDescription = null, modifier = Modifier.size(18.dp))
+            Spacer(modifier = Modifier.width(8.dp))
+            Text(if (isRegisterMode) "Create Account" else "Log In")
+        }
+
+        Spacer(modifier = Modifier.height(8.dp))
+        androidx.compose.material3.TextButton(
+            onClick = { onModeChange(!isRegisterMode) },
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Text(if (isRegisterMode) "Already registered? Log in" else "New to PREPVIA? Create an account")
+        }
+
+        Spacer(modifier = Modifier.height(4.dp))
+        Text(
+            text = "Use the same email and password on each device. This signs you in to your account; learning-progress cloud sync is a separate step.",
+            style = MaterialTheme.typography.bodySmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant
+        )
+    }
+}
+
+@Composable

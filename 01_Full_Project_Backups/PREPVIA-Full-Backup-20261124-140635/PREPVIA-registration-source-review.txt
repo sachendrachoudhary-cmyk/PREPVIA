@@ -1,0 +1,350 @@
+=== AuthIdentityDialog: callback and form ===
+66: @Composable
+67: fun AuthIdentityDialog(
+68:     authState: AuthenticationState,
+69:     entitlement: com.example.data.entitlement.UserEntitlement? = null,
+70:     onDismiss: () -> Unit,
+71:     allowDismiss: Boolean = true,
+72:     onSignInDevelopment: (name: String, email: String) -> Unit,
+73:     onRegister: (name: String, email: String, password: String) -> Unit,
+74:     onSignInEmailPassword: (email: String, password: String) -> Unit,
+75:     onSignOut: () -> Unit,
+76:     onClearError: () -> Unit,
+77:     modifier: Modifier = Modifier
+78: ) {
+79:     var devName by remember { mutableStateOf("Aspirant Rahul") }
+80:     var devEmail by remember { mutableStateOf("") }
+81:     var authPassword by remember { mutableStateOf("") }
+82:     var isRegisterMode by remember { mutableStateOf(true) }
+83: 
+84:     Dialog(onDismissRequest = { if (allowDismiss) onDismiss() }) {
+85:         Surface(
+86:             modifier = modifier
+87:                 .fillMaxWidth()
+88:                 .clip(RoundedCornerShape(16.dp))
+89:                 .testTag("auth_identity_dialog"),
+90:             color = MaterialTheme.colorScheme.surface,
+91:             tonalElevation = 6.dp
+92:         ) {
+93:             Column(
+94:                 modifier = Modifier
+95:                     .fillMaxWidth()
+96:                     .padding(20.dp)
+97:             ) {
+98:                 // Header
+99:                 Row(
+100:                     modifier = Modifier.fillMaxWidth(),
+101:                     horizontalArrangement = Arrangement.SpaceBetween,
+102:                     verticalAlignment = Alignment.CenterVertically
+103:                 ) {
+104:                     Row(verticalAlignment = Alignment.CenterVertically) {
+105:                         Box(
+106:                             modifier = Modifier
+107:                                 .size(36.dp)
+108:                                 .clip(CircleShape)
+109:                                 .background(MaterialTheme.colorScheme.primaryContainer),
+110:                             contentAlignment = Alignment.Center
+111:                         ) {
+112:                             Icon(
+113:                                 imageVector = Icons.Default.AccountCircle,
+114:                                 contentDescription = "Account Identity",
+115:                                 tint = MaterialTheme.colorScheme.onPrimaryContainer,
+116:                                 modifier = Modifier.size(24.dp)
+117:                             )
+118:                         }
+119:                         Spacer(modifier = Modifier.width(10.dp))
+120:                         Column {
+121:                             Text(
+122:                                 text = "Student Identity",
+123:                                 style = MaterialTheme.typography.titleMedium,
+124:                                 fontWeight = FontWeight.Bold
+125:                             )
+126:                             Text(
+127:                                 text = "Authentication Foundation",
+128:                                 style = MaterialTheme.typography.bodySmall,
+129:                                 color = MaterialTheme.colorScheme.onSurfaceVariant
+130:                             )
+131:                         }
+132:                     }
+133:                     if (allowDismiss) {
+134:                         IconButton(
+135:                             onClick = onDismiss,
+136:                             modifier = Modifier.testTag("auth_dialog_close")
+137:                         ) {
+138:                             Icon(Icons.Default.Close, contentDescription = "Close")
+139:                         }
+140:                     }
+141:                 }
+142: 
+143:                 Spacer(modifier = Modifier.height(16.dp))
+144:                 Divider()
+145:                 Spacer(modifier = Modifier.height(16.dp))
+146: 
+147:                 // Content based on AuthenticationState
+148:                 when (authState) {
+149:                     is AuthenticationState.SignedOut -> {
+150:                         GuestModeView(
+151:                             devName = devName,
+152:                             onNameChange = { devName = it },
+153:                             devEmail = devEmail,
+154:                             onEmailChange = { devEmail = it },
+155:                             entitlement = entitlement,
+156:                             password = authPassword,
+157:                             onPasswordChange = { authPassword = it },
+158:                             isRegisterMode = isRegisterMode,
+159:                             onModeChange = { isRegisterMode = it },
+160:                             onRegister = { onRegister(devName.trim(), devEmail.trim(), authPassword) },
+161:                             onSignIn = { onSignInEmailPassword(devEmail.trim(), authPassword) }
+162:                         )
+163:                     }
+164: 
+165:                     is AuthenticationState.Authenticating -> {
+166:                         Box(
+167:                             modifier = Modifier
+168:                                 .fillMaxWidth()
+169:                                 .padding(vertical = 32.dp),
+170:                             contentAlignment = Alignment.Center
+171:                         ) {
+172:                             Column(horizontalAlignment = Alignment.CenterHorizontally) {
+173:                                 CircularProgressIndicator(modifier = Modifier.size(36.dp))
+174:                                 Spacer(modifier = Modifier.height(12.dp))
+175:                                 Text(
+251:     }
+252: }
+253: 
+254: @Composable
+255: private fun GuestModeView(
+256:     devName: String,
+257:     onNameChange: (String) -> Unit,
+258:     devEmail: String,
+259:     onEmailChange: (String) -> Unit,
+260:     password: String,
+261:     onPasswordChange: (String) -> Unit,
+262:     isRegisterMode: Boolean,
+263:     onModeChange: (Boolean) -> Unit,
+264:     entitlement: com.example.data.entitlement.UserEntitlement? = null,
+265:     onRegister: () -> Unit,
+266:     onSignIn: () -> Unit
+267: ) {
+268:     Column(modifier = Modifier.fillMaxWidth()) {
+269:         Card(
+270:             modifier = Modifier.fillMaxWidth(),
+271:             colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceVariant)
+272:         ) {
+273:             Row(
+274:                 modifier = Modifier.padding(12.dp),
+275:                 verticalAlignment = Alignment.CenterVertically
+276:             ) {
+277:                 Icon(
+278:                     imageVector = Icons.Default.Lock,
+279:                     contentDescription = null,
+280:                     tint = MaterialTheme.colorScheme.primary,
+281:                     modifier = Modifier.size(20.dp)
+282:                 )
+283:                 Spacer(modifier = Modifier.width(10.dp))
+284:                 Column {
+285:                     Text(
+286:                         text = "PREPVIA Student Account",
+287:                         fontWeight = FontWeight.Bold,
+288:                         style = MaterialTheme.typography.bodyMedium
+289:                     )
+290:                     Text(
+291:                         text = "Your account is authenticated with Firebase. Learning progress synchronization is configured separately.",
+292:                         style = MaterialTheme.typography.bodySmall,
+293:                         color = MaterialTheme.colorScheme.onSurfaceVariant
+294:                     )
+295:                     entitlement?.let {
+296:                         Text(
+297:                             text = "Current access: ${it.accessType.name}",
+298:                             style = MaterialTheme.typography.bodySmall,
+299:                             color = MaterialTheme.colorScheme.onSurfaceVariant
+300:                         )
+301:                     }
+302:                 }
+303:             }
+304:         }
+305: 
+306:         Spacer(modifier = Modifier.height(16.dp))
+307:         Text(
+308:             text = if (isRegisterMode) "Create your student account" else "Log in to PREPVIA",
+309:             fontWeight = FontWeight.SemiBold,
+310:             style = MaterialTheme.typography.titleSmall
+311:         )
+312:         Spacer(modifier = Modifier.height(8.dp))
+313: 
+314:         if (isRegisterMode) {
+315:             OutlinedTextField(
+316:                 value = devName,
+317:                 onValueChange = onNameChange,
+318:                 label = { Text("Student Name") },
+319:                 modifier = Modifier.fillMaxWidth().testTag("auth_name_input"),
+320:                 singleLine = true
+321:             )
+322:             Spacer(modifier = Modifier.height(8.dp))
+323:         }
+324: 
+325:         OutlinedTextField(
+326:             value = devEmail,
+327:             onValueChange = onEmailChange,
+328:             label = { Text("Email Address") },
+329:             modifier = Modifier.fillMaxWidth().testTag("auth_email_input"),
+330:             singleLine = true,
+331:             keyboardOptions = androidx.compose.foundation.text.KeyboardOptions(
+332:                 keyboardType = androidx.compose.ui.text.input.KeyboardType.Email
+333:             )
+334:         )
+335: 
+336:         Spacer(modifier = Modifier.height(8.dp))
+337:         OutlinedTextField(
+338:             value = password,
+339:             onValueChange = onPasswordChange,
+340:             label = { Text("Password (minimum 6 characters)") },
+341:             modifier = Modifier.fillMaxWidth().testTag("auth_password_input"),
+342:             singleLine = true,
+343:             visualTransformation = androidx.compose.ui.text.input.PasswordVisualTransformation(),
+344:             keyboardOptions = androidx.compose.foundation.text.KeyboardOptions(
+345:                 keyboardType = androidx.compose.ui.text.input.KeyboardType.Password
+346:             )
+347:         )
+348: 
+349:         Spacer(modifier = Modifier.height(16.dp))
+350:         Button(
+351:             onClick = { if (isRegisterMode) onRegister() else onSignIn() },
+352:             enabled = devEmail.isNotBlank() && password.length >= 6 && (!isRegisterMode || devName.isNotBlank()),
+353:             modifier = Modifier.fillMaxWidth().height(48.dp).testTag("auth_sign_in_button")
+354:         ) {
+355:             Icon(Icons.Default.Person, contentDescription = null, modifier = Modifier.size(18.dp))
+356:             Spacer(modifier = Modifier.width(8.dp))
+357:             Text(if (isRegisterMode) "Create Account" else "Log In")
+358:         }
+359: 
+360:         Spacer(modifier = Modifier.height(8.dp))
+361:         androidx.compose.material3.TextButton(
+362:             onClick = { onModeChange(!isRegisterMode) },
+363:             modifier = Modifier.fillMaxWidth()
+364:         ) {
+365:             Text(if (isRegisterMode) "Already registered? Log in" else "New to PREPVIA? Create an account")
+366:         }
+367: 
+368:         Spacer(modifier = Modifier.height(4.dp))
+369:         Text(
+370:             text = "Use the same email and password on each device. This signs you in to your account; learning-progress cloud sync is a separate step.",
+371:             style = MaterialTheme.typography.bodySmall,
+372:             color = MaterialTheme.colorScheme.onSurfaceVariant
+373:         )
+374:     }
+375: }
+
+=== ViewModel: registration method ===
+636:     // Phase 7A Authentication Actions
+637:     fun openAuthDialog(show: Boolean) {
+638:         _uiState.value = _uiState.value.copy(showAuthDialog = show)
+639:     }
+640: 
+641:     fun registerWithEmailPassword(displayName: String, email: String, password: String) {
+642:         if (displayName.isBlank() || email.isBlank() || password.length < 6) {
+643:             _uiState.value = _uiState.value.copy(
+644:                 toastMessage = "Enter your name, a valid email, and a password of at least 6 characters."
+645:             )
+646:             return
+647:         }
+648:         viewModelScope.launch {
+649:             val result = authService.registerWithEmailPassword(
+650:                 email = email.trim(),
+651:                 password = password,
+652:                 displayName = displayName.trim()
+653:             )
+654:             when (result) {
+655:                 is com.example.data.auth.AuthResult.Success -> {
+656:                     _uiState.value = _uiState.value.copy(
+657:                         showAuthDialog = false,
+658:                         toastMessage = "Account created. Welcome, ${result.identity.displayName ?: displayName}!"
+659:                     )
+660:                 }
+661:                 is com.example.data.auth.AuthResult.Error -> {
+662:                     _uiState.value = _uiState.value.copy(
+663:                         toastMessage = "Registration failed: ${result.error.userMessage}"
+664:                     )
+665:                 }
+666:             }
+667:         }
+668:     }
+669: 
+670:     fun signInWithEmailPassword(email: String, password: String) {
+671:         if (email.isBlank() || password.isBlank()) {
+672:             _uiState.value = _uiState.value.copy(toastMessage = "Enter your email and password.")
+673:             return
+674:         }
+675:         viewModelScope.launch {
+676:             val result = authService.signInWithEmailPassword(email = email.trim(), password = password)
+677:             when (result) {
+678:                 is com.example.data.auth.AuthResult.Success -> {
+679:                     _uiState.value = _uiState.value.copy(
+680:                         showAuthDialog = false,
+681:                         toastMessage = "Welcome back, ${result.identity.displayName ?: email}!"
+682:                     )
+683:                 }
+684:                 is com.example.data.auth.AuthResult.Error -> {
+685:                     _uiState.value = _uiState.value.copy(
+686:                         toastMessage = "Login failed: ${result.error.userMessage}"
+687:                     )
+688:                 }
+689:             }
+690:         }
+
+=== MainActivity: registration callbacks ===
+81:                                     modifier = Modifier.align(
+82:                                         androidx.compose.ui.Alignment.Center
+83:                                     )
+84:                                 )
+85:                             } else {
+86:                                 com.example.ui.components.AuthIdentityDialog(
+87:                                     authState = auth,
+88:                                     entitlement = uiState.userEntitlement,
+89:                                     onDismiss = {},
+90:                                     allowDismiss = false,
+91:                                     onSignInDevelopment = { name, email ->
+92:                                         viewModel.signInDevelopment(name, email)
+93:                                     },
+94:                                     onRegister = { name, email, password ->
+95:                                         viewModel.registerWithEmailPassword(
+96:                                             name, email, password
+97:                                         )
+98:                                     },
+99:                                     onSignInEmailPassword = { email, password ->
+100:                                         viewModel.signInWithEmailPassword(email, password)
+101:                                     },
+102:                                     onSignOut = { viewModel.signOut() },
+103:                                     onClearError = { viewModel.clearAuthError() }
+104:                                 )
+105:                             }
+106:                         }
+107:                     } else {
+108:                         Box(
+109:                             modifier = Modifier
+110:                                 .fillMaxSize()
+111:                                 .padding(innerPadding)
+112:                         ) {
+113:                             if (uiState.showAuthDialog) {
+114:                                 com.example.ui.components.AuthIdentityDialog(
+115:                                     authState = auth,
+116:                                     entitlement = uiState.userEntitlement,
+117:                                     onDismiss = {
+118:                                         viewModel.openAuthDialog(false)
+119:                                     },
+120:                                     allowDismiss = true,
+121:                                     onSignInDevelopment = { name, email ->
+122:                                         viewModel.signInDevelopment(name, email)
+123:                                     },
+124:                                     onRegister = { name, email, password ->
+125:                                         viewModel.registerWithEmailPassword(
+126:                                             name, email, password
+127:                                         )
+128:                                     },
+129:                                     onSignInEmailPassword = { email, password ->
+130:                                         viewModel.signInWithEmailPassword(email, password)
+131:                                     },
+132:                                     onSignOut = { viewModel.signOut() },
+133:                                     onClearError = { viewModel.clearAuthError() }
+134:                                 )
+135:                             }

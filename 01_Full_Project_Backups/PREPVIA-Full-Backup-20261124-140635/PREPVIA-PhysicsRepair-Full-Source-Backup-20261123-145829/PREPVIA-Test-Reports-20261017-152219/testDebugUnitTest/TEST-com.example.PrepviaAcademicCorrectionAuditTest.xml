@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.PrepviaAcademicCorrectionAuditTest" tests="15" skipped="0" failures="0" errors="0" timestamp="2026-10-17T09:47:32.256Z" hostname="NB90178" time="20.661">
+  <properties/>
+  <testcase name="test01_NeetPhysicsSeededInRoomDatabase" classname="com.example.PrepviaAcademicCorrectionAuditTest" time="9.559"/>
+  <testcase name="test02_NeetPhysicsChaptersGreaterThanZero" classname="com.example.PrepviaAcademicCorrectionAuditTest" time="0.917"/>
+  <testcase name="test03_NeetPhysicsConceptsGreaterThanZero" classname="com.example.PrepviaAcademicCorrectionAuditTest" time="0.836"/>
+  <testcase name="test04_NeetPhysicsQuestionsResolveCorrectly" classname="com.example.PrepviaAcademicCorrectionAuditTest" time="0.758"/>
+  <testcase name="test05_NeetPhysicsFormulasAndRevisionRecordsResolve" classname="com.example.PrepviaAcademicCorrectionAuditTest" time="0.748"/>
+  <testcase name="test06_NeetStatesOfMatterExcludedFromActiveCurriculum" classname="com.example.PrepviaAcademicCorrectionAuditTest" time="0.742"/>
+  <testcase name="test07_JeeAdvancedStatesOfMatterPreserved" classname="com.example.PrepviaAcademicCorrectionAuditTest" time="0.736"/>
+  <testcase name="test08_JeeMainStatesOfMatterNotActiveAsCurrentSyllabus" classname="com.example.PrepviaAcademicCorrectionAuditTest" time="0.74"/>
+  <testcase name="test09_JeeMainPotentiometerExcludedFromQuestionRetrieval" classname="com.example.PrepviaAcademicCorrectionAuditTest" time="0.752"/>
+  <testcase name="test10_PotentiometerRetainedOnlyInValidAdvancedScope" classname="com.example.PrepviaAcademicCorrectionAuditTest" time="0.733"/>
+  <testcase name="test11_AdvancedOnlyChemistryScopeEnforced" classname="com.example.PrepviaAcademicCorrectionAuditTest" time="0.681"/>
+  <testcase name="test12_ZeroNeetJeeCrossExamContamination" classname="com.example.PrepviaAcademicCorrectionAuditTest" time="0.735"/>
+  <testcase name="test13_ZeroOrphanRecordsInActiveDatabase" classname="com.example.PrepviaAcademicCorrectionAuditTest" time="0.735"/>
+  <testcase name="test14_SeedInitializationIsIdempotent" classname="com.example.PrepviaAcademicCorrectionAuditTest" time="0.883"/>
+  <testcase name="test15_AiTeacherRespectsCorrectedScope" classname="com.example.PrepviaAcademicCorrectionAuditTest" time="0.72"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

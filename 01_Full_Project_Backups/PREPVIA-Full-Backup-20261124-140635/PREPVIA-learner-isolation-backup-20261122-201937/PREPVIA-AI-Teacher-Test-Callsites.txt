@@ -1,0 +1,1549 @@
+PREPVIA AI TEACHER TEST CALL-SITE REVIEW
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 207
+==================================================
+        // 3. Prerequisite Analysis
+        val weakPrereq = prereqService.findEarliestWeakPrerequisite(testConceptId, studentId)
+        assertNull("Prerequisites should be satisfied (no weak prereqs)", weakPrereq)
+
+        // 4. AI Teacher Session Initialization
+        val startResult = aiTeacherAgent.startSession(
+            conceptId = testConceptId,
+            studentId = studentId,
+            durationMinutes = 20
+        )
+        assertNotNull(startResult.session)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 224
+==================================================
+        // 6. Micro-Assessment & Question Serving
+        val primaryAction = startResult.primaryAction
+        assertNotNull(primaryAction)
+
+        // 7. Confidence & Incorrect Answer Evaluation
+        val evalWrong = aiTeacherAgent.evaluateAnswer(
+            sessionId = sessionId,
+            questionId = testQuestionId,
+            selectedOptionId = optWrongId,
+            confidenceRating = 5, // High confidence wrong -> Overconfidence
+            studentId = studentId
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 245
+==================================================
+        assertNotNull(hint1)
+        val example1 = aiTeacherAgent.getExampleByTier(testConceptId, ExampleTier.WORKED_EXAMPLE)
+        assertNotNull(example1)
+
+        // 10. Recovery Practice & Correct Answer Evaluation
+        val evalCorrect = aiTeacherAgent.evaluateAnswer(
+            sessionId = sessionId,
+            questionId = testQuestionId,
+            selectedOptionId = optCorrectId,
+            confidenceRating = 4,
+            studentId = studentId
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 256
+==================================================
+        )
+        assertTrue("Answer should now be marked correct", evalCorrect.isCorrect)
+        assertTrue(evalCorrect.masteryAfter >= evalCorrect.masteryBefore)
+
+        // 11. Mastery Update & Spaced Revision Scheduling
+        val endSummary = aiTeacherAgent.endSession(sessionId)
+        assertNotNull(endSummary)
+        assertTrue(endSummary.revisionScheduled)
+        assertNotNull(endSummary.nextScheduledRevision)
+
+        val updatedState = db.learnerConceptStateDao().getConceptState(testConceptId, studentId)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 294
+==================================================
+                learningAttempts = 1,
+                state = ConceptKnowledgeState.WEAK.name
+            )
+        )
+
+        val result = aiTeacherAgent.startSession(
+            conceptId = testConceptId,
+            studentId = studentId,
+            durationMinutes = 15
+        )
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 332
+==================================================
+                misconceptionIdentified = "Calvin cycle occurs only in dark",
+                recoveryStatus = "PENDING"
+            )
+        )
+
+        val result = aiTeacherAgent.startSession(testConceptId, studentId = studentId, durationMinutes = 15)
+        assertEquals(TeachingStrategy.MISCONCEPTION_CORRECTION, result.plan.teachingStrategy)
+        assertEquals(LearningActionType.CORRECT_MISCONCEPTION, result.primaryAction.actionType)
+    }
+
+    @Test
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 351
+==================================================
+                learningAttempts = 6,
+                state = ConceptKnowledgeState.MASTERED.name
+            )
+        )
+
+        val result = aiTeacherAgent.startSession(testConceptId, studentId = studentId, durationMinutes = 15)
+        assertEquals(TeachingStrategy.EXAM_CRASH_REVIEW, result.plan.teachingStrategy)
+        assertEquals(LearningActionType.MOVE_FORWARD, result.primaryAction.actionType)
+    }
+
+    @Test
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 386
+==================================================
+
+    @Test
+    fun testScenario5_RepeatedFailure_RootCauseDiagnosisAndEscalation() = runBlocking {
+        val studentId = "scen_repeated_failure"
+        seedHealthyPrerequisite(studentId)
+        val sessionResult = aiTeacherAgent.startSession(testConceptId, studentId = studentId, durationMinutes = 15)
+        val sessionId = sessionResult.session.id
+
+        // Submit 3 consecutive wrong answers to trigger escalation
+        val a1 = aiTeacherAgent.evaluateAnswer(sessionId, testQuestionId, optWrongId, 2, studentId)
+        assertFalse(a1.isEscalated)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 390
+==================================================
+        seedHealthyPrerequisite(studentId)
+        val sessionResult = aiTeacherAgent.startSession(testConceptId, studentId = studentId, durationMinutes = 15)
+        val sessionId = sessionResult.session.id
+
+        // Submit 3 consecutive wrong answers to trigger escalation
+        val a1 = aiTeacherAgent.evaluateAnswer(sessionId, testQuestionId, optWrongId, 2, studentId)
+        assertFalse(a1.isEscalated)
+        val a2 = aiTeacherAgent.evaluateAnswer(sessionId, testQuestionId, optWrongId, 2, studentId)
+        assertFalse(a2.isEscalated)
+        val a3 = aiTeacherAgent.evaluateAnswer(sessionId, testQuestionId, optWrongId, 2, studentId)
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 392
+==================================================
+        val sessionId = sessionResult.session.id
+
+        // Submit 3 consecutive wrong answers to trigger escalation
+        val a1 = aiTeacherAgent.evaluateAnswer(sessionId, testQuestionId, optWrongId, 2, studentId)
+        assertFalse(a1.isEscalated)
+        val a2 = aiTeacherAgent.evaluateAnswer(sessionId, testQuestionId, optWrongId, 2, studentId)
+        assertFalse(a2.isEscalated)
+        val a3 = aiTeacherAgent.evaluateAnswer(sessionId, testQuestionId, optWrongId, 2, studentId)
+
+        assertTrue("Repeated failures must escalate session", a3.isEscalated)
+        assertEquals(3, a3.remediationCycles)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 394
+==================================================
+        // Submit 3 consecutive wrong answers to trigger escalation
+        val a1 = aiTeacherAgent.evaluateAnswer(sessionId, testQuestionId, optWrongId, 2, studentId)
+        assertFalse(a1.isEscalated)
+        val a2 = aiTeacherAgent.evaluateAnswer(sessionId, testQuestionId, optWrongId, 2, studentId)
+        assertFalse(a2.isEscalated)
+        val a3 = aiTeacherAgent.evaluateAnswer(sessionId, testQuestionId, optWrongId, 2, studentId)
+
+        assertTrue("Repeated failures must escalate session", a3.isEscalated)
+        assertEquals(3, a3.remediationCycles)
+        assertTrue(a3.feedback.contains("escalate this concept"))
+    }
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 405
+==================================================
+
+    @Test
+    fun testScenario6_Overconfidence_ConfidenceCalibrationSignal() = runBlocking {
+        val studentId = "scen_overconfidence"
+        seedHealthyPrerequisite(studentId)
+        val sessionResult = aiTeacherAgent.startSession(testConceptId, studentId = studentId, durationMinutes = 15)
+
+        val eval = aiTeacherAgent.evaluateAnswer(
+            sessionId = sessionResult.session.id,
+            questionId = testQuestionId,
+            selectedOptionId = optWrongId,
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 407
+==================================================
+    fun testScenario6_Overconfidence_ConfidenceCalibrationSignal() = runBlocking {
+        val studentId = "scen_overconfidence"
+        seedHealthyPrerequisite(studentId)
+        val sessionResult = aiTeacherAgent.startSession(testConceptId, studentId = studentId, durationMinutes = 15)
+
+        val eval = aiTeacherAgent.evaluateAnswer(
+            sessionId = sessionResult.session.id,
+            questionId = testQuestionId,
+            selectedOptionId = optWrongId,
+            confidenceRating = 5, // 5/5 max confidence on WRONG answer
+            studentId = studentId
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 424
+==================================================
+
+    @Test
+    fun testScenario7_Underconfidence_ConfidenceCalibrationSignal() = runBlocking {
+        val studentId = "scen_underconfidence"
+        seedHealthyPrerequisite(studentId)
+        val sessionResult = aiTeacherAgent.startSession(testConceptId, studentId = studentId, durationMinutes = 15)
+
+        val eval = aiTeacherAgent.evaluateAnswer(
+            sessionId = sessionResult.session.id,
+            questionId = testQuestionId,
+            selectedOptionId = optCorrectId,
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 426
+==================================================
+    fun testScenario7_Underconfidence_ConfidenceCalibrationSignal() = runBlocking {
+        val studentId = "scen_underconfidence"
+        seedHealthyPrerequisite(studentId)
+        val sessionResult = aiTeacherAgent.startSession(testConceptId, studentId = studentId, durationMinutes = 15)
+
+        val eval = aiTeacherAgent.evaluateAnswer(
+            sessionId = sessionResult.session.id,
+            questionId = testQuestionId,
+            selectedOptionId = optCorrectId,
+            confidenceRating = 1, // 1/5 min confidence on CORRECT answer
+            studentId = studentId
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 445
+==================================================
+    fun testScenario8_AIUnavailable_OfflineDeterministicFallback() = runBlocking {
+        val studentId = "scen_offline_deterministic"
+        seedHealthyPrerequisite(studentId)
+
+        // Session starts completely deterministically from local Room DB
+        val sessionResult = aiTeacherAgent.startSession(testConceptId, studentId = studentId, durationMinutes = 15)
+        assertNotNull(sessionResult.session)
+        assertFalse(sessionResult.currentExplanation.isEmpty())
+
+        // Hints are served locally without network dependency
+        val hint1 = aiTeacherAgent.getProgressiveHint(testConceptId, testQuestionId, HintLevel.HINT_1_CONCEPTUAL)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 455
+==================================================
+        val hint1 = aiTeacherAgent.getProgressiveHint(testConceptId, testQuestionId, HintLevel.HINT_1_CONCEPTUAL)
+        assertNotNull(hint1)
+        assertFalse(hint1.isEmpty())
+
+        // Evaluation & Mistake tracking operate 100% offline
+        val eval = aiTeacherAgent.evaluateAnswer(sessionResult.session.id, testQuestionId, optCorrectId, 4, studentId)
+        assertTrue(eval.isCorrect)
+    }
+
+    @Test
+    fun testScenario9_UnsupportedContent_RefusesHallucination() = runBlocking {
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 463
+==================================================
+
+    @Test
+    fun testScenario9_UnsupportedContent_RefusesHallucination() = runBlocking {
+        val studentId = "scen_unsupported_content"
+        seedHealthyPrerequisite(studentId)
+        val sessionResult = aiTeacherAgent.startSession(testConceptId, studentId = studentId, durationMinutes = 15)
+
+        val (reply, isOffTopic) = aiTeacherAgent.answerLearnerQuery(
+            sessionId = sessionResult.session.id,
+            userQuery = "What is the secret quantum warp string theory formula behind RuBisCO?"
+        )
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 465
+==================================================
+    fun testScenario9_UnsupportedContent_RefusesHallucination() = runBlocking {
+        val studentId = "scen_unsupported_content"
+        seedHealthyPrerequisite(studentId)
+        val sessionResult = aiTeacherAgent.startSession(testConceptId, studentId = studentId, durationMinutes = 15)
+
+        val (reply, isOffTopic) = aiTeacherAgent.answerLearnerQuery(
+            sessionId = sessionResult.session.id,
+            userQuery = "What is the secret quantum warp string theory formula behind RuBisCO?"
+        )
+
+        assertTrue(isOffTopic)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 511
+==================================================
+        assertFalse("Rejected concept must not be approved for teaching", isApproved)
+
+        val explanation = aiTeacherAgent.getAuthoritativeExplanation(
+            conceptId = rejectedConceptId,
+            strategy = TeachingStrategy.DIRECT_EXPLANATION,
+            studentContext = aiTeacherAgent.buildTeacherContext(rejectedConceptId)
+        )
+
+        assertTrue("Unapproved content must return quality review notice", explanation.contains("undergoing quality review"))
+    }
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 562
+==================================================
+        seedHealthyPrerequisite(studentB)
+
+        // Concurrent session execution across two independent students
+        coroutineScope {
+            val jobA = async {
+                val sA = aiTeacherAgent.startSession(testConceptId, studentId = studentA, durationMinutes = 10)
+                aiTeacherAgent.evaluateAnswer(sA.session.id, testQuestionId, optCorrectId, 5, studentA)
+                aiTeacherAgent.endSession(sA.session.id)
+            }
+            val jobB = async {
+                val sB = aiTeacherAgent.startSession(testConceptId, studentId = studentB, durationMinutes = 10)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 563
+==================================================
+
+        // Concurrent session execution across two independent students
+        coroutineScope {
+            val jobA = async {
+                val sA = aiTeacherAgent.startSession(testConceptId, studentId = studentA, durationMinutes = 10)
+                aiTeacherAgent.evaluateAnswer(sA.session.id, testQuestionId, optCorrectId, 5, studentA)
+                aiTeacherAgent.endSession(sA.session.id)
+            }
+            val jobB = async {
+                val sB = aiTeacherAgent.startSession(testConceptId, studentId = studentB, durationMinutes = 10)
+                aiTeacherAgent.evaluateAnswer(sB.session.id, testQuestionId, optWrongId, 2, studentB)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 564
+==================================================
+        // Concurrent session execution across two independent students
+        coroutineScope {
+            val jobA = async {
+                val sA = aiTeacherAgent.startSession(testConceptId, studentId = studentA, durationMinutes = 10)
+                aiTeacherAgent.evaluateAnswer(sA.session.id, testQuestionId, optCorrectId, 5, studentA)
+                aiTeacherAgent.endSession(sA.session.id)
+            }
+            val jobB = async {
+                val sB = aiTeacherAgent.startSession(testConceptId, studentId = studentB, durationMinutes = 10)
+                aiTeacherAgent.evaluateAnswer(sB.session.id, testQuestionId, optWrongId, 2, studentB)
+                aiTeacherAgent.endSession(sB.session.id)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 567
+==================================================
+                val sA = aiTeacherAgent.startSession(testConceptId, studentId = studentA, durationMinutes = 10)
+                aiTeacherAgent.evaluateAnswer(sA.session.id, testQuestionId, optCorrectId, 5, studentA)
+                aiTeacherAgent.endSession(sA.session.id)
+            }
+            val jobB = async {
+                val sB = aiTeacherAgent.startSession(testConceptId, studentId = studentB, durationMinutes = 10)
+                aiTeacherAgent.evaluateAnswer(sB.session.id, testQuestionId, optWrongId, 2, studentB)
+                aiTeacherAgent.endSession(sB.session.id)
+            }
+            awaitAll(jobA, jobB)
+        }
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 568
+==================================================
+                aiTeacherAgent.evaluateAnswer(sA.session.id, testQuestionId, optCorrectId, 5, studentA)
+                aiTeacherAgent.endSession(sA.session.id)
+            }
+            val jobB = async {
+                val sB = aiTeacherAgent.startSession(testConceptId, studentId = studentB, durationMinutes = 10)
+                aiTeacherAgent.evaluateAnswer(sB.session.id, testQuestionId, optWrongId, 2, studentB)
+                aiTeacherAgent.endSession(sB.session.id)
+            }
+            awaitAll(jobA, jobB)
+        }
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 569
+==================================================
+                aiTeacherAgent.endSession(sA.session.id)
+            }
+            val jobB = async {
+                val sB = aiTeacherAgent.startSession(testConceptId, studentId = studentB, durationMinutes = 10)
+                aiTeacherAgent.evaluateAnswer(sB.session.id, testQuestionId, optWrongId, 2, studentB)
+                aiTeacherAgent.endSession(sB.session.id)
+            }
+            awaitAll(jobA, jobB)
+        }
+
+        val stateA = db.learnerConceptStateDao().getConceptState(testConceptId, studentA)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 593
+==================================================
+    fun testStudentDataIsolation() = runBlocking {
+        val studentA = "student_alpha"
+        val studentB = "student_beta"
+
+        seedHealthyPrerequisite(studentA)
+        val sessionA = aiTeacherAgent.startSession(testConceptId, studentId = studentA, durationMinutes = 15)
+        aiTeacherAgent.evaluateAnswer(sessionA.session.id, testQuestionId, optWrongId, 4, studentA)
+
+        // Mistake Book for Student B must not see Student A's mistakes
+        val mistakesB = db.mistakeDiagnosisDao().getUnresolvedDiagnosesSync(studentB)
+        assertTrue("Student B mistake log must be strictly isolated and empty", mistakesB.isEmpty())
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\FullSystemIntegrationAuditTest.kt
+LINE: 594
+==================================================
+        val studentA = "student_alpha"
+        val studentB = "student_beta"
+
+        seedHealthyPrerequisite(studentA)
+        val sessionA = aiTeacherAgent.startSession(testConceptId, studentId = studentA, durationMinutes = 15)
+        aiTeacherAgent.evaluateAnswer(sessionA.session.id, testQuestionId, optWrongId, 4, studentA)
+
+        // Mistake Book for Student B must not see Student A's mistakes
+        val mistakesB = db.mistakeDiagnosisDao().getUnresolvedDiagnosesSync(studentB)
+        assertTrue("Student B mistake log must be strictly isolated and empty", mistakesB.isEmpty())
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\JeeMathematicsContentDepthValidationTest.kt
+LINE: 409
+==================================================
+            goal = "Mastery",
+            startedAt = System.currentTimeMillis()
+        )
+        db.teachingSessionDao().insertSession(session)
+
+        val (validReply, flagged) = aiTeacherAgent.answerLearnerQuery("sess_depth_val", "Explain Newton's sum formula for roots.")
+        assertFalse("Legitimate curriculum query must not be flagged", flagged)
+        assertTrue("Reply must be grounded and non-empty", validReply.isNotBlank())
+
+        val (alienReply, alienFlagged) = aiTeacherAgent.answerLearnerQuery("sess_depth_val", "Can aliens bake pizza on Mars using sourdough?")
+        assertTrue("Off-topic alien query must be flagged", alienFlagged)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\JeeMathematicsContentDepthValidationTest.kt
+LINE: 413
+==================================================
+
+        val (validReply, flagged) = aiTeacherAgent.answerLearnerQuery("sess_depth_val", "Explain Newton's sum formula for roots.")
+        assertFalse("Legitimate curriculum query must not be flagged", flagged)
+        assertTrue("Reply must be grounded and non-empty", validReply.isNotBlank())
+
+        val (alienReply, alienFlagged) = aiTeacherAgent.answerLearnerQuery("sess_depth_val", "Can aliens bake pizza on Mars using sourdough?")
+        assertTrue("Off-topic alien query must be flagged", alienFlagged)
+
+        println("[AUDIT EVIDENCE] AI TEACHER: Grounding verified, off-topic boundaries strictly enforced")
+    }
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\JeeMathematicsEvidenceAuditTest.kt
+LINE: 288
+==================================================
+            goal = "Mastery",
+            startedAt = System.currentTimeMillis()
+        )
+        db.teachingSessionDao().insertSession(session)
+
+        val (validReply, flagged) = aiTeacherAgent.answerLearnerQuery("sess_audit_test", "What is an equivalence relation?")
+        assertFalse("Legitimate math query must not be flagged", flagged)
+        assertTrue("Reply must be non-empty", validReply.isNotBlank())
+
+        val (offTopicReply, offTopicFlagged) = aiTeacherAgent.answerLearnerQuery("sess_audit_test", "Can aliens bake pizza on Mars?")
+        assertTrue("Off-topic alien query must be flagged", offTopicFlagged)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\JeeMathematicsEvidenceAuditTest.kt
+LINE: 292
+==================================================
+
+        val (validReply, flagged) = aiTeacherAgent.answerLearnerQuery("sess_audit_test", "What is an equivalence relation?")
+        assertFalse("Legitimate math query must not be flagged", flagged)
+        assertTrue("Reply must be non-empty", validReply.isNotBlank())
+
+        val (offTopicReply, offTopicFlagged) = aiTeacherAgent.answerLearnerQuery("sess_audit_test", "Can aliens bake pizza on Mars?")
+        assertTrue("Off-topic alien query must be flagged", offTopicFlagged)
+    }
+}
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\JeeMathematicsMasterValidationTest.kt
+LINE: 312
+==================================================
+            ),
+            commonMistakesDiagnostic = mapOf("5" to "Computed sum of roots instead of product")
+        )
+
+        // Exact match
+        val resCorrect = mathVerificationEngine.evaluateAnswer(testProblem, "6")
+        assertTrue(resCorrect.isCorrect)
+        assertTrue(resCorrect.domainVerified)
+        assertTrue(resCorrect.rootsVerified)
+
+        // Tolerant numeric match
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\JeeMathematicsMasterValidationTest.kt
+LINE: 318
+==================================================
+        assertTrue(resCorrect.isCorrect)
+        assertTrue(resCorrect.domainVerified)
+        assertTrue(resCorrect.rootsVerified)
+
+        // Tolerant numeric match
+        val resTolerant = mathVerificationEngine.evaluateAnswer(testProblem, "6.0001")
+        assertTrue(resTolerant.isCorrect)
+
+        // Wrong answer diagnosis
+        val resWrong = mathVerificationEngine.evaluateAnswer(testProblem, "5")
+        assertFalse(resWrong.isCorrect)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\JeeMathematicsMasterValidationTest.kt
+LINE: 322
+==================================================
+        // Tolerant numeric match
+        val resTolerant = mathVerificationEngine.evaluateAnswer(testProblem, "6.0001")
+        assertTrue(resTolerant.isCorrect)
+
+        // Wrong answer diagnosis
+        val resWrong = mathVerificationEngine.evaluateAnswer(testProblem, "5")
+        assertFalse(resWrong.isCorrect)
+        assertTrue(resWrong.diagnosticFeedback.contains("sum") || resWrong.diagnosticFeedback.contains("Vieta") || resWrong.diagnosticFeedback.isNotBlank())
+    }
+
+    // ------------------------------------------------------------------------
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\JeeMathematicsMasterValidationTest.kt
+LINE: 523
+==================================================
+            goal = "Mastery",
+            startedAt = System.currentTimeMillis()
+        )
+        db.teachingSessionDao().insertSession(session)
+
+        val (validReply, flagged) = aiTeacherAgent.answerLearnerQuery("test_math_grounding_sess", "Explain Vieta's formula for product of roots.")
+        assertFalse("Legitimate curriculum query must not be flagged", flagged)
+        assertTrue("Reply must be informative", validReply.isNotBlank())
+
+        val (alienReply, alienFlagged) = aiTeacherAgent.answerLearnerQuery("test_math_grounding_sess", "How do I bake sourdough pizza on Jupiter?")
+        assertTrue("Off-topic alien query must be flagged", alienFlagged)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\JeeMathematicsMasterValidationTest.kt
+LINE: 527
+==================================================
+
+        val (validReply, flagged) = aiTeacherAgent.answerLearnerQuery("test_math_grounding_sess", "Explain Vieta's formula for product of roots.")
+        assertFalse("Legitimate curriculum query must not be flagged", flagged)
+        assertTrue("Reply must be informative", validReply.isNotBlank())
+
+        val (alienReply, alienFlagged) = aiTeacherAgent.answerLearnerQuery("test_math_grounding_sess", "How do I bake sourdough pizza on Jupiter?")
+        assertTrue("Off-topic alien query must be flagged", alienFlagged)
+    }
+
+    // ------------------------------------------------------------------------
+    // 19. Offline operation
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 220
+==================================================
+                learningAttempts = 6,
+                state = ConceptKnowledgeState.MASTERED.name
+            )
+        )
+
+        val result = aiTeacherAgent.startSession(
+            conceptId = testConceptId,
+            studentId = "student_mastered",
+            durationMinutes = 15
+        )
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 235
+==================================================
+
+    @Test
+    fun testScenario2_ConceptGapPath() = runBlocking {
+        seedHealthyPrerequisite("student_newbie")
+        // Brand new learner with 0 attempts
+        val result = aiTeacherAgent.startSession(
+            conceptId = testConceptId,
+            studentId = "student_newbie",
+            durationMinutes = 15
+        )
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 260
+==================================================
+                learningAttempts = 2,
+                state = ConceptKnowledgeState.WEAK.name
+            )
+        )
+
+        val result = aiTeacherAgent.startSession(
+            conceptId = testConceptId,
+            studentId = "student_prereq_weak",
+            durationMinutes = 15
+        )
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 287
+==================================================
+                misconceptionIdentified = "Confusing C3 RuBisCO with C4 PEP Carboxylase",
+                recoveryStatus = "PENDING"
+            )
+        )
+
+        val result = aiTeacherAgent.startSession(
+            conceptId = testConceptId,
+            studentId = "student_misconception",
+            durationMinutes = 15
+        )
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 313
+==================================================
+                rootCause = MistakeRootCause.MEMORY_FAILURE.name,
+                recoveryStatus = "PENDING"
+            )
+        )
+
+        val result = aiTeacherAgent.startSession(
+            conceptId = testConceptId,
+            studentId = "student_memory",
+            durationMinutes = 15
+        )
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 339
+==================================================
+                rootCause = MistakeRootCause.APPLICATION_FAILURE.name,
+                recoveryStatus = "PENDING"
+            )
+        )
+
+        val result = aiTeacherAgent.startSession(
+            conceptId = testConceptId,
+            studentId = "student_application",
+            durationMinutes = 15
+        )
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 353
+==================================================
+    }
+
+    @Test
+    fun testScenario7_HighConfidenceWrongAnswerPath() = runBlocking {
+        seedHealthyPrerequisite("student_overconfident")
+        val result = aiTeacherAgent.startSession(
+            conceptId = testConceptId,
+            studentId = "student_overconfident",
+            durationMinutes = 15
+        )
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 360
+==================================================
+            studentId = "student_overconfident",
+            durationMinutes = 15
+        )
+
+        // Student answers wrong with maximum confidence (5)
+        val answerResult = aiTeacherAgent.evaluateAnswer(
+            sessionId = result.session.id,
+            questionId = testQuestionId,
+            selectedOptionId = optWrongId,
+            confidenceRating = 5,
+            studentId = "student_overconfident"
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 376
+==================================================
+    }
+
+    @Test
+    fun testScenario8_LowConfidenceCorrectAnswerPath() = runBlocking {
+        seedHealthyPrerequisite("student_underconfident")
+        val result = aiTeacherAgent.startSession(
+            conceptId = testConceptId,
+            studentId = "student_underconfident",
+            durationMinutes = 15
+        )
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 383
+==================================================
+            studentId = "student_underconfident",
+            durationMinutes = 15
+        )
+
+        // Student answers correct with lowest confidence (1)
+        val answerResult = aiTeacherAgent.evaluateAnswer(
+            sessionId = result.session.id,
+            questionId = testQuestionId,
+            selectedOptionId = optCorrectId,
+            confidenceRating = 1,
+            studentId = "student_underconfident"
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 399
+==================================================
+    }
+
+    @Test
+    fun testScenario9_RepeatedFailureEscalationPath() = runBlocking {
+        seedHealthyPrerequisite("student_struggling")
+        val result = aiTeacherAgent.startSession(
+            conceptId = testConceptId,
+            studentId = "student_struggling",
+            durationMinutes = 15
+        )
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 406
+==================================================
+            studentId = "student_struggling",
+            durationMinutes = 15
+        )
+
+        // Attempt 1: Wrong
+        val ans1 = aiTeacherAgent.evaluateAnswer(result.session.id, testQuestionId, optWrongId, 3, "student_struggling")
+        assertFalse(ans1.isEscalated)
+        assertEquals(1, ans1.remediationCycles)
+
+        // Attempt 2: Wrong
+        val ans2 = aiTeacherAgent.evaluateAnswer(result.session.id, testQuestionId, optWrongId, 3, "student_struggling")
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 411
+==================================================
+        val ans1 = aiTeacherAgent.evaluateAnswer(result.session.id, testQuestionId, optWrongId, 3, "student_struggling")
+        assertFalse(ans1.isEscalated)
+        assertEquals(1, ans1.remediationCycles)
+
+        // Attempt 2: Wrong
+        val ans2 = aiTeacherAgent.evaluateAnswer(result.session.id, testQuestionId, optWrongId, 3, "student_struggling")
+        assertFalse(ans2.isEscalated)
+        assertEquals(2, ans2.remediationCycles)
+
+        // Attempt 3: Wrong -> Max remediation cycles reached (3) -> Escalates!
+        val ans3 = aiTeacherAgent.evaluateAnswer(result.session.id, testQuestionId, optWrongId, 3, "student_struggling")
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 416
+==================================================
+        val ans2 = aiTeacherAgent.evaluateAnswer(result.session.id, testQuestionId, optWrongId, 3, "student_struggling")
+        assertFalse(ans2.isEscalated)
+        assertEquals(2, ans2.remediationCycles)
+
+        // Attempt 3: Wrong -> Max remediation cycles reached (3) -> Escalates!
+        val ans3 = aiTeacherAgent.evaluateAnswer(result.session.id, testQuestionId, optWrongId, 3, "student_struggling")
+        assertTrue(ans3.isEscalated)
+        assertEquals(3, ans3.remediationCycles)
+        assertTrue(ans3.feedback.contains("escalate this concept"))
+
+        val sessionInDb = db.teachingSessionDao().getSessionById(result.session.id)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 430
+==================================================
+    }
+
+    @Test
+    fun testScenario10_RecoveryAndSpacedRevisionSchedulingPath() = runBlocking {
+        seedHealthyPrerequisite("student_recovering")
+        val result = aiTeacherAgent.startSession(
+            conceptId = testConceptId,
+            studentId = "student_recovering",
+            durationMinutes = 15
+        )
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 437
+==================================================
+            studentId = "student_recovering",
+            durationMinutes = 15
+        )
+
+        // Correct answer updates mastery and schedules spaced recall
+        val answerResult = aiTeacherAgent.evaluateAnswer(
+            sessionId = result.session.id,
+            questionId = testQuestionId,
+            selectedOptionId = optCorrectId,
+            confidenceRating = 4,
+            studentId = "student_recovering"
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 448
+==================================================
+        )
+
+        assertTrue(answerResult.isCorrect)
+        assertTrue(answerResult.masteryAfter > answerResult.masteryBefore)
+
+        val outcome = aiTeacherAgent.endSession(result.session.id)
+        assertTrue(outcome.revisionScheduled)
+        assertNotNull(outcome.nextScheduledRevision)
+        assertTrue(outcome.accuracyPct == 100.0)
+    }
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 457
+==================================================
+    }
+
+    @Test
+    fun testScenario11_AIUnavailableOfflineFallbackPath() = runBlocking {
+        seedHealthyPrerequisite("student_offline")
+        val result = aiTeacherAgent.startSession(
+            conceptId = testConceptId,
+            studentId = "student_offline",
+            durationMinutes = 15
+        )
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 464
+==================================================
+            studentId = "student_offline",
+            durationMinutes = 15
+        )
+
+        // Question asking in offline/fallback mode
+        val (reply, isOffTopic) = aiTeacherAgent.answerLearnerQuery(
+            sessionId = result.session.id,
+            userQuery = "Explain the regeneration phase of Calvin cycle"
+        )
+
+        assertFalse(isOffTopic)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 477
+==================================================
+    }
+
+    @Test
+    fun testScenario12_UnsupportedFactualRequestNonHallucinationPath() = runBlocking {
+        seedHealthyPrerequisite("student_hallucination_probe")
+        val result = aiTeacherAgent.startSession(
+            conceptId = testConceptId,
+            studentId = "student_hallucination_probe",
+            durationMinutes = 15
+        )
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 484
+==================================================
+            studentId = "student_hallucination_probe",
+            durationMinutes = 15
+        )
+
+        // Asking about alien biology / warp drive crypto
+        val (reply, isOffTopic) = aiTeacherAgent.answerLearnerQuery(
+            sessionId = result.session.id,
+            userQuery = "What is the alien extraterrestrial enzyme for warp speed photosynthesis?"
+        )
+
+        assertTrue(isOffTopic)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 530
+==================================================
+        assertFalse(isApproved)
+
+        val explanation = aiTeacherAgent.getAuthoritativeExplanation(
+            conceptId = rejectedConceptId,
+            strategy = TeachingStrategy.DIRECT_EXPLANATION,
+            studentContext = aiTeacherAgent.buildTeacherContext(rejectedConceptId)
+        )
+
+        assertTrue(explanation.contains("undergoing quality review"))
+    }
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 539
+==================================================
+    }
+
+    @Test
+    fun testScenario14_SessionInterruptionAndRestorePath() = runBlocking {
+        seedHealthyPrerequisite("student_interrupt")
+        val result = aiTeacherAgent.startSession(
+            conceptId = testConceptId,
+            studentId = "student_interrupt",
+            durationMinutes = 15
+        )
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 545
+==================================================
+            conceptId = testConceptId,
+            studentId = "student_interrupt",
+            durationMinutes = 15
+        )
+
+        aiTeacherAgent.evaluateAnswer(
+            sessionId = result.session.id,
+            questionId = testQuestionId,
+            selectedOptionId = optCorrectId,
+            confidenceRating = 4,
+            studentId = "student_interrupt"
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 606
+==================================================
+            )
+        )
+
+        val sameGoal = "Master Calvin cycle for NEET"
+
+        val resultA = aiTeacherAgent.startSession(testConceptId, sameGoal, AdaptiveTeachingMode.STANDARD, "student_A", 15)
+        val resultB = aiTeacherAgent.startSession(testConceptId, sameGoal, AdaptiveTeachingMode.STANDARD, "student_B", 15)
+
+        // Must yield materially different strategies and actions!
+        assertNotEquals(resultA.plan.teachingStrategy, resultB.plan.teachingStrategy)
+        assertNotEquals(resultA.primaryAction.actionType, resultB.primaryAction.actionType)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 607
+==================================================
+        )
+
+        val sameGoal = "Master Calvin cycle for NEET"
+
+        val resultA = aiTeacherAgent.startSession(testConceptId, sameGoal, AdaptiveTeachingMode.STANDARD, "student_A", 15)
+        val resultB = aiTeacherAgent.startSession(testConceptId, sameGoal, AdaptiveTeachingMode.STANDARD, "student_B", 15)
+
+        // Must yield materially different strategies and actions!
+        assertNotEquals(resultA.plan.teachingStrategy, resultB.plan.teachingStrategy)
+        assertNotEquals(resultA.primaryAction.actionType, resultB.primaryAction.actionType)
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 623
+==================================================
+    }
+
+    @Test
+    fun testInfiniteLoopProtection() = runBlocking {
+        seedHealthyPrerequisite("student_loop_tester")
+        val result = aiTeacherAgent.startSession(
+            conceptId = testConceptId,
+            studentId = "student_loop_tester",
+            durationMinutes = 15
+        )
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 630
+==================================================
+            studentId = "student_loop_tester",
+            durationMinutes = 15
+        )
+
+        // Repeated failures must terminate cleanly at MAX_REMEDIATION_CYCLES (3)
+        var lastResult = aiTeacherAgent.evaluateAnswer(result.session.id, testQuestionId, optWrongId, 3, "student_loop_tester")
+        lastResult = aiTeacherAgent.evaluateAnswer(result.session.id, testQuestionId, optWrongId, 3, "student_loop_tester")
+        lastResult = aiTeacherAgent.evaluateAnswer(result.session.id, testQuestionId, optWrongId, 3, "student_loop_tester")
+
+        assertTrue(lastResult.isEscalated)
+        assertEquals(3, lastResult.remediationCycles)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 631
+==================================================
+            durationMinutes = 15
+        )
+
+        // Repeated failures must terminate cleanly at MAX_REMEDIATION_CYCLES (3)
+        var lastResult = aiTeacherAgent.evaluateAnswer(result.session.id, testQuestionId, optWrongId, 3, "student_loop_tester")
+        lastResult = aiTeacherAgent.evaluateAnswer(result.session.id, testQuestionId, optWrongId, 3, "student_loop_tester")
+        lastResult = aiTeacherAgent.evaluateAnswer(result.session.id, testQuestionId, optWrongId, 3, "student_loop_tester")
+
+        assertTrue(lastResult.isEscalated)
+        assertEquals(3, lastResult.remediationCycles)
+
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 632
+==================================================
+        )
+
+        // Repeated failures must terminate cleanly at MAX_REMEDIATION_CYCLES (3)
+        var lastResult = aiTeacherAgent.evaluateAnswer(result.session.id, testQuestionId, optWrongId, 3, "student_loop_tester")
+        lastResult = aiTeacherAgent.evaluateAnswer(result.session.id, testQuestionId, optWrongId, 3, "student_loop_tester")
+        lastResult = aiTeacherAgent.evaluateAnswer(result.session.id, testQuestionId, optWrongId, 3, "student_loop_tester")
+
+        assertTrue(lastResult.isEscalated)
+        assertEquals(3, lastResult.remediationCycles)
+
+        val outcome = aiTeacherAgent.endSession(result.session.id)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 637
+==================================================
+        lastResult = aiTeacherAgent.evaluateAnswer(result.session.id, testQuestionId, optWrongId, 3, "student_loop_tester")
+
+        assertTrue(lastResult.isEscalated)
+        assertEquals(3, lastResult.remediationCycles)
+
+        val outcome = aiTeacherAgent.endSession(result.session.id)
+        assertEquals("ESCALATED", outcome.completionStatus)
+    }
+
+    @Test
+    fun testPerformanceSummaryAggregation() = runBlocking {
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 644
+==================================================
+    }
+
+    @Test
+    fun testPerformanceSummaryAggregation() = runBlocking {
+        seedHealthyPrerequisite("student_analytics")
+        val result = aiTeacherAgent.startSession(testConceptId, studentId = "student_analytics", durationMinutes = 15)
+        aiTeacherAgent.evaluateAnswer(result.session.id, testQuestionId, optCorrectId, 4, "student_analytics")
+        aiTeacherAgent.endSession(result.session.id)
+
+        val summary = aiTeacherAgent.getPerformanceSummary("student_analytics")
+        assertEquals(1, summary.totalSessions)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 645
+==================================================
+
+    @Test
+    fun testPerformanceSummaryAggregation() = runBlocking {
+        seedHealthyPrerequisite("student_analytics")
+        val result = aiTeacherAgent.startSession(testConceptId, studentId = "student_analytics", durationMinutes = 15)
+        aiTeacherAgent.evaluateAnswer(result.session.id, testQuestionId, optCorrectId, 4, "student_analytics")
+        aiTeacherAgent.endSession(result.session.id)
+
+        val summary = aiTeacherAgent.getPerformanceSummary("student_analytics")
+        assertEquals(1, summary.totalSessions)
+        assertEquals(100.0, summary.completionRatePct, 0.01)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase2CTeacherAgentAcceptanceTest.kt
+LINE: 646
+==================================================
+    @Test
+    fun testPerformanceSummaryAggregation() = runBlocking {
+        seedHealthyPrerequisite("student_analytics")
+        val result = aiTeacherAgent.startSession(testConceptId, studentId = "student_analytics", durationMinutes = 15)
+        aiTeacherAgent.evaluateAnswer(result.session.id, testQuestionId, optCorrectId, 4, "student_analytics")
+        aiTeacherAgent.endSession(result.session.id)
+
+        val summary = aiTeacherAgent.getPerformanceSummary("student_analytics")
+        assertEquals(1, summary.totalSessions)
+        assertEquals(100.0, summary.completionRatePct, 0.01)
+        assertTrue(summary.avgMasteryImprovement > 0)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase3GBiologyReadinessAuditTest.kt
+LINE: 409
+==================================================
+     * Verifies conversational scaffolding, hint generation, explanation modes, and NCERT grounding.
+     */
+    @Test
+    fun test09_ai_teacher_socratic_behaviour_and_scenario_audit() = runBlocking {
+        val testConceptId = "c_photosynthesis_light"
+        val sessionResult = aiTeacherAgent.startSession(
+            conceptId = testConceptId,
+            studentId = "student_01",
+            learningGoal = "Master Light Reactions",
+            durationMinutes = 15,
+            requestedMode = AdaptiveTeachingMode.SOCRATIC
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase4D_ChemistryLearningIntelligenceValidationTest.kt
+LINE: 439
+==================================================
+    /**
+     * TEST 12: AI Teacher Agent Grounded Instruction & Quantum Numbers Off-Topic Guard Fix
+     */
+    @Test
+    fun test12_ai_teacher_agent_grounded_instruction_and_guard() = runBlocking {
+        val sessionResult = aiTeacherAgent.startSession(
+            conceptId = "c_chem_bohr_model_hydrogen",
+            learningGoal = "Master Bohr atomic model and Rydberg formula",
+            requestedMode = AdaptiveTeachingMode.STANDARD,
+            studentId = "student_teacher_chem"
+        )
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase4D_ChemistryLearningIntelligenceValidationTest.kt
+LINE: 448
+==================================================
+            studentId = "student_teacher_chem"
+        )
+        assertNotNull("Teaching session must be initialized", sessionResult)
+
+        // Query about quantum numbers should NOT be blocked as off-topic
+        val (response, isUnverified) = aiTeacherAgent.answerLearnerQuery(
+            sessionId = sessionResult.session.id,
+            userQuery = "Explain the principal and azimuthal quantum numbers for hydrogen atom."
+        )
+        assertFalse("Chemistry quantum query must not be flagged as unverified alien topic", isUnverified)
+        assertTrue("Tutor response must be populated", response.isNotBlank())
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase6BComprehensiveReleaseValidationTest.kt
+LINE: 509
+==================================================
+
+        val allConcepts = db.conceptDao().getAllConceptsSync()
+        val bioConcept = allConcepts.first { !it.chapterId.contains("chem") && !it.chapterId.contains("phys") }
+
+        // Start a Biology session
+        val sessionResult = agent.startSession(bioConcept.id, "student_ai_test")
+
+        // Inquire about Chemistry concept (e.g. Nernst equation) during Biology session
+        val (responseChemQuery, isRefusalChem) = agent.answerLearnerQuery(sessionResult.session.id, "What is the Nernst equation?")
+        assertFalse("Grounded cross-subject Chemistry question should be answered", isRefusalChem)
+        assertTrue("Response should reference electrochemistry or Nernst",
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase6BComprehensiveReleaseValidationTest.kt
+LINE: 512
+==================================================
+
+        // Start a Biology session
+        val sessionResult = agent.startSession(bioConcept.id, "student_ai_test")
+
+        // Inquire about Chemistry concept (e.g. Nernst equation) during Biology session
+        val (responseChemQuery, isRefusalChem) = agent.answerLearnerQuery(sessionResult.session.id, "What is the Nernst equation?")
+        assertFalse("Grounded cross-subject Chemistry question should be answered", isRefusalChem)
+        assertTrue("Response should reference electrochemistry or Nernst",
+            responseChemQuery.contains("Nernst", ignoreCase = true) || responseChemQuery.contains("cell", ignoreCase = true) || responseChemQuery.contains("Chemistry", ignoreCase = true))
+
+        // Inquire about Physics during Biology session
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase6BComprehensiveReleaseValidationTest.kt
+LINE: 518
+==================================================
+        assertFalse("Grounded cross-subject Chemistry question should be answered", isRefusalChem)
+        assertTrue("Response should reference electrochemistry or Nernst",
+            responseChemQuery.contains("Nernst", ignoreCase = true) || responseChemQuery.contains("cell", ignoreCase = true) || responseChemQuery.contains("Chemistry", ignoreCase = true))
+
+        // Inquire about Physics during Biology session
+        val (responsePhysQuery, isRefusalPhys) = agent.answerLearnerQuery(sessionResult.session.id, "Explain projectile motion trajectories in physics")
+        assertTrue("Physics query during Biology/Chemistry session must trigger polite scope explanation", isRefusalPhys)
+        assertTrue("Explanation must mention Physics scope", responsePhysQuery.contains("Physics", ignoreCase = true))
+    }
+
+    // ========================================================================
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase8B_JeeMathematicsMasterValidationTest.kt
+LINE: 341
+==================================================
+            ),
+            commonMistakesDiagnostic = mapOf("5" to "Computed sum of roots -b/a instead of product c/a")
+        )
+
+        // Evaluate correct answer
+        val correctResult = mathVerificationEngine.evaluateAnswer(testProblem, "6")
+        assertTrue("Correct value must be accepted", correctResult.isCorrect)
+        assertTrue(correctResult.domainVerified)
+        assertTrue(correctResult.rootsVerified)
+
+        // Evaluate wrong answer
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase8B_JeeMathematicsMasterValidationTest.kt
+LINE: 347
+==================================================
+        assertTrue("Correct value must be accepted", correctResult.isCorrect)
+        assertTrue(correctResult.domainVerified)
+        assertTrue(correctResult.rootsVerified)
+
+        // Evaluate wrong answer
+        val wrongResult = mathVerificationEngine.evaluateAnswer(testProblem, "5")
+        assertFalse("Wrong value must be rejected", wrongResult.isCorrect)
+    }
+
+    // ------------------------------------------------------------------------
+    // 5. RAPID REVISION CARDS & MULTI-DURATION CARDS
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase8B_JeeMathematicsMasterValidationTest.kt
+LINE: 453
+==================================================
+            goal = "Mastery of Vieta Formulas",
+            startedAt = System.currentTimeMillis()
+        )
+        db.teachingSessionDao().insertSession(session)
+
+        val (reply, isFlagged) = aiTeacherAgent.answerLearnerQuery("test_math_session_01", "What is Vieta's formula for the roots of a quadratic equation?")
+        assertFalse("Legitimate curriculum query must not be flagged as unverified", isFlagged)
+        assertTrue("Reply must be informative", reply.isNotBlank())
+    }
+
+    @Test
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase8B_JeeMathematicsMasterValidationTest.kt
+LINE: 471
+==================================================
+            goal = "Conceptual Mastery",
+            startedAt = System.currentTimeMillis()
+        )
+        db.teachingSessionDao().insertSession(session)
+
+        val (reply, isFlagged) = aiTeacherAgent.answerLearnerQuery("test_math_session_02", "Can aliens use cryptocurrency on Mars?")
+        assertTrue("Alien off-topic query must be flagged as unverified", isFlagged)
+        assertTrue(reply == AITeacherAgent.UNVERIFIED_CONTENT_MESSAGE || reply.contains("unverified") || reply.contains("verified learning content"))
+    }
+
+    // ------------------------------------------------------------------------
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase8C_JeePhysicsAndChemistryMasterValidationTest.kt
+LINE: 381
+==================================================
+            ),
+            commonMistakesDiagnostic = mapOf("20" to "Forgot that speed is squared in projectile range")
+        )
+
+        // Evaluate correct answer
+        val correctResult = physVerificationEngine.evaluateAnswer(testProblem, "40")
+        assertTrue("Correct value 40 must be accepted", correctResult.isCorrect)
+        assertTrue(correctResult.numericalMatchVerified)
+        assertTrue(correctResult.dimensionalConsistencyVerified)
+
+        // Evaluate wrong answer
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase8C_JeePhysicsAndChemistryMasterValidationTest.kt
+LINE: 387
+==================================================
+        assertTrue("Correct value 40 must be accepted", correctResult.isCorrect)
+        assertTrue(correctResult.numericalMatchVerified)
+        assertTrue(correctResult.dimensionalConsistencyVerified)
+
+        // Evaluate wrong answer
+        val wrongResult = physVerificationEngine.evaluateAnswer(testProblem, "20")
+        assertFalse("Wrong value 20 must be rejected", wrongResult.isCorrect)
+    }
+
+    // ------------------------------------------------------------------------
+    // 5. INDEPENDENT DETERMINISTIC VERIFICATION ENGINE: CHEMISTRY
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase8C_JeePhysicsAndChemistryMasterValidationTest.kt
+LINE: 448
+==================================================
+            ),
+            commonMistakesDiagnostic = mapOf("0.1" to "Inverted the formula k / 0.693 instead of 0.693 / k")
+        )
+
+        // Evaluate correct answer
+        val correctResult = chemVerificationEngine.evaluateAnswer(testProblem, "10")
+        assertTrue("Correct value 10 must be accepted", correctResult.isCorrect)
+        assertTrue(correctResult.numericalMatchVerified)
+        assertTrue(correctResult.chemicalPrincipleVerified)
+
+        // Evaluate wrong answer
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase8C_JeePhysicsAndChemistryMasterValidationTest.kt
+LINE: 454
+==================================================
+        assertTrue("Correct value 10 must be accepted", correctResult.isCorrect)
+        assertTrue(correctResult.numericalMatchVerified)
+        assertTrue(correctResult.chemicalPrincipleVerified)
+
+        // Evaluate wrong answer
+        val wrongResult = chemVerificationEngine.evaluateAnswer(testProblem, "0.1")
+        assertFalse("Wrong value 0.1 must be rejected", wrongResult.isCorrect)
+    }
+
+    // ------------------------------------------------------------------------
+    // 6. FORMULA CATALOGS
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase8C_JeePhysicsAndChemistryMasterValidationTest.kt
+LINE: 581
+==================================================
+            goal = "Understand Projectile Range",
+            startedAt = System.currentTimeMillis()
+        )
+        db.teachingSessionDao().insertSession(physSession)
+
+        val (physReply, physFlagged) = aiTeacherAgent.answerLearnerQuery("session_jee_phys_1", "What is the formula for projectile range?")
+        assertFalse("Legitimate physics query must not be flagged", physFlagged)
+        assertTrue("Physics reply must be non-empty", physReply.isNotBlank())
+
+        // Chemistry teaching grounding
+        val chemConceptId = "c_jee_chem_mole_real_gases"
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\Phase8C_JeePhysicsAndChemistryMasterValidationTest.kt
+LINE: 600
+==================================================
+            goal = "Understand Van der Waals equation",
+            startedAt = System.currentTimeMillis()
+        )
+        db.teachingSessionDao().insertSession(chemSession)
+
+        val (chemReply, chemFlagged) = aiTeacherAgent.answerLearnerQuery("session_jee_chem_1", "What does constant 'a' represent in the Van der Waals equation?")
+        assertFalse("Legitimate chemistry query must not be flagged", chemFlagged)
+        assertTrue("Chemistry reply must be non-empty", chemReply.isNotBlank())
+    }
+
+    // ------------------------------------------------------------------------
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\PrepviaFinalMvpAuditTest.kt
+LINE: 450
+==================================================
+        assertTrue("Published concept approved", aiTeacherAgent.isContentApprovedForTeaching("c_math_quadratic_equations"))
+        assertTrue("Published physics approved", aiTeacherAgent.isContentApprovedForTeaching("c_jee_phys_projectile_motion"))
+        assertFalse("Alien concept rejected", aiTeacherAgent.isContentApprovedForTeaching("c_alien_concept"))
+
+        val studentId = "student_ai_teacher_audit"
+        val sessionResult = aiTeacherAgent.startSession("c_math_quadratic_equations", studentId)
+        val (ans, isGroundingFailure) = aiTeacherAgent.answerLearnerQuery(
+            sessionId = sessionResult.session.id,
+            userQuery = "What is the formula for discriminant?"
+        )
+        assertFalse(isGroundingFailure)
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\PrepviaFinalMvpAuditTest.kt
+LINE: 451
+==================================================
+        assertTrue("Published physics approved", aiTeacherAgent.isContentApprovedForTeaching("c_jee_phys_projectile_motion"))
+        assertFalse("Alien concept rejected", aiTeacherAgent.isContentApprovedForTeaching("c_alien_concept"))
+
+        val studentId = "student_ai_teacher_audit"
+        val sessionResult = aiTeacherAgent.startSession("c_math_quadratic_equations", studentId)
+        val (ans, isGroundingFailure) = aiTeacherAgent.answerLearnerQuery(
+            sessionId = sessionResult.session.id,
+            userQuery = "What is the formula for discriminant?"
+        )
+        assertFalse(isGroundingFailure)
+        assertTrue(ans.isNotBlank())
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\PrepviaUnifiedNeetJeeIntegrationTest.kt
+LINE: 449
+==================================================
+    @Test
+    fun test07_AiTeacherStrictlyGuardsExamBoundaries() = runBlocking {
+        // A. NEET student queries JEE Mathematics
+        val neetStudentId = "student_neet_ai"
+        repository.updateProfile(targetExam = "NEET", fullName = "NEET Learner", learnerId = neetStudentId)
+        val neetSessionResult = aiTeacherAgent.startSession(
+            conceptId = "c_photosynthesis_light",
+            studentId = neetStudentId
+        )
+
+        val (neetMathReply, isGroundingFailure1) = aiTeacherAgent.answerLearnerQuery(
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\PrepviaUnifiedNeetJeeIntegrationTest.kt
+LINE: 454
+==================================================
+        val neetSessionResult = aiTeacherAgent.startSession(
+            conceptId = "c_photosynthesis_light",
+            studentId = neetStudentId
+        )
+
+        val (neetMathReply, isGroundingFailure1) = aiTeacherAgent.answerLearnerQuery(
+            sessionId = neetSessionResult.session.id,
+            userQuery = "Explain how to calculate the determinant of a 3x3 matrix and solve quadratic equation"
+        )
+        assertFalse(isGroundingFailure1)
+        assertTrue(
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\PrepviaUnifiedNeetJeeIntegrationTest.kt
+LINE: 467
+==================================================
+        )
+
+        // B. JEE student queries NEET Biology
+        val jeeStudentId = "student_jee_ai"
+        repository.updateProfile(targetExam = "JEE_MAIN", fullName = "JEE Learner", learnerId = jeeStudentId)
+        val jeeSessionResult = aiTeacherAgent.startSession(
+            conceptId = "c_math_sets_relations",
+            studentId = jeeStudentId
+        )
+
+        val (jeeBioReply, isGroundingFailure2) = aiTeacherAgent.answerLearnerQuery(
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\PrepviaUnifiedNeetJeeIntegrationTest.kt
+LINE: 472
+==================================================
+        val jeeSessionResult = aiTeacherAgent.startSession(
+            conceptId = "c_math_sets_relations",
+            studentId = jeeStudentId
+        )
+
+        val (jeeBioReply, isGroundingFailure2) = aiTeacherAgent.answerLearnerQuery(
+            sessionId = jeeSessionResult.session.id,
+            userQuery = "Explain photosynthesis and light reaction in chloroplast"
+        )
+        assertFalse(isGroundingFailure2)
+        assertTrue(
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\PrepviaUnifiedNeetJeeIntegrationTest.kt
+LINE: 483
+==================================================
+            "AI Teacher must guard JEE boundary and reject pure Biology: $jeeBioReply",
+            jeeBioReply.contains("outside the JEE syllabus boundary") || jeeBioReply.contains("Mathematics, Physics, and Chemistry")
+        )
+
+        // C. Valid JEE Query in Physics session
+        val physSessionResult = aiTeacherAgent.startSession(
+            conceptId = "c_jee_phys_projectile_motion",
+            studentId = jeeStudentId
+        )
+
+        val (physReply, _) = aiTeacherAgent.answerLearnerQuery(
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\PrepviaUnifiedNeetJeeIntegrationTest.kt
+LINE: 488
+==================================================
+        val physSessionResult = aiTeacherAgent.startSession(
+            conceptId = "c_jee_phys_projectile_motion",
+            studentId = jeeStudentId
+        )
+
+        val (physReply, _) = aiTeacherAgent.answerLearnerQuery(
+            sessionId = physSessionResult.session.id,
+            userQuery = "What is the formula for horizontal range?"
+        )
+        assertTrue("AI Teacher provides grounded physics explanation", physReply.isNotBlank())
+    }
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\PrepviaUnifiedNeetJeeIntegrationTest.kt
+LINE: 611
+==================================================
+        val retrieved = db.assessmentDao().getAssessmentById("offline_mock_test_1")
+        assertNotNull("Assessment stored offline in SQLite Room DB", retrieved)
+        assertEquals(4, retrieved?.marksPerQuestion)
+
+        // 3. AI Teacher operates in deterministic fallback/grounded mode without internet
+        val offlineSessionResult = aiTeacherAgent.startSession(
+            conceptId = "c_math_complex_numbers",
+            studentId = "offline_student"
+        )
+        val (response, _) = aiTeacherAgent.answerLearnerQuery(offlineSessionResult.session.id, "What is i squared?")
+        assertTrue("AI Teacher provides offline grounded response", response.isNotBlank())
+
+==================================================
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\test\java\com\example\PrepviaUnifiedNeetJeeIntegrationTest.kt
+LINE: 615
+==================================================
+        // 3. AI Teacher operates in deterministic fallback/grounded mode without internet
+        val offlineSessionResult = aiTeacherAgent.startSession(
+            conceptId = "c_math_complex_numbers",
+            studentId = "offline_student"
+        )
+        val (response, _) = aiTeacherAgent.answerLearnerQuery(offlineSessionResult.session.id, "What is i squared?")
+        assertTrue("AI Teacher provides offline grounded response", response.isNotBlank())
+    }
+}

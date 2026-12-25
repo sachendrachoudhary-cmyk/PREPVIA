@@ -1,0 +1,36 @@
+﻿package com.example.data.model
+
+/**
+ * Conservative display policy: answer verification alone does not prove
+ * that a question was reproduced from an official exam paper.
+ */
+object PyqProvenance {
+    private val paperQuestionPattern = Regex(
+        """\bQ\s*\d+\b""",
+        RegexOption.IGNORE_CASE
+    )
+
+    fun displayLabel(mapping: PyqMappingEntity): String {
+        val reference = mapping.sourceReference.trim()
+        val hasSpecificPaperQuestion =
+            reference.isNotEmpty() &&
+            paperQuestionPattern.containsMatchIn(reference)
+
+        val sourceVerified =
+            mapping.verificationStatus.equals(
+                "SOURCE_VERIFIED",
+                ignoreCase = true
+            )
+
+        return when {
+            sourceVerified && hasSpecificPaperQuestion ->
+                "Official PYQ • ${mapping.examName} ${mapping.examYear}"
+
+            hasSpecificPaperQuestion ->
+                "Exam reference • ${mapping.examName} ${mapping.examYear}"
+
+            else ->
+                "Practice • ${mapping.examName} ${mapping.examYear}"
+        }
+    }
+}

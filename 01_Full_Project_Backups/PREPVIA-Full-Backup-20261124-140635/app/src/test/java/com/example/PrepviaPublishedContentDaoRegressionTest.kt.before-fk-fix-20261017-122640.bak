@@ -1,0 +1,111 @@
+﻿package com.example
+
+import android.content.Context
+import androidx.room.Room
+import androidx.test.core.app.ApplicationProvider
+import com.example.data.local.AppDatabase
+import com.example.data.model.ConceptContentEntity
+import kotlinx.coroutines.runBlocking
+import org.junit.After
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertNull
+import org.junit.Before
+import org.junit.Test
+import org.junit.runner.RunWith
+import org.robolectric.RobolectricTestRunner
+import org.robolectric.annotation.Config
+
+@RunWith(RobolectricTestRunner::class)
+@Config(sdk = [36])
+class PrepviaPublishedContentDaoRegressionTest {
+
+    private lateinit var db: AppDatabase
+
+    @Before
+    fun setUp() {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        db = Room.inMemoryDatabaseBuilder(context, AppDatabase::class.java)
+            .allowMainThreadQueries()
+            .build()
+    }
+
+    @After
+    fun tearDown() {
+        db.close()
+    }
+
+    private fun content(
+        id: String,
+        conceptId: String,
+        version: Int,
+        status: String,
+        explanation: String
+    ) = ConceptContentEntity(
+        id = id,
+        conceptId = conceptId,
+        version = version,
+        explanationSimple = explanation,
+        explanationStandard = explanation,
+        explanationAdvanced = explanation,
+        analogy = "Test analogy",
+        status = status
+    )
+
+    @Test
+    fun latestPublishedIsReturnedInsteadOfNewerDraft() = runBlocking {
+        val conceptId = "test_published_content"
+
+        db.conceptContentDao().insertContent(
+            content("published_v1", conceptId, 1, "PUBLISHED", "Published version one")
+        )
+        db.conceptContentDao().insertContent(
+            content("draft_v2", conceptId, 2, "draft", "Unpublished draft")
+        )
+
+        val result = db.conceptContentDao()
+            .getLatestPublishedContentForConceptSync(conceptId)
+
+        assertEquals("published_v1", result?.id)
+        assertEquals("Published version one", result?.explanationStandard)
+    }
+
+    @Test
+    fun latestPublishedVersionWinsWhenMultiplePublishedVersionsExist() = runBlocking {
+        val conceptId = "test_published_versions"
+
+        db.conceptContentDao().insertContent(
+            content("published_v1", conceptId, 1, "published", "Older published version")
+        )
+        db.conceptContentDao().insertContent(
+            content("published_v2", conceptId, 2, "PUBLISHED", "Newer published version")
+        )
+
+        val result = db.conceptContentDao()
+            .getLatestPublishedContentForConceptSync(conceptId)
+
+        assertEquals("published_v2", result?.id)
+        assertEquals("Newer published version", result?.explanationStandard)
+    }
+
+    @Test
+    fun returnsNullWhenOnlyDraftOrApprovedContentExists() = runBlocking {
+        val draftConcept = "test_draft_only"
+        val approvedConcept = "test_approved_only"
+
+        db.conceptContentDao().insertContent(
+            content("draft_only", draftConcept, 1, "draft", "Draft must not be returned")
+        )
+        db.conceptContentDao().insertContent(
+            content("approved_only", approvedConcept, 1, "approved", "Approval is not publication")
+        )
+
+        assertNull(
+            db.conceptContentDao()
+                .getLatestPublishedContentForConceptSync(draftConcept)
+        )
+        assertNull(
+            db.conceptContentDao()
+                .getLatestPublishedContentForConceptSync(approvedConcept)
+        )
+    }
+}

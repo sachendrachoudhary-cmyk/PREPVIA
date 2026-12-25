@@ -1,0 +1,360 @@
+﻿FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 264
+
+    private fun observeAuth() {
+        viewModelScope.launch {
+            authService.authState.collectLatest { state ->
+                _uiState.value = _uiState.value.copy(authState = state)
+
+                when (state) {
+                    is com.example.data.auth.AuthenticationState.Authenticated,
+                    is com.example.data.auth.AuthenticationState.AuthenticatedOffline -> {
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 268
+                _uiState.value = _uiState.value.copy(authState = state)
+
+                when (state) {
+                    is com.example.data.auth.AuthenticationState.Authenticated,
+                    is com.example.data.auth.AuthenticationState.AuthenticatedOffline -> {
+                        val identity = when (state) {
+                            is com.example.data.auth.AuthenticationState.Authenticated -> state.identity
+                            is com.example.data.auth.AuthenticationState.AuthenticatedOffline -> state.identity
+                            else -> null
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 269
+
+                when (state) {
+                    is com.example.data.auth.AuthenticationState.Authenticated,
+                    is com.example.data.auth.AuthenticationState.AuthenticatedOffline -> {
+                        val identity = when (state) {
+                            is com.example.data.auth.AuthenticationState.Authenticated -> state.identity
+                            is com.example.data.auth.AuthenticationState.AuthenticatedOffline -> state.identity
+                            else -> null
+                        } ?: return@collectLatest
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 271
+                    is com.example.data.auth.AuthenticationState.Authenticated,
+                    is com.example.data.auth.AuthenticationState.AuthenticatedOffline -> {
+                        val identity = when (state) {
+                            is com.example.data.auth.AuthenticationState.Authenticated -> state.identity
+                            is com.example.data.auth.AuthenticationState.AuthenticatedOffline -> state.identity
+                            else -> null
+                        } ?: return@collectLatest
+
+                        val learnerId = identity.userId
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 272
+                    is com.example.data.auth.AuthenticationState.AuthenticatedOffline -> {
+                        val identity = when (state) {
+                            is com.example.data.auth.AuthenticationState.Authenticated -> state.identity
+                            is com.example.data.auth.AuthenticationState.AuthenticatedOffline -> state.identity
+                            else -> null
+                        } ?: return@collectLatest
+
+                        val learnerId = identity.userId
+                        val existing = repository.getProfileSync(learnerId)
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 277
+                        } ?: return@collectLatest
+
+                        val learnerId = identity.userId
+                        val existing = repository.getProfileSync(learnerId)
+
+                        repository.updateProfile(
+                            targetExam = existing?.targetExam ?: "NEET",
+                            fullName = identity.displayName
+                                ?.takeIf { it.isNotBlank() }
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 279
+                        val learnerId = identity.userId
+                        val existing = repository.getProfileSync(learnerId)
+
+                        repository.updateProfile(
+                            targetExam = existing?.targetExam ?: "NEET",
+                            fullName = identity.displayName
+                                ?.takeIf { it.isNotBlank() }
+                                ?: existing?.fullName
+                                ?: "NEET Aspirant",
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 290
+
+                        kotlinx.coroutines.coroutineScope {
+                            launch {
+                                repository.getProfile(learnerId).collectLatest { profile ->
+                                    if (profile != null) {
+                                        _uiState.value = _uiState.value.copy(
+                                            learnerProfile = profile
+                                        )
+                                    }
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 293
+                                repository.getProfile(learnerId).collectLatest { profile ->
+                                    if (profile != null) {
+                                        _uiState.value = _uiState.value.copy(
+                                            learnerProfile = profile
+                                        )
+                                    }
+                                }
+                            }
+                            kotlinx.coroutines.awaitCancellation()
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 305
+                    is com.example.data.auth.AuthenticationState.SignedOut,
+                    is com.example.data.auth.AuthenticationState.AuthErrorState -> {
+                        _uiState.value = _uiState.value.copy(
+                            learnerProfile = com.example.data.model.LearnerProfileEntity(
+                                id = "signed_out_placeholder",
+                                targetExam = "NEET",
+                                fullName = "NEET Aspirant",
+                                targetSubject = "NEET Biology"
+                            )
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 357
+
+        // Observe learner-specific dashboard data for the authenticated account.
+        viewModelScope.launch {
+            authService.authState.collectLatest { auth ->
+                val learnerId = when (auth) {
+                    is com.example.data.auth.AuthenticationState.Authenticated -> auth.identity.userId
+                    is com.example.data.auth.AuthenticationState.AuthenticatedOffline -> auth.identity.userId
+                    else -> null
+                }
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 359
+        viewModelScope.launch {
+            authService.authState.collectLatest { auth ->
+                val learnerId = when (auth) {
+                    is com.example.data.auth.AuthenticationState.Authenticated -> auth.identity.userId
+                    is com.example.data.auth.AuthenticationState.AuthenticatedOffline -> auth.identity.userId
+                    else -> null
+                }
+
+                if (learnerId == null) {
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 360
+            authService.authState.collectLatest { auth ->
+                val learnerId = when (auth) {
+                    is com.example.data.auth.AuthenticationState.Authenticated -> auth.identity.userId
+                    is com.example.data.auth.AuthenticationState.AuthenticatedOffline -> auth.identity.userId
+                    else -> null
+                }
+
+                if (learnerId == null) {
+                    _uiState.value = _uiState.value.copy(
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 543
+        }
+
+        viewModelScope.launch {
+            authService.authState.collectLatest { auth ->
+                val learnerId = when (auth) {
+                    is com.example.data.auth.AuthenticationState.Authenticated -> auth.identity.userId
+                    is com.example.data.auth.AuthenticationState.AuthenticatedOffline -> auth.identity.userId
+                    else -> null
+                }
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 545
+        viewModelScope.launch {
+            authService.authState.collectLatest { auth ->
+                val learnerId = when (auth) {
+                    is com.example.data.auth.AuthenticationState.Authenticated -> auth.identity.userId
+                    is com.example.data.auth.AuthenticationState.AuthenticatedOffline -> auth.identity.userId
+                    else -> null
+                }
+
+                if (learnerId == null) {
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 546
+            authService.authState.collectLatest { auth ->
+                val learnerId = when (auth) {
+                    is com.example.data.auth.AuthenticationState.Authenticated -> auth.identity.userId
+                    is com.example.data.auth.AuthenticationState.AuthenticatedOffline -> auth.identity.userId
+                    else -> null
+                }
+
+                if (learnerId == null) {
+                    _uiState.value = _uiState.value.copy(studentSundayParticipations = emptyList())
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 602
+
+    private fun authenticatedLearnerId(): String? {
+        return when (val auth = _uiState.value.authState) {
+            is com.example.data.auth.AuthenticationState.Authenticated -> auth.identity.userId
+            is com.example.data.auth.AuthenticationState.AuthenticatedOffline -> auth.identity.userId
+            else -> null
+        }
+    }
+    fun updateTargetExam(exam: String, name: String) {
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 603
+    private fun authenticatedLearnerId(): String? {
+        return when (val auth = _uiState.value.authState) {
+            is com.example.data.auth.AuthenticationState.Authenticated -> auth.identity.userId
+            is com.example.data.auth.AuthenticationState.AuthenticatedOffline -> auth.identity.userId
+            else -> null
+        }
+    }
+    fun updateTargetExam(exam: String, name: String) {
+        viewModelScope.launch {
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 616
+            }
+
+            val learnerId = when (val auth = _uiState.value.authState) {
+                is com.example.data.auth.AuthenticationState.Authenticated -> auth.identity.userId
+                is com.example.data.auth.AuthenticationState.AuthenticatedOffline -> auth.identity.userId
+                else -> null
+            }
+
+            if (learnerId == null) {
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 617
+
+            val learnerId = when (val auth = _uiState.value.authState) {
+                is com.example.data.auth.AuthenticationState.Authenticated -> auth.identity.userId
+                is com.example.data.auth.AuthenticationState.AuthenticatedOffline -> auth.identity.userId
+                else -> null
+            }
+
+            if (learnerId == null) {
+                _uiState.value = _uiState.value.copy(
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 628
+                return@launch
+            }
+
+            repository.updateProfile(exam, name, learnerId)
+            _uiState.value = _uiState.value.copy(
+                showExamSelectorDialog = false,
+                toastMessage = "Target exam updated to $exam!"
+            )
+        }
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\ui\viewmodel\TeachingEngineViewModel.kt
+LINE: 665
+                            repository.seedJeeChemistryOnDemand()
+                        }
+
+                        repository.updateProfile(
+                            targetExam = course,
+                            fullName = displayName.trim(),
+                            learnerId = result.identity.userId
+                        )
+
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt
+LINE: 230
+        db.contentClaimDao().insertClaims(com.example.data.seed.PhysicsBatch3SeedData.getAllContentClaims())
+    }
+
+    fun getProfile(learnerId: String = "default_learner"): Flow<LearnerProfileEntity?> =
+        db.learnerProfileDao().getProfile(learnerId)
+
+    suspend fun getProfileSync(learnerId: String = "default_learner"): LearnerProfileEntity? = withContext(Dispatchers.IO) {
+        db.learnerProfileDao().getProfileSync(learnerId)
+    }
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt
+LINE: 231
+    }
+
+    fun getProfile(learnerId: String = "default_learner"): Flow<LearnerProfileEntity?> =
+        db.learnerProfileDao().getProfile(learnerId)
+
+    suspend fun getProfileSync(learnerId: String = "default_learner"): LearnerProfileEntity? = withContext(Dispatchers.IO) {
+        db.learnerProfileDao().getProfileSync(learnerId)
+    }
+
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt
+LINE: 233
+    fun getProfile(learnerId: String = "default_learner"): Flow<LearnerProfileEntity?> =
+        db.learnerProfileDao().getProfile(learnerId)
+
+    suspend fun getProfileSync(learnerId: String = "default_learner"): LearnerProfileEntity? = withContext(Dispatchers.IO) {
+        db.learnerProfileDao().getProfileSync(learnerId)
+    }
+
+    suspend fun updateProfile(targetExam: String, fullName: String, learnerId: String = "default_learner") = withContext(Dispatchers.IO) {
+        val existing = db.learnerProfileDao().getProfileSync(learnerId)
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt
+LINE: 234
+        db.learnerProfileDao().getProfile(learnerId)
+
+    suspend fun getProfileSync(learnerId: String = "default_learner"): LearnerProfileEntity? = withContext(Dispatchers.IO) {
+        db.learnerProfileDao().getProfileSync(learnerId)
+    }
+
+    suspend fun updateProfile(targetExam: String, fullName: String, learnerId: String = "default_learner") = withContext(Dispatchers.IO) {
+        val existing = db.learnerProfileDao().getProfileSync(learnerId)
+        val updated = (existing ?: LearnerProfileEntity(id = learnerId)).copy(
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt
+LINE: 237
+        db.learnerProfileDao().getProfileSync(learnerId)
+    }
+
+    suspend fun updateProfile(targetExam: String, fullName: String, learnerId: String = "default_learner") = withContext(Dispatchers.IO) {
+        val existing = db.learnerProfileDao().getProfileSync(learnerId)
+        val updated = (existing ?: LearnerProfileEntity(id = learnerId)).copy(
+            targetExam = targetExam,
+            fullName = fullName,
+            targetSubject = when (targetExam) {
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt
+LINE: 238
+    }
+
+    suspend fun updateProfile(targetExam: String, fullName: String, learnerId: String = "default_learner") = withContext(Dispatchers.IO) {
+        val existing = db.learnerProfileDao().getProfileSync(learnerId)
+        val updated = (existing ?: LearnerProfileEntity(id = learnerId)).copy(
+            targetExam = targetExam,
+            fullName = fullName,
+            targetSubject = when (targetExam) {
+                "NEET" -> "NEET Biology"
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt
+LINE: 249
+                else -> "JEE Mathematics"
+            }
+        )
+        db.learnerProfileDao().insertOrUpdateProfile(updated)
+    }
+
+    /**
+     * UNIFIED PREPVIA INTEGRATION:
+     * Deterministic, exam-isolated queries controlling curriculum, questions, assessments,
+
+FILE: D:\AI Learning\AI_PROJECTS\AI_Teaching_Engine (PREPVIA)\Final APP (As on 04.10.2026)\PREPVIA-Phase2-Recovery-Backup-20261017-103837\app\src\main\java\com\example\data\repository\TeachingEngineRepository.kt
+LINE: 330
+        val existingConcepts = db.conceptDao().getAllConcepts().firstOrNull() ?: emptyList()
+        if (existingConcepts.isEmpty()) {
+            // Seed Profile
+            db.learnerProfileDao().insertOrUpdateProfile(
+                LearnerProfileEntity(
+                    id = "default_learner",
+                    targetExam = "NEET",
+                    fullName = "Aspirant Rahul",
+                    targetSubject = "NEET Biology"
+

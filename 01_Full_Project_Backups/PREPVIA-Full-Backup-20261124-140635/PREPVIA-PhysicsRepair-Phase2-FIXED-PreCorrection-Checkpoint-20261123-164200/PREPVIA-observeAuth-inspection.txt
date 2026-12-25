@@ -1,0 +1,50 @@
+﻿private fun observeAuth() {
+        viewModelScope.launch {
+            authService.authState.collectLatest { state ->
+                _uiState.value = _uiState.value.copy(authState = state)
+
+                when (state) {
+                    is com.example.data.auth.AuthenticationState.Authenticated,
+                    is com.example.data.auth.AuthenticationState.AuthenticatedOffline -> {
+                        val identity = when (state) {
+                            is com.example.data.auth.AuthenticationState.Authenticated -> state.identity
+                            is com.example.data.auth.AuthenticationState.AuthenticatedOffline -> state.identity
+                            else -> null
+                        } ?: return@collectLatest
+
+                        val learnerId = identity.userId
+                        val existing = repository.getProfileSync(learnerId)
+
+                        repository.updateProfile(
+                            targetExam = existing?.targetExam ?: "NEET",
+                            fullName = identity.displayName
+                                ?.takeIf { it.isNotBlank() }
+                                ?: existing?.fullName
+                                ?: "NEET Aspirant",
+                            learnerId = learnerId
+                        )
+
+                        repository.getProfile(learnerId).collectLatest { profile ->
+                            if (profile != null) {
+                                _uiState.value = _uiState.value.copy(learnerProfile = profile)
+                            }
+                        }
+                    }
+
+                    is com.example.data.auth.AuthenticationState.SignedOut,
+                    is com.example.data.auth.AuthenticationState.AuthErrorState -> {
+                        _uiState.value = _uiState.value.copy(
+                            learnerProfile = com.example.data.model.LearnerProfileEntity(
+                                id = "signed_out_placeholder",
+                                targetExam = "NEET",
+                                fullName = "NEET Aspirant",
+                                targetSubject = "NEET Biology"
+                            )
+                        )
+                    }
+
+                    else -> Unit
+                }
+            }
+        }
+    }

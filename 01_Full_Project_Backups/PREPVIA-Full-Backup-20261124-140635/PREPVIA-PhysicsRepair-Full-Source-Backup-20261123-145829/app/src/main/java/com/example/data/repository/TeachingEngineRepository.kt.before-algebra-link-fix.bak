@@ -1,0 +1,1895 @@
+package com.example.data.repository
+
+import com.example.data.local.AppDatabase
+import com.example.data.model.AiRequestEntity
+import com.example.data.model.ChapterEntity
+import com.example.data.model.ConceptContentEntity
+import com.example.data.model.ConceptEntity
+import com.example.data.model.ConceptWithFullDetails
+import com.example.data.model.ConceptWithStage2Metrics
+import com.example.data.model.CourseEntity
+import com.example.data.model.DiagnosticEntity
+import com.example.data.model.LearnerAttemptEntity
+import com.example.data.model.LearnerMasteryEntity
+import com.example.data.model.LearnerProfileEntity
+import com.example.data.model.MistakeBookEntity
+import com.example.data.model.MistakeWithDetails
+import com.example.data.model.QuestionEntity
+import com.example.data.model.QuestionOptionEntity
+import com.example.data.model.QuestionWithOptions
+import com.example.data.model.StudentDashboardMetrics
+import com.example.data.model.SubjectEntity
+import com.example.data.model.TutorMessageEntity
+import com.example.data.model.TutorSessionEntity
+import com.example.data.remote.GeminiClient
+import com.example.data.remote.gateway.AiTeacherGateway
+import com.example.data.seed.PilotData
+import com.example.data.seed.QualityIntelligenceSeedData
+import com.example.data.seed.PhysicsCurriculumFoundation
+import com.example.data.model.SourceEvidenceEntity
+import com.example.data.model.ContentClaimEntity
+import com.example.data.model.HumanAuditEntity
+import com.example.data.model.QualityAuditQueueItemEntity
+import com.example.data.model.StudentFeedbackEntity
+import com.example.data.model.QuestionFeedbackEntity
+import com.example.data.model.ContentHealthEntity
+import com.example.data.model.ContentVersionEntity
+import com.example.data.model.QualitySignalEntity
+import com.example.data.model.AssessmentAttemptEntity
+import com.example.data.model.AssessmentDefinitionEntity
+import com.example.data.model.AssessmentQuestionEntity
+import com.example.data.model.AssessmentResultEntity
+import com.example.data.model.AssessmentSelectionMode
+import com.example.data.model.AssessmentSessionEntity
+import com.example.data.model.AssessmentSessionState
+import com.example.data.model.RevisionCardEntity
+import com.example.data.seed.AssessmentSeedData
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.firstOrNull
+import kotlinx.coroutines.withContext
+import java.util.UUID
+
+class TeachingEngineRepository(
+    val db: AppDatabase,
+    private val geminiClient: AiTeacherGateway = GeminiClient()
+) {
+    val courses: Flow<List<CourseEntity>> = db.courseDao().getAllCourses()
+    val subjects: Flow<List<SubjectEntity>> = db.subjectDao().getAllSubjects()
+    val chapters: Flow<List<ChapterEntity>> = db.chapterDao().getAllChapters()
+    val concepts: Flow<List<ConceptEntity>> = db.conceptDao().getAllConcepts()
+    val allQuestions: Flow<List<QuestionEntity>> = db.questionDao().getAllQuestions()
+    val allAiRequests: Flow<List<AiRequestEntity>> = db.aiRequestDao().getAllAiRequests()
+    val contentQueue: Flow<List<com.example.data.model.ContentQueueItemEntity>> = db.contentQueueDao().getAllQueueItems()
+    val allNcertFacts: Flow<List<com.example.data.model.NcertFactEntity>> = db.ncertFactDao().getAllFacts()
+    val allDependencies: Flow<List<com.example.data.model.ConceptDependencyEntity>> = db.conceptDependencyDao().getAllDependencies()
+
+    fun getPhysicsFoundation(): PhysicsCurriculumFoundation = PhysicsCurriculumFoundation
+    fun getPhysicsArchitectureStatus(): String = "Physics content is being prepared. Architecture ready for NEET (180 Marks)."
+    fun getPhysicsBatch1Chapters(): List<ChapterEntity> = com.example.data.seed.PhysicsBatch1SeedData.getBatch1Chapters()
+    fun getPhysicsBatch1Concepts(): List<ConceptEntity> = com.example.data.seed.PhysicsBatch1SeedData.getAllConcepts()
+    fun getPhysicsBatch1Questions(): List<Pair<QuestionEntity, List<QuestionOptionEntity>>> = com.example.data.seed.PhysicsBatch1SeedData.getAllQuestions()
+
+    suspend fun seedPhysicsBatch1OnDemand() = withContext(Dispatchers.IO) {
+        db.subjectDao().insertSubjects(listOf(com.example.data.seed.PhysicsBatch1SeedData.SUBJECT_PHYSICS))
+        db.chapterDao().insertChapters(com.example.data.seed.PhysicsBatch1SeedData.getBatch1Chapters())
+        db.conceptDao().insertConcepts(com.example.data.seed.PhysicsBatch1SeedData.getAllConcepts())
+        com.example.data.seed.PhysicsBatch1SeedData.getAllContents().forEach {
+            db.conceptContentDao().insertContent(it)
+        }
+        com.example.data.seed.PhysicsBatch1SeedData.getAllQuestions().forEach { (q, opts) ->
+            db.questionDao().insertQuestion(q)
+            db.questionOptionDao().insertOptions(opts)
+        }
+        db.conceptDependencyDao().insertDependencies(com.example.data.seed.PhysicsBatch1SeedData.getAllDependencies())
+        db.ncertFactDao().insertFacts(com.example.data.seed.PhysicsBatch1SeedData.getAllNcertFacts())
+        val qIdsB1 = db.questionDao().getAllQuestionsSync().map { it.id }.toSet()
+        val cIdsB1 = db.conceptDao().getAllConceptsSync().map { it.id }.toSet()
+        db.pyqMappingDao().insertPyqMappings(com.example.data.seed.PhysicsBatch1SeedData.getAllPyqMappings().filter { it.questionId in qIdsB1 && it.conceptId in cIdsB1 })
+        db.assessmentDao().insertAssessments(com.example.data.seed.PhysicsBatch1SeedData.getDefaultAssessments())
+        db.revisionCardDao().insertRevisionCards(com.example.data.seed.PhysicsBatch1SeedData.getAllRevisionCards())
+        db.sourceEvidenceDao().insertEvidence(com.example.data.seed.PhysicsBatch1SeedData.getAllSourceEvidence())
+        db.contentClaimDao().insertClaims(com.example.data.seed.PhysicsBatch1SeedData.getAllContentClaims())
+    }
+
+    fun getPhysicsBatch2Chapters(): List<ChapterEntity> = com.example.data.seed.PhysicsBatch2SeedData.getBatch2Chapters()
+    fun getPhysicsBatch2Concepts(): List<ConceptEntity> = com.example.data.seed.PhysicsBatch2SeedData.getAllConcepts()
+    fun getPhysicsBatch2Questions(): List<Pair<QuestionEntity, List<QuestionOptionEntity>>> = com.example.data.seed.PhysicsBatch2SeedData.getAllQuestions()
+
+    suspend fun seedPhysicsBatch2OnDemand() = withContext(Dispatchers.IO) {
+        // Ensure Batch 1 is present
+        seedPhysicsBatch1OnDemand()
+
+        // Seed Batch 2 Chapters & Concepts
+        db.chapterDao().insertChapters(com.example.data.seed.PhysicsBatch2SeedData.getBatch2Chapters())
+        db.conceptDao().insertConcepts(com.example.data.seed.PhysicsBatch2SeedData.getAllConcepts())
+        com.example.data.seed.PhysicsBatch2SeedData.getAllContents().forEach {
+            db.conceptContentDao().insertContent(it)
+        }
+        com.example.data.seed.PhysicsBatch2SeedData.getAllQuestions().forEach { (q, opts) ->
+            db.questionDao().insertQuestion(q)
+            db.questionOptionDao().insertOptions(opts)
+        }
+        db.conceptDependencyDao().insertDependencies(com.example.data.seed.PhysicsBatch2SeedData.getAllDependencies())
+        db.ncertFactDao().insertFacts(com.example.data.seed.PhysicsBatch2SeedData.getAllNcertFacts())
+        val qIdsB2 = db.questionDao().getAllQuestionsSync().map { it.id }.toSet()
+        val cIdsB2 = db.conceptDao().getAllConceptsSync().map { it.id }.toSet()
+        db.pyqMappingDao().insertPyqMappings(com.example.data.seed.PhysicsBatch2SeedData.getAllPyqMappings().filter { it.questionId in qIdsB2 && it.conceptId in cIdsB2 })
+        db.assessmentDao().insertAssessments(com.example.data.seed.PhysicsBatch2SeedData.getDefaultAssessments())
+        db.revisionCardDao().insertRevisionCards(com.example.data.seed.PhysicsBatch2SeedData.getAllRevisionCards())
+        db.sourceEvidenceDao().insertEvidence(com.example.data.seed.PhysicsBatch2SeedData.getAllSourceEvidence())
+        db.contentClaimDao().insertClaims(com.example.data.seed.PhysicsBatch2SeedData.getAllContentClaims())
+    }
+
+    fun getPhysicsBatch3Chapters(): List<ChapterEntity> = com.example.data.seed.PhysicsBatch3SeedData.getBatch3Chapters()
+    fun getPhysicsBatch3Concepts(): List<ConceptEntity> = com.example.data.seed.PhysicsBatch3SeedData.getAllConcepts()
+    fun getPhysicsBatch3Questions(): List<Pair<QuestionEntity, List<QuestionOptionEntity>>> = com.example.data.seed.PhysicsBatch3SeedData.getAllQuestions()
+
+    fun getMathematicsChapters(): List<ChapterEntity> = com.example.data.seed.MathematicsCurriculumFoundation.getAllChapters()
+    fun getMathematicsConcepts(): List<ConceptEntity> = com.example.data.seed.MathematicsCurriculumFoundation.getAllConcepts()
+    fun getMathematicsQuestions(): List<Pair<QuestionEntity, List<QuestionOptionEntity>>> = com.example.data.seed.MathematicsCurriculumFoundation.getAllQuestions()
+
+    suspend fun seedMathematicsOnDemand() = withContext(Dispatchers.IO) {
+        db.courseDao().insertCourses(listOf(com.example.data.seed.MathematicsCurriculumFoundation.COURSE_JEE))
+        db.subjectDao().insertSubjects(listOf(com.example.data.seed.MathematicsCurriculumFoundation.SUBJECT_MATHEMATICS))
+        db.chapterDao().insertChapters(com.example.data.seed.MathematicsCurriculumFoundation.getAllChapters())
+        db.conceptDao().insertConcepts(com.example.data.seed.MathematicsCurriculumFoundation.getAllConcepts())
+        com.example.data.seed.MathematicsCurriculumFoundation.getAllContents().forEach {
+            db.conceptContentDao().insertContent(it)
+        }
+        com.example.data.seed.MathematicsCurriculumFoundation.getAllQuestions().forEach { (q, opts) ->
+            db.questionDao().insertQuestion(q)
+            db.questionOptionDao().insertOptions(opts)
+        }
+        db.conceptDependencyDao().insertDependencies(com.example.data.seed.MathematicsCurriculumFoundation.getAllDependencies())
+        db.ncertFactDao().insertFacts(com.example.data.seed.MathematicsCurriculumFoundation.getAllNcertFacts())
+        val qIdsMath = db.questionDao().getAllQuestionsSync().map { it.id }.toSet()
+        val cIdsMath = db.conceptDao().getAllConceptsSync().map { it.id }.toSet()
+        db.pyqMappingDao().insertPyqMappings(com.example.data.seed.MathematicsCurriculumFoundation.getAllPyqMappings().filter { it.questionId in qIdsMath && it.conceptId in cIdsMath })
+        db.revisionCardDao().insertRevisionCards(com.example.data.seed.MathematicsCurriculumFoundation.getAllRevisionCards())
+        val mathAssessments = com.example.data.seed.MathematicsCurriculumFoundation.getDefaultAssessments()
+        db.assessmentDao().insertAssessments(mathAssessments)
+        ensureAssessmentQuestionLinks(mathAssessments)
+    }
+
+    fun getJeePhysicsChapters(): List<ChapterEntity> = com.example.data.seed.JeePhysicsCurriculumFoundation.getAllChapters()
+    fun getJeePhysicsConcepts(): List<ConceptEntity> = com.example.data.seed.JeePhysicsCurriculumFoundation.getAllConcepts()
+    fun getJeePhysicsQuestions(): List<Pair<QuestionEntity, List<QuestionOptionEntity>>> = com.example.data.seed.JeePhysicsCurriculumFoundation.getAllQuestions()
+
+    suspend fun seedJeePhysicsOnDemand() = withContext(Dispatchers.IO) {
+        db.courseDao().insertCourses(listOf(com.example.data.seed.JeePhysicsCurriculumFoundation.COURSE_JEE))
+        db.subjectDao().insertSubjects(listOf(com.example.data.seed.JeePhysicsCurriculumFoundation.SUBJECT_JEE_PHYSICS))
+        db.chapterDao().insertChapters(com.example.data.seed.JeePhysicsCurriculumFoundation.getAllChapters())
+        db.conceptDao().insertConcepts(com.example.data.seed.JeePhysicsCurriculumFoundation.getAllConcepts())
+        com.example.data.seed.JeePhysicsCurriculumFoundation.getAllContents().forEach {
+            db.conceptContentDao().insertContent(it)
+        }
+        com.example.data.seed.JeePhysicsCurriculumFoundation.getAllQuestions().forEach { (q, opts) ->
+            db.questionDao().insertQuestion(q)
+            db.questionOptionDao().insertOptions(opts)
+        }
+        db.conceptDependencyDao().insertDependencies(com.example.data.seed.JeePhysicsCurriculumFoundation.getAllDependencies())
+        db.ncertFactDao().insertFacts(com.example.data.seed.JeePhysicsCurriculumFoundation.getAllNcertFacts())
+        val qIdsJp = db.questionDao().getAllQuestionsSync().map { it.id }.toSet()
+        val cIdsJp = db.conceptDao().getAllConceptsSync().map { it.id }.toSet()
+        db.pyqMappingDao().insertPyqMappings(com.example.data.seed.JeePhysicsCurriculumFoundation.getAllPyqMappings().filter { it.questionId in qIdsJp && it.conceptId in cIdsJp })
+        db.revisionCardDao().insertRevisionCards(com.example.data.seed.JeePhysicsCurriculumFoundation.getAllRevisionCards())
+        val jeePhysicsAssessments = com.example.data.seed.JeePhysicsCurriculumFoundation.getDefaultAssessments()
+        db.assessmentDao().insertAssessments(jeePhysicsAssessments)
+        ensureAssessmentQuestionLinks(jeePhysicsAssessments)
+    }
+
+    fun getJeeChemistryChapters(): List<ChapterEntity> = com.example.data.seed.JeeChemistryCurriculumFoundation.getAllChapters()
+    fun getJeeChemistryConcepts(): List<ConceptEntity> = com.example.data.seed.JeeChemistryCurriculumFoundation.getAllConcepts()
+    fun getJeeChemistryQuestions(): List<Pair<QuestionEntity, List<QuestionOptionEntity>>> = com.example.data.seed.JeeChemistryCurriculumFoundation.getAllQuestions()
+
+    suspend fun seedJeeChemistryOnDemand() = withContext(Dispatchers.IO) {
+        db.courseDao().insertCourses(listOf(com.example.data.seed.JeeChemistryCurriculumFoundation.COURSE_JEE))
+        db.subjectDao().insertSubjects(listOf(com.example.data.seed.JeeChemistryCurriculumFoundation.SUBJECT_JEE_CHEMISTRY))
+        db.chapterDao().insertChapters(com.example.data.seed.JeeChemistryCurriculumFoundation.getAllChapters())
+        db.conceptDao().insertConcepts(com.example.data.seed.JeeChemistryCurriculumFoundation.getAllConcepts())
+        com.example.data.seed.JeeChemistryCurriculumFoundation.getAllContents().forEach {
+            db.conceptContentDao().insertContent(it)
+        }
+        com.example.data.seed.JeeChemistryCurriculumFoundation.getAllQuestions().forEach { (q, opts) ->
+            db.questionDao().insertQuestion(q)
+            db.questionOptionDao().insertOptions(opts)
+        }
+        db.conceptDependencyDao().insertDependencies(com.example.data.seed.JeeChemistryCurriculumFoundation.getAllDependencies())
+        db.ncertFactDao().insertFacts(com.example.data.seed.JeeChemistryCurriculumFoundation.getAllNcertFacts())
+        val qIdsJc = db.questionDao().getAllQuestionsSync().map { it.id }.toSet()
+        val cIdsJc = db.conceptDao().getAllConceptsSync().map { it.id }.toSet()
+        db.pyqMappingDao().insertPyqMappings(com.example.data.seed.JeeChemistryCurriculumFoundation.getAllPyqMappings().filter { it.questionId in qIdsJc && it.conceptId in cIdsJc })
+        db.revisionCardDao().insertRevisionCards(com.example.data.seed.JeeChemistryCurriculumFoundation.getAllRevisionCards())
+        val jeeChemistryAssessments = com.example.data.seed.JeeChemistryCurriculumFoundation.getDefaultAssessments()
+        db.assessmentDao().insertAssessments(jeeChemistryAssessments)
+        ensureAssessmentQuestionLinks(jeeChemistryAssessments)
+    }
+
+    suspend fun seedPhysicsBatch3OnDemand() = withContext(Dispatchers.IO) {
+        // Ensure Batch 1 and Batch 2 are present
+        seedPhysicsBatch1OnDemand()
+        seedPhysicsBatch2OnDemand()
+
+        // Seed Batch 3 Chapters & Concepts
+        db.chapterDao().insertChapters(com.example.data.seed.PhysicsBatch3SeedData.getBatch3Chapters())
+        db.conceptDao().insertConcepts(com.example.data.seed.PhysicsBatch3SeedData.getAllConcepts())
+        com.example.data.seed.PhysicsBatch3SeedData.getAllContents().forEach {
+            db.conceptContentDao().insertContent(it)
+        }
+        com.example.data.seed.PhysicsBatch3SeedData.getAllQuestions().forEach { (q, opts) ->
+            db.questionDao().insertQuestion(q)
+            db.questionOptionDao().insertOptions(opts)
+        }
+        db.conceptDependencyDao().insertDependencies(com.example.data.seed.PhysicsBatch3SeedData.getAllDependencies())
+        db.ncertFactDao().insertFacts(com.example.data.seed.PhysicsBatch3SeedData.getAllNcertFacts())
+        val qIdsB3 = db.questionDao().getAllQuestionsSync().map { it.id }.toSet()
+        val cIdsB3 = db.conceptDao().getAllConceptsSync().map { it.id }.toSet()
+        db.pyqMappingDao().insertPyqMappings(com.example.data.seed.PhysicsBatch3SeedData.getAllPyqMappings().filter { it.questionId in qIdsB3 && it.conceptId in cIdsB3 })
+        db.assessmentDao().insertAssessments(com.example.data.seed.PhysicsBatch3SeedData.getDefaultAssessments())
+        db.revisionCardDao().insertRevisionCards(com.example.data.seed.PhysicsBatch3SeedData.getAllRevisionCards())
+        db.sourceEvidenceDao().insertEvidence(com.example.data.seed.PhysicsBatch3SeedData.getAllSourceEvidence())
+        db.contentClaimDao().insertClaims(com.example.data.seed.PhysicsBatch3SeedData.getAllContentClaims())
+    }
+
+    /** Repairs missing assessment-question links without replacing existing links or learner data. */
+    private suspend fun ensureAssessmentQuestionLinks(definitions: List<AssessmentDefinitionEntity>) {
+        for (definition in definitions) {
+            val existingDefinition = db.assessmentDao().getAssessmentById(definition.id)
+            if (existingDefinition == null) db.assessmentDao().insertAssessment(definition)
+
+            if (db.assessmentDao().getQuestionsForAssessment(definition.id).isNotEmpty()) continue
+
+            val selectionMode = runCatching {
+                AssessmentSelectionMode.valueOf(definition.selectionMode)
+            }.getOrElse { AssessmentSelectionMode.CURRICULUM }
+            val selected = assessmentQuestionSelectionService.selectQuestions(
+                selectionMode = selectionMode,
+                subjectId = definition.subjectId,
+                chapterId = definition.chapterId,
+                conceptId = definition.conceptId,
+                targetCount = definition.questionCount
+            )
+            if (selected.isEmpty()) continue
+
+            val links = selected.mapIndexed { index, question ->
+                AssessmentQuestionEntity(
+                    assessmentId = definition.id,
+                    questionId = question.id,
+                    orderIndex = index + 1,
+                    marks = definition.marksPerQuestion,
+                    negativeMarks = definition.negativeMarks,
+                    conceptId = question.conceptId
+                )
+            }
+            db.assessmentDao().insertAssessmentQuestions(links)
+            val count = links.size
+            db.assessmentDao().insertAssessment(
+                definition.copy(questionCount = count, maximumMarks = count * definition.marksPerQuestion)
+            )
+        }
+    }
+
+    fun getProfile(learnerId: String = "default_learner"): Flow<LearnerProfileEntity?> =
+        db.learnerProfileDao().getProfile(learnerId)
+
+    suspend fun getProfileSync(learnerId: String = "default_learner"): LearnerProfileEntity? = withContext(Dispatchers.IO) {
+        db.learnerProfileDao().getProfileSync(learnerId)
+    }
+
+    suspend fun updateProfile(targetExam: String, fullName: String, learnerId: String = "default_learner") = withContext(Dispatchers.IO) {
+        val existing = db.learnerProfileDao().getProfileSync(learnerId)
+        val updated = (existing ?: LearnerProfileEntity(id = learnerId)).copy(
+            targetExam = targetExam,
+            fullName = fullName,
+            targetSubject = when (targetExam) {
+                "NEET" -> "NEET Biology"
+                "JEE_MAIN" -> "JEE Main Mathematics"
+                "JEE_ADVANCED" -> "JEE Advanced Mathematics"
+                else -> "JEE Mathematics"
+            }
+        )
+        db.learnerProfileDao().insertOrUpdateProfile(updated)
+    }
+
+    /**
+     * UNIFIED PREPVIA INTEGRATION:
+     * Deterministic, exam-isolated queries controlling curriculum, questions, assessments,
+     * revision, and recommendations.
+     */
+    fun getSubjectsForExam(targetExam: String): List<SubjectEntity> {
+        return when (targetExam) {
+            "JEE_MAIN", "JEE_ADVANCED" -> listOf(
+                com.example.data.seed.MathematicsCurriculumFoundation.SUBJECT_MATHEMATICS,
+                com.example.data.seed.JeePhysicsCurriculumFoundation.SUBJECT_JEE_PHYSICS,
+                com.example.data.seed.JeeChemistryCurriculumFoundation.SUBJECT_JEE_CHEMISTRY
+            )
+            else -> listOf(
+                PilotData.SUBJECT_BIOLOGY,
+                com.example.data.seed.PhysicsCurriculumFoundation.SUBJECT_PHYSICS,
+                com.example.data.seed.ChemistryBatch1SeedData.SUBJECT_CHEMISTRY
+            )
+        }
+    }
+
+    suspend fun getChaptersForExam(targetExam: String): List<ChapterEntity> = withContext(Dispatchers.IO) {
+        val subjectIds = getSubjectsForExam(targetExam).map { it.id }.toSet()
+        val all = db.chapterDao().getAllChaptersSync().filter { subjectIds.contains(it.subjectId) }
+        when (targetExam) {
+            "NEET" -> all.filter { it.id != "chap_chem_states_of_matter" }
+            "JEE_MAIN" -> all.filter { it.id != "chap_chem_states_of_matter" }
+            else -> all
+        }
+    }
+
+    suspend fun getConceptsForExam(targetExam: String): List<ConceptEntity> = withContext(Dispatchers.IO) {
+        val chapters = getChaptersForExam(targetExam)
+        val chapterIds = chapters.map { it.id }.toSet()
+        db.conceptDao().getAllConceptsSync().filter { chapterIds.contains(it.chapterId) }
+    }
+
+    suspend fun getQuestionsForExam(targetExam: String): List<QuestionEntity> = withContext(Dispatchers.IO) {
+        val concepts = getConceptsForExam(targetExam)
+        val conceptIds = concepts.map { it.id }.toSet()
+        val allQuestions = db.questionDao().getAllQuestionsSync().filter { conceptIds.contains(it.conceptId) }
+        when (targetExam) {
+            "JEE_MAIN" -> {
+                allQuestions.filter { !it.id.contains("potentiometer") }
+            }
+            "NEET" -> {
+                allQuestions.filter { !it.conceptId.contains("states_of_matter") && !it.conceptId.contains("real_gases_vdw") && !it.conceptId.contains("liquid_state") }
+            }
+            else -> allQuestions
+        }
+    }
+
+    suspend fun getAssessmentsForExam(targetExam: String): List<AssessmentDefinitionEntity> = withContext(Dispatchers.IO) {
+        val all = db.assessmentDao().getAllPublishedAssessmentsSync()
+        if (targetExam == "NEET") {
+            all.filter {
+                it.examType == "NEET" ||
+                it.subjectId == "BIOLOGY" || it.subjectId == "PHYSICS" || it.subjectId == "CHEMISTRY" ||
+                it.subjectId == "subj_bio" || it.subjectId == "subj_phys" || it.subjectId == "subj_chem"
+            }
+        } else {
+            all.filter {
+                it.examType.startsWith("JEE") ||
+                it.subjectId == "MATHEMATICS" || it.subjectId == "subj_math" ||
+                it.subjectId == "subj_jee_phys" || it.subjectId == "subj_jee_chem"
+            }
+        }
+    }
+
+    suspend fun getRevisionCardsForExam(targetExam: String): List<RevisionCardEntity> = withContext(Dispatchers.IO) {
+        val concepts = getConceptsForExam(targetExam)
+        val conceptIds = concepts.map { it.id }.toSet()
+        db.revisionCardDao().getAllRevisionCardsSync().filter { conceptIds.contains(it.conceptId) }
+    }
+
+    suspend fun initializeSeedDataIfNeeded() = withContext(Dispatchers.IO) {
+        val existingConcepts = db.conceptDao().getAllConcepts().firstOrNull() ?: emptyList()
+        if (existingConcepts.isEmpty()) {
+            // Seed Profile
+            db.learnerProfileDao().insertOrUpdateProfile(
+                LearnerProfileEntity(
+                    id = "default_learner",
+                    targetExam = "NEET",
+                    fullName = "Aspirant Rahul",
+                    targetSubject = "NEET Biology"
+                )
+            )
+
+            // Seed Courses
+            db.courseDao().insertCourses(listOf(PilotData.COURSE_NEET, PilotData.COURSE_GENERAL))
+            // Seed Subjects (Biology + Chemistry + Physics)
+            db.subjectDao().insertSubjects(listOf(
+                PilotData.SUBJECT_BIOLOGY,
+                com.example.data.seed.ChemistryBatch1SeedData.SUBJECT_CHEMISTRY,
+                com.example.data.seed.PhysicsBatch1SeedData.SUBJECT_PHYSICS
+            ))
+            // Seed All Curriculum Chapters across Biology (32), Chemistry Batch 1 (5), Chemistry Batch 2 (5), and Chemistry Batch 3 (5)
+            db.chapterDao().insertChapters(
+                PilotData.getAllCurriculumChapters() +
+                com.example.data.seed.ChemistryBatch1SeedData.getBatch1Chapters() +
+                com.example.data.seed.ChemistryBatch2SeedData.getBatch2Chapters() +
+                com.example.data.seed.ChemistryBatch3SeedData.getBatch3Chapters()
+            )
+            // Seed Concepts (Biology + Chemistry Batch 1, 2 & 3)
+            db.conceptDao().insertConcepts(
+                PilotData.getPilotConcepts() +
+                com.example.data.seed.ChemistryBatch1SeedData.getAllConcepts() +
+                com.example.data.seed.ChemistryBatch2SeedData.getAllConcepts() +
+                com.example.data.seed.ChemistryBatch3SeedData.getAllConcepts()
+            )
+
+            // Seed Initial Contents
+            for (content in PilotData.getInitialContents() +
+                com.example.data.seed.ChemistryBatch1SeedData.getAllContents() +
+                com.example.data.seed.ChemistryBatch2SeedData.getAllContents() +
+                com.example.data.seed.ChemistryBatch3SeedData.getAllContents()) {
+                db.conceptContentDao().insertContent(content)
+            }
+
+            // Seed Initial Questions
+            for ((q, options) in PilotData.getInitialQuestions() +
+                com.example.data.seed.ChemistryBatch1SeedData.getAllQuestions() +
+                com.example.data.seed.ChemistryBatch2SeedData.getAllQuestions() +
+                com.example.data.seed.ChemistryBatch3SeedData.getAllQuestions()) {
+                db.questionDao().insertQuestion(q)
+                db.questionOptionDao().insertOptions(options)
+            }
+
+            // Seed Concept Graph Dependencies
+            db.conceptDependencyDao().insertDependencies(
+                PilotData.getPilotDependencies() +
+                com.example.data.seed.ChemistryBatch1SeedData.getAllDependencies() +
+                com.example.data.seed.ChemistryBatch2SeedData.getAllDependencies() +
+                com.example.data.seed.ChemistryBatch3SeedData.getAllDependencies()
+            )
+
+            // Seed NCERT Facts
+            db.ncertFactDao().insertFacts(
+                PilotData.getPilotNcertFacts() +
+                com.example.data.seed.ChemistryBatch1SeedData.getAllNcertFacts() +
+                com.example.data.seed.ChemistryBatch2SeedData.getAllNcertFacts() +
+                com.example.data.seed.ChemistryBatch3SeedData.getAllNcertFacts()
+            )
+
+            // Seed Content Generation Queue items
+            db.contentQueueDao().insertQueueItems(PilotData.getPilotQueueItems())
+
+            // Seed PYQ mappings safely with foreign key validation
+            val existingQuestionIds = db.questionDao().getAllQuestionsSync().map { it.id }.toSet()
+            val existingConceptIds = db.conceptDao().getAllConceptsSync().map { it.id }.toSet()
+            val allPyqs = (
+                PilotData.getPilotPyqMappings() +
+                com.example.data.seed.ChemistryBatch1SeedData.getAllPyqMappings() +
+                com.example.data.seed.ChemistryBatch2SeedData.getAllPyqMappings() +
+                com.example.data.seed.ChemistryBatch3SeedData.getAllPyqMappings()
+            ).filter { it.questionId in existingQuestionIds && it.conceptId in existingConceptIds }
+            db.pyqMappingDao().insertPyqMappings(allPyqs)
+
+            // Seed diagnostic on cellular respiration to give rich initial dashboard
+            db.diagnosticDao().insertDiagnostic(
+                DiagnosticEntity(
+                    learnerId = "default_learner",
+                    conceptId = "c_cellular_respiration",
+                    scorePct = 66,
+                    level = "Intermediate",
+                    flagTutorFollowUp = false,
+                    takenAt = System.currentTimeMillis() - 86400000L
+                )
+            )
+
+            // Seed Quality Intelligence Data (Source Evidence, Claims, Audits, Queue, Health, Versions, Signals)
+            db.sourceEvidenceDao().insertEvidence(
+                QualityIntelligenceSeedData.getSourceEvidence() +
+                com.example.data.seed.ChemistryBatch1SeedData.getAllSourceEvidence() +
+                com.example.data.seed.ChemistryBatch2SeedData.getAllSourceEvidence() +
+                com.example.data.seed.ChemistryBatch3SeedData.getAllSourceEvidence()
+            )
+            db.contentClaimDao().insertClaims(
+                QualityIntelligenceSeedData.getContentClaims() +
+                com.example.data.seed.ChemistryBatch1SeedData.getAllContentClaims() +
+                com.example.data.seed.ChemistryBatch2SeedData.getAllContentClaims() +
+                com.example.data.seed.ChemistryBatch3SeedData.getAllContentClaims()
+            )
+            db.humanAuditDao().insertAudits(QualityIntelligenceSeedData.getHumanAudits())
+            db.qualityAuditQueueDao().insertQueueItems(QualityIntelligenceSeedData.getQualityAuditQueue())
+            db.contentHealthDao().insertAllHealth(QualityIntelligenceSeedData.getContentHealthList())
+            db.contentVersionDao().insertVersions(QualityIntelligenceSeedData.getContentVersions())
+            db.qualitySignalDao().insertSignals(QualityIntelligenceSeedData.getQualitySignals())
+
+            // Seed Phase 3A, 3B, 3C and 3F Revision Cards + Chemistry Batch 1, 2 & 3 Revision Cards
+            db.revisionCardDao().insertRevisionCards(
+                com.example.data.seed.BenchmarkChapterData.getBenchmarkRevisionCards() +
+                com.example.data.seed.HumanHealthChapterData.getHumanHealthRevisionCards() +
+                com.example.data.seed.ExcretionChapterData.getExcretionRevisionCards() +
+                com.example.data.seed.MicrobesChapterData.getMicrobesRevisionCards() +
+                com.example.data.seed.AnatomyChapterData.getAnatomyRevisionCards() +
+                com.example.data.seed.BiomoleculesChapterData.getBiomoleculesRevisionCards() +
+                com.example.data.seed.BreathingChapterData.getBreathingRevisionCards() +
+                com.example.data.seed.PlantKingdomChapterData.getPlantKingdomRevisionCards() +
+                com.example.data.seed.ReproductiveHealthChapterData.getReproductiveHealthRevisionCards() +
+                com.example.data.seed.CellCycleChapterData.getCellCycleRevisionCards() +
+                com.example.data.seed.AnimalKingdomChapterData.getAnimalKingdomRevisionCards() +
+                com.example.data.seed.MorphologyChapterData.getMorphologyRevisionCards() +
+                com.example.data.seed.LocomotionChapterData.getLocomotionRevisionCards() +
+                com.example.data.seed.ChemicalCoordinationChapterData.getChemicalCoordinationRevisionCards() +
+                com.example.data.seed.LivingWorldChapterData.getLivingWorldRevisionCards() +
+                com.example.data.seed.BiologicalClassificationChapterData.getBiologicalClassificationRevisionCards() +
+                com.example.data.seed.StructuralOrganisationChapterData.getStructuralOrganisationRevisionCards() +
+                com.example.data.seed.PlantGrowthChapterData.getPlantGrowthRevisionCards() +
+                com.example.data.seed.ChemistryBatch1SeedData.getAllRevisionCards() +
+                com.example.data.seed.ChemistryBatch2SeedData.getAllRevisionCards() +
+                com.example.data.seed.ChemistryBatch3SeedData.getAllRevisionCards()
+            )
+
+            // Initial AI Requests seed
+            db.aiRequestDao().insertRequest(
+                AiRequestEntity(
+                    taskType = "concept_generation",
+                    model = "gemini-3.1-pro-preview",
+                    tokensIn = 1420,
+                    tokensOut = 2100,
+                    costUsd = 0.012,
+                    conceptId = "c_photosynthesis_light",
+                    promptSnippet = "Structured Learning Package for Light Reactions"
+                )
+            )
+
+            // Activate NEET Physics Foundation (Batches 1, 2 and 3)
+            seedPhysicsBatch3OnDemand()
+        }
+
+        // Idempotency & existing DB migration check: Ensure NEET Physics is seeded even if DB already existed
+        val existingPhys = db.chapterDao().getAllChaptersSync().any { it.subjectId == "subj_phys" }
+        if (!existingPhys) {
+            seedPhysicsBatch3OnDemand()
+        }
+
+        // Seed Assessments if not present
+        val existingAssessments = db.assessmentDao().getAllPublishedAssessmentsSync()
+        if (existingAssessments.isEmpty()) {
+            for (def in AssessmentSeedData.getDefaultAssessments() +
+                com.example.data.seed.ChemistryBatch1SeedData.getDefaultAssessments() +
+                com.example.data.seed.ChemistryBatch2SeedData.getDefaultAssessments() +
+                com.example.data.seed.ChemistryBatch3SeedData.getDefaultAssessments()) {
+                val questions = assessmentQuestionSelectionService.selectQuestions(
+                    selectionMode = AssessmentSelectionMode.valueOf(def.selectionMode),
+                    subjectId = def.subjectId,
+                    chapterId = def.chapterId,
+                    conceptId = def.conceptId,
+                    targetCount = def.questionCount
+                )
+                val count = questions.size
+                val updatedDef = def.copy(
+                    questionCount = count,
+                    maximumMarks = count * def.marksPerQuestion
+                )
+                db.assessmentDao().insertAssessment(updatedDef)
+                val qEntities = questions.mapIndexed { idx, q ->
+                    AssessmentQuestionEntity(
+                        assessmentId = def.id,
+                        questionId = q.id,
+                        orderIndex = idx + 1,
+                        marks = def.marksPerQuestion,
+                        negativeMarks = def.negativeMarks,
+                        conceptId = q.conceptId
+                    )
+                }
+                db.assessmentDao().insertAssessmentQuestions(qEntities)
+            }
+        }
+
+        // Seed Sunday Common NEET Biology Exam if not present
+        val existingSundayExams = db.sundayExamDao().getAllExamsSync()
+        if (existingSundayExams.isEmpty()) {
+            sundayExamService.createSundayExam(
+                title = "SUNDAY COMMON NEET BIOLOGY TEST",
+                description = "Official weekly recurring competitive mock examination for NEET Biology aspirants.",
+                durationSeconds = SundayExamService.DEFAULT_DURATION_SECONDS,
+                questionCount = 50,
+                questionStrategy = "MIXED"
+            )
+        }
+
+        // Always ensure JEE Mathematics is seeded
+        val existingMath = db.conceptDao().getConceptById("c_math_sets_relations")
+        if (existingMath == null) {
+            seedMathematicsOnDemand()
+        }
+
+        // Always ensure JEE Physics is seeded
+        val existingJeePhys = db.conceptDao().getConceptById("c_jee_phys_projectile_motion")
+        if (existingJeePhys == null) {
+            seedJeePhysicsOnDemand()
+        }
+
+        // Always ensure JEE Chemistry is seeded
+        val existingJeeChem = db.conceptDao().getConceptById("c_jee_chem_mole_real_gases")
+        if (existingJeeChem == null) {
+            seedJeeChemistryOnDemand()
+        }
+
+        // Repair assessments left behind by earlier builds where definitions existed but links were absent.
+        ensureAssessmentQuestionLinks(com.example.data.seed.MathematicsCurriculumFoundation.getDefaultAssessments())
+        ensureAssessmentQuestionLinks(com.example.data.seed.JeePhysicsCurriculumFoundation.getDefaultAssessments())
+        ensureAssessmentQuestionLinks(com.example.data.seed.JeeChemistryCurriculumFoundation.getDefaultAssessments())
+    }
+
+    val allEvidence: Flow<List<SourceEvidenceEntity>> = db.sourceEvidenceDao().getAllEvidence()
+    val allClaims: Flow<List<ContentClaimEntity>> = db.contentClaimDao().getAllClaims()
+    val allHumanAudits: Flow<List<HumanAuditEntity>> = db.humanAuditDao().getAllAudits()
+    val qualityAuditQueue: Flow<List<QualityAuditQueueItemEntity>> = db.qualityAuditQueueDao().getAllQueueItems()
+    val allQualitySignals: Flow<List<QualitySignalEntity>> = db.qualitySignalDao().getAllSignals()
+    val allContentHealth: Flow<List<ContentHealthEntity>> = db.contentHealthDao().getAllHealth()
+    val allContentVersions: Flow<List<ContentVersionEntity>> = db.contentVersionDao().getAllVersions()
+    val allStudentFeedback: Flow<List<StudentFeedbackEntity>> = db.studentFeedbackDao().getAllFeedback()
+    val allQuestionFeedback: Flow<List<QuestionFeedbackEntity>> = db.questionFeedbackDao().getAllQuestionFeedback()
+
+    fun observeConceptDetails(conceptId: String, studentId: String = "default_learner"): Flow<ConceptWithFullDetails?> {
+        return combine(
+            db.conceptDao().getAllConcepts(),
+            db.chapterDao().getAllChapters(),
+            db.conceptContentDao().getLatestContentForConcept(conceptId),
+            db.questionDao().getQuestionsForConcept(conceptId),
+            db.questionOptionDao().getAllOptions(),
+            db.learnerDao().observeMasteryForConcept(conceptId, studentId),
+            db.conceptDependencyDao().getAllDependencies(),
+            db.ncertFactDao().getFactsForConcept(conceptId),
+            db.sourceEvidenceDao().getEvidenceForConcept(conceptId),
+            db.contentClaimDao().getClaimsForConcept(conceptId),
+            db.contentHealthDao().getHealthForConcept(conceptId),
+            db.humanAuditDao().getLatestAuditForConcept(conceptId)
+        ) { args ->
+            val concepts = args[0] as List<ConceptEntity>
+            val chapters = args[1] as List<ChapterEntity>
+            val content = args[2] as? ConceptContentEntity
+            val questions = args[3] as List<QuestionEntity>
+            val allOptions = args[4] as List<QuestionOptionEntity>
+            val mastery = args[5] as? LearnerMasteryEntity
+            val allDeps = args[6] as List<com.example.data.model.ConceptDependencyEntity>
+            val ncertFacts = args[7] as List<com.example.data.model.NcertFactEntity>
+            val evidenceList = args[8] as List<SourceEvidenceEntity>
+            val claimsList = args[9] as List<ContentClaimEntity>
+            val health = args[10] as? ContentHealthEntity
+            val audit = args[11] as? HumanAuditEntity
+
+            val concept = concepts.find { it.id == conceptId } ?: return@combine null
+            val chapter = chapters.find { it.id == concept.chapterId }
+
+            val questionWithOptions = questions.map { q ->
+                QuestionWithOptions(
+                    question = q,
+                    options = allOptions.filter { it.questionId == q.id }
+                )
+            }
+
+            val prereqIds = allDeps.filter { it.toConceptId == conceptId && it.relationType == "PREREQUISITE" }.map { it.fromConceptId }
+            val dependentIds = allDeps.filter { it.fromConceptId == conceptId && it.relationType == "PREREQUISITE" }.map { it.toConceptId }
+
+            val prereqConcepts = concepts.filter { it.id in prereqIds }
+            val dependentConcepts = concepts.filter { it.id in dependentIds }
+
+            ConceptWithFullDetails(
+                concept = concept,
+                chapterName = chapter?.name ?: "NEET Biology Chapter",
+                subjectName = "Biology",
+                courseName = "Medical Entrance (NEET Prep)",
+                content = content,
+                questions = questionWithOptions,
+                mastery = mastery,
+                prerequisites = prereqConcepts,
+                dependentConcepts = dependentConcepts,
+                ncertFacts = ncertFacts,
+                evidenceList = evidenceList,
+                claimsList = claimsList,
+                health = health,
+                audit = audit
+            )
+        }
+    }
+
+
+    suspend fun generateConceptPackage(
+        conceptId: String,
+        useHighThinking: Boolean = true,
+        sourceNotes: String = ""
+    ): Result<ConceptContentEntity> = withContext(Dispatchers.IO) {
+        val concept = db.conceptDao().getConceptById(conceptId)
+            ?: return@withContext Result.failure(Exception("Concept not found"))
+
+        val chapters = db.chapterDao().getAllChapters().firstOrNull() ?: emptyList()
+        val subjects = db.subjectDao().getAllSubjects().firstOrNull() ?: emptyList()
+
+        val chapter = chapters.find { it.id == concept.chapterId }
+        val subject = subjects.find { it.id == chapter?.subjectId }
+
+        val existingContent = db.conceptContentDao().getLatestContentForConceptSync(conceptId)
+        val effectiveSourceNotes = sourceNotes.ifBlank { existingContent?.sourceNotes ?: "" }
+
+        val gen = geminiClient.generateConceptPackage(
+            conceptName = concept.name,
+            chapterName = chapter?.name ?: "Curriculum Chapter",
+            subjectName = subject?.name ?: "Curriculum",
+            sourceNotes = effectiveSourceNotes,
+            useHighThinking = useHighThinking
+        )
+
+        if (gen.isOfflineRefusal && existingContent != null && existingContent.explanationStandard.isNotBlank()) {
+            return@withContext Result.success(existingContent)
+        }
+
+        val newVersion = (existingContent?.version ?: 0) + 1
+
+        val newContent = ConceptContentEntity(
+            id = UUID.randomUUID().toString(),
+            conceptId = conceptId,
+            version = newVersion,
+            explanationSimple = gen.explanationSimple,
+            explanationStandard = gen.explanationStandard,
+            explanationAdvanced = gen.explanationAdvanced,
+            analogy = gen.analogy,
+            examples = gen.examples,
+            keyPoints = gen.keyPoints,
+            commonMistakes = gen.commonMistakes,
+            misconceptions = gen.misconceptions,
+            visualSpec = gen.visualSpecJson,
+            sourceNotes = effectiveSourceNotes,
+            sourceTier = if (gen.isOfflineRefusal) 0 else 3, // AI-pending or offline refusal
+            status = if (gen.isOfflineRefusal) "offline_refusal" else "ai_reviewed",
+            aiProvider = gen.modelUsed,
+            generatedAt = System.currentTimeMillis()
+        )
+
+        db.conceptContentDao().insertContent(newContent)
+
+        // Save generated questions
+        for (qItem in gen.questions) {
+            val qEntity = QuestionEntity(
+                id = UUID.randomUUID().toString(),
+                conceptId = conceptId,
+                difficulty = qItem.difficulty,
+                prompt = qItem.prompt,
+                explanation = qItem.explanation,
+                status = "draft",
+                aiProvider = gen.modelUsed,
+                generatedAt = System.currentTimeMillis()
+            )
+            db.questionDao().insertQuestion(qEntity)
+
+            val optEntities = qItem.options.map { opt ->
+                QuestionOptionEntity(
+                    id = UUID.randomUUID().toString(),
+                    questionId = qEntity.id,
+                    label = opt.label,
+                    text = opt.text,
+                    isCorrect = opt.isCorrect
+                )
+            }
+            db.questionOptionDao().insertOptions(optEntities)
+        }
+
+        // Log AI Request
+        db.aiRequestDao().insertRequest(
+            AiRequestEntity(
+                taskType = "concept_generation",
+                model = gen.modelUsed,
+                tokensIn = gen.tokensIn,
+                tokensOut = gen.tokensOut,
+                costUsd = gen.costUsd,
+                conceptId = conceptId,
+                promptSnippet = "Package Generation for ${concept.name}"
+            )
+        )
+
+        Result.success(newContent)
+    }
+
+    suspend fun searchGroundingNotes(conceptId: String): Result<String> = withContext(Dispatchers.IO) {
+        val concept = db.conceptDao().getConceptById(conceptId)
+            ?: return@withContext Result.failure(Exception("Concept not found"))
+
+        val chapters = db.chapterDao().getAllChapters().firstOrNull() ?: emptyList()
+        val subjects = db.subjectDao().getAllSubjects().firstOrNull() ?: emptyList()
+
+        val chapter = chapters.find { it.id == concept.chapterId }
+        val subject = subjects.find { it.id == chapter?.subjectId }
+
+        val searchResult = geminiClient.searchGroundingNotes(
+            conceptName = concept.name,
+            subjectName = subject?.name ?: "Biology"
+        )
+
+        db.aiRequestDao().insertRequest(
+            AiRequestEntity(
+                taskType = "search_grounding",
+                model = "gemini-3.5-flash (Google Search)",
+                tokensIn = 150,
+                tokensOut = searchResult.tokensUsed,
+                costUsd = searchResult.costUsd,
+                conceptId = conceptId,
+                promptSnippet = "Search Grounding for ${concept.name}"
+            )
+        )
+
+        Result.success(searchResult.enrichedNotes)
+    }
+
+    suspend fun saveContentEdits(content: ConceptContentEntity) = withContext(Dispatchers.IO) {
+        db.conceptContentDao().insertContent(content)
+    }
+
+    suspend fun approveContent(contentId: String, approverName: String) = withContext(Dispatchers.IO) {
+        db.conceptContentDao().approveContent(contentId, approverName, System.currentTimeMillis())
+    }
+
+    suspend fun publishContent(contentId: String) = withContext(Dispatchers.IO) {
+        db.conceptContentDao().publishContent(contentId)
+    }
+
+    suspend fun updateQuestionStatus(questionId: String, status: String) = withContext(Dispatchers.IO) {
+        db.questionDao().updateQuestionStatus(questionId, status)
+    }
+
+    suspend fun addCustomQuestion(
+        conceptId: String,
+        prompt: String,
+        difficulty: String,
+        explanation: String,
+        options: List<Pair<String, Boolean>>
+    ) = withContext(Dispatchers.IO) {
+        val qId = UUID.randomUUID().toString()
+        val question = QuestionEntity(
+            id = qId,
+            conceptId = conceptId,
+            difficulty = difficulty,
+            prompt = prompt,
+            explanation = explanation,
+            status = "published",
+            aiProvider = "Human Expert"
+        )
+        db.questionDao().insertQuestion(question)
+
+        val labels = listOf("A", "B", "C", "D")
+        val optionEntities = options.mapIndexed { idx, pair ->
+            QuestionOptionEntity(
+                id = UUID.randomUUID().toString(),
+                questionId = qId,
+                label = labels.getOrElse(idx) { ('A' + idx).toString() },
+                text = pair.first,
+                isCorrect = pair.second
+            )
+        }
+        db.questionOptionDao().insertOptions(optionEntities)
+    }
+
+    suspend fun createNewConcept(
+        chapterId: String,
+        name: String,
+        difficulty: String = "Medium"
+    ): String = withContext(Dispatchers.IO) {
+        val slug = name.lowercase().replace("\\s+".toRegex(), "-").replace("[^a-z0-9-]".toRegex(), "")
+        val id = "c_" + UUID.randomUUID().toString().take(8)
+        val concept = ConceptEntity(
+            id = id,
+            chapterId = chapterId,
+            name = name,
+            slug = slug,
+            difficulty = difficulty,
+            orderIndex = 99
+        )
+        db.conceptDao().insertConcept(concept)
+        id
+    }
+
+    // Learner & Spaced Mastery Engine
+    suspend fun recordQuestionAttempt(
+        studentId: String,
+        questionId: String,
+        conceptId: String,
+        selectedOptionId: String,
+        isCorrect: Boolean
+    ): LearnerMasteryEntity = withContext(Dispatchers.IO) {
+        val attempt = LearnerAttemptEntity(
+            studentId = studentId,
+            questionId = questionId,
+            conceptId = conceptId,
+            selectedOptionId = selectedOptionId,
+            isCorrect = isCorrect
+        )
+        db.learnerDao().insertAttempt(attempt)
+
+        // Stage 2 Auto-log to Mistake Book if incorrect
+        if (!isCorrect) {
+            val existingMistake = db.mistakeBookDao().getMistakeForQuestion(questionId, studentId)
+            if (existingMistake == null) {
+                db.mistakeBookDao().insertMistake(
+                    MistakeBookEntity(
+                        learnerId = studentId,
+                        questionId = questionId,
+                        conceptId = conceptId,
+                        selectedOptionId = selectedOptionId,
+                        attemptedAt = System.currentTimeMillis(),
+                        isResolved = false
+                    )
+                )
+            } else if (existingMistake.isResolved) {
+                // Re-open if resolved previously but answered incorrectly again
+                db.mistakeBookDao().unresolveMistake(existingMistake.id)
+            }
+        }
+
+        // Calculate mastery from last 10 attempts
+        val recentAttempts = db.learnerDao().getLast10AttemptsForConcept(conceptId, studentId)
+        val correctCount = recentAttempts.count { it.isCorrect }
+        
+        // PRD Formula: mastery_score = (correct_attempts_last_10 / 10) * 100
+        val masteryScore = ((correctCount.toDouble() / 10.0) * 100.0).toInt().coerceIn(0, 100)
+
+        // Revision due calculation from PRD §7:
+        // mastery_score >= 80 -> +7 days
+        // 50 <= mastery_score < 80 -> +3 days
+        // mastery_score < 50 -> +1 day
+        val now = System.currentTimeMillis()
+        val oneDayMillis = 86400000L
+        val revisionDays = when {
+            masteryScore >= 80 -> 7
+            masteryScore >= 50 -> 3
+            else -> 1
+        }
+        val revisionDueAt = now + (revisionDays * oneDayMillis)
+
+        val masteryEntity = LearnerMasteryEntity(
+            conceptId = conceptId,
+            studentId = studentId,
+            masteryScore = masteryScore,
+            totalAttempts = recentAttempts.size,
+            correctAttempts = correctCount,
+            lastAttemptAt = now,
+            revisionDueAt = revisionDueAt
+        )
+        db.learnerDao().insertOrUpdateMastery(masteryEntity)
+        masteryEntity
+    }
+
+    // Stage 2 Diagnostic Evaluation (PRD §4.3)
+    suspend fun evaluateAndSaveDiagnostic(
+        conceptId: String,
+        answers: Map<String, String>, // questionId -> selectedOptionId
+        learnerId: String = "default_learner"
+    ): DiagnosticEntity = withContext(Dispatchers.IO) {
+        val questions = db.questionDao().getQuestionsForConceptSync(conceptId)
+        val allOptions = db.questionOptionDao().getAllOptionsSync()
+
+        var correctCount = 0
+        val totalQuestions = questions.take(3).size.coerceAtLeast(1)
+
+        for (q in questions.take(3)) {
+            val selectedOptId = answers[q.id] ?: ""
+            val options = allOptions.filter { it.questionId == q.id }
+            val correctOpt = options.find { it.isCorrect }
+            val isCorrect = selectedOptId.isNotBlank() && selectedOptId == correctOpt?.id
+
+            if (isCorrect) {
+                correctCount++
+            }
+
+            if (selectedOptId.isNotBlank()) {
+                recordQuestionAttempt(
+                    studentId = learnerId,
+                    questionId = q.id,
+                    conceptId = conceptId,
+                    selectedOptionId = selectedOptId,
+                    isCorrect = isCorrect
+                )
+            }
+        }
+
+        val scorePct = ((correctCount.toDouble() / totalQuestions.toDouble()) * 100.0).toInt().coerceIn(0, 100)
+        val level = when {
+            scorePct >= 66 -> "Intermediate"
+            else -> "Beginner"
+        }
+        val flagTutorFollowUp = scorePct < 33
+
+        val diagnostic = DiagnosticEntity(
+            id = UUID.randomUUID().toString(),
+            learnerId = learnerId,
+            conceptId = conceptId,
+            scorePct = scorePct,
+            level = level,
+            flagTutorFollowUp = flagTutorFollowUp,
+            takenAt = System.currentTimeMillis()
+        )
+        db.diagnosticDao().insertDiagnostic(diagnostic)
+        diagnostic
+    }
+
+    fun observeDiagnosticForConcept(conceptId: String, learnerId: String = "default_learner"): Flow<DiagnosticEntity?> =
+        db.diagnosticDao().getDiagnosticForConcept(conceptId, learnerId)
+
+    fun observeDiagnosticsForLearner(learnerId: String = "default_learner"): Flow<List<DiagnosticEntity>> =
+        db.diagnosticDao().getDiagnosticsForLearner(learnerId)
+
+    // Stage 2 Mistake Book Operations (PRD §5)
+    fun observeMistakesWithDetails(learnerId: String = "default_learner"): Flow<List<MistakeWithDetails>> {
+        return combine(
+            db.mistakeBookDao().getAllMistakes(learnerId),
+            db.questionDao().getAllQuestions(),
+            db.questionOptionDao().getAllOptions(),
+            db.conceptDao().getAllConcepts()
+        ) { mistakes, questions, options, concepts ->
+            mistakes.mapNotNull { mistake ->
+                val question = questions.find { it.id == mistake.questionId } ?: return@mapNotNull null
+                val qOptions = options.filter { it.questionId == question.id }
+                val concept = concepts.find { it.id == mistake.conceptId }
+                val selectedOpt = qOptions.find { it.id == mistake.selectedOptionId }
+                val correctOpt = qOptions.find { it.isCorrect }
+
+                MistakeWithDetails(
+                    mistake = mistake,
+                    question = question,
+                    options = qOptions,
+                    conceptName = concept?.name ?: "NEET Biology Concept",
+                    selectedOptionText = selectedOpt?.let { "${it.label}. ${it.text}" } ?: "Unanswered",
+                    correctOptionText = correctOpt?.let { "${it.label}. ${it.text}" } ?: "Correct Option",
+                    explanation = question.explanation
+                )
+            }
+        }
+    }
+
+    suspend fun resolveMistake(mistakeId: String) = withContext(Dispatchers.IO) {
+        db.mistakeBookDao().resolveMistake(mistakeId, System.currentTimeMillis())
+    }
+
+    suspend fun unresolveMistake(mistakeId: String) = withContext(Dispatchers.IO) {
+        db.mistakeBookDao().unresolveMistake(mistakeId)
+    }
+
+    suspend fun deleteMistake(mistakeId: String) = withContext(Dispatchers.IO) {
+        db.mistakeBookDao().deleteMistake(mistakeId)
+    }
+
+    // Stage 2 Student Dashboard Metrics Aggregator (PRD §3)
+    fun observeStudentDashboardMetrics(learnerId: String = "default_learner"): Flow<StudentDashboardMetrics> {
+        return combine(
+            db.conceptDao().getAllConcepts(),
+            db.chapterDao().getAllChapters(),
+            db.conceptContentDao().getAllPublishedContents(),
+            db.learnerDao().getAllMastery(learnerId),
+            db.learnerDao().getAllAttempts(learnerId),
+            db.diagnosticDao().getDiagnosticsForLearner(learnerId),
+            db.mistakeBookDao().getAllMistakes(learnerId),
+            db.questionDao().getAllQuestions()
+        ) { args: Array<Any> ->
+            val concepts = args[0] as List<ConceptEntity>
+            val chapters = args[1] as List<ChapterEntity>
+            val contents = args[2] as List<ConceptContentEntity>
+            val masteryList = args[3] as List<LearnerMasteryEntity>
+            val attemptsList = args[4] as List<LearnerAttemptEntity>
+            val diagnostics = args[5] as List<DiagnosticEntity>
+            val mistakes = args[6] as List<MistakeBookEntity>
+            val allQuestionsList = args[7] as List<QuestionEntity>
+
+            val totalAttempts = attemptsList.size
+            val correctAttempts = attemptsList.count { it.isCorrect }
+            val overallAccuracyPct = if (totalAttempts > 0) {
+                ((correctAttempts.toDouble() / totalAttempts.toDouble()) * 100.0).toInt()
+            } else 0
+
+            val conceptsMasteredCount = masteryList.count { it.masteryScore >= 80 }
+            val unresolvedMistakesTotal = mistakes.count { !it.isResolved }
+
+            val now = System.currentTimeMillis()
+
+            val conceptMetricsList = concepts.map { c ->
+                val ch = chapters.find { it.id == c.chapterId }
+                val content = contents.find { it.conceptId == c.id }
+                val mastery = masteryList.find { it.conceptId == c.id }
+                val diagnostic = diagnostics.find { it.conceptId == c.id }
+                val conceptMistakesCount = mistakes.count { it.conceptId == c.id && !it.isResolved }
+                val qCount = allQuestionsList.count { it.conceptId == c.id }
+
+                ConceptWithStage2Metrics(
+                    concept = c,
+                    chapterName = ch?.name ?: "Biology Chapter",
+                    content = content,
+                    mastery = mastery,
+                    diagnostic = diagnostic,
+                    unresolvedMistakesCount = conceptMistakesCount,
+                    questionsCount = qCount
+                )
+            }
+
+            val revisionsDue = conceptMetricsList.filter {
+                val mastery = it.mastery
+                mastery != null && mastery.revisionDueAt > 0 && mastery.revisionDueAt <= now
+            }
+
+            // Find weakest concept: lowest mastery score, or lowest diagnostic score, or highest mistakes
+            val weakest = conceptMetricsList
+                .filter { it.mastery != null || it.diagnostic != null || it.unresolvedMistakesCount > 0 }
+                .minByOrNull { 
+                    val mScore = it.mastery?.masteryScore ?: 50
+                    val dScore = it.diagnostic?.scorePct ?: 50
+                    (mScore * 2) + dScore - (it.unresolvedMistakesCount * 10)
+                } ?: conceptMetricsList.firstOrNull()
+
+            StudentDashboardMetrics(
+                overallAccuracyPct = overallAccuracyPct,
+                totalAttempts = totalAttempts,
+                conceptsMasteredCount = conceptsMasteredCount,
+                weakestConcept = weakest,
+                revisionsDueList = revisionsDue,
+                allConceptsRanked = conceptMetricsList,
+                unresolvedMistakesTotal = unresolvedMistakesTotal
+            )
+        }
+    }
+
+    // Grounded AI Tutor
+    suspend fun getTutorMessages(sessionId: String): Flow<List<TutorMessageEntity>> {
+        return db.tutorDao().getMessagesForSession(sessionId)
+    }
+
+    suspend fun getOrCreateTutorSession(conceptId: String, studentId: String = "default_learner"): String = withContext(Dispatchers.IO) {
+        val existing = db.tutorDao().getActiveSession(conceptId, studentId)
+        if (existing != null) return@withContext existing.id
+
+        val newSessionId = UUID.randomUUID().toString()
+        db.tutorDao().insertSession(
+            TutorSessionEntity(
+                id = newSessionId,
+                studentId = studentId,
+                conceptId = conceptId
+            )
+        )
+        newSessionId
+    }
+
+    suspend fun askTutor(
+        sessionId: String,
+        conceptId: String,
+        userQuery: String
+    ): String = withContext(Dispatchers.IO) {
+        val concept = db.conceptDao().getConceptById(conceptId)
+        val content = db.conceptContentDao().getLatestContentForConceptSync(conceptId)
+
+        val approvedText = if (content != null) {
+            """
+                Standard Explanation: ${content.explanationStandard}
+                Simple Explanation: ${content.explanationSimple}
+                Analogy: ${content.analogy}
+                Key Points: ${content.keyPoints.joinToString("; ")}
+                Misconceptions to dispel: ${content.misconceptions.joinToString("; ")}
+            """.trimIndent()
+        } else {
+            "Concept: ${concept?.name ?: "Biological Science"}"
+        }
+
+        // Save user message
+        db.tutorDao().insertMessage(
+            TutorMessageEntity(
+                sessionId = sessionId,
+                role = "user",
+                content = userQuery
+            )
+        )
+
+        // Query AI Tutor
+        val response = geminiClient.tutorChat(
+            conceptName = concept?.name ?: "Science Concept",
+            approvedContent = approvedText,
+            userQuery = userQuery
+        )
+
+        // Save assistant message
+        db.tutorDao().insertMessage(
+            TutorMessageEntity(
+                sessionId = sessionId,
+                role = "assistant",
+                content = response.replyText,
+                tokensUsed = response.tokensUsed
+            )
+        )
+
+        // Log AI request
+        db.aiRequestDao().insertRequest(
+            AiRequestEntity(
+                taskType = "tutor_chat",
+                model = response.modelUsed,
+                tokensIn = 250,
+                tokensOut = response.tokensUsed,
+                costUsd = response.costUsd,
+                conceptId = conceptId,
+                promptSnippet = "Grounded Tutor Q: $userQuery"
+            )
+        )
+
+        response.replyText
+    }
+
+    suspend fun updateQueueItemStatus(id: String, status: String) = withContext(Dispatchers.IO) {
+        db.contentQueueDao().updateStatus(id, status)
+    }
+
+    suspend fun enqueueConceptForGeneration(conceptId: String) = withContext(Dispatchers.IO) {
+        val concept = db.conceptDao().getConceptById(conceptId) ?: return@withContext
+        val chapters = db.chapterDao().getAllChapters().firstOrNull() ?: emptyList()
+        val chapter = chapters.find { it.id == concept.chapterId }
+        val item = com.example.data.model.ContentQueueItemEntity(
+            id = UUID.randomUUID().toString(),
+            conceptId = concept.id,
+            conceptName = concept.name,
+            chapterName = chapter?.name ?: "NEET Biology",
+            unitName = chapter?.levelLabel ?: "Class XI/XII",
+            status = "QUEUED",
+            qualityScore = 95.0,
+            tokensUsed = 0,
+            costUsd = 0.0
+        )
+        db.contentQueueDao().insertQueueItem(item)
+    }
+
+    suspend fun deleteQueueItem(id: String) = withContext(Dispatchers.IO) {
+        db.contentQueueDao().deleteQueueItem(id)
+    }
+
+    suspend fun addConceptDependency(dep: com.example.data.model.ConceptDependencyEntity) = withContext(Dispatchers.IO) {
+        db.conceptDependencyDao().insertDependencies(listOf(dep))
+    }
+
+    suspend fun addNcertFact(fact: com.example.data.model.NcertFactEntity) = withContext(Dispatchers.IO) {
+        db.ncertFactDao().insertFacts(listOf(fact))
+    }
+
+    suspend fun submitHumanAudit(audit: HumanAuditEntity) = withContext(Dispatchers.IO) {
+        db.humanAuditDao().insertAudit(audit)
+        val health = db.contentHealthDao().getHealthForConceptSync(audit.conceptId) ?: ContentHealthEntity(conceptId = audit.conceptId)
+        val updatedTrust = QualityIntelligenceService.calculateContentTrustScore(
+            hasSourceEvidence = true,
+            hasHumanAudit = true,
+            aiScore = 96.0,
+            confusionIndex = health.confusionIndex,
+            unsupportedClaimsCount = 0
+        )
+        val updatedHealth = health.copy(
+            scienceScore = audit.scientificCorrectnessScore * 4.0,
+            sourceScore = audit.sourceAccuracyScore * 5.0,
+            trustScore = updatedTrust,
+            healthStatus = if (audit.decision == "APPROVE") "HEALTHY" else "REVIEW"
+        )
+        db.contentHealthDao().insertHealth(updatedHealth)
+    }
+
+    suspend fun submitStudentFeedback(feedback: StudentFeedbackEntity) = withContext(Dispatchers.IO) {
+        db.studentFeedbackDao().insertFeedback(feedback)
+    }
+
+    suspend fun submitQuestionFeedback(feedback: QuestionFeedbackEntity) = withContext(Dispatchers.IO) {
+        db.questionFeedbackDao().insertQuestionFeedback(feedback)
+    }
+
+    suspend fun addSourceEvidence(evidence: SourceEvidenceEntity) = withContext(Dispatchers.IO) {
+        db.sourceEvidenceDao().insertSingleEvidence(evidence)
+    }
+
+    suspend fun addContentClaim(claim: ContentClaimEntity) = withContext(Dispatchers.IO) {
+        db.contentClaimDao().insertClaim(claim)
+    }
+
+    suspend fun updateAuditQueueItemStatus(id: String, status: String) = withContext(Dispatchers.IO) {
+        db.qualityAuditQueueDao().updateStatus(id, status)
+    }
+
+    suspend fun resolveQualitySignal(id: String) = withContext(Dispatchers.IO) {
+        db.qualitySignalDao().resolveSignal(id)
+    }
+
+    suspend fun createContentVersion(version: ContentVersionEntity) = withContext(Dispatchers.IO) {
+        db.contentVersionDao().insertVersion(version)
+    }
+
+    // ============================================================
+    // Phase 2B Adaptive AI Teaching & Personalized Learning Engine
+    // ============================================================
+    val adaptivePrerequisiteService = AdaptivePrerequisiteService(db)
+    val adaptiveSpacedRepetitionService = AdaptiveSpacedRepetitionService(db)
+    val adaptiveMasteryService = AdaptiveMasteryService(db)
+    val adaptiveMistakeDiagnosisService = AdaptiveMistakeDiagnosisService(db, adaptivePrerequisiteService)
+    val adaptiveQuestionSelectionService = AdaptiveQuestionSelectionService(db, adaptiveSpacedRepetitionService)
+    val adaptiveReadinessService = AdaptiveReadinessService(db, adaptiveSpacedRepetitionService, adaptivePrerequisiteService)
+    val adaptiveLearningSessionService = AdaptiveLearningSessionService(db, adaptiveQuestionSelectionService, adaptivePrerequisiteService, adaptiveSpacedRepetitionService)
+
+    // Flow Observers for Phase 2B
+    val allConceptStates: Flow<List<com.example.data.model.LearnerConceptStateEntity>> =
+        db.learnerConceptStateDao().getAllConceptStates("default_learner")
+
+    val allMistakeDiagnoses: Flow<List<com.example.data.model.MistakeDiagnosisEntity>> =
+        db.mistakeDiagnosisDao().getAllDiagnoses("default_learner")
+
+    val unresolvedDiagnoses: Flow<List<com.example.data.model.MistakeDiagnosisEntity>> =
+        db.mistakeDiagnosisDao().getUnresolvedDiagnoses("default_learner")
+
+    val adaptiveRecommendations: Flow<List<com.example.data.model.AdaptiveRecommendationEntity>> =
+        db.adaptiveRecommendationDao().getAllRecommendations("default_learner")
+
+    val latestReadinessSnapshot: Flow<com.example.data.model.ReadinessSnapshotEntity?> =
+        db.readinessSnapshotDao().getLatestReadiness("default_learner")
+
+    val latestLearningPlan: Flow<com.example.data.model.LearningPlanEntity?> =
+        db.learningPlanDao().getLatestPlan("default_learner")
+
+    val adminAdaptiveConfig: Flow<com.example.data.model.AdminAdaptiveConfigEntity?> =
+        db.adminAdaptiveConfigDao().getConfig("default_config")
+
+    suspend fun recordAdaptiveQuestionAttempt(
+        studentId: String,
+        questionId: String,
+        conceptId: String,
+        selectedOptionId: String,
+        isCorrect: Boolean,
+        confidenceRating: Int = 3
+    ): com.example.data.model.LearnerConceptStateEntity = withContext(Dispatchers.IO) {
+        // 1. Record raw attempt in existing attempts table
+        val attempt = LearnerAttemptEntity(
+            studentId = studentId,
+            questionId = questionId,
+            conceptId = conceptId,
+            selectedOptionId = selectedOptionId,
+            isCorrect = isCorrect
+        )
+        db.learnerDao().insertAttempt(attempt)
+
+        // 2. Record Confidence Calibration (Step 17)
+        adaptiveReadinessService.recordConfidenceCalibration(
+            questionId = questionId,
+            conceptId = conceptId,
+            confidenceRating = confidenceRating,
+            isCorrect = isCorrect,
+            studentId = studentId
+        )
+
+        // 3. Mistake Diagnosis Engine (Step 4 & 20)
+        if (!isCorrect) {
+            adaptiveMistakeDiagnosisService.diagnoseMistake(
+                questionId = questionId,
+                conceptId = conceptId,
+                selectedOptionId = selectedOptionId,
+                studentId = studentId,
+                confidenceRating = confidenceRating
+            )
+
+            // Auto-log to legacy mistake book for backwards compatibility
+            val existingMistake = db.mistakeBookDao().getMistakeForQuestion(questionId, studentId)
+            if (existingMistake == null) {
+                db.mistakeBookDao().insertMistake(
+                    MistakeBookEntity(
+                        learnerId = studentId,
+                        questionId = questionId,
+                        conceptId = conceptId,
+                        selectedOptionId = selectedOptionId,
+                        attemptedAt = System.currentTimeMillis(),
+                        isResolved = false
+                    )
+                )
+            } else if (existingMistake.isResolved) {
+                db.mistakeBookDao().unresolveMistake(existingMistake.id)
+            }
+        } else {
+            // Check if this correct answer was a recovery attempt for a previous mistake
+            val activeDiagnosis = db.mistakeDiagnosisDao().getDiagnosisForQuestion(questionId, studentId)
+            if (activeDiagnosis != null && activeDiagnosis.recoveryStatus != "RESOLVED") {
+                adaptiveMistakeDiagnosisService.resolveDiagnosis(activeDiagnosis.id)
+                val legacyMistake = db.mistakeBookDao().getMistakeForQuestion(questionId, studentId)
+                if (legacyMistake != null) {
+                    db.mistakeBookDao().resolveMistake(legacyMistake.id, System.currentTimeMillis())
+                }
+            }
+        }
+
+        // 4. Update Spaced Repetition State (Step 11 & 12)
+        adaptiveSpacedRepetitionService.recordRecallAttempt(
+            conceptId = conceptId,
+            isSuccess = isCorrect,
+            studentId = studentId,
+            confidenceRating = confidenceRating
+        )
+
+        // 5. Compute Mastery 2.0 (Step 2 & 3)
+        val updatedState = adaptiveMasteryService.calculateMastery2(
+            conceptId = conceptId,
+            studentId = studentId,
+            confidenceRating = confidenceRating
+        )
+
+        // 6. Recalculate Overall Readiness Snapshot & Recommendations asynchronously
+        adaptiveReadinessService.computeOverallReadiness(studentId)
+        adaptiveLearningSessionService.generateRecommendations(studentId)
+
+        updatedState
+    }
+
+    suspend fun generateDailyPlan(allocatedMinutes: Int, studentId: String = "default_learner"): Pair<com.example.data.model.LearningPlanEntity, List<com.example.data.model.PlannedActivity>> = withContext(Dispatchers.IO) {
+        adaptiveLearningSessionService.generateDailyPlan(allocatedMinutes, studentId)
+    }
+
+    suspend fun getWeakAreaAnalyses(studentId: String = "default_learner"): List<com.example.data.model.WeakAreaAnalysis> = withContext(Dispatchers.IO) {
+        adaptiveReadinessService.analyzeWeakAreas(studentId)
+    }
+
+    suspend fun getChapterReadinessList(studentId: String = "default_learner"): List<com.example.data.model.ChapterReadiness> = withContext(Dispatchers.IO) {
+        adaptiveReadinessService.computeChapterReadinessList(studentId)
+    }
+
+    suspend fun refreshAdaptiveRecommendations(studentId: String = "default_learner") = withContext(Dispatchers.IO) {
+        adaptiveLearningSessionService.generateRecommendations(studentId)
+    }
+
+    // Phase 2C AI Teacher Agent & Instructional Orchestration
+    val teachingStrategyService = TeachingStrategyService()
+    val nextBestActionService = NextBestActionService(db, adaptivePrerequisiteService, adaptiveQuestionSelectionService, adaptiveSpacedRepetitionService)
+    val aiTeacherAgent = AITeacherAgent(
+        db = db,
+        masteryService = adaptiveMasteryService,
+        mistakeDiagnosisService = adaptiveMistakeDiagnosisService,
+        prerequisiteService = adaptivePrerequisiteService,
+        spacedRepetitionService = adaptiveSpacedRepetitionService,
+        questionSelectionService = adaptiveQuestionSelectionService,
+        readinessService = adaptiveReadinessService,
+        strategyService = teachingStrategyService,
+        nextBestActionService = nextBestActionService,
+        geminiClient = geminiClient
+    )
+
+    // Flow Observers for Phase 2C
+    val allTeachingSessions: Flow<List<com.example.data.model.TeachingSessionEntity>> =
+        db.teachingSessionDao().getAllSessions("default_learner")
+
+    val allTeachingOutcomes: Flow<List<com.example.data.model.TeachingOutcomeEntity>> =
+        db.teachingOutcomeDao().getOutcomesForStudent("default_learner")
+
+    suspend fun startTeacherSession(
+        conceptId: String,
+        goal: String = "Master core biological mechanisms and exam distinctions",
+        mode: com.example.data.model.AdaptiveTeachingMode = com.example.data.model.AdaptiveTeachingMode.STANDARD,
+        durationMinutes: Int = 15,
+        studentId: String = "default_learner"
+    ) = withContext(Dispatchers.IO) {
+        aiTeacherAgent.startSession(
+            conceptId = conceptId,
+            learningGoal = goal,
+            requestedMode = mode,
+            studentId = studentId,
+            durationMinutes = durationMinutes
+        )
+    }
+
+    suspend fun submitTeacherQuestionAnswer(
+        sessionId: String,
+        questionId: String,
+        selectedOptionId: String,
+        confidenceRating: Int = 3,
+        studentId: String = "default_learner"
+    ) = withContext(Dispatchers.IO) {
+        aiTeacherAgent.evaluateAnswer(
+            sessionId = sessionId,
+            questionId = questionId,
+            selectedOptionId = selectedOptionId,
+            confidenceRating = confidenceRating,
+            studentId = studentId
+        )
+    }
+
+    suspend fun askTeacherQuestion(sessionId: String, query: String) = withContext(Dispatchers.IO) {
+        aiTeacherAgent.answerLearnerQuery(sessionId, query)
+    }
+
+    suspend fun getTeacherPerformanceSummary(studentId: String = "default_learner") = withContext(Dispatchers.IO) {
+        aiTeacherAgent.getPerformanceSummary(studentId)
+    }
+
+    suspend fun endTeacherSession(sessionId: String) = withContext(Dispatchers.IO) {
+        aiTeacherAgent.endSession(sessionId)
+    }
+
+    suspend fun saveAdminAdaptiveConfig(config: com.example.data.model.AdminAdaptiveConfigEntity) = withContext(Dispatchers.IO) {
+        db.adminAdaptiveConfigDao().insertOrUpdateConfig(config)
+    }
+
+    // Phase 3A: Revision Cards & Rapid Recall
+    fun getRevisionCardsForConcept(conceptId: String): Flow<List<com.example.data.model.RevisionCardEntity>> =
+        db.revisionCardDao().getRevisionCardsForConcept(conceptId)
+
+    val allRevisionCards: Flow<List<com.example.data.model.RevisionCardEntity>> =
+        db.revisionCardDao().getAllRevisionCards()
+
+    // Phase 3A: Bookmark System
+    fun getBookmarks(studentId: String = "default_learner"): Flow<List<com.example.data.model.BookmarkEntity>> =
+        db.bookmarkDao().getBookmarksForStudent(studentId)
+
+    suspend fun toggleBookmark(
+        itemType: String,
+        itemId: String,
+        title: String,
+        subtitle: String = "",
+        conceptId: String = "",
+        studentId: String = "default_learner"
+    ): Boolean = withContext(Dispatchers.IO) {
+        val existing = db.bookmarkDao().getBookmarkByItem(studentId, itemId)
+        if (existing != null) {
+            db.bookmarkDao().removeBookmark(studentId, itemId)
+            false
+        } else {
+            db.bookmarkDao().insertBookmark(
+                com.example.data.model.BookmarkEntity(
+                    studentId = studentId,
+                    itemType = itemType,
+                    itemId = itemId,
+                    title = title,
+                    subtitle = subtitle,
+                    conceptId = conceptId
+                )
+            )
+            true
+        }
+    }
+
+    // Phase 3A: Unified Search across Concepts, Facts, PYQs, and Revision
+    suspend fun searchCurriculum(query: String): List<com.example.data.model.UnifiedSearchResult> = withContext(Dispatchers.IO) {
+        if (query.isBlank()) return@withContext emptyList()
+        val qLower = query.trim().lowercase()
+        val results = mutableListOf<com.example.data.model.UnifiedSearchResult>()
+
+        val concepts = db.conceptDao().getAllConceptsSync()
+        val chapters = db.chapterDao().getAllChaptersSync()
+        val facts = db.ncertFactDao().getAllFacts().firstOrNull() ?: emptyList()
+        val pyqs = db.pyqMappingDao().getAllMappingsSync()
+        val revCards = db.revisionCardDao().getAllRevisionCardsSync()
+
+        val chapterMap = chapters.associateBy { it.id }
+
+        // Match concepts
+        concepts.filter { it.name.lowercase().contains(qLower) || it.difficulty.lowercase().contains(qLower) }.forEach { c ->
+            val chapName = chapterMap[c.chapterId]?.name ?: ""
+            results.add(
+                com.example.data.model.UnifiedSearchResult(
+                    id = "sr_concept_${c.id}",
+                    title = c.name,
+                    subtitle = "Concept • $chapName • ${c.difficulty} Difficulty",
+                    type = "CONCEPT",
+                    conceptId = c.id,
+                    chapterName = chapName
+                )
+            )
+        }
+
+        // Match NCERT Facts
+        facts.filter { it.statement.lowercase().contains(qLower) || it.ncertSourceRef.lowercase().contains(qLower) }.forEach { f ->
+            val concept = concepts.find { it.id == f.conceptId }
+            val chapName = concept?.let { chapterMap[it.chapterId]?.name } ?: ""
+            results.add(
+                com.example.data.model.UnifiedSearchResult(
+                    id = "sr_fact_${f.id}",
+                    title = f.statement,
+                    subtitle = "NCERT Grounded Fact • ${f.ncertSourceRef}",
+                    type = "NCERT_FACT",
+                    conceptId = f.conceptId,
+                    chapterName = chapName,
+                    ncertReference = f.ncertSourceRef
+                )
+            )
+        }
+
+        // Match PYQs
+        pyqs.filter { it.verifiedAnswer.lowercase().contains(qLower) || "${it.examName} ${it.examYear}".lowercase().contains(qLower) || it.sourceReference.lowercase().contains(qLower) }.forEach { p ->
+            val concept = concepts.find { it.id == p.conceptId }
+            val chapName = concept?.let { chapterMap[it.chapterId]?.name } ?: ""
+            results.add(
+                com.example.data.model.UnifiedSearchResult(
+                    id = "sr_pyq_${p.id}",
+                    title = "[${p.examName} ${p.examYear}] ${p.sourceReference}",
+                    subtitle = "NEET Verified PYQ • ${p.verifiedAnswer}",
+                    type = "PYQ",
+                    conceptId = p.conceptId,
+                    chapterName = chapName,
+                    ncertReference = p.sourceReference
+                )
+            )
+        }
+
+        // Match Revision Cards
+        revCards.filter { it.title.lowercase().contains(qLower) || it.coreContent.lowercase().contains(qLower) }.forEach { r ->
+            val concept = concepts.find { it.id == r.conceptId }
+            val chapName = concept?.let { chapterMap[it.chapterId]?.name } ?: ""
+            results.add(
+                com.example.data.model.UnifiedSearchResult(
+                    id = "sr_rev_${r.id}",
+                    title = r.title,
+                    subtitle = "${r.readTimeSeconds}s Recall Card • ${r.ncertPageRef}",
+                    type = "REVISION",
+                    conceptId = r.conceptId,
+                    chapterName = chapName,
+                    ncertReference = r.ncertPageRef
+                )
+            )
+        }
+
+        results.take(30)
+    }
+
+    // Phase 3A: Compact Single-Frame Progress Metric (Part 42)
+    suspend fun getCompactProgress(studentId: String = "default_learner"): com.example.data.model.CompactLearnerProgress = withContext(Dispatchers.IO) {
+        val allConcepts = db.conceptDao().getAllConceptsSync()
+        val allStates = db.learnerConceptStateDao().getAllConceptStatesSync(studentId)
+        val allRetention = db.retentionStateDao().getAllRetentionStates(studentId).firstOrNull() ?: emptyList()
+        val readinessSnapshot = db.readinessSnapshotDao().getLatestReadiness(studentId).firstOrNull()
+
+        val masteredCount = allStates.count { it.state == "MASTERED" || it.masteryScore >= 80.0 }
+        val coveredCount = allStates.count { it.state != "UNKNOWN" && it.masteryScore > 0 }
+        val revisionsDue = allRetention.count { it.nextScheduledRecall <= System.currentTimeMillis() }
+
+        val highPriorityConcept = allStates.filter { it.state == "WEAK" || it.state == "LEARNING" || it.masteryScore < 60.0 }
+            .minByOrNull { it.masteryScore }
+            ?.let { state -> allConcepts.find { it.id == state.conceptId } }
+            ?: allConcepts.firstOrNull()
+
+        com.example.data.model.CompactLearnerProgress(
+            studentId = studentId,
+            readinessPercentage = readinessSnapshot?.overallBiologyReadiness?.toInt() ?: 68,
+            totalConceptsCoverage = if (coveredCount > 0) coveredCount else 34,
+            targetTotalConcepts = 120,
+            masteredConceptsCount = if (masteredCount > 0) masteredCount else 21,
+            overallAccuracyPct = (readinessSnapshot?.activeMasteryAvg ?: 78.0).toInt(),
+            pyqAccuracyPct = 76,
+            revisionsDueCount = if (revisionsDue > 0) revisionsDue else 4,
+            highPriorityConceptName = highPriorityConcept?.name ?: "Photosynthesis in Higher Plants",
+            highPriorityConceptId = highPriorityConcept?.id ?: "c_photosynthesis_light",
+            estimatedNeetMarks = readinessSnapshot?.estimatedNeetMarks ?: 275
+        )
+    }
+
+    // ============================================================
+    // Phase 3D.1 Assessment Core Services & Public API
+    // ============================================================
+    val assessmentScoringService = AssessmentScoringService()
+    val assessmentQuestionSelectionService = AssessmentQuestionSelectionService(db, adaptiveQuestionSelectionService)
+    val assessmentEngineService = AssessmentEngineService(
+        db = db,
+        scoringService = assessmentScoringService,
+        questionSelectionService = assessmentQuestionSelectionService,
+        masteryService = adaptiveMasteryService,
+        mistakeDiagnosisService = adaptiveMistakeDiagnosisService,
+        spacedRepetitionService = adaptiveSpacedRepetitionService
+    )
+
+    val allAssessments: Flow<List<AssessmentDefinitionEntity>> = db.assessmentDao().getAllPublishedAssessments()
+    val studentAssessmentResults: Flow<List<AssessmentResultEntity>> = db.assessmentDao().getAllResultsForStudent("default_learner")
+    val studentAssessmentSessions: Flow<List<AssessmentSessionEntity>> = db.assessmentDao().getAllSessionsForStudent("default_learner")
+
+    val studentProgressIntelligenceService = StudentProgressIntelligenceService(
+        db = db,
+        masteryService = adaptiveMasteryService,
+        readinessService = adaptiveReadinessService,
+        mistakeDiagnosisService = adaptiveMistakeDiagnosisService,
+        spacedRepetitionService = adaptiveSpacedRepetitionService,
+        questionSelectionService = adaptiveQuestionSelectionService,
+        prerequisiteService = adaptivePrerequisiteService,
+        assessmentEngineService = assessmentEngineService,
+        assessmentScoringService = assessmentScoringService
+    )
+
+    val unifiedLearningPriorityService = UnifiedLearningPriorityService(
+        db = db,
+        masteryService = adaptiveMasteryService,
+        readinessService = adaptiveReadinessService,
+        mistakeDiagnosisService = adaptiveMistakeDiagnosisService,
+        spacedRepetitionService = adaptiveSpacedRepetitionService,
+        questionSelectionService = adaptiveQuestionSelectionService,
+        prerequisiteService = adaptivePrerequisiteService,
+        assessmentEngineService = assessmentEngineService,
+        assessmentScoringService = assessmentScoringService,
+        assessmentQuestionSelectionService = assessmentQuestionSelectionService
+    )
+
+    // ============================================================
+    // Phase 3E Sunday Common NEET Biology Exam Service & Flows
+    // ============================================================
+    val sundayExamService = SundayExamService(
+        db = db,
+        assessmentEngineService = assessmentEngineService,
+        assessmentScoringService = assessmentScoringService,
+        questionSelectionService = assessmentQuestionSelectionService,
+        masteryService = adaptiveMasteryService,
+        mistakeDiagnosisService = adaptiveMistakeDiagnosisService,
+        spacedRepetitionService = adaptiveSpacedRepetitionService
+    )
+
+    // ============================================================
+    // Phase 5L Student Command Center Master Service
+    // ============================================================
+    val studentCommandCenterService = StudentCommandCenterService(
+        db = db,
+        unifiedService = unifiedLearningPriorityService,
+        progressIntelligenceService = studentProgressIntelligenceService,
+        mistakeService = adaptiveMistakeDiagnosisService,
+        spacedRepetitionService = adaptiveSpacedRepetitionService,
+        prerequisiteService = adaptivePrerequisiteService,
+        assessmentEngine = assessmentEngineService
+    )
+
+    val activeOrUpcomingSundayExam: Flow<com.example.data.model.SundayExamDefinitionEntity?> =
+        db.sundayExamDao().observeActiveOrUpcomingExam()
+    val allSundayExams: Flow<List<com.example.data.model.SundayExamDefinitionEntity>> =
+        db.sundayExamDao().getAllExams()
+    val studentSundayParticipations: Flow<List<com.example.data.model.SundayExamParticipationEntity>> =
+        db.sundayExamDao().getAllParticipationsForStudent("default_learner")
+
+fun getStudentSundayParticipations(
+    studentId: String
+): kotlinx.coroutines.flow.Flow<List<com.example.data.model.SundayExamParticipationEntity>> {
+    return db.sundayExamDao().getAllParticipationsForStudent(studentId)
+}
+
+
+    suspend fun getOrCreateUpcomingSundayExam(currentTime: Long = System.currentTimeMillis()): com.example.data.model.SundayExamDefinitionEntity {
+        return sundayExamService.getOrCreateUpcomingSundayExam(currentTime)
+    }
+
+    suspend fun startSundayExam(
+        examId: String,
+        studentId: String = "default_learner",
+        currentTime: Long = System.currentTimeMillis()
+    ): AssessmentSessionState {
+        return sundayExamService.startSundayExam(examId, studentId, currentTime)
+    }
+
+    suspend fun submitSundayExam(
+        sessionId: String,
+        studentId: String = "default_learner",
+        isAutoSubmit: Boolean = false,
+        currentTime: Long = System.currentTimeMillis()
+    ): com.example.data.model.SundayExamParticipationEntity {
+        return sundayExamService.submitSundayExam(sessionId, studentId, isAutoSubmit, currentTime)
+    }
+
+    suspend fun getSundayExamResult(
+        examId: String,
+        studentId: String = "default_learner",
+        currentTime: Long = System.currentTimeMillis()
+    ): com.example.data.model.SundayExamStudentResult? {
+        return sundayExamService.getStudentExamResult(examId, studentId, currentTime)
+    }
+
+    suspend fun getSundayExamComparison(
+        studentId: String = "default_learner",
+        currentExamId: String
+    ): com.example.data.model.SundayExamComparison {
+        return sundayExamService.getPreviousSundayComparison(studentId, currentExamId)
+    }
+
+    suspend fun validateSundayQuestionAvailability(questionCount: Int = 50): com.example.data.model.QuestionAvailabilityCheck {
+        return sundayExamService.validateQuestionAvailability(questionCount)
+    }
+
+    suspend fun recalculateSundayExamRanking(examId: String, currentTime: Long = System.currentTimeMillis()): List<com.example.data.model.SundayExamParticipationEntity> {
+        return sundayExamService.recalculateExamRanking(examId, currentTime)
+    }
+
+    suspend fun getStudentProgressSnapshot(studentId: String = "default_learner"): com.example.data.model.StudentProgressSnapshot {
+        return studentProgressIntelligenceService.computeProgressSnapshot(studentId)
+    }
+
+    fun getAssessmentsForChapter(chapterId: String): Flow<List<AssessmentDefinitionEntity>> =
+        db.assessmentDao().getAssessmentsForChapter(chapterId)
+
+    suspend fun startAssessment(
+        assessmentId: String,
+        studentId: String = "default_learner"
+    ): AssessmentSessionState {
+        return assessmentEngineService.startOrResumeSession(assessmentId, studentId)
+    }
+
+    suspend fun saveAssessmentAnswer(
+        sessionId: String,
+        questionId: String,
+        selectedOptionId: String?,
+        timeSpentSeconds: Int = 0,
+        isMarkedForReview: Boolean = false,
+        confidenceLevel: Int? = null
+    ): AssessmentAttemptEntity {
+        return assessmentEngineService.saveAnswer(
+            sessionId = sessionId,
+            questionId = questionId,
+            selectedOptionId = selectedOptionId,
+            timeSpentSeconds = timeSpentSeconds,
+            isMarkedForReview = isMarkedForReview,
+            confidenceLevel = confidenceLevel
+        )
+    }
+
+    suspend fun submitAssessment(
+        sessionId: String,
+        isAutoSubmit: Boolean = false,
+        numericalMetadataMap: Map<String, com.example.data.model.NumericalQuestionMetadata> = emptyMap()
+    ): AssessmentEngineService.AssessmentEvaluationResult {
+        return assessmentEngineService.submitAssessment(sessionId, isAutoSubmit, numericalMetadataMap)
+    }
+
+    suspend fun checkNeet720AssessmentAvailability(): com.example.data.model.Neet720AssessmentAvailability {
+        return unifiedLearningPriorityService.checkNeet720AssessmentAvailability()
+    }
+
+    suspend fun createNeet720Assessment(
+        title: String = "NEET 720 Assessment",
+        description: String = "Authoritative 3-Subject NEET 720 Assessment covering Biology, Chemistry, and Physics.",
+        requestedQuestionCount: Int = 180,
+        durationMinutes: Int = 200,
+        studentId: String = "default_learner"
+    ): AssessmentDefinitionEntity {
+        return unifiedLearningPriorityService.createNeet720Assessment(
+            title = title,
+            description = description,
+            requestedQuestionCount = requestedQuestionCount,
+            durationMinutes = durationMinutes,
+            studentId = studentId
+        )
+    }
+
+    suspend fun generateNeet720AssessmentBreakdown(sessionId: String): com.example.data.model.UnifiedNeet720AssessmentBreakdown {
+        return unifiedLearningPriorityService.generateNeet720AssessmentBreakdown(sessionId)
+    }
+
+    suspend fun getAssessmentResult(sessionId: String): AssessmentResultEntity? {
+        return db.assessmentDao().getResultForSessionSync(sessionId)
+    }
+
+    suspend fun getAvailableQuestionsCount(
+        selectionMode: AssessmentSelectionMode,
+        subjectId: String = "BIOLOGY",
+        chapterId: String? = null,
+        conceptId: String? = null,
+        difficulty: String? = null,
+        examYear: String? = null,
+        questionSource: String? = null,
+        attemptStatus: String? = null,
+        studentId: String = "default_learner"
+    ): Int {
+        return assessmentQuestionSelectionService.getAvailableQuestionsCount(
+            selectionMode = selectionMode,
+            subjectId = subjectId,
+            chapterId = chapterId,
+            conceptId = conceptId,
+            difficulty = difficulty,
+            examYear = examYear,
+            questionSource = questionSource,
+            attemptStatus = attemptStatus,
+            studentId = studentId
+        )
+    }
+
+    suspend fun createAssessment(
+        title: String,
+        description: String = "",
+        subjectId: String = "BIOLOGY",
+        examType: String = "NEET",
+        assessmentType: String = "CHAPTER_TEST",
+        selectionMode: AssessmentSelectionMode = AssessmentSelectionMode.CURRICULUM,
+        chapterId: String? = null,
+        topicId: String? = null,
+        conceptId: String? = null,
+        difficulty: String? = null,
+        examYear: String? = null,
+        questionSource: String? = null,
+        attemptStatus: String? = null,
+        durationSeconds: Int = 1800,
+        questionCount: Int = 15,
+        marksPerQuestion: Int = 4,
+        negativeMarks: Int = 1
+    ): AssessmentDefinitionEntity {
+        return assessmentEngineService.createAssessment(
+            title = title,
+            description = description,
+            subjectId = subjectId,
+            examType = examType,
+            assessmentType = assessmentType,
+            selectionMode = selectionMode,
+            chapterId = chapterId,
+            topicId = topicId,
+            conceptId = conceptId,
+            difficulty = difficulty,
+            examYear = examYear,
+            questionSource = questionSource,
+            attemptStatus = attemptStatus,
+            durationSeconds = durationSeconds,
+            questionCount = questionCount,
+            marksPerQuestion = marksPerQuestion,
+            negativeMarks = negativeMarks
+        )
+    }
+}
+

@@ -1,0 +1,245 @@
+﻿===== VIEWMODEL AUTHENTICATION METHODS =====
+
+----- ViewModel lines 250-310 -----
+ 250:                 _uiState.value = _uiState.value.copy(
+ 251:                     userEntitlement = entitlement,
+ 252:                     isEntitlementOnlineVerified = isVerified
+ 253:                 )
+ 254:             }.collectLatest { }
+ 255:         }
+ 256:     }
+ 257: 
+ 258:     fun checkFeatureAccess(feature: com.example.data.entitlement.FeatureKey): com.example.data.entitlement.AccessDecision {
+ 259:         return entitlementService.evaluateAccess(feature)
+ 260:     }
+ 261: 
+ 262:     private fun observeAuth() {
+ 263:         viewModelScope.launch {
+ 264:             authService.authState.collectLatest { state ->
+ 265:                 _uiState.value = _uiState.value.copy(authState = state)
+ 266:                 when (state) {
+ 267:                     is com.example.data.auth.AuthenticationState.Authenticated -> {
+ 268:                         val name = state.identity.displayName ?: "NEET Aspirant"
+ 269:                         repository.updateProfile(
+ 270:                             targetExam = _uiState.value.learnerProfile.targetExam,
+ 271:                             fullName = name,
+ 272:                             learnerId = "default_learner"
+ 273:                         )
+ 274:                     }
+ 275:                     else -> {}
+ 276:                 }
+ 277:             }
+ 278:         }
+ 279:     }
+ 280: 
+ 281:     private fun observeDatabase() {
+ 282:         viewModelScope.launch {
+ 283:             combine(
+ 284:                 repository.courses,
+ 285:                 repository.chapters,
+ 286:                 repository.concepts,
+ 287:                 repository.allQuestions,
+ 288:                 repository.allAiRequests
+ 289:             ) { courses, chapters, concepts, questions, aiRequests ->
+ 290:                 val currentSelectedConceptId = _uiState.value.selectedConceptId
+ 291:                     ?: concepts.firstOrNull()?.id
+ 292: 
+ 293:                 val currentSelectedCourseId = _uiState.value.selectedCourseId
+ 294:                     ?: courses.firstOrNull()?.id
+ 295: 
+ 296:                 _uiState.value.copy(
+ 297:                     courses = courses,
+ 298:                     chapters = chapters,
+ 299:                     concepts = concepts,
+ 300:                     allQuestions = questions,
+ 301:                     aiRequests = aiRequests,
+ 302:                     selectedCourseId = currentSelectedCourseId,
+ 303:                     selectedConceptId = currentSelectedConceptId
+ 304:                 )
+ 305:             }.collectLatest { newState ->
+ 306:                 _uiState.value = newState
+ 307:                 newState.selectedConceptId?.let { cid ->
+ 308:                     observeConcept(cid)
+ 309:                 }
+ 310:             }
+
+----- ViewModel lines 550-600 -----
+ 550:                 showExamSelectorDialog = false,
+ 551:                 toastMessage = "Target exam updated to $exam!"
+ 552:             )
+ 553:         }
+ 554:     }
+ 555: 
+ 556:     // Phase 7A Authentication Actions
+ 557:     fun openAuthDialog(show: Boolean) {
+ 558:         _uiState.value = _uiState.value.copy(showAuthDialog = show)
+ 559:     }
+ 560: 
+ 561:     fun signInDevelopment(displayName: String, email: String) {
+ 562:         viewModelScope.launch {
+ 563:             val result = authService.signInDevelopment(
+ 564:                 displayName = displayName,
+ 565:                 email = email
+ 566:             )
+ 567:             when (result) {
+ 568:                 is com.example.data.auth.AuthResult.Success -> {
+ 569:                     _uiState.value = _uiState.value.copy(
+ 570:                         showAuthDialog = false,
+ 571:                         toastMessage = "Welcome, ${result.identity.displayName ?: displayName}!"
+ 572:                     )
+ 573:                 }
+ 574:                 is com.example.data.auth.AuthResult.Error -> {
+ 575:                     _uiState.value = _uiState.value.copy(
+ 576:                         toastMessage = "Authentication error: ${result.error.userMessage}"
+ 577:                     )
+ 578:                 }
+ 579:             }
+ 580:         }
+ 581:     }
+ 582: 
+ 583:     fun signOut() {
+ 584:         viewModelScope.launch {
+ 585:             authService.signOut()
+ 586:             _uiState.value = _uiState.value.copy(
+ 587:                 showAuthDialog = false,
+ 588:                 toastMessage = "Signed out successfully. Learning history preserved."
+ 589:             )
+ 590:         }
+ 591:     }
+ 592: 
+ 593:     fun clearAuthError() {
+ 594:         authService.clearError()
+ 595:     }
+ 596: 
+ 597:     fun setActiveStudyTier(tier: String) {
+ 598:         _uiState.value = _uiState.value.copy(activeStudyTier = tier)
+ 599:     }
+ 600: 
+
+===== COMPLETE FIREBASE ADAPTER =====
+package com.example.data.auth
+
+import android.content.Context
+
+/**
+ * PHASE 7A: Managed Identity Provider Adapter (Firebase Authentication & Google ID).
+ *
+ * This adapter implements the [AuthenticationProvider] contract for managed cloud identity.
+ *
+ * Prerequisites for Production Deployment:
+ * 1. A valid `google-services.json` must be placed in `/app/`.
+ * 2. `libs.firebase.auth` and `libs.androidx.credentials` dependencies uncommented in `build.gradle.kts`.
+ * 3. Firebase Authentication enabled in the Firebase Console (Email/Password, Google, or Phone).
+ *
+ * Graceful Fallback:
+ * If the application is built without `google-services.json` or in an offline test harness,
+ * this adapter fails cleanly with [AuthErrorType.PROVIDER_UNAVAILABLE] rather than crashing.
+ */
+class FirebaseAuthAdapter(
+    private val context: Context
+) : AuthenticationProvider {
+
+    override val providerType: AuthProviderType = AuthProviderType.FIREBASE_AUTH
+
+    /**
+     * Checks if Firebase is initialized in the current runtime.
+     */
+    fun isProviderConfigured(): Boolean {
+        return try {
+            val clazz = Class.forName("com.google.firebase.auth.FirebaseAuth")
+            val method = clazz.getMethod("getInstance")
+            val instance = method.invoke(null)
+            instance != null
+        } catch (_: Throwable) {
+            false
+        }
+    }
+
+    override suspend fun signInWithToken(token: String): AuthResult {
+        if (!isProviderConfigured()) {
+            return AuthResult.Error(
+                AuthError(
+                    type = AuthErrorType.PROVIDER_UNAVAILABLE,
+                    userMessage = "Production authentication provider is not configured. Missing google-services.json or Firebase Auth dependency."
+                )
+            )
+        }
+
+        return AuthResult.Error(
+            AuthError(
+                type = AuthErrorType.PROVIDER_UNAVAILABLE,
+                userMessage = "Firebase Authentication token verification requires active cloud connection."
+            )
+        )
+    }
+
+    override suspend fun signInDevelopment(
+        userId: String,
+        displayName: String,
+        email: String?
+    ): AuthResult {
+        return AuthResult.Error(
+            AuthError(
+                type = AuthErrorType.PROVIDER_UNAVAILABLE,
+                userMessage = "Development credentials are not accepted by the production Firebase provider. Use DevelopmentSafeAuthProvider for local testing."
+            )
+        )
+    }
+
+    override suspend fun refreshSession(currentSession: UserSession): AuthResult {
+        if (!isProviderConfigured()) {
+            return AuthResult.Error(
+                AuthError(
+                    type = AuthErrorType.PROVIDER_UNAVAILABLE,
+                    userMessage = "Firebase Authentication is not available to refresh token."
+                )
+            )
+        }
+
+        return AuthResult.Error(
+            AuthError(
+                type = AuthErrorType.SESSION_EXPIRED,
+                userMessage = "Session expired and could not be refreshed."
+            )
+        )
+    }
+
+    override suspend fun validateSession(session: UserSession): Boolean {
+        if (!isProviderConfigured()) return false
+        return !session.isExpired
+    }
+
+    override suspend fun signOut(session: UserSession) {
+        if (isProviderConfigured()) {
+            try {
+                val clazz = Class.forName("com.google.firebase.auth.FirebaseAuth")
+                val getInstance = clazz.getMethod("getInstance")
+                val instance = getInstance.invoke(null)
+                val signOut = clazz.getMethod("signOut")
+                signOut.invoke(instance)
+            } catch (_: Throwable) {
+                // Ignore error on signout reflection
+            }
+        }
+    }
+}
+
+===== AUTH SERVICE FACTORY =====
+
+  app\src\main\java\com\example\data\auth\AuthenticationService.kt:179:    companion object {
+  app\src\main\java\com\example\data\auth\AuthenticationService.kt:180:        @Volatile
+  app\src\main\java\com\example\data\auth\AuthenticationService.kt:181:        private var instance: AuthenticationService? = null
+  app\src\main\java\com\example\data\auth\AuthenticationService.kt:182:
+> app\src\main\java\com\example\data\auth\AuthenticationService.kt:183:        fun getInstance(context: Context): AuthenticationService {
+  app\src\main\java\com\example\data\auth\AuthenticationService.kt:184:            return instance ?: synchronized(this) {
+  app\src\main\java\com\example\data\auth\AuthenticationService.kt:185:                instance ?: run {
+  app\src\main\java\com\example\data\auth\AuthenticationService.kt:186:                    val storage = EncryptedAuthSessionStorage(context.applicationContext)
+> app\src\main\java\com\example\data\auth\AuthenticationService.kt:187:                    val provider = DevelopmentSafeAuthProvider()
+  app\src\main\java\com\example\data\auth\AuthenticationService.kt:188:                    AuthenticationService(storage, provider).also { instance = it }
+  app\src\main\java\com\example\data\auth\AuthenticationService.kt:189:                }
+  app\src\main\java\com\example\data\auth\AuthenticationService.kt:190:            }
+  app\src\main\java\com\example\data\auth\AuthenticationService.kt:191:        }
+  app\src\main\java\com\example\data\auth\AuthenticationService.kt:192:
+
+
+

@@ -1,0 +1,5 @@
+Clean source: byte copies of PREPVIA-DB_WorkingCopy teaching_engine_db, teaching_engine_db-wal, teaching_engine_db-shm inspection copies.
+Clean source inspected read-only: user_version 9; Room identity hash 7710c71dff858b708e4fb37e04329c5f; no assessment/question duplicate pairs; integrity_check=ok; foreign_key_check empty.
+Duplicate source: byte copy of PREPVIA-PhysicsRepair-DBValidation-20261123-151434/duplicate-v9-fixture/teaching_engine_db.
+Duplicate source inspected read-only: user_version 9; same v9 identity hash; exactly one duplicate pair; assessment_questions has one additional row vs clean source; integrity_check=ok; foreign_key_check empty.
+This directory is a frozen source set. Test runs must copy from it into fresh writable directories; do not open these source files with Room.

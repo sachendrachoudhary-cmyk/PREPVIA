@@ -1,0 +1,905 @@
+diff --git a/app/src/main/java/com/example/data/local/AssessmentDao.kt b/app/src/main/java/com/example/data/local/AssessmentDao.kt
+index e18dfd2..83f7b5d 100644
+--- a/app/src/main/java/com/example/data/local/AssessmentDao.kt
++++ b/app/src/main/java/com/example/data/local/AssessmentDao.kt
+@@ -34,12 +34,16 @@ interface AssessmentDao {
+     @Query("SELECT * FROM assessment_definitions WHERE id = :assessmentId LIMIT 1")
+     suspend fun getAssessmentById(assessmentId: String): AssessmentDefinitionEntity?
+ 
+-    @Insert(onConflict = OnConflictStrategy.REPLACE)
++    @Insert(onConflict = OnConflictStrategy.ABORT)
+     suspend fun insertAssessment(assessment: AssessmentDefinitionEntity)
+ 
+-    @Insert(onConflict = OnConflictStrategy.REPLACE)
++    @Insert(onConflict = OnConflictStrategy.ABORT)
+     suspend fun insertAssessments(assessments: List<AssessmentDefinitionEntity>)
+ 
++    /** Inserts one default definition only when its ID is absent. Returns -1 when it already exists. */
++    @Insert(onConflict = OnConflictStrategy.IGNORE)
++    suspend fun insertAssessmentIfAbsent(assessment: AssessmentDefinitionEntity): Long
++
+     /** Seeds defaults without deleting an existing definition or cascading to learner data. */
+     @Insert(onConflict = OnConflictStrategy.IGNORE)
+     suspend fun insertAssessmentsIfAbsent(assessments: List<AssessmentDefinitionEntity>)
+@@ -59,7 +63,7 @@ interface AssessmentDao {
+     // ==========================================
+     // Assessment Sessions
+     // ==========================================
+-    @Insert(onConflict = OnConflictStrategy.REPLACE)
++    @Insert(onConflict = OnConflictStrategy.ABORT)
+     suspend fun insertSession(session: AssessmentSessionEntity)
+ 
+     @Update
+
+diff --git a/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt b/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt
+index 98ab848..9a714a0 100644
+--- a/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt
++++ b/app/src/main/java/com/example/data/repository/TeachingEngineRepository.kt
+@@ -144,8 +144,8 @@ class TeachingEngineRepository(
+             db.conceptContentDao().insertContent(it)
+         }
+         com.example.data.seed.MathematicsCurriculumFoundation.getAllQuestions().forEach { (q, opts) ->
+-            db.questionDao().insertQuestion(q)
+-            db.questionOptionDao().insertOptions(opts)
++            db.questionDao().insertQuestionIfAbsent(q)
++            db.questionOptionDao().insertOptionsIfAbsent(opts)
+         }
+         db.conceptDependencyDao().insertDependencies(com.example.data.seed.MathematicsCurriculumFoundation.getAllDependencies())
+         db.ncertFactDao().insertFacts(com.example.data.seed.MathematicsCurriculumFoundation.getAllNcertFacts())
+@@ -154,7 +154,7 @@ class TeachingEngineRepository(
+         db.pyqMappingDao().insertPyqMappings(com.example.data.seed.MathematicsCurriculumFoundation.getAllPyqMappings().filter { it.questionId in qIdsMath && it.conceptId in cIdsMath })
+         db.revisionCardDao().insertRevisionCards(com.example.data.seed.MathematicsCurriculumFoundation.getAllRevisionCards())
+         val mathAssessments = com.example.data.seed.MathematicsCurriculumFoundation.getDefaultAssessments()
+-        db.assessmentDao().insertAssessments(mathAssessments)
++        db.assessmentDao().insertAssessmentsIfAbsent(mathAssessments)
+         ensureAssessmentQuestionLinks(mathAssessments)
+     }
+ 
+@@ -171,8 +171,8 @@ class TeachingEngineRepository(
+             db.conceptContentDao().insertContent(it)
+         }
+         com.example.data.seed.JeePhysicsCurriculumFoundation.getAllQuestions().forEach { (q, opts) ->
+-            db.questionDao().insertQuestion(q)
+-            db.questionOptionDao().insertOptions(opts)
++            db.questionDao().insertQuestionIfAbsent(q)
++            db.questionOptionDao().insertOptionsIfAbsent(opts)
+         }
+         db.conceptDependencyDao().insertDependencies(com.example.data.seed.JeePhysicsCurriculumFoundation.getAllDependencies())
+         db.ncertFactDao().insertFacts(com.example.data.seed.JeePhysicsCurriculumFoundation.getAllNcertFacts())
+@@ -181,7 +181,7 @@ class TeachingEngineRepository(
+         db.pyqMappingDao().insertPyqMappings(com.example.data.seed.JeePhysicsCurriculumFoundation.getAllPyqMappings().filter { it.questionId in qIdsJp && it.conceptId in cIdsJp })
+         db.revisionCardDao().insertRevisionCards(com.example.data.seed.JeePhysicsCurriculumFoundation.getAllRevisionCards())
+         val jeePhysicsAssessments = com.example.data.seed.JeePhysicsCurriculumFoundation.getDefaultAssessments()
+-        db.assessmentDao().insertAssessments(jeePhysicsAssessments)
++        db.assessmentDao().insertAssessmentsIfAbsent(jeePhysicsAssessments)
+         ensureAssessmentQuestionLinks(jeePhysicsAssessments)
+     }
+ 
+@@ -198,8 +198,8 @@ class TeachingEngineRepository(
+             db.conceptContentDao().insertContent(it)
+         }
+         com.example.data.seed.JeeChemistryCurriculumFoundation.getAllQuestions().forEach { (q, opts) ->
+-            db.questionDao().insertQuestion(q)
+-            db.questionOptionDao().insertOptions(opts)
++            db.questionDao().insertQuestionIfAbsent(q)
++            db.questionOptionDao().insertOptionsIfAbsent(opts)
+         }
+         db.conceptDependencyDao().insertDependencies(com.example.data.seed.JeeChemistryCurriculumFoundation.getAllDependencies())
+         db.ncertFactDao().insertFacts(com.example.data.seed.JeeChemistryCurriculumFoundation.getAllNcertFacts())
+@@ -208,7 +208,7 @@ class TeachingEngineRepository(
+         db.pyqMappingDao().insertPyqMappings(com.example.data.seed.JeeChemistryCurriculumFoundation.getAllPyqMappings().filter { it.questionId in qIdsJc && it.conceptId in cIdsJc })
+         db.revisionCardDao().insertRevisionCards(com.example.data.seed.JeeChemistryCurriculumFoundation.getAllRevisionCards())
+         val jeeChemistryAssessments = com.example.data.seed.JeeChemistryCurriculumFoundation.getDefaultAssessments()
+-        db.assessmentDao().insertAssessments(jeeChemistryAssessments)
++        db.assessmentDao().insertAssessmentsIfAbsent(jeeChemistryAssessments)
+         ensureAssessmentQuestionLinks(jeeChemistryAssessments)
+     }
+ 
+@@ -498,8 +498,8 @@ class TeachingEngineRepository(
+                 com.example.data.seed.ChemistryBatch1SeedData.getAllQuestions() +
+                 com.example.data.seed.ChemistryBatch2SeedData.getAllQuestions() +
+                 com.example.data.seed.ChemistryBatch3SeedData.getAllQuestions()) {
+-                db.questionDao().insertQuestion(q)
+-                db.questionOptionDao().insertOptions(options)
++                db.questionDao().insertQuestionIfAbsent(q)
++                db.questionOptionDao().insertOptionsIfAbsent(options)
+             }
+ 
+             // Seed Concept Graph Dependencies
+@@ -612,38 +612,7 @@ class TeachingEngineRepository(
+         }
+ 
+         // Seed Assessments if not present
+-        val existingAssessments = db.assessmentDao().getAllPublishedAssessmentsSync()
+-        if (existingAssessments.isEmpty()) {
+-            for (def in AssessmentSeedData.getDefaultAssessments() +
+-                com.example.data.seed.ChemistryBatch1SeedData.getDefaultAssessments() +
+-                com.example.data.seed.ChemistryBatch2SeedData.getDefaultAssessments() +
+-                com.example.data.seed.ChemistryBatch3SeedData.getDefaultAssessments()) {
+-                val questions = assessmentQuestionSelectionService.selectQuestions(
+-                    selectionMode = AssessmentSelectionMode.valueOf(def.selectionMode),
+-                    subjectId = def.subjectId,
+-                    chapterId = def.chapterId,
+-                    conceptId = def.conceptId,
+-                    targetCount = def.questionCount
+-                )
+-                val count = questions.size
+-                val updatedDef = def.copy(
+-                    questionCount = count,
+-                    maximumMarks = count * def.marksPerQuestion
+-                )
+-                db.assessmentDao().insertAssessment(updatedDef)
+-                val qEntities = questions.mapIndexed { idx, q ->
+-                    AssessmentQuestionEntity(
+-                        assessmentId = def.id,
+-                        questionId = q.id,
+-                        orderIndex = idx + 1,
+-                        marks = def.marksPerQuestion,
+-                        negativeMarks = def.negativeMarks,
+-                        conceptId = q.conceptId
+-                    )
+-                }
+-                db.assessmentDao().insertAssessmentQuestions(qEntities)
+-            }
+-        }
++        seedDefaultAssessmentsIfNonePublished()
+ 
+         // Seed Sunday Common NEET Biology Exam if not present
+         val existingSundayExams = db.sundayExamDao().getAllExamsSync()
+@@ -715,6 +684,45 @@ class TeachingEngineRepository(
+         android.util.Log.i("PREPVIA_InitTrace", "All assessment repair calls completed")
+     }
+ 
++    internal suspend fun seedDefaultAssessmentsIfNonePublished() {
++        if (db.assessmentDao().getAllPublishedAssessmentsSync().isNotEmpty()) return
++
++        val defaults = AssessmentSeedData.getDefaultAssessments() +
++            com.example.data.seed.ChemistryBatch1SeedData.getDefaultAssessments() +
++            com.example.data.seed.ChemistryBatch2SeedData.getDefaultAssessments() +
++            com.example.data.seed.ChemistryBatch3SeedData.getDefaultAssessments()
++        for (definition in defaults) {
++            val questions = assessmentQuestionSelectionService.selectQuestions(
++                selectionMode = AssessmentSelectionMode.valueOf(definition.selectionMode),
++                subjectId = definition.subjectId,
++                chapterId = definition.chapterId,
++                conceptId = definition.conceptId,
++                targetCount = definition.questionCount
++            )
++            val count = questions.size
++            val safeDefinition = definition.copy(
++                questionCount = count,
++                maximumMarks = count * definition.marksPerQuestion
++            )
++            val links = questions.mapIndexed { index, question ->
++                AssessmentQuestionEntity(
++                    assessmentId = definition.id,
++                    questionId = question.id,
++                    orderIndex = index + 1,
++                    marks = definition.marksPerQuestion,
++                    negativeMarks = definition.negativeMarks,
++                    conceptId = question.conceptId
++                )
++            }
++            db.withTransaction {
++                val insertedRowId = db.assessmentDao().insertAssessmentIfAbsent(safeDefinition)
++                if (insertedRowId >= 0L) {
++                    db.assessmentDao().insertAssessmentQuestions(links)
++                }
++            }
++        }
++    }
++
+     val allEvidence: Flow<List<SourceEvidenceEntity>> = db.sourceEvidenceDao().getAllEvidence()
+     val allClaims: Flow<List<ContentClaimEntity>> = db.contentClaimDao().getAllClaims()
+     val allHumanAudits: Flow<List<HumanAuditEntity>> = db.humanAuditDao().getAllAudits()
+
+diff --git a/app/src/main/java/com/example/data/repository/AssessmentEngineService.kt b/app/src/main/java/com/example/data/repository/AssessmentEngineService.kt
+index c71507f..4a74625 100644
+--- a/app/src/main/java/com/example/data/repository/AssessmentEngineService.kt
++++ b/app/src/main/java/com/example/data/repository/AssessmentEngineService.kt
+@@ -1,5 +1,6 @@
+ package com.example.data.repository
+ 
++import androidx.room.withTransaction
+ import com.example.data.local.AppDatabase
+ import com.example.data.model.AssessmentAttemptEntity
+ import com.example.data.model.AssessmentDefinitionEntity
+@@ -39,7 +40,9 @@ class AssessmentEngineService(
+     private val questionSelectionService: AssessmentQuestionSelectionService,
+     private val masteryService: AdaptiveMasteryService,
+     private val mistakeDiagnosisService: AdaptiveMistakeDiagnosisService,
+-    private val spacedRepetitionService: AdaptiveSpacedRepetitionService
++    private val spacedRepetitionService: AdaptiveSpacedRepetitionService,
++    private val assessmentIdGenerator: () -> String = { "asmt_${UUID.randomUUID()}" },
++    private val sessionIdGenerator: () -> String = { "sess_${UUID.randomUUID()}" }
+ ) {
+     private val submissionMutexMap = ConcurrentHashMap<String, Mutex>()
+ 
+@@ -74,7 +77,7 @@ class AssessmentEngineService(
+         studentId: String = "default_learner",
+         fixedQuestionIds: List<String> = emptyList()
+     ): AssessmentDefinitionEntity = withContext(Dispatchers.IO) {
+-        val assessmentId = "asmt_${UUID.randomUUID().toString().take(8)}"
++        val assessmentId = assessmentIdGenerator()
+         val selectedQuestions = questionSelectionService.selectQuestions(
+             selectionMode = selectionMode,
+             subjectId = subjectId,
+@@ -112,8 +115,6 @@ class AssessmentEngineService(
+             createdAt = System.currentTimeMillis()
+         )
+ 
+-        db.assessmentDao().insertAssessment(definition)
+-
+         val questionEntities = selectedQuestions.mapIndexed { index, q ->
+             AssessmentQuestionEntity(
+                 id = UUID.randomUUID().toString(),
+@@ -125,7 +126,10 @@ class AssessmentEngineService(
+                 conceptId = q.conceptId
+             )
+         }
+-        db.assessmentDao().insertAssessmentQuestions(questionEntities)
++        db.withTransaction {
++            db.assessmentDao().insertAssessment(definition)
++            db.assessmentDao().insertAssessmentQuestions(questionEntities)
++        }
+ 
+         return@withContext definition
+     }
+@@ -149,24 +153,29 @@ class AssessmentEngineService(
+             )
+         }
+ 
+-        var session = db.assessmentDao().getLatestSessionForAssessment(assessmentId, studentId)
+-        val now = System.currentTimeMillis()
+-
+-        if (session == null || session.status == AssessmentStatus.SUBMITTED.name || session.status == AssessmentStatus.AUTO_SUBMITTED.name) {
+-            // Create a fresh session
+-            val newSession = AssessmentSessionEntity(
+-                id = "sess_${UUID.randomUUID().toString().take(8)}",
+-                assessmentId = assessmentId,
+-                studentId = studentId,
+-                startedAt = now,
+-                durationSeconds = definition.durationSeconds,
+-                expiresAt = now + (definition.durationSeconds * 1000L),
+-                status = AssessmentStatus.IN_PROGRESS.name,
+-                maximumMarks = definition.maximumMarks
+-            )
+-            db.assessmentDao().insertSession(newSession)
+-            session = newSession
++        var session = db.withTransaction {
++            val latestSession = db.assessmentDao().getLatestSessionForAssessment(assessmentId, studentId)
++            if (latestSession == null || latestSession.status == AssessmentStatus.SUBMITTED.name ||
++                latestSession.status == AssessmentStatus.AUTO_SUBMITTED.name
++            ) {
++                val now = System.currentTimeMillis()
++                val newSession = AssessmentSessionEntity(
++                    id = sessionIdGenerator(),
++                    assessmentId = assessmentId,
++                    studentId = studentId,
++                    startedAt = now,
++                    durationSeconds = definition.durationSeconds,
++                    expiresAt = now + (definition.durationSeconds * 1000L),
++                    status = AssessmentStatus.IN_PROGRESS.name,
++                    maximumMarks = definition.maximumMarks
++                )
++                db.assessmentDao().insertSession(newSession)
++                newSession
++            } else {
++                latestSession
++            }
+         }
++        val now = System.currentTimeMillis()
+ 
+         // Check if session has expired while in progress
+         val remainingSeconds = ((session.expiresAt - now) / 1000L).coerceAtLeast(0L)
+
+diff --git a/app/src/main/java/com/example/data/repository/UnifiedLearningPriorityService.kt b/app/src/main/java/com/example/data/repository/UnifiedLearningPriorityService.kt
+index f005f4f..b509fc3 100644
+--- a/app/src/main/java/com/example/data/repository/UnifiedLearningPriorityService.kt
++++ b/app/src/main/java/com/example/data/repository/UnifiedLearningPriorityService.kt
+@@ -1,5 +1,6 @@
+ ﻿package com.example.data.repository
+ 
++import androidx.room.withTransaction
+ import com.example.data.local.AppDatabase
+ import com.example.data.model.AdaptiveDifficulty
+ import com.example.data.model.AssessmentDefinitionEntity
+@@ -1499,8 +1500,6 @@ class UnifiedLearningPriorityService(
+             negativeMarks = 1,
+             isPublished = true
+         )
+-        db.assessmentDao().insertAssessment(def)
+-
+         val questionEntities = totalSelected.mapIndexed { idx, q ->
+             AssessmentQuestionEntity(
+                 assessmentId = def.id,
+@@ -1511,7 +1510,10 @@ class UnifiedLearningPriorityService(
+                 conceptId = q.conceptId
+             )
+         }
+-        db.assessmentDao().insertAssessmentQuestions(questionEntities)
++        db.withTransaction {
++            db.assessmentDao().insertAssessment(def)
++            db.assessmentDao().insertAssessmentQuestions(questionEntities)
++        }
+ 
+         def
+     }
+@@ -1610,8 +1612,6 @@ class UnifiedLearningPriorityService(
+             negativeMarks = 1,
+             isPublished = true
+         )
+-        db.assessmentDao().insertAssessment(def)
+-
+         val questionEntities = totalSelected.mapIndexed { idx, q ->
+             AssessmentQuestionEntity(
+                 assessmentId = def.id,
+@@ -1622,7 +1622,10 @@ class UnifiedLearningPriorityService(
+                 conceptId = q.conceptId
+             )
+         }
+-        db.assessmentDao().insertAssessmentQuestions(questionEntities)
++        db.withTransaction {
++            db.assessmentDao().insertAssessment(def)
++            db.assessmentDao().insertAssessmentQuestions(questionEntities)
++        }
+ 
+         def
+     }
+
+diff --git a/app/src/test/java/com/example/AssessmentSeedingDataPreservationTest.kt b/app/src/test/java/com/example/AssessmentSeedingDataPreservationTest.kt
+new file mode 100644
+index 0000000..a96c2f2
+--- /dev/null
++++ b/app/src/test/java/com/example/AssessmentSeedingDataPreservationTest.kt
+@@ -0,0 +1,550 @@
++package com.example
++
++import android.content.Context
++import androidx.room.Room
++import androidx.test.core.app.ApplicationProvider
++import com.example.data.local.AppDatabase
++import com.example.data.local.DatabaseMigrations
++import com.example.data.model.*
++import com.example.data.repository.*
++import com.example.data.seed.AssessmentSeedData
++import com.example.data.seed.JeeChemistryCurriculumFoundation
++import com.example.data.seed.JeePhysicsCurriculumFoundation
++import com.example.data.seed.MathematicsCurriculumFoundation
++import kotlinx.coroutines.Dispatchers
++import kotlinx.coroutines.async
++import kotlinx.coroutines.awaitAll
++import kotlinx.coroutines.runBlocking
++import org.junit.Assert.*
++import org.junit.Test
++import org.junit.runner.RunWith
++import org.robolectric.RobolectricTestRunner
++import org.robolectric.annotation.Config
++import java.io.File
++import java.nio.file.Files
++
++/** Every test starts from its own copy of the immutable v9 fixture. */
++@RunWith(RobolectricTestRunner::class)
++@Config(sdk = [36])
++class AssessmentSeedingDataPreservationTest {
++
++    private val validationRoot: File
++        get() = File(requireNotNull(System.getenv("PREPVIA_VALIDATION_ROOT")))
++
++    @Test
++    fun A_unpublishedDefaultCollisionPreservesDefinitionLinksAndLearnerHistory() = runBlocking {
++        withFreshDatabase { db ->
++            val definition = installSeedCollision(db, published = false, label = "A")
++            val before = assessmentSnapshot(db, definition.id)
++            TeachingEngineRepository(db).seedDefaultAssessmentsIfNonePublished()
++            assertEquals(before, assessmentSnapshot(db, definition.id))
++        }
++    }
++
++    @Test
++    fun B_publishedAssessmentAndHistoryRemainUnchanged() = runBlocking {
++        withFreshDatabase { db ->
++            val definition = installSeedCollision(db, published = true, label = "B")
++            val before = assessmentSnapshot(db, definition.id)
++            TeachingEngineRepository(db).seedDefaultAssessmentsIfNonePublished()
++            assertEquals(before, assessmentSnapshot(db, definition.id))
++        }
++    }
++
++    @Test
++    fun C_missingDefaultDefinitionIsInsertedWithOnlySelectedLinks() = runBlocking {
++        withFreshDatabase { db ->
++            setAllAssessmentsUnpublished(db)
++            val target = AssessmentSeedData.getDefaultAssessments().first()
++            assertNull(db.assessmentDao().getAssessmentById(target.id))
++            val expectedQuestionIds = AssessmentQuestionSelectionService(db).selectQuestions(
++                selectionMode = AssessmentSelectionMode.valueOf(target.selectionMode),
++                subjectId = target.subjectId,
++                chapterId = target.chapterId,
++                conceptId = target.conceptId,
++                targetCount = target.questionCount
++            ).map { it.id }
++
++            TeachingEngineRepository(db).seedDefaultAssessmentsIfNonePublished()
++
++            val inserted = requireNotNull(db.assessmentDao().getAssessmentById(target.id))
++            val links = db.assessmentDao().getQuestionsForAssessment(target.id)
++            assertEquals(expectedQuestionIds.toSet(), links.map { it.questionId }.toSet())
++            assertEquals(expectedQuestionIds.size, inserted.questionCount)
++        }
++    }
++
++    @Test
++    fun D_repeatedStartupFallbackDoesNotChangeAnyAssessmentRows() = runBlocking {
++        withFreshDatabase { db ->
++            setAllAssessmentsUnpublished(db)
++            val repository = TeachingEngineRepository(db)
++            repository.seedDefaultAssessmentsIfNonePublished()
++            val first = assessmentTablesSnapshot(db)
++            repository.seedDefaultAssessmentsIfNonePublished()
++            assertEquals(first, assessmentTablesSnapshot(db))
++        }
++    }
++
++    @Test
++    fun E_mathJeeAndPhysicsSeedingPreservesExistingDefinitionsAndLearnerHistory() = runBlocking {
++        withFreshDatabase { db ->
++            val existing = db.assessmentDao().getAllPublishedAssessmentsSync()
++                .first { it.id.startsWith("test_phys_") }
++            val question = db.questionDao().getAllQuestionsSync().first()
++            val link = AssessmentQuestionEntity(
++                id = "phase3a2-E-link", assessmentId = existing.id,
++                questionId = question.id, conceptId = question.conceptId
++            )
++            db.assessmentDao().insertAssessmentQuestions(listOf(link))
++            val session = AssessmentSessionEntity(
++                id = "phase3a2-E-session", assessmentId = existing.id,
++                status = AssessmentStatus.SUBMITTED.name
++            )
++            db.assessmentDao().insertSession(session)
++            db.assessmentDao().insertOrUpdateAttempt(
++                AssessmentAttemptEntity(id = "phase3a2-E-attempt", sessionId = session.id, questionId = question.id)
++            )
++            db.assessmentDao().insertResult(
++                AssessmentResultEntity(
++                    id = "phase3a2-E-result", assessmentId = existing.id, sessionId = session.id,
++                    assessmentTitle = existing.title, subjectId = existing.subjectId,
++                    examType = existing.examType, assessmentType = existing.assessmentType
++                )
++            )
++
++            val (mathQuestion, mathOptions) = MathematicsCurriculumFoundation.getAllQuestions().first()
++            val (jeeQuestion, jeeOptions) = JeePhysicsCurriculumFoundation.getAllQuestions().first()
++            db.questionDao().insertQuestionIfAbsent(mathQuestion)
++            db.questionOptionDao().insertOptionsIfAbsent(mathOptions)
++            db.questionDao().insertQuestionIfAbsent(jeeQuestion)
++            db.questionOptionDao().insertOptionsIfAbsent(jeeOptions)
++            val mathDefinition = installDefinitionHistory(
++                db, MathematicsCurriculumFoundation.getDefaultAssessments().first().copy(
++                    title = "Existing Math definition", questionCount = 1, maximumMarks = 4
++                ), mathQuestion, "E-math"
++            )
++            val jeeDefinition = installDefinitionHistory(
++                db, JeePhysicsCurriculumFoundation.getDefaultAssessments().first().copy(
++                    title = "Existing JEE Physics definition", questionCount = 1, maximumMarks = 4
++                ), jeeQuestion, "E-jee"
++            )
++            val before = listOf(existing.id, mathDefinition.id, jeeDefinition.id)
++                .associateWith { assessmentSnapshot(db, it) }
++
++            val repository = TeachingEngineRepository(db)
++            repository.seedMathematicsOnDemand()
++            repository.seedJeePhysicsOnDemand()
++            repository.seedJeeChemistryOnDemand()
++
++            before.forEach { (assessmentId, snapshot) ->
++                assertEquals(snapshot, assessmentSnapshot(db, assessmentId))
++            }
++        }
++    }
++
++    @Test
++    fun F_generatedAssessmentIdCollisionFailsWithoutChangingExistingRows() = runBlocking {
++        withFreshDatabase { db ->
++            val question = eligibleQuestion(db)
++            val definition = AssessmentDefinitionEntity(
++                id = "phase3a2-F-collision", title = "Existing definition", subjectId = question.subjectId
++            )
++            db.assessmentDao().insertAssessment(definition)
++            db.assessmentDao().insertAssessmentQuestions(listOf(question.link(definition.id)))
++            val session = AssessmentSessionEntity(id = "phase3a2-F-session", assessmentId = definition.id)
++            db.assessmentDao().insertSession(session)
++            db.assessmentDao().insertOrUpdateAttempt(
++                AssessmentAttemptEntity(id = "phase3a2-F-attempt", sessionId = session.id, questionId = question.question.id)
++            )
++            db.assessmentDao().insertResult(
++                AssessmentResultEntity(
++                    id = "phase3a2-F-result", assessmentId = definition.id, sessionId = session.id,
++                    assessmentTitle = definition.title, subjectId = definition.subjectId
++                )
++            )
++            val before = assessmentTablesSnapshot(db)
++            val engine = assessmentEngine(db, assessmentId = { definition.id })
++
++            val failure = runCatching { engine.createAssessmentFromFixture(question) }.exceptionOrNull()
++            assertNotNull("Conflicting generated ID must fail", failure)
++            assertEquals(before, assessmentTablesSnapshot(db))
++        }
++    }
++
++    @Test
++    fun G_generatedAssessmentCreatesDefinitionAndLinksTogether() = runBlocking {
++        withFreshDatabase { db ->
++            val question = eligibleQuestion(db)
++            val engine = assessmentEngine(db, assessmentId = { "phase3a2-G-created" })
++            val created = engine.createAssessmentFromFixture(question)
++            assertEquals("phase3a2-G-created", created.id)
++            assertNotNull(db.assessmentDao().getAssessmentById(created.id))
++            assertEquals(listOf(question.question.id), db.assessmentDao().getQuestionsForAssessment(created.id).map { it.questionId })
++        }
++    }
++
++    @Test
++    fun H_concurrentGeneratedAssessmentCollisionCreatesOnlyOneDefinitionAndLinkSet() = runBlocking {
++        withFreshDatabase { db ->
++            val question = eligibleQuestion(db)
++            val engine = assessmentEngine(db, assessmentId = { "phase3a2-H-shared" })
++            val outcomes = listOf(1, 2).map {
++                async(Dispatchers.IO) { runCatching { engine.createAssessmentFromFixture(question) } }
++            }.awaitAll()
++            assertEquals(1, outcomes.count { it.isSuccess })
++            assertEquals(1, outcomes.count { it.isFailure })
++            assertEquals(1, db.assessmentDao().getQuestionsForAssessment("phase3a2-H-shared").size)
++        }
++    }
++
++    @Test
++    fun I_sessionIdCollisionFailsAndPreservesExistingSessionAttemptsAndResult() = runBlocking {
++        withFreshDatabase { db ->
++            val question = eligibleQuestion(db)
++            val definition = AssessmentDefinitionEntity(id = "phase3a2-I-assessment", title = "I", subjectId = question.subjectId)
++            db.assessmentDao().insertAssessment(definition)
++            db.assessmentDao().insertAssessmentQuestions(listOf(question.link(definition.id)))
++            val session = AssessmentSessionEntity(
++                id = "phase3a2-I-collision", assessmentId = definition.id,
++                status = AssessmentStatus.SUBMITTED.name
++            )
++            db.assessmentDao().insertSession(session)
++            db.assessmentDao().insertOrUpdateAttempt(
++                AssessmentAttemptEntity(id = "phase3a2-I-attempt", sessionId = session.id, questionId = question.question.id)
++            )
++            db.assessmentDao().insertResult(
++                AssessmentResultEntity(
++                    id = "phase3a2-I-result", assessmentId = definition.id, sessionId = session.id,
++                    assessmentTitle = definition.title, subjectId = definition.subjectId
++                )
++            )
++            val before = sessionHistorySnapshot(db, session.id)
++            val engine = assessmentEngine(db, sessionId = { session.id })
++            val failure = runCatching { engine.startOrResumeSession(definition.id) }.exceptionOrNull()
++            assertNotNull("Conflicting generated session ID must fail", failure)
++            assertEquals(before, sessionHistorySnapshot(db, session.id))
++        }
++    }
++
++    @Test
++    fun J_successfulSessionCreationCanStoreItsAttemptsAndResult() = runBlocking {
++        withFreshDatabase { db ->
++            val question = eligibleQuestion(db)
++            val definition = AssessmentDefinitionEntity(id = "phase3a2-J-assessment", title = "J", subjectId = question.subjectId)
++            db.assessmentDao().insertAssessment(definition)
++            db.assessmentDao().insertAssessmentQuestions(listOf(question.link(definition.id)))
++            val engine = assessmentEngine(db, sessionId = { "sess_${"a".repeat(36)}" })
++            val state = engine.startOrResumeSession(definition.id)
++            assertEquals("sess_${"a".repeat(36)}", state.session.id)
++            val attempt = AssessmentAttemptEntity(id = "phase3a2-J-attempt", sessionId = state.session.id, questionId = question.question.id)
++            val result = AssessmentResultEntity(
++                id = "phase3a2-J-result", assessmentId = definition.id, sessionId = state.session.id,
++                assessmentTitle = definition.title, subjectId = definition.subjectId
++            )
++            db.assessmentDao().insertOrUpdateAttempt(attempt)
++            db.assessmentDao().insertResult(result)
++            assertEquals(attempt, db.assessmentDao().getAttempt(state.session.id, question.question.id))
++            assertEquals(result, db.assessmentDao().getResultForSessionSync(state.session.id))
++        }
++    }
++
++    @Test
++    fun K_concurrentSessionIdInsertHasOneWinnerAndCannotReplaceHistory() = runBlocking {
++        withFreshDatabase { db ->
++            val parent = db.assessmentDao().getAllPublishedAssessmentsSync().first()
++            val question = eligibleQuestion(db)
++            val id = "phase3a2-K-shared-session"
++            val attempts = listOf(1, 2).map { index ->
++                async(Dispatchers.IO) {
++                    runCatching {
++                        db.assessmentDao().insertSession(
++                            AssessmentSessionEntity(id = id, assessmentId = parent.id, startedAt = index.toLong())
++                        )
++                    }
++                }
++            }.awaitAll()
++            assertEquals(1, attempts.count { it.isSuccess })
++            assertEquals(1, attempts.count { it.isFailure })
++            db.assessmentDao().insertOrUpdateAttempt(
++                AssessmentAttemptEntity(id = "phase3a2-K-attempt", sessionId = id, questionId = question.question.id)
++            )
++            db.assessmentDao().insertResult(
++                AssessmentResultEntity(
++                    id = "phase3a2-K-result", assessmentId = parent.id, sessionId = id,
++                    assessmentTitle = parent.title, subjectId = parent.subjectId
++                )
++            )
++            val before = sessionHistorySnapshot(db, id)
++            assertTrue(runCatching {
++                db.assessmentDao().insertSession(AssessmentSessionEntity(id = id, assessmentId = parent.id))
++            }.isFailure)
++            assertEquals(before, sessionHistorySnapshot(db, id))
++        }
++    }
++
++    @Test
++    fun L_mathQuestionIdCollisionPreservesQuestionAndDependentAssessmentLink() = runBlocking {
++        withFreshDatabase { db ->
++            val repository = TeachingEngineRepository(db)
++            repository.seedMathematicsOnDemand()
++            val (seedQuestion, _) = MathematicsCurriculumFoundation.getAllQuestions().first()
++            val seeded = requireNotNull(db.questionDao().getQuestionByIdSync(seedQuestion.id))
++            val assessment = AssessmentDefinitionEntity(id = "phase3a2-L-assessment", title = "L", subjectId = "subj_math")
++            db.assessmentDao().insertAssessment(assessment)
++            db.assessmentDao().insertAssessmentQuestions(listOf(AssessmentQuestionEntity(
++                id = "phase3a2-L-link", assessmentId = assessment.id,
++                questionId = seeded.id, conceptId = seeded.conceptId
++            )))
++            db.openHelper.writableDatabase.execSQL(
++                "UPDATE questions SET prompt = 'preserved sentinel' WHERE id = ?", arrayOf(seeded.id)
++            )
++            val before = questionDependencySnapshot(db, seeded.id)
++
++            repository.seedMathematicsOnDemand()
++
++            assertEquals(before, questionDependencySnapshot(db, seeded.id))
++            assertEquals("preserved sentinel", requireNotNull(db.questionDao().getQuestionByIdSync(seeded.id)).prompt)
++        }
++    }
++
++    @Test
++    fun M_mathOptionIdCollisionPreservesExistingOptionContent() = runBlocking {
++        withFreshDatabase { db ->
++            val repository = TeachingEngineRepository(db)
++            repository.seedMathematicsOnDemand()
++            val (_, seedOptions) = MathematicsCurriculumFoundation.getAllQuestions().first()
++            val option = seedOptions.first()
++            db.openHelper.writableDatabase.execSQL(
++                "UPDATE question_options SET text = 'preserved option sentinel' WHERE id = ?", arrayOf(option.id)
++            )
++            val before = rows(db, "SELECT * FROM question_options WHERE id = '${option.id}' ORDER BY rowid")
++
++            repository.seedMathematicsOnDemand()
++
++            assertEquals(before, rows(db, "SELECT * FROM question_options WHERE id = '${option.id}' ORDER BY rowid"))
++            assertEquals("preserved option sentinel", db.questionOptionDao()
++                .getOptionsForQuestionSync(option.questionId).first { it.id == option.id }.text)
++        }
++    }
++
++    @Test
++    fun N_missingMathQuestionAndOptionsAreInserted() = runBlocking {
++        withFreshDatabase { db ->
++            val (seedQuestion, seedOptions) = MathematicsCurriculumFoundation.getAllQuestions().first()
++            db.openHelper.writableDatabase.execSQL("DELETE FROM questions WHERE id = ?", arrayOf(seedQuestion.id))
++            assertNull(db.questionDao().getQuestionByIdSync(seedQuestion.id))
++
++            TeachingEngineRepository(db).seedMathematicsOnDemand()
++
++            val inserted = requireNotNull(db.questionDao().getQuestionByIdSync(seedQuestion.id))
++            assertEquals(seedQuestion.prompt, inserted.prompt)
++            val insertedOptions = db.questionOptionDao().getOptionsForQuestionSync(seedQuestion.id).associateBy { it.id }
++            assertEquals(seedOptions.map { it.id }.toSet(), insertedOptions.keys)
++            seedOptions.forEach { expected ->
++                assertEquals(expected.text, insertedOptions.getValue(expected.id).text)
++                assertEquals(expected.isCorrect, insertedOptions.getValue(expected.id).isCorrect)
++            }
++        }
++    }
++
++    @Test
++    fun O_repeatedMathAndJeeSeedingLeavesQuestionsOptionsAndDefinitionsIdentical() = runBlocking {
++        withFreshDatabase { db ->
++            val repository = TeachingEngineRepository(db)
++            repository.seedMathematicsOnDemand()
++            repository.seedJeePhysicsOnDemand()
++            repository.seedJeeChemistryOnDemand()
++            val first = seedDataSnapshot(db)
++
++            repository.seedMathematicsOnDemand()
++            repository.seedJeePhysicsOnDemand()
++            repository.seedJeeChemistryOnDemand()
++
++            assertEquals(first, seedDataSnapshot(db))
++        }
++    }
++
++    private data class EligibleQuestion(val question: QuestionEntity, val subjectId: String, val chapterId: String) {
++        fun link(assessmentId: String) = AssessmentQuestionEntity(
++            assessmentId = assessmentId, questionId = question.id, conceptId = question.conceptId
++        )
++    }
++
++    private suspend fun eligibleQuestion(db: AppDatabase): EligibleQuestion {
++        val question = db.questionDao().getAllQuestionsSync().first {
++            it.status.equals("published", true) || it.status.equals("verified", true)
++        }
++        val concept = requireNotNull(db.conceptDao().getConceptById(question.conceptId))
++        val chapter = db.chapterDao().getAllChaptersSync().first { it.id == concept.chapterId }
++        return EligibleQuestion(question, chapter.subjectId, concept.chapterId)
++    }
++
++    private fun assessmentEngine(
++        db: AppDatabase,
++        assessmentId: () -> String = { "phase3a2-generated-${System.nanoTime()}" },
++        sessionId: () -> String = { "sess_${java.util.UUID.randomUUID()}" }
++    ): AssessmentEngineService {
++        val prerequisite = AdaptivePrerequisiteService(db)
++        return AssessmentEngineService(
++            db = db,
++            scoringService = AssessmentScoringService(),
++            questionSelectionService = AssessmentQuestionSelectionService(db),
++            masteryService = AdaptiveMasteryService(db),
++            mistakeDiagnosisService = AdaptiveMistakeDiagnosisService(db, prerequisite),
++            spacedRepetitionService = AdaptiveSpacedRepetitionService(db),
++            assessmentIdGenerator = assessmentId,
++            sessionIdGenerator = sessionId
++        )
++    }
++
++    private suspend fun AssessmentEngineService.createAssessmentFromFixture(question: EligibleQuestion) =
++        createAssessment(
++            title = "Generated fixture assessment", subjectId = question.subjectId,
++            selectionMode = AssessmentSelectionMode.FIXED, chapterId = question.chapterId,
++            conceptId = question.question.conceptId, questionCount = 1, fixedQuestionIds = listOf(question.question.id)
++        )
++
++    private suspend fun installSeedCollision(db: AppDatabase, published: Boolean, label: String): AssessmentDefinitionEntity {
++        setAllAssessmentsUnpublished(db)
++        val seed = AssessmentSeedData.getDefaultAssessments().first()
++        var definition = db.assessmentDao().getAssessmentById(seed.id)
++        if (definition == null) {
++            db.assessmentDao().insertAssessmentIfAbsent(seed.copy(isPublished = false))
++            definition = requireNotNull(db.assessmentDao().getAssessmentById(seed.id))
++        }
++        db.openHelper.writableDatabase.execSQL(
++            "UPDATE assessment_definitions SET isPublished = ? WHERE id = ?",
++            arrayOf<Any>(if (published) 1 else 0, definition.id)
++        )
++        definition = requireNotNull(db.assessmentDao().getAssessmentById(definition.id))
++        val question = db.questionDao().getAllQuestionsSync().first()
++        if (db.assessmentDao().getQuestionsForAssessment(definition.id).none { it.questionId == question.id }) {
++            db.assessmentDao().insertAssessmentQuestions(listOf(AssessmentQuestionEntity(
++                id = "phase3a2-$label-link", assessmentId = definition.id,
++                questionId = question.id, conceptId = question.conceptId
++            )))
++        }
++        val session = AssessmentSessionEntity(
++            id = "phase3a2-$label-session", assessmentId = definition.id,
++            status = AssessmentStatus.SUBMITTED.name
++        )
++        db.assessmentDao().insertSession(session)
++        db.assessmentDao().insertOrUpdateAttempt(AssessmentAttemptEntity(
++            id = "phase3a2-$label-attempt", sessionId = session.id, questionId = question.id
++        ))
++        db.assessmentDao().insertResult(AssessmentResultEntity(
++            id = "phase3a2-$label-result", assessmentId = definition.id, sessionId = session.id,
++            assessmentTitle = definition.title, subjectId = definition.subjectId,
++            examType = definition.examType, assessmentType = definition.assessmentType
++        ))
++        return definition
++    }
++
++    private suspend fun installDefinitionHistory(
++        db: AppDatabase,
++        definition: AssessmentDefinitionEntity,
++        question: QuestionEntity,
++        label: String
++    ): AssessmentDefinitionEntity {
++        val existing = db.assessmentDao().getAssessmentById(definition.id)
++        if (existing == null) {
++            db.assessmentDao().insertAssessment(definition)
++        } else {
++            // Make the fixture's existing row observably different from seed defaults.
++            db.openHelper.writableDatabase.execSQL(
++                "UPDATE assessment_definitions SET title = ?, questionCount = 1, maximumMarks = 4 WHERE id = ?",
++                arrayOf<Any>("Preserved $label definition", definition.id)
++            )
++        }
++        val storedDefinition = requireNotNull(db.assessmentDao().getAssessmentById(definition.id))
++        if (db.assessmentDao().getQuestionsForAssessment(definition.id).none { it.questionId == question.id }) {
++            db.assessmentDao().insertAssessmentQuestions(listOf(AssessmentQuestionEntity(
++                id = "phase3a2-$label-link", assessmentId = definition.id,
++                questionId = question.id, conceptId = question.conceptId
++            )))
++        }
++        val session = AssessmentSessionEntity(
++            id = "phase3a2-$label-session", assessmentId = storedDefinition.id,
++            status = AssessmentStatus.SUBMITTED.name
++        )
++        db.assessmentDao().insertSession(session)
++        db.assessmentDao().insertOrUpdateAttempt(AssessmentAttemptEntity(
++            id = "phase3a2-$label-attempt", sessionId = session.id, questionId = question.id
++        ))
++        db.assessmentDao().insertResult(AssessmentResultEntity(
++            id = "phase3a2-$label-result", assessmentId = storedDefinition.id, sessionId = session.id,
++            assessmentTitle = storedDefinition.title, subjectId = storedDefinition.subjectId,
++            examType = storedDefinition.examType, assessmentType = storedDefinition.assessmentType
++        ))
++        return storedDefinition
++    }
++
++    private fun setAllAssessmentsUnpublished(db: AppDatabase) {
++        db.openHelper.writableDatabase.execSQL("UPDATE assessment_definitions SET isPublished = 0")
++    }
++
++    private fun assessmentSnapshot(db: AppDatabase, assessmentId: String): Map<String, List<String>> {
++        val sessionIds = rows(db, "SELECT id FROM assessment_sessions WHERE assessmentId = '$assessmentId'")
++            .map { it.substringBefore('|') }
++        return mapOf(
++            "definition" to rows(db, "SELECT * FROM assessment_definitions WHERE id = '$assessmentId' ORDER BY rowid"),
++            "links" to rows(db, "SELECT * FROM assessment_questions WHERE assessmentId = '$assessmentId' ORDER BY rowid"),
++            "sessions" to rows(db, "SELECT * FROM assessment_sessions WHERE assessmentId = '$assessmentId' ORDER BY rowid"),
++            "attempts" to sessionIds.flatMap { rows(db, "SELECT * FROM assessment_attempts WHERE sessionId = '$it' ORDER BY rowid") }.sorted(),
++            "results" to sessionIds.flatMap { rows(db, "SELECT * FROM assessment_results WHERE sessionId = '$it' ORDER BY rowid") }.sorted()
++        )
++    }
++
++    private fun sessionHistorySnapshot(db: AppDatabase, sessionId: String) = mapOf(
++        "session" to rows(db, "SELECT * FROM assessment_sessions WHERE id = '$sessionId' ORDER BY rowid"),
++        "attempts" to rows(db, "SELECT * FROM assessment_attempts WHERE sessionId = '$sessionId' ORDER BY rowid"),
++        "results" to rows(db, "SELECT * FROM assessment_results WHERE sessionId = '$sessionId' ORDER BY rowid")
++    )
++
++    private fun assessmentTablesSnapshot(db: AppDatabase) = listOf(
++        "assessment_definitions", "assessment_questions", "assessment_sessions", "assessment_attempts", "assessment_results"
++    ).associateWith { table -> rows(db, "SELECT * FROM `$table` ORDER BY rowid") }
++
++    private fun questionDependencySnapshot(db: AppDatabase, questionId: String) = mapOf(
++        "question" to rows(db, "SELECT * FROM questions WHERE id = '$questionId' ORDER BY rowid"),
++        "options" to rows(db, "SELECT * FROM question_options WHERE questionId = '$questionId' ORDER BY rowid"),
++        "assessmentLinks" to rows(db, "SELECT * FROM assessment_questions WHERE questionId = '$questionId' ORDER BY rowid")
++    )
++
++    private fun seedDataSnapshot(db: AppDatabase) = listOf(
++        "questions", "question_options", "assessment_definitions", "assessment_questions"
++    ).associateWith { table -> rows(db, "SELECT * FROM `$table` ORDER BY rowid") }
++
++    private fun rows(db: AppDatabase, sql: String): List<String> =
++        db.openHelper.readableDatabase.query(sql).use { cursor ->
++            buildList {
++                while (cursor.moveToNext()) add((0 until cursor.columnCount).joinToString("|") { index ->
++                    if (cursor.isNull(index)) "<NULL>" else cursor.getString(index)
++                })
++            }
++        }
++
++    private suspend fun withFreshDatabase(block: suspend (AppDatabase) -> Unit) {
++        val sourceDir = File(validationRoot, "immutable-source/clean-v9")
++        check(sourceDir.isDirectory) { "Missing immutable v9 fixture: $sourceDir" }
++        val runDir = Files.createTempDirectory(validationRoot.toPath(), "phase3a2-").toFile()
++        val sourceFiles = sourceDir.listFiles().orEmpty().filter { it.isFile && it.name.startsWith("teaching_engine_db") }
++        check(sourceFiles.any { it.name == "teaching_engine_db" }) { "Missing database file in $sourceDir" }
++        sourceFiles.forEach { it.copyTo(File(runDir, it.name), overwrite = false) }
++        val databaseFile = File(runDir, "teaching_engine_db")
++        val context = ApplicationProvider.getApplicationContext<Context>()
++        val db = Room.databaseBuilder(context, AppDatabase::class.java, databaseFile.absolutePath)
++            .addMigrations(*DatabaseMigrations.ALL_MIGRATIONS)
++            .allowMainThreadQueries()
++            .build()
++        try {
++            block(db)
++            val integrity = rows(db, "PRAGMA integrity_check")
++            assertEquals(listOf("ok"), integrity)
++            assertTrue(rows(db, "PRAGMA foreign_key_check").isEmpty())
++        } finally {
++            db.close()
++        }
++    }
++}

@@ -1,0 +1,6 @@
+{
+  "name": "Prepvia",
+  "description": "Unified NEET, JEE Main, and JEE Advanced preparation platform featuring exam-isolated curricula, adaptive learning loop, diagnostic assessments, grounded AI Teacher, and spaced revision.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

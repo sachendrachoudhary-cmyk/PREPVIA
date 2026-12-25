@@ -1,0 +1,132 @@
+{
+  "milestone": "ACAD-REVIEW-INTAKE.3",
+  "status": "CALCULATION_AND_STRUCTURE_AUTHOR_CHECK_COMPLETE_DRAFTS_AND_GATES_RETAINED",
+  "prior_checkpoint": {
+    "milestone": "ACAD-REVIEW-INTAKE.2",
+    "status": "45_PRIORITY_ITEMS_AUTHOR_SIDE_RECONCILED_DRAFTS_AND_HOLDS",
+    "prior_checkpoint": {
+      "milestone": "ACAD-REVIEW-INTAKE.1",
+      "status": "AI_REPORTS_RECONCILED_PRIORITY_DRAFTS_PREPARED_NOT_APPROVED",
+      "verified_roots": {
+        "accept3_3": 171,
+        "academic_review_delivery": 11,
+        "academic_snapshot": 144,
+        "eng_1s_accepted": 67
+      },
+      "counts": {
+        "chatgpt_unique_review_rows": 1363,
+        "claude_unique_review_rows": 25,
+        "total_exact_matches": 1388,
+        "chem_review_cohorts": {
+          "CANONICAL": 1342,
+          "EDITORIAL": 9,
+          "ADDENDUM": 12
+        },
+        "chem_triage": {
+          "PRIOR": 118,
+          "SCREEN": 928,
+          "HOLD": 8,
+          "CALC": 114,
+          "VERIFY": 25,
+          "REVISE": 20,
+          "VERSION": 10,
+          "KEEP": 25,
+          "CITE": 104,
+          "CUE": 9,
+          "PAIR": 2
+        },
+        "physics_ai_decisions": {
+          "CORRECTION_REQUIRED": 6,
+          "RECOMMEND_ACCEPT": 16,
+          "UNABLE_TO_VERIFY": 3
+        },
+        "chem_priority_holds": 8,
+        "chem_new_drafts": 6,
+        "chem_existing_proposals_reused": 2,
+        "chem_reference_rows": 105,
+        "physics_candidate_payloads": 8,
+        "physics_new_priority_pdf_spot": 1,
+        "independent_approvals": 0,
+        "production_imports": 0,
+        "physics_question_keys_recomputed_or_derived": 7,
+        "physics_key_changes_required": 0,
+        "chem_existing_allocations_held_for_review": 6,
+        "previous_cumulative_register_rows_not_recounted": 842
+      },
+      "source_literal_counts": {
+        "RUNTIME_APPROVAL_TIMESTAMP": 209,
+        "EXACT_TWO_HOUR_OFFSET": 73,
+        "GENERIC_LEAD_PHYSICS_TITLE": 73,
+        "TRUE_VERIFIED_LITERAL": 378,
+        "NAMED_VERIFIER_LITERAL": 14,
+        "AI_PROVIDER_LITERAL": 361,
+        "SUSPECT_2015_EXAM_REFERENCE": 1
+      },
+      "source_key_counts": {
+        "A": 519,
+        "C": 14,
+        "B": 32,
+        "D": 3
+      },
+      "source_snapshot_unreviewed_by_claude_in_subject": 357,
+      "source_snapshot_other_subject_records": 1460,
+      "baseline_engineering": {
+        "checkpoint": "ENG-1S accepted local receipt",
+        "regression": "1106/1108 passed; two held failures; 0 skipped",
+        "room_version": 15,
+        "candidate_no_modification": true,
+        "source_seal_members": 403
+      },
+      "draft_scope": "Isolated author-side draft amendments only; no active source changes, no import, no exam eligibility grant, no new Gradle run.",
+      "next": "Review remaining ChatGPT priority REVISE / VERIFY / CALC and resolve exact citations; parallel human expert review of priority candidate revisions; continue source authenticity audit."
+    },
+    "current_status_counts": {
+      "NEW_ISOLATED_DRAFT": 19,
+      "REFERENCE_DRAFT_ONLY": 1,
+      "AUTHOR_CORROBORATED": 15,
+      "PARTIAL_SOURCE_OR_EDITORIAL_HOLD": 5,
+      "TARGETED_SOURCE_OR_SCOPE_HOLD": 5
+    },
+    "unique_review_ids_processed_this_step": 45,
+    "remaining_next_batch_CALC": 114,
+    "new_independent_approvals": 0,
+    "new_publications": 0,
+    "next": "ACAD-REVIEW-INTAKE.3 calculation verification; then remaining high-priority issues and JEE Sunday candidate. Preserve launch-first V1 scope, practice rotation requirements and production gates."
+  },
+  "current_verification": {
+    "input_inventory_verified_before_and_after": {
+      "accept3_3": 171,
+      "acad_review_intake_1": 15,
+      "acad_review_intake_2": 7,
+      "eng_1s_accepted": 67
+    },
+    "review_id_and_native_payload_hash_matches": 114,
+    "unique_CALC_items": 114,
+    "overlap_with_Intake2": 0,
+    "duplicate_draft_hashes_against_Intake1_Intake2": 0,
+    "calculation_or_structure_key_matches": 114,
+    "key_mismatches": 0,
+    "check_kinds": {
+      "numeric": 89,
+      "text": 10,
+      "formula": 15
+    },
+    "status_counts": {
+      "DRAFT_AMENDMENT_REQUIRED_OR_RECOMMENDED": 8,
+      "AUTHOR_CALCULATION_OR_STRUCTURE_MATCH": 106
+    },
+    "draft_count": 8,
+    "new_drafts": 8,
+    "reused_drafts": 0,
+    "targeted_reference_items": 3,
+    "preserved_answer_indices": 8,
+    "independent_approvals": 0,
+    "production_imports": 0,
+    "published": 0,
+    "new_engineering_regression_run": false,
+    "limitation": "Numeric/structure results tested using independently transcribed values and rule-based reasoning. Not automatic extraction or a new full source/syllabus/rights validation. No independent expert sign-off."
+  },
+  "remaining_CALC": 0,
+  "unique_intake2_and3_processed": 159,
+  "next": "ACAD-REVIEW-INTAKE.4 — reconcile VERSION/CUE/PAIR and unresolved launch-critical source/scope or provenance holds; then dedicated JEE Sunday test and practice rotation isolated candidate. No automatic import."
+}

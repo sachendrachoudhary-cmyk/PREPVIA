@@ -1,0 +1,39 @@
+{
+  "verified_input_inventories_before_and_after": {
+    "accept3_3": 171,
+    "acad_review_intake_1": 15,
+    "acad_review_intake_2": 7,
+    "acad_review_intake_3": 7,
+    "eng_1s_accepted": 67
+  },
+  "exact_review_revision_index_matches": 21,
+  "native_mcq_hash_matches": 19,
+  "exact_note_parent_plus_appendix_matches": 2,
+  "version_parent_hash_matches": 10,
+  "earlier_intake2_3_review_ID_overlap": 0,
+  "version_records_with_prior_proposals": 5,
+  "version_status_counts": {
+    "REUSE_PREVIOUSLY_RECORDED_ALTERNATIVE": 2,
+    "PREFER_PRIOR_DRAFT_NOT_SELECTED": 1,
+    "PREFER_COMBINED_NOTE_CANDIDATE_NOT_SELECTED": 2,
+    "PREFER_EXISTING_EDITORIAL_NOT_SELECTED": 5
+  },
+  "new_mcq_drafts": 10,
+  "new_note_payloads": 0,
+  "prior_reference_amendment_overlap": 3,
+  "cue_length_ratio_improved": 9,
+  "cue_count": 9,
+  "old_correct_longest_count": 9,
+  "new_correct_longest_count": 0,
+  "preserved_answer_indices": 10,
+  "note_dependency_rows_preserved": 24,
+  "pair_family_records": 3,
+  "historical_coallocation": "ace_001b_neet_challenge: ordinals 18 and 20; comparative proposal not allocated",
+  "new_variant_hash_collision_count": 0,
+  "independent_approvals": 0,
+  "selected_revisions": 0,
+  "production_imports": 0,
+  "published": 0,
+  "assessment_changes": 0,
+  "new_regression_run": false
+}

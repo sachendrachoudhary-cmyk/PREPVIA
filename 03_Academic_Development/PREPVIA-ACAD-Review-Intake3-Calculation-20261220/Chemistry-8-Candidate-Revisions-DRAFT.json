@@ -1,0 +1,314 @@
+[
+  {
+    "proposal_id": "ACAD-INTAKE3-CALC-01",
+    "review_id": "CANONICAL:MCQ:ace_001a_neet_sn2_09",
+    "parent_revision_sha256": "36cec992af40b8f130dd33cefa8ed88513e6a336ca1062fcb686bbdff56c997a",
+    "proposed_revision_sha256": "860399090ee1c65ba18f9e55183e929f12b50aa2ad240aa40c5693f630e551b5",
+    "selection_group": "MCQ:ace_001a_neet_sn2_09",
+    "original": {
+      "id": "ace_001a_neet_sn2_09",
+      "prompt": "An elementary SN2 reaction has k = 0.40 L mol−1 s−1, [RX] = 0.20 M and [Nu] = 0.10 M. What is its initial rate?",
+      "options": [
+        "0.020 M s−1",
+        "0.008 M s−1",
+        "0.080 M s−1",
+        "0.040 M s−1"
+      ],
+      "correct": 1,
+      "explanation": "Multiplying 0.40 × 0.20 × 0.10 gives 0.008 M s−1."
+    },
+    "proposed": {
+      "id": "ace_001a_neet_sn2_09",
+      "prompt": "An elementary SN2 reaction has k = 0.40 L mol−1 s−1, [RX] = 0.20 M and [Nu] = 0.10 M. What is its initial rate?",
+      "options": [
+        "0.020 M s−1",
+        "0.0080 M s−1",
+        "0.080 M s−1",
+        "0.040 M s−1"
+      ],
+      "correct": 1,
+      "explanation": "The rate is k[RX][Nu] = 0.40 × 0.20 × 0.10 = 0.0080 M s−1, using two significant figures."
+    },
+    "rationale": "OPTIONAL significant-figure precision; 0.0080 communicates two significant figures.",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "existing_matching_review_ids": [],
+    "source_premise": "ASSUMED_TEXTBOOK_MODEL_NOT_FRESH_SOURCE_VERIFIED",
+    "supplementary_evidence": "",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "rights_and_exam_scope": "PENDING"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE3-CALC-02",
+    "review_id": "CANONICAL:MCQ:ace_001b_neet_reduction_09",
+    "parent_revision_sha256": "eb770534672845e1ca5ec430dca047d554e783619789ab21f07d12cabd9cafa9",
+    "proposed_revision_sha256": "870243e6c7a5e8eed8dafc10e267ce7bcbdfbe3a806dd86bfc39cc005d78d773",
+    "selection_group": "MCQ:ace_001b_neet_reduction_09",
+    "original": {
+      "id": "ace_001b_neet_reduction_09",
+      "prompt": "How many moles of H2 are theoretically consumed in reducing both aldehyde groups of one mole of OHCCH2CH2CHO to a diol, with no other reactions?",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "1"
+      ],
+      "correct": 0,
+      "explanation": "Each C=O requires one mole of H2 for conversion to CHOH."
+    },
+    "proposed": {
+      "id": "ace_001b_neet_reduction_09",
+      "prompt": "How many moles of H2 are theoretically consumed in reducing both aldehyde groups of one mole of OHCCH2CH2CHO to a diol, with no other reactions?",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "1"
+      ],
+      "correct": 0,
+      "explanation": "Each terminal aldehyde group –CHO consumes one H₂ in the ideal reduction to –CH₂OH. The two aldehyde groups require 2 mol H₂ per mol of the dialdehyde."
+    },
+    "rationale": "Explanation CHOH should specify terminal CH2OH.",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "existing_matching_review_ids": [],
+    "source_premise": "TARGETED_CORROBORATION_ONLY",
+    "supplementary_evidence": "https://openstax.org/books/organic-chemistry/pages/17-4-alcohols-from-carbonyl-compounds-reduction",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "rights_and_exam_scope": "PENDING"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE3-CALC-03",
+    "review_id": "CANONICAL:MCQ:ace_001b_neet_williamson_09",
+    "parent_revision_sha256": "2eea8c33ee52ea6722b2e61d8335b1539d8e65a17f8aec0d7c86aa220c730947",
+    "proposed_revision_sha256": "5afe74951542edaca2e0644ffd30442c20ee69f4cecf2e11bd0ce9b8605f8cab",
+    "selection_group": "MCQ:ace_001b_neet_williamson_09",
+    "original": {
+      "id": "ace_001b_neet_williamson_09",
+      "prompt": "If 0.12 mol sodium methoxide reacts with 0.08 mol ethyl bromide and substitution yield is 90% of the limiting reagent, what amount of ether is obtained?",
+      "options": [
+        "0.080 mol",
+        "0.108 mol",
+        "0.180 mol",
+        "0.072 mol"
+      ],
+      "correct": 3,
+      "explanation": "Ethyl bromide limits the 1:1 reaction; 0.08 × 0.90 = 0.072."
+    },
+    "proposed": {
+      "id": "ace_001b_neet_williamson_09",
+      "prompt": "If 0.12 mol sodium methoxide reacts with 0.080 mol ethyl bromide in a 1:1 substitution model and the ether yield is 90.0% of the theoretical amount from the limiting reagent, what amount of ether is obtained?",
+      "options": [
+        "0.080 mol",
+        "0.108 mol",
+        "0.180 mol",
+        "0.072 mol"
+      ],
+      "correct": 3,
+      "explanation": "Ethyl bromide limits the 1:1 reaction. The ether amount is 0.080 × 0.900 = 0.072 mol."
+    },
+    "rationale": "OPTIONAL specify 0.080 mol and 90.0% if retaining 0.072 mol.",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "existing_matching_review_ids": [],
+    "source_premise": "ASSUMED_TEXTBOOK_MODEL_NOT_FRESH_SOURCE_VERIFIED",
+    "supplementary_evidence": "",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "rights_and_exam_scope": "PENDING"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE3-CALC-04",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_acid_hvz_supp_07",
+    "parent_revision_sha256": "94274ffb44f66a224e67a14cbb393a945af0b2df5049d94e6b1cb979b72775dc",
+    "proposed_revision_sha256": "00579f032c6881825bafcee1f5ffaff29dee8b7c1331063841cf85a077a82ead",
+    "selection_group": "MCQ:ace_001c_neet_acid_hvz_supp_07",
+    "original": {
+      "id": "ace_001c_neet_acid_hvz_supp_07",
+      "prompt": "What is the formula after one HVZ bromination of a saturated acyclic acid C6H12O2?",
+      "options": [
+        "C6H12BrO2",
+        "C6H11BrO",
+        "C6H11BrO2",
+        "C5H11BrO2"
+      ],
+      "correct": 2,
+      "explanation": "One alpha H is replaced with Br without changing carbon or oxygen count."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_acid_hvz_supp_07",
+      "prompt": "A saturated acyclic monocarboxylic acid with molecular formula C6H12O2 has at least one alpha hydrogen. What is the formula of the acid after one ideal alpha bromination by the HVZ transformation?",
+      "options": [
+        "C6H12BrO2",
+        "C6H11BrO",
+        "C6H11BrO2",
+        "C5H11BrO2"
+      ],
+      "correct": 2,
+      "explanation": "Replacement of one alpha H by Br retains the carbon and oxygen counts, giving C6H11BrO2. The availability of an alpha hydrogen is required for the substitution."
+    },
+    "rationale": "Explicit alpha-H availability needed; formula alone does not guarantee reaction.",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "existing_matching_review_ids": [],
+    "source_premise": "TARGETED_CORROBORATION_ONLY",
+    "supplementary_evidence": "https://openstax.org/books/organic-chemistry/pages/22-4-alpha-bromination-of-carboxylic-acids",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "rights_and_exam_scope": "PENDING"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE3-CALC-05",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_haloform_09",
+    "parent_revision_sha256": "0fa99f4b3608537e4dd49e3bf8a198c96e73add2574f55fd1bb8ce1943428bcc",
+    "proposed_revision_sha256": "821dfc8419bc35cd44940dc7499d9cad30fe95a56369d9445229e02756171941",
+    "selection_group": "MCQ:ace_001c_neet_haloform_09",
+    "original": {
+      "id": "ace_001c_neet_haloform_09",
+      "prompt": "Assuming complete reaction, what maximum mass of CHI3 arises from 0.15 mol of hexan-2-one? Use C=12, H=1, I=127.",
+      "options": [
+        "59.1 g",
+        "39.4 g",
+        "118.2 g",
+        "19.7 g"
+      ],
+      "correct": 0,
+      "explanation": "One mole gives one mole of CHI3, whose molar mass is 394 g/mol."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_haloform_09",
+      "prompt": "Assuming complete ideal reaction, what maximum mass of CHI3 arises from 0.150 mol of hexan-2-one? Use atomic masses C = 12, H = 1, I = 127 as exact supplied values.",
+      "options": [
+        "59.1 g",
+        "39.4 g",
+        "118.2 g",
+        "19.7 g"
+      ],
+      "correct": 0,
+      "explanation": "One mole of ketone gives one mole of CHI3. Its supplied molar mass is 12 + 1 + 3 × 127 = 394 g/mol, so the mass is 0.150 × 394 = 59.1 g."
+    },
+    "rationale": "OPTIONAL significant figures: use 0.150 mol if retaining 59.1 g.",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "existing_matching_review_ids": [],
+    "source_premise": "ASSUMED_TEXTBOOK_MODEL_NOT_FRESH_SOURCE_VERIFIED",
+    "supplementary_evidence": "",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "rights_and_exam_scope": "PENDING"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE3-CALC-06",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_oxidation_09",
+    "parent_revision_sha256": "b49a8add8db93b6c1c9be70e506c80f193da5e475878a7108aeddca13e2e7787",
+    "proposed_revision_sha256": "d7e3e5a0f1d0ad69761107005356ba9a4150b69709442d26080ae163c2f83bb3",
+    "selection_group": "MCQ:ace_001c_neet_oxidation_09",
+    "original": {
+      "id": "ace_001c_neet_oxidation_09",
+      "prompt": "A dialdehyde with two independently oxidisable –CHO groups is completely oxidised by excess Tollens reagent. What mass of Ag is theoretically obtained from 0.10 mol, taking Ag = 108 g/mol?",
+      "options": [
+        "10.8 g",
+        "43.2 g",
+        "21.6 g",
+        "86.4 g"
+      ],
+      "correct": 1,
+      "explanation": "Each molecule reduces four Ag(I); 0.40 mol Ag weighs 43.2 g."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_oxidation_09",
+      "prompt": "A dialdehyde with two independently oxidisable –CHO groups is completely oxidised by excess Tollens reagent. What mass of Ag is theoretically obtained from 0.100 mol of dialdehyde, taking Ag = 108 g/mol?",
+      "options": [
+        "10.8 g",
+        "43.2 g",
+        "21.6 g",
+        "86.4 g"
+      ],
+      "correct": 1,
+      "explanation": "Each of two aldehyde groups reduces two Ag(I) ions, giving 0.100 × 4 = 0.400 mol Ag. With the supplied molar mass the theoretical mass is 43.2 g."
+    },
+    "rationale": "OPTIONAL significant figures: use 0.100 mol if retaining 43.2 g.",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "existing_matching_review_ids": [],
+    "source_premise": "ASSUMED_TEXTBOOK_MODEL_NOT_FRESH_SOURCE_VERIFIED",
+    "supplementary_evidence": "",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "rights_and_exam_scope": "PENDING"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE3-CALC-07",
+    "review_id": "CANONICAL:MCQ:ace_001d_neet_ammonolysis_09",
+    "parent_revision_sha256": "3300d112d06e93a62d4fd5058a990d6af50f9cbd14b25070a0b217389acda756",
+    "proposed_revision_sha256": "ac58bdfcbd6a3d2c6aee9c6f1a41b274d5f45bdb50a9033496f0a0c1469200b7",
+    "selection_group": "MCQ:ace_001d_neet_ammonolysis_09",
+    "original": {
+      "id": "ace_001d_neet_ammonolysis_09",
+      "prompt": "In an idealised product mixture, 0.10 mol of propylamine, 0.20 mol of dipropylamine and 0.05 mol of tripropylamine are formed from ammonia and 1-bromopropane. How much bromopropane is incorporated into these three products?",
+      "options": [
+        "0.45 mol",
+        "0.35 mol",
+        "0.75 mol",
+        "0.65 mol"
+      ],
+      "correct": 3,
+      "explanation": "Count propyl groups: 0.10 + 2(0.20) + 3(0.05) = 0.65 mol. Other possible products are excluded by the question."
+    },
+    "proposed": {
+      "id": "ace_001d_neet_ammonolysis_09",
+      "prompt": "In an idealised product mixture, 0.10 mol of propylamine, 0.20 mol of dipropylamine and 0.05 mol of tripropylamine are formed from ammonia and 1-bromopropane. How many moles of 1-bromopropane supply the propyl groups incorporated into these three products?",
+      "options": [
+        "0.45 mol",
+        "0.35 mol",
+        "0.75 mol",
+        "0.65 mol"
+      ],
+      "correct": 3,
+      "explanation": "The listed products contain 0.10 + 2 × 0.20 + 3 × 0.05 = 0.65 mol of propyl groups, each derived from one 1-bromopropane molecule. Other products are excluded."
+    },
+    "rationale": "Clarity: bromopropane supplies propyl groups, not entire molecules incorporated.",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "existing_matching_review_ids": [],
+    "source_premise": "ASSUMED_TEXTBOOK_MODEL_NOT_FRESH_SOURCE_VERIFIED",
+    "supplementary_evidence": "",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "rights_and_exam_scope": "PENDING"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE3-CALC-08",
+    "review_id": "CANONICAL:MCQ:ace_001d_neet_multistep_conversions_09",
+    "parent_revision_sha256": "dff8c49ddbfd0d2341077eb6085537d3435b15009b4daa6045c65aa4dece1f51",
+    "proposed_revision_sha256": "7959b2ae4dd84b9c78fe3030b414fdecaa6aaa54dbe0033f69f1401944e5de4a",
+    "selection_group": "MCQ:ace_001d_neet_multistep_conversions_09",
+    "original": {
+      "id": "ace_001d_neet_multistep_conversions_09",
+      "prompt": "A hypothetical C₅ alkyl nitrile is partially hydrolysed to a primary amide and then undergoes complete Hofmann degradation. What carbon count and amine class result?",
+      "options": [
+        "Four carbons, tertiary amine",
+        "Five carbons, primary amine",
+        "Four carbons, primary amine",
+        "Six carbons, secondary amine"
+      ],
+      "correct": 2,
+      "explanation": "Partial hydrolysis preserves all five carbons; Hofmann degradation loses the carbonyl carbon and yields a primary amine."
+    },
+    "proposed": {
+      "id": "ace_001d_neet_multistep_conversions_09",
+      "prompt": "A hypothetical saturated alkyl nitrile contains five carbon atoms in total, including its nitrile carbon. It is partially hydrolysed to a primary amide, which then undergoes complete Hofmann degradation in the ideal textbook model. What carbon count and amine class result?",
+      "options": [
+        "Four carbons, tertiary amine",
+        "Five carbons, primary amine",
+        "Four carbons, primary amine",
+        "Six carbons, secondary amine"
+      ],
+      "correct": 2,
+      "explanation": "Partial hydrolysis retains the five carbons, including the original nitrile carbon now in the amide carbonyl. Hofmann degradation removes that carbon to give a four-carbon primary amine."
+    },
+    "rationale": "Ambiguous C5 alkyl nitrile could mean C5 alkyl fragment plus CN; specify total including nitrile carbon.",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "existing_matching_review_ids": [],
+    "source_premise": "TARGETED_CORROBORATION_ONLY",
+    "supplementary_evidence": "https://openstax.org/books/organic-chemistry/pages/24-6-synthesis-of-amines",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "rights_and_exam_scope": "PENDING"
+  }
+]

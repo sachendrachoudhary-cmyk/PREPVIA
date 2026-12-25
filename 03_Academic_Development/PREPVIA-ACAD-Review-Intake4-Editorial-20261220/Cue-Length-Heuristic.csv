@@ -1,0 +1,10 @@
+﻿review_id,proposal_id,old_option_char_lengths,proposed_option_char_lengths,old_correct_to_distractor_median,proposed_correct_to_distractor_median,old_correct_is_longest,new_correct_is_longest,absolute_ratio_distance_reduced,metric_limit
+CANONICAL:MCQ:ace_001b_neet_hydration_10,ACAD-INTAKE4-CUE-01,"[15, 6, 50, 6]","[18, 18, 17, 19]",8.333,0.944,True,False,True,"Character length is a cue heuristic, not psychometric validation."
+CANONICAL:MCQ:ace_001c_neet_aldol_02,ACAD-INTAKE4-CUE-02,"[24, 31, 27, 67]","[34, 33, 37, 35]",2.481,1.029,True,False,True,"Character length is a cue heuristic, not psychometric validation."
+CANONICAL:MCQ:ace_001c_neet_aromatic_uses_06,ACAD-INTAKE4-CUE-03,"[35, 74, 29, 20]","[52, 51, 52, 51]",2.552,0.981,True,False,True,"Character length is a cue heuristic, not psychometric validation."
+CANONICAL:MCQ:ace_001c_neet_aromatic_uses_10,ACAD-INTAKE4-CUE-04,"[32, 38, 29, 83]","[47, 47, 46, 44]",2.594,0.936,True,False,True,"Character length is a cue heuristic, not psychometric validation."
+CANONICAL:MCQ:ace_001c_neet_cannizzaro_06,ACAD-INTAKE4-CUE-05,"[51, 23, 24, 23]","[36, 49, 40, 51]",2.217,0.735,True,False,True,"Character length is a cue heuristic, not psychometric validation."
+CANONICAL:MCQ:ace_001d_neet_azo_coupling_07,ACAD-INTAKE4-CUE-06,"[37, 31, 98, 26]","[49, 46, 46, 45]",3.161,1.0,True,False,True,"Character length is a cue heuristic, not psychometric validation."
+CANONICAL:MCQ:ace_001d_neet_nitro_reduction_02,ACAD-INTAKE4-CUE-07,"[24, 30, 24, 68]","[26, 24, 23, 21]",2.833,0.875,True,False,True,"Character length is a cue heuristic, not psychometric validation."
+CANONICAL:MCQ:ace_001d_neet_nitrous_acid_04,ACAD-INTAKE4-CUE-08,"[79, 22, 26, 23]","[42, 47, 42, 44]",3.435,0.955,True,False,True,"Character length is a cue heuristic, not psychometric validation."
+CANONICAL:MCQ:ace_001e_neet_t01_09,ACAD-INTAKE4-CUE-09,"[29, 24, 81, 26]","[40, 40, 38, 35]",3.115,0.95,True,False,True,"Character length is a cue heuristic, not psychometric validation."

@@ -1,0 +1,14 @@
+[
+  {
+    "proposal_id": "ACAD-INTAKE2-REF-01",
+    "review_id": "CANONICAL:NOTE:ace_001b_neet_comparison_tests",
+    "parent_revision_sha256": "dc003169b7ec9091b4a45bbb1755114274ccd668d44275e0496227ae7b63841b",
+    "original_reference": "NCERT Class XII Chemistry Part II, reprint 2026-27, Unit 7, 7.4.2–7.4.3 and 7.6.2–7.6.3, pp. 204–211, 217–220; academic reference only; original supplementary reasoning",
+    "proposed_reference": "NCERT Class XII Chemistry Part II, reprint 2026–27, Unit 7, §§7.4.2–7.4.4 and 7.6.2–7.6.3; academic reference only; supplementary ferric-ion test source below.",
+    "supplementary_reference": "https://chem.libretexts.org/Courses/SUNY_Oneonta/Chem_221%3A_Organic_Chemistry_I_%28Bennett%29/2%3ALab_Textbook_%28Nichols%29/06%3A_Miscellaneous_Techniques/6.04%3A_Chemical_Tests/6.4D%3A_Individual_Tests",
+    "prior_reference_amendment": {},
+    "note_payload_unchanged": true,
+    "approval": "NOT_APPROVED",
+    "production_eligible": false
+  }
+]

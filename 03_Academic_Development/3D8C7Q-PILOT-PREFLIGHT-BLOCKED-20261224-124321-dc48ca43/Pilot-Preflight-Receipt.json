@@ -1,0 +1,23 @@
+{
+  "Checkpoint": "ENG-JEE-SUNDAY.3D.8C.7Q",
+  "Status": "PILOT_TOOLING_VERIFIED_COLLECTION_BLOCKED",
+  "VerifiedAt": "2026-12-24T12:41:43.0587813+05:30",
+  "ManifestSHA256": "97E4C03DE1E0634F4ACCD09F03ADC64DB74C28B56E7979C619B805AA9B67D91E",
+  "PriorAcceptedReceiptSHA256": "551F74064D4EEFCA99E6910CB920E257BBB842104E2D7640D2C2CF2A94382421",
+  "PriorAuthorityChainVerified": 17,
+  "PriorArtifactHashesVerified": 375,
+  "Prior7PEvidenceFilesRegenerated": 20,
+  "PilotRegeneratedFiles": 10,
+  "SyntheticFixturesPassed": 21,
+  "PilotDrafts": 5,
+  "ActualReviewerAssignments": 0,
+  "ActualSubmissionsReceived": 0,
+  "ApprovalGatesClosed": 0,
+  "NewCapacityCredited": 0,
+  "MinimumTechnicalShortfallStillOpen": 91,
+  "HistoricalFailures": 2,
+  "EligibilityAuthorized": false,
+  "RuntimeSourceModified": false,
+  "ProductionPromotion": false,
+  "Final7QCheckpointCreated": false
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "review_id": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-01",
+    "revision_sha256": "dab1baa59db6ae5a1ad31a98ed6fe18019c0fe9eea896108a28c517006b18b36",
+    "parent_review_id": "CANONICAL:MCQ:ace_001a_neet_polyhalogen_environment_09",
+    "parent_revision_sha256": "b52e44b4c576b143cf16ab40cbe2b461ac8e4acdfb20e87cc4e3d9718a6a3915",
+    "selection_group": "MCQ:ace_001a_neet_polyhalogen_environment_09",
+    "preferred_review_candidate": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-01",
+    "preferred_revision_sha256": "dab1baa59db6ae5a1ad31a98ed6fe18019c0fe9eea896108a28c517006b18b36",
+    "prior_proposal_ids": [
+      "ACE001-ACCEPT3.2-R1-01"
+    ],
+    "prior_proposal_hashes": [
+      "dab1baa59db6ae5a1ad31a98ed6fe18019c0fe9eea896108a28c517006b18b36"
+    ],
+    "reason": "Counts 3/4, 4/4, 2/3 and 3/1; only B valid; fixed incorrect first-pair explanation. Already reused in Intake.1.",
+    "selection": "NOT_SELECTED",
+    "academic_approval": "NOT_APPROVED",
+    "production_eligible": false
+  },
+  {
+    "review_id": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-03",
+    "revision_sha256": "db0114ddab8588f5e5dbd8ca01804795abc08a6fb4e380befa171823a300541f",
+    "parent_review_id": "CANONICAL:MCQ:ace_001a_neet_stereochemistry_01",
+    "parent_revision_sha256": "45b0b3d0efa32c2799814ac8ead577d77364674965efc43ba74ce1bf482cb8cf",
+    "selection_group": "MCQ:ace_001a_neet_stereochemistry_01",
+    "preferred_review_candidate": "ACAD-INTAKE2-CHEM-02",
+    "preferred_revision_sha256": "1cc0e3cb5c143416c03567490e91ebe7760f09743bbe0149f27a2935bdff3c60",
+    "prior_proposal_ids": [
+      "ACAD-INTAKE2-CHEM-02"
+    ],
+    "prior_proposal_hashes": [
+      "1cc0e3cb5c143416c03567490e91ebe7760f09743bbe0149f27a2935bdff3c60"
+    ],
+    "reason": "Both editorial alternatives remove mismatched stem; Intake.2 additionally improves distractors and preserves enantiomer definition. Prefer that existing draft; no new variant.",
+    "selection": "NOT_SELECTED",
+    "academic_approval": "NOT_APPROVED",
+    "production_eligible": false
+  },
+  {
+    "review_id": "ADDENDUM:NOTE:ACE001-B-ASPIRIN-NOTE-R1",
+    "revision_sha256": "b270973c197743d40320a0ee96d1a2cb474079ac35d7f54fd32d63f0ff5b545e",
+    "parent_review_id": "CANONICAL:NOTE:ace_001b_neet_esterification",
+    "parent_revision_sha256": "62f4f1414ab17755e5945bef174be9850c632fed50217a5874c6308ad988a2ea",
+    "selection_group": "NOTE:ace_001b_neet_esterification",
+    "preferred_review_candidate": "ADDENDUM:NOTE:ACE001-B-ASPIRIN-NOTE-R1",
+    "preferred_revision_sha256": "b270973c197743d40320a0ee96d1a2cb474079ac35d7f54fd32d63f0ff5b545e",
+    "prior_proposal_ids": [],
+    "prior_proposal_hashes": [],
+    "reason": "Exact parent plus appendix; aspirin retains COOH and adds net C2H2O to salicylic acid, giving C9H8O4. Prefer single combined presentation only after exact dependency approval. Prior citation amendment reused.",
+    "selection": "NOT_SELECTED",
+    "academic_approval": "NOT_APPROVED",
+    "production_eligible": false
+  },
+  {
+    "review_id": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-07",
+    "revision_sha256": "e18dcbc559756cb3bfa94be27031d34ff1c5dd5ccea353aecca2706a180568e3",
+    "parent_review_id": "CANONICAL:MCQ:ace_001b_neet_ether_dehydration_10",
+    "parent_revision_sha256": "083a7e116a0b8b2a381d4c1e8e57cbd3f87e387268719b8fb542e14313328a8e",
+    "selection_group": "MCQ:ace_001b_neet_ether_dehydration_10",
+    "preferred_review_candidate": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-07",
+    "preferred_revision_sha256": "e18dcbc559756cb3bfa94be27031d34ff1c5dd5ccea353aecca2706a180568e3",
+    "prior_proposal_ids": [
+      "ACAD-INTAKE2-CHEM-05"
+    ],
+    "prior_proposal_hashes": [
+      "42ea21892aa5d09488ec01631b9976c32491ac6d3b8fb3efad96e71d1dd9e057"
+    ],
+    "reason": "Historical editorial R1-07 enumerates all six unordered pairs, expressly excludes rearrangement/side reactions and avoids predicting experimental yields. Prefer it to shorter Intake.2 variant; keep both.",
+    "selection": "NOT_SELECTED",
+    "academic_approval": "NOT_APPROVED",
+    "production_eligible": false
+  },
+  {
+    "review_id": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-08",
+    "revision_sha256": "efc1f090ff55a5903db258e08f8af44e880ac40d938bc22a7c01216d8bc555ad",
+    "parent_review_id": "CANONICAL:MCQ:ace_001b_neet_ether_reactions_07",
+    "parent_revision_sha256": "68c3785cda3cf53f28f48557ca5a493798c0da67c093509f33f53d636da9aee7",
+    "selection_group": "MCQ:ace_001b_neet_ether_reactions_07",
+    "preferred_review_candidate": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-08",
+    "preferred_revision_sha256": "efc1f090ff55a5903db258e08f8af44e880ac40d938bc22a7c01216d8bc555ad",
+    "prior_proposal_ids": [
+      "ACAD-INTAKE2-CHEM-06"
+    ],
+    "prior_proposal_hashes": [
+      "36599e13329b0d21d4d1b5f1fcd28c2740d5d4f5c03497c6aba9eaecbe5148b0"
+    ],
+    "reason": "Historical editorial R1-08 explicitly distinguishes conditional alkene formation and competing capture, includes beta-H mechanism and avoids product dominance claims. Keep Intake.2 alternative, prefer more explanatory existing editorial.",
+    "selection": "NOT_SELECTED",
+    "academic_approval": "NOT_APPROVED",
+    "production_eligible": false
+  },
+  {
+    "review_id": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-04",
+    "revision_sha256": "ab63996d5b1ceea7ce56b82cb6f661cf216c48b98e02be3f34d2ed8872f97e9a",
+    "parent_review_id": "CANONICAL:MCQ:ace_001b_neet_hydration_09",
+    "parent_revision_sha256": "2454ca49db31277580a072dae3f91b2084eb9c02d0848e008a2d62a2f5187c45",
+    "selection_group": "MCQ:ace_001b_neet_hydration_09",
+    "preferred_review_candidate": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-04",
+    "preferred_revision_sha256": "ab63996d5b1ceea7ce56b82cb6f661cf216c48b98e02be3f34d2ed8872f97e9a",
+    "prior_proposal_ids": [],
+    "prior_proposal_hashes": [],
+    "reason": "C2 secondary carbocation and hydride shift from C3 yield tertiary carbocation; C3 attack gives 2-methylbutan-2-ol. Editorial explains atom path; prior Intake.2 canonical VERIFY decision corroborated.",
+    "selection": "NOT_SELECTED",
+    "academic_approval": "NOT_APPROVED",
+    "production_eligible": false
+  },
+  {
+    "review_id": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-10",
+    "revision_sha256": "a5175826df3f2855b55c1a1c598f342e83eb54989e5e307ce728c6d546c45f7a",
+    "parent_review_id": "CANONICAL:MCQ:ace_001c_neet_nitrogen_10",
+    "parent_revision_sha256": "cce7cbeee23a05b722b0d33dd34cdd47e60a27bcf3c4769359bf2c3581d79705",
+    "selection_group": "MCQ:ace_001c_neet_nitrogen_10",
+    "preferred_review_candidate": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-10",
+    "preferred_revision_sha256": "a5175826df3f2855b55c1a1c598f342e83eb54989e5e307ce728c6d546c45f7a",
+    "prior_proposal_ids": [],
+    "prior_proposal_hashes": [],
+    "reason": "Unsymmetrical ketoxime can show geometry; pentan-2-one has methyl and propyl, pentan-3-one identical ethyl. Editorial explicitly asks for exactly one in a pair. Targeted university organic-chemistry source now supports prerequisite; exam scope still pending.",
+    "selection": "NOT_SELECTED",
+    "academic_approval": "NOT_APPROVED",
+    "production_eligible": false
+  },
+  {
+    "review_id": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-09",
+    "revision_sha256": "1a374b21935d224e635328562bcaf41efc33a7c204fac2abab1b724ee97057ab",
+    "parent_review_id": "CANONICAL:MCQ:ace_001c_neet_reduction_09",
+    "parent_revision_sha256": "b971bceefe9a8eeb1171b6bbcf1828c5fb78fb77a676aacc8dee81de2d0d42ee",
+    "selection_group": "MCQ:ace_001c_neet_reduction_09",
+    "preferred_review_candidate": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-09",
+    "preferred_revision_sha256": "1a374b21935d224e635328562bcaf41efc33a7c204fac2abab1b724ee97057ab",
+    "prior_proposal_ids": [
+      "ACE001-ACCEPT3.2-R1-09"
+    ],
+    "prior_proposal_hashes": [
+      "1a374b21935d224e635328562bcaf41efc33a7c204fac2abab1b724ee97057ab"
+    ],
+    "reason": "Ketone/ester model is materially different from ketone/acid parent. Mild NaBH4 preference for ketone over ordinary ester is textbook-selective, not universal. Keep pre-existing Intake.1 reused alternative after this separate author review. Correct D preserved but answer substance changed; recheck associated assessment and topic coverage.",
+    "selection": "NOT_SELECTED",
+    "academic_approval": "NOT_APPROVED",
+    "production_eligible": false
+  },
+  {
+    "review_id": "ADDENDUM:NOTE:ACE001-D-ANILINE-YELLOW-NOTE-R1",
+    "revision_sha256": "0ff2e8920e0d6b7214f819ac81aa16c46907d59b0118604d29bf30a38490e7e2",
+    "parent_review_id": "CANONICAL:NOTE:ace_001d_neet_azo_coupling",
+    "parent_revision_sha256": "6cc62c7cf3ecbd6b811507f802657787bd0740be17992fd0b1f5c55928c17ad7",
+    "selection_group": "NOTE:ace_001d_neet_azo_coupling",
+    "preferred_review_candidate": "ADDENDUM:NOTE:ACE001-D-ANILINE-YELLOW-NOTE-R1",
+    "preferred_revision_sha256": "0ff2e8920e0d6b7214f819ac81aa16c46907d59b0118604d29bf30a38490e7e2",
+    "prior_proposal_ids": [],
+    "prior_proposal_hashes": [],
+    "reason": "Exact parent plus appendix; PubChem corroborates name and para aminoazo connectivity (three N). JEE Main 2027 and NEET 2026 Unit 20 explicitly name dye. Keep theoretical only; do not display parent text twice.",
+    "selection": "NOT_SELECTED",
+    "academic_approval": "NOT_APPROVED",
+    "production_eligible": false
+  },
+  {
+    "review_id": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-12",
+    "revision_sha256": "7764ac94c1f42b0c29120e4e3210c4b3a55f5beaeeb2a56af87c787c2059f2ac",
+    "parent_review_id": "CANONICAL:MCQ:ace_001d_neet_nitrous_acid_10",
+    "parent_revision_sha256": "9ac29333f169a8d79d8cc63766ddcfe847acda7fc05780eec5eb6771239665d8",
+    "selection_group": "MCQ:ace_001d_neet_nitrous_acid_10",
+    "preferred_review_candidate": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-12",
+    "preferred_revision_sha256": "7764ac94c1f42b0c29120e4e3210c4b3a55f5beaeeb2a56af87c787c2059f2ac",
+    "prior_proposal_ids": [],
+    "prior_proposal_hashes": [],
+    "reason": "Correct sequence distinguishes primary aliphatic, primary aromatic and secondary aromatic amines; editorial limits question to initial textbook behaviour, not later products. Prior canonical VERIFY author-corroborated; prefer existing editorial.",
+    "selection": "NOT_SELECTED",
+    "academic_approval": "NOT_APPROVED",
+    "production_eligible": false
+  }
+]

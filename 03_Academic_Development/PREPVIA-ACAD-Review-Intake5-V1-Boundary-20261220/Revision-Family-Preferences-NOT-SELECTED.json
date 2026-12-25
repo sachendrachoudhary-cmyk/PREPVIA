@@ -1,0 +1,1333 @@
+[
+  {
+    "selection_group": "MCQ:ace_001a_neet_alkenes_07",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001a_neet_alkenes_07",
+        "hash": "c8093aa246653cb71f6429120fb8258a108357b4180b599b20e07b87f50e3c83",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE5-PRIOR-01",
+        "hash": "da096bbc42fdc495409daff8c536fd45b38ee9ba632fdfcb0437d38f5786e972",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE5-PRIOR-01",
+    "preference_sha256": "da096bbc42fdc495409daff8c536fd45b38ee9ba632fdfcb0437d38f5786e972",
+    "reason": "Original medium not specified; aqueous bromine can yield a different product. Restrict to ideal non-nucleophilic addition model and connectivity only.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001a_neet_bond_09",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001a_neet_bond_09",
+        "hash": "11569a12013be628e946287f23b4be645fc4c7c89bbbb887ef2dabc45dd3c148",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE5-PRIOR-02",
+        "hash": "7340dc0411bba9deb442959d795822a4b7368e8a39e754f7b6097b59628a2496",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE5-PRIOR-02",
+    "preference_sha256": "7340dc0411bba9deb442959d795822a4b7368e8a39e754f7b6097b59628a2496",
+    "reason": "Methyl halides differ by halogen, not a homologous-series CH2 increment. Retained textbook table supports D ordering.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001a_neet_competition_04",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001a_neet_competition_04",
+        "hash": "0c144093b293cdafa19da8ea693394b477c7a89ee8cdc9efe768f31c32bec705",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE5-PRIOR-03",
+        "hash": "5795b31eab8b2a37d47cc31eead77d2636ad93602d7dd0446107921dcf6daf60",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE5-PRIOR-03",
+    "preference_sha256": "5795b31eab8b2a37d47cc31eead77d2636ad93602d7dd0446107921dcf6daf60",
+    "reason": "Original explanation incorrectly suggests methyl substrate forms unstable cation during favoured reaction. SN2 avoids free methyl cation and methyl has no beta carbon.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001a_neet_diazonium_04",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001a_neet_diazonium_04",
+        "hash": "f9f885139da0738b01f416473621c2e549553286162655e654381ec36da1e8ea",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE5-PRIOR-04",
+        "hash": "247a2a3dc1e578ff5db6ee0442df2e1851350265478b1daa35511ffbf0aef23b",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE5-PRIOR-04",
+    "preference_sha256": "247a2a3dc1e578ff5db6ee0442df2e1851350265478b1daa35511ffbf0aef23b",
+    "reason": "The vague extra NH2 alternative is replaced by unambiguous 4-chloroaniline. Chlorobenzene remains the sole keyed theoretical product.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001a_neet_elimination_07",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001a_neet_elimination_07",
+        "hash": "6adb74e3118ee33a4ecdcaabd90899fa2cc3ea1aaa4490b6a6f9599fadd5caed",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE5-PRIOR-05",
+        "hash": "0735fdfd4680c0dff1f676c9cc02bc2dad1f1164f41aad7bd4da2a25d0eb9ecc",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE5-PRIOR-05",
+    "preference_sha256": "0735fdfd4680c0dff1f676c9cc02bc2dad1f1164f41aad7bd4da2a25d0eb9ecc",
+    "reason": "E1 has separate ionisation and deprotonation steps. Remove misclassification of whole E1 pathway as elementary.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001a_neet_physical_properties_09",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001a_neet_physical_properties_09",
+        "hash": "79220be5cdf9f565b17537e2147bb3e334e6ca302a36314da82521964fd7bda6",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE2-CHEM-01",
+        "hash": "4cda56408ddd97c0d363681f2bbc2cb76791b9b951eb888a595194816de6f15a",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE2-CHEM-01",
+    "preference_sha256": "4cda56408ddd97c0d363681f2bbc2cb76791b9b951eb888a595194816de6f15a",
+    "reason": "Correct precision of both density and volume; answer C retained.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001a_neet_polyhalogen_environment_09",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001a_neet_polyhalogen_environment_09",
+        "hash": "b52e44b4c576b143cf16ab40cbe2b461ac8e4acdfb20e87cc4e3d9718a6a3915",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-01",
+        "hash": "dab1baa59db6ae5a1ad31a98ed6fe18019c0fe9eea896108a28c517006b18b36",
+        "origin": "HISTORICAL_EDITORIAL"
+      }
+    ],
+    "author_review_preference": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-01",
+    "preference_sha256": "dab1baa59db6ae5a1ad31a98ed6fe18019c0fe9eea896108a28c517006b18b36",
+    "reason": "Counts 3/4, 4/4, 2/3 and 3/1; only B valid; fixed incorrect first-pair explanation. Already reused in Intake.1.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001a_neet_sn2_07",
+    "kind": "MCQ",
+    "member_count": 3,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001a_neet_sn2_07",
+        "hash": "f8b879ecc8534d01269abe5c448b08ffce88bd8c1b95b755eaf859a41edfdf02",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-02",
+        "hash": "c8e3debc88df94a2bf7ba7445b9334c900ef912c9a043b9e5e9f2ea41bb5102c",
+        "origin": "HISTORICAL_EDITORIAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE1-CHEM-01",
+        "hash": "c0866d0f4c26cc4b460024cb90e0d514082230ba8ab331b1c6284d85f9d0bac2",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE1-CHEM-01",
+    "preference_sha256": "c0866d0f4c26cc4b460024cb90e0d514082230ba8ab331b1c6284d85f9d0bac2",
+    "reason": "Ambiguous literal stem: reactants and products are also absent as intermediates. Prior proposal has inaccurate elementary SN1 wording.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001a_neet_sn2_09",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001a_neet_sn2_09",
+        "hash": "36cec992af40b8f130dd33cefa8ed88513e6a336ca1062fcb686bbdff56c997a",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE3-CALC-01",
+        "hash": "860399090ee1c65ba18f9e55183e929f12b50aa2ad240aa40c5693f630e551b5",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE3-CALC-01",
+    "preference_sha256": "860399090ee1c65ba18f9e55183e929f12b50aa2ad240aa40c5693f630e551b5",
+    "reason": "OPTIONAL significant-figure precision; 0.0080 communicates two significant figures.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001a_neet_stereochemistry_01",
+    "kind": "MCQ",
+    "member_count": 3,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001a_neet_stereochemistry_01",
+        "hash": "45b0b3d0efa32c2799814ac8ead577d77364674965efc43ba74ce1bf482cb8cf",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-03",
+        "hash": "db0114ddab8588f5e5dbd8ca01804795abc08a6fb4e380befa171823a300541f",
+        "origin": "HISTORICAL_EDITORIAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE2-CHEM-02",
+        "hash": "1cc0e3cb5c143416c03567490e91ebe7760f09743bbe0149f27a2935bdff3c60",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE2-CHEM-02",
+    "preference_sha256": "1cc0e3cb5c143416c03567490e91ebe7760f09743bbe0149f27a2935bdff3c60",
+    "reason": "Both editorial alternatives remove mismatched stem; Intake.2 additionally improves distractors and preserves enantiomer definition. Prefer that existing draft; no new variant.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001b_neet_co_cleavage_02",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001b_neet_co_cleavage_02",
+        "hash": "d8bdefe24cb3c5eba4059d2f3fea4de9276c89e531128da4026d01cce7482eeb",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE2-CHEM-03",
+        "hash": "6acba8bcb00facd42a61c953de0e3a021df5c4300e35531341381f92d4a032ac",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE2-CHEM-03",
+    "preference_sha256": "6acba8bcb00facd42a61c953de0e3a021df5c4300e35531341381f92d4a032ac",
+    "reason": "Clarifies identity versus substrate-dependent observation.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001b_neet_ether_dehydration_07",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001b_neet_ether_dehydration_07",
+        "hash": "6677807fa9e9459a70a1b530644993a990446b3f728a7bfc500bd0c8c10fab96",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE2-CHEM-04",
+        "hash": "deb6fc95ca09663093200a85890f9e1056b34ff7188eb5e7d0e968c378dac668",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE2-CHEM-04",
+    "preference_sha256": "deb6fc95ca09663093200a85890f9e1056b34ff7188eb5e7d0e968c378dac668",
+    "reason": "Specified constitution and competing products.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001b_neet_ether_dehydration_10",
+    "kind": "MCQ",
+    "member_count": 3,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001b_neet_ether_dehydration_10",
+        "hash": "083a7e116a0b8b2a381d4c1e8e57cbd3f87e387268719b8fb542e14313328a8e",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-07",
+        "hash": "e18dcbc559756cb3bfa94be27031d34ff1c5dd5ccea353aecca2706a180568e3",
+        "origin": "HISTORICAL_EDITORIAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE2-CHEM-05",
+        "hash": "42ea21892aa5d09488ec01631b9976c32491ac6d3b8fb3efad96e71d1dd9e057",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-07",
+    "preference_sha256": "e18dcbc559756cb3bfa94be27031d34ff1c5dd5ccea353aecca2706a180568e3",
+    "reason": "Historical editorial R1-07 enumerates all six unordered pairs, expressly excludes rearrangement/side reactions and avoids predicting experimental yields. Prefer it to shorter Intake.2 variant; keep both.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001b_neet_ether_reactions_07",
+    "kind": "MCQ",
+    "member_count": 3,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001b_neet_ether_reactions_07",
+        "hash": "68c3785cda3cf53f28f48557ca5a493798c0da67c093509f33f53d636da9aee7",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-08",
+        "hash": "efc1f090ff55a5903db258e08f8af44e880ac40d938bc22a7c01216d8bc555ad",
+        "origin": "HISTORICAL_EDITORIAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE2-CHEM-06",
+        "hash": "36599e13329b0d21d4d1b5f1fcd28c2740d5d4f5c03497c6aba9eaecbe5148b0",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-08",
+    "preference_sha256": "efc1f090ff55a5903db258e08f8af44e880ac40d938bc22a7c01216d8bc555ad",
+    "reason": "Historical editorial R1-08 explicitly distinguishes conditional alkene formation and competing capture, includes beta-H mechanism and avoids product dominance claims. Keep Intake.2 alternative, prefer more explanatory existing editorial.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001b_neet_hydration_09",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001b_neet_hydration_09",
+        "hash": "2454ca49db31277580a072dae3f91b2084eb9c02d0848e008a2d62a2f5187c45",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-04",
+        "hash": "ab63996d5b1ceea7ce56b82cb6f661cf216c48b98e02be3f34d2ed8872f97e9a",
+        "origin": "HISTORICAL_EDITORIAL"
+      }
+    ],
+    "author_review_preference": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-04",
+    "preference_sha256": "ab63996d5b1ceea7ce56b82cb6f661cf216c48b98e02be3f34d2ed8872f97e9a",
+    "reason": "C2 secondary carbocation and hydride shift from C3 yield tertiary carbocation; C3 attack gives 2-methylbutan-2-ol. Editorial explains atom path; prior Intake.2 canonical VERIFY decision corroborated.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001b_neet_hydration_10",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001b_neet_hydration_10",
+        "hash": "dda7b062850c9a4f01b6ffc4dd163d490304b8689eb8374f7ad114ca34a63c88",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE4-CUE-01",
+        "hash": "c76dc4739a6ddc7ed34ac864b35e79e9ca16b31cf79d539d7bcdfe37674a2252",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE4-CUE-01",
+    "preference_sha256": "c76dc4739a6ddc7ed34ac864b35e79e9ca16b31cf79d539d7bcdfe37674a2252",
+    "reason": "In ideal achiral medium, equivalent enantiotopic attack faces yield equal R/S; options express parallel mixture descriptions. Key C.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001b_neet_hydrogen_bonding_04",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001b_neet_hydrogen_bonding_04",
+        "hash": "828c240b81124a02404e1861a258a3f9f00a475cee206a4f101a485bac4b03e5",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE2-CHEM-07",
+        "hash": "38bebe71888084a7db5e2f69cba6c4b840faafdb5253869af25fa900bdb1689e",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE2-CHEM-07",
+    "preference_sha256": "38bebe71888084a7db5e2f69cba6c4b840faafdb5253869af25fa900bdb1689e",
+    "reason": "Paired reasons improve diagnostic distractors.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001b_neet_hydrogen_bonding_09",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001b_neet_hydrogen_bonding_09",
+        "hash": "5e6b0393621a4a08a40b9f301b746d7e4be30540a38356eaa5df64c4cd9c2392",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE1-CHEM-03",
+        "hash": "68be04ee6432fff84304dc772a04dd86d2c4fa96a7c6b23af843463c891e18b2",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE1-CHEM-03",
+    "preference_sha256": "68be04ee6432fff84304dc772a04dd86d2c4fa96a7c6b23af843463c891e18b2",
+    "reason": "Explanation names the wrong pair; both actual keyed molecules contain OH groups and available O lone pairs.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001b_neet_kolbe_schmitt_10",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001b_neet_kolbe_schmitt_10",
+        "hash": "441b99678c60a4b993df51f426ad4c8d58d16d24360e3a3dbe829793ad28973f",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE4-PAIR-10",
+        "hash": "d54fbda44a2dff815eae7f994cc267d44504c50c2888e60ecd511416c33d5560",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE4-PAIR-10",
+    "preference_sha256": "d54fbda44a2dff815eae7f994cc267d44504c50c2888e60ecd511416c33d5560",
+    "reason": "New comparative task integrates two formal carbon-source transformations. Key A retained. Cannot co-assemble with original Q06 or Reimer–Tiemann Q10 because the comparison reveals their answers. Existing challenge allocation untouched.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001b_neet_oh_acidity_06",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001b_neet_oh_acidity_06",
+        "hash": "54feb2272f5d030147f2f49b95adebb27d914a086b87e8b43bdf7305cd589eca",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE2-CHEM-08",
+        "hash": "3cef213a36277297eab0f316ef165fa777b2dc7a9a08a0affc558ef92e92f980",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE2-CHEM-08",
+    "preference_sha256": "3cef213a36277297eab0f316ef165fa777b2dc7a9a08a0affc558ef92e92f980",
+    "reason": "Paired acidity and conjugate-base reasoning.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001b_neet_phenol_ether_class_10",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001b_neet_phenol_ether_class_10",
+        "hash": "fa72c21b6ecd3ec2084ce8e8c7428795f17c51b98633f223a7af641d4ba30858",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE1-CHEM-04",
+        "hash": "6d9ce00577d63df8acaf2b5546bcfc2391e7d09f8fbe9c90853a2c4d96dc085b",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE1-CHEM-04",
+    "preference_sha256": "6d9ce00577d63df8acaf2b5546bcfc2391e7d09f8fbe9c90853a2c4d96dc085b",
+    "reason": "Explanation names first pair rather than keyed pair; formula and functional groups checked.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001b_neet_reduction_09",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001b_neet_reduction_09",
+        "hash": "eb770534672845e1ca5ec430dca047d554e783619789ab21f07d12cabd9cafa9",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE3-CALC-02",
+        "hash": "870243e6c7a5e8eed8dafc10e267ce7bcbdfbe3a806dd86bfc39cc005d78d773",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE3-CALC-02",
+    "preference_sha256": "870243e6c7a5e8eed8dafc10e267ce7bcbdfbe3a806dd86bfc39cc005d78d773",
+    "reason": "Explanation CHOH should specify terminal CH2OH.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001b_neet_williamson_09",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001b_neet_williamson_09",
+        "hash": "2eea8c33ee52ea6722b2e61d8335b1539d8e65a17f8aec0d7c86aa220c730947",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE3-CALC-03",
+        "hash": "5afe74951542edaca2e0644ffd30442c20ee69f4cecf2e11bd0ce9b8605f8cab",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE3-CALC-03",
+    "preference_sha256": "5afe74951542edaca2e0644ffd30442c20ee69f4cecf2e11bd0ce9b8605f8cab",
+    "reason": "OPTIONAL specify 0.080 mol and 90.0% if retaining 0.072 mol.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001c_neet_acid_decarb_supp_07",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001c_neet_acid_decarb_supp_07",
+        "hash": "79a2980c229f26315827edb8edf31d797efe446683186561a856b4458527d1a7",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE2-CHEM-09",
+        "hash": "3db8cd1badf18d623c4863610ebcfdb2dd8060d306c68ffcb0fc0f509db4aa32",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE2-CHEM-09",
+    "preference_sha256": "3db8cd1badf18d623c4863610ebcfdb2dd8060d306c68ffcb0fc0f509db4aa32",
+    "reason": "Explicit chain-length derivation; source supplement remains pending.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001c_neet_acid_hvz_supp_07",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001c_neet_acid_hvz_supp_07",
+        "hash": "94274ffb44f66a224e67a14cbb393a945af0b2df5049d94e6b1cb979b72775dc",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE3-CALC-04",
+        "hash": "00579f032c6881825bafcee1f5ffaff29dee8b7c1331063841cf85a077a82ead",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE3-CALC-04",
+    "preference_sha256": "00579f032c6881825bafcee1f5ffaff29dee8b7c1331063841cf85a077a82ead",
+    "reason": "Explicit alpha-H availability needed; formula alone does not guarantee reaction.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001c_neet_aldol_02",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001c_neet_aldol_02",
+        "hash": "14c9dcb5dab7ec01be4842f4714123dd830231ac578aabd187e238d91b7d3b38",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE4-CUE-02",
+        "hash": "6afbefdf69d56b253fbb26f9ba1fcd4f55f634ce0d3ff269bed227cbe1c15a58",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE4-CUE-02",
+    "preference_sha256": "6afbefdf69d56b253fbb26f9ba1fcd4f55f634ce0d3ff269bed227cbe1c15a58",
+    "reason": "Resonance delocalises charge over alpha carbon and oxygen; only D describes delocalisation. Options comparable.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001c_neet_aromatic_aldehydes_10",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001c_neet_aromatic_aldehydes_10",
+        "hash": "f26eef257fcfc07e4f5902240a5fdf5fee17932cfb3522d91d00e3d58f639f56",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE2-CHEM-10",
+        "hash": "ee0026d27ae9e6b9db9e466b121c63850c013b1968446def7fbcb4152021bef1",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE2-CHEM-10",
+    "preference_sha256": "ee0026d27ae9e6b9db9e466b121c63850c013b1968446def7fbcb4152021bef1",
+    "reason": "Explicit atom source and exchange assumption.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001c_neet_aromatic_uses_06",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001c_neet_aromatic_uses_06",
+        "hash": "1bdf1c21b518eb417b4ef161154337cc7c8401faf8544361f1d6b6408b0d7f9e",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE4-CUE-03",
+        "hash": "1b298c2d42b8e7ca1ea5d20ce104c12c933448c76e71c1a8ee3d1f600a200442",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE4-CUE-03",
+    "preference_sha256": "1b298c2d42b8e7ca1ea5d20ce104c12c933448c76e71c1a8ee3d1f600a200442",
+    "reason": "Aldehyde nucleophilic addition at carbonyl; aromatic nitration substitutes ring H. B, ordered pair. Balanced choices.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001c_neet_aromatic_uses_10",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001c_neet_aromatic_uses_10",
+        "hash": "164db0f9a6cfa3f6c795af53b4843f6b494f0a737e06631b6ee61c893162fdfc",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE4-CUE-04",
+        "hash": "cca5aa6fbb1abc051994f7fba1996c930e9bdfa7f00a01b0d507bd0c5f22cb47",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE4-CUE-04",
+    "preference_sha256": "cca5aa6fbb1abc051994f7fba1996c930e9bdfa7f00a01b0d507bd0c5f22cb47",
+    "reason": "The saturated spacer interrupts direct conjugation; key D. No directing prediction beyond structure.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001c_neet_cannizzaro_06",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001c_neet_cannizzaro_06",
+        "hash": "17d35887cd77b5fed9b89f053de7fc2195aa62ad40d9474fa487d487ac90b07d",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE4-CUE-05",
+        "hash": "80bd1e8fe095372cf1e4699785cdab00f8d389ca2fb8bccbb5e9c0ae6612e7cd",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE4-CUE-05",
+    "preference_sha256": "80bd1e8fe095372cf1e4699785cdab00f8d389ca2fb8bccbb5e9c0ae6612e7cd",
+    "reason": "Benzophenone is a ketone and lacks aldehydic hydrogen; ordinary Cannizzaro hydride-transfer model requires that hydrogen. Key A.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001c_neet_cannizzaro_08",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001c_neet_cannizzaro_08",
+        "hash": "49f7bf2a6a337c081d94b03ff41f366fc1e379bb8582c506ca0bf86a07944c87",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE2-CHEM-11",
+        "hash": "39af2d76727f9920f7e61131bfc08ea2c2d017afe5a14dec32781754e447d6ed",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE2-CHEM-11",
+    "preference_sha256": "39af2d76727f9920f7e61131bfc08ea2c2d017afe5a14dec32781754e447d6ed",
+    "reason": "Adds competing aldehyde; targeted crossed-reaction source pending.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001c_neet_cross_aldol_04",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001c_neet_cross_aldol_04",
+        "hash": "32890586736b896abaf748c20066b31836450d49247b02ecd841517c2cd5561b",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE1-CHEM-05",
+        "hash": "92154c6eb706c7017a87304e5fc4d2f83fb705a19a9df93e2014feff2736bedc",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE1-CHEM-05",
+    "preference_sha256": "92154c6eb706c7017a87304e5fc4d2f83fb705a19a9df93e2014feff2736bedc",
+    "reason": "Question says initial product, but C is neutral after protonation, not the initially formed alkoxide.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001c_neet_cross_aldol_06",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001c_neet_cross_aldol_06",
+        "hash": "8a75b8f85241ccb5dfff80de869b89b5e9015eadf81ab38142e433c5fb465f5d",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE1-CHEM-06",
+        "hash": "b789ea1d622e49f1b00b1bb39048cd423679d662384dc1105d49bc4133b02651",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE1-CHEM-06",
+    "preference_sha256": "b789ea1d622e49f1b00b1bb39048cd423679d662384dc1105d49bc4133b02651",
+    "reason": "Immediate anion has one fewer H than neutral product; specify protonation and no dehydration.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001c_neet_cyanohydrin_09",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001c_neet_cyanohydrin_09",
+        "hash": "9c871513470ca22f7d0121871050aa199297ae6e535e31350a5ba2e10619b3a2",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE2-CHEM-12",
+        "hash": "191bf76cbe338079b121f83319964a4a3a5acf2458df456dfa006cc850caa7cc",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE2-CHEM-12",
+    "preference_sha256": "191bf76cbe338079b121f83319964a4a3a5acf2458df456dfa006cc850caa7cc",
+    "reason": "Distinguishes stereogenic atoms from stereoisomer count.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001c_neet_haloform_09",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001c_neet_haloform_09",
+        "hash": "0fa99f4b3608537e4dd49e3bf8a198c96e73add2574f55fd1bb8ce1943428bcc",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE3-CALC-05",
+        "hash": "821dfc8419bc35cd44940dc7499d9cad30fe95a56369d9445229e02756171941",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE3-CALC-05",
+    "preference_sha256": "821dfc8419bc35cd44940dc7499d9cad30fe95a56369d9445229e02756171941",
+    "reason": "OPTIONAL significant figures: use 0.150 mol if retaining 59.1 g.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001c_neet_hydrocarbon_routes_09",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001c_neet_hydrocarbon_routes_09",
+        "hash": "565b302c2c4a8db0ecba6d60ee3c2e9c4b3a282dfebe28f8f6e95819a6b4c62c",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE2-CHEM-13",
+        "hash": "3f8f1b2108d2e80c306f686a7dfde3ce4221c02c1b2180cd9537d9d1b9fdb8a4",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE2-CHEM-13",
+    "preference_sha256": "3f8f1b2108d2e80c306f686a7dfde3ce4221c02c1b2180cd9537d9d1b9fdb8a4",
+    "reason": "Explicit terminal groups and stoichiometry.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001c_neet_nitrogen_10",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001c_neet_nitrogen_10",
+        "hash": "cce7cbeee23a05b722b0d33dd34cdd47e60a27bcf3c4769359bf2c3581d79705",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-10",
+        "hash": "a5175826df3f2855b55c1a1c598f342e83eb54989e5e307ce728c6d546c45f7a",
+        "origin": "HISTORICAL_EDITORIAL"
+      }
+    ],
+    "author_review_preference": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-10",
+    "preference_sha256": "a5175826df3f2855b55c1a1c598f342e83eb54989e5e307ce728c6d546c45f7a",
+    "reason": "Unsymmetrical ketoxime can show geometry; pentan-2-one has methyl and propyl, pentan-3-one identical ethyl. Editorial explicitly asks for exactly one in a pair. Targeted university organic-chemistry source now supports prerequisite; exam scope still pending.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001c_neet_oxidation_09",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001c_neet_oxidation_09",
+        "hash": "b49a8add8db93b6c1c9be70e506c80f193da5e475878a7108aeddca13e2e7787",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE3-CALC-06",
+        "hash": "d7e3e5a0f1d0ad69761107005356ba9a4150b69709442d26080ae163c2f83bb3",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE3-CALC-06",
+    "preference_sha256": "d7e3e5a0f1d0ad69761107005356ba9a4150b69709442d26080ae163c2f83bb3",
+    "reason": "OPTIONAL significant figures: use 0.100 mol if retaining 43.2 g.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001c_neet_reduction_09",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001c_neet_reduction_09",
+        "hash": "b971bceefe9a8eeb1171b6bbcf1828c5fb78fb77a676aacc8dee81de2d0d42ee",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-09",
+        "hash": "1a374b21935d224e635328562bcaf41efc33a7c204fac2abab1b724ee97057ab",
+        "origin": "HISTORICAL_EDITORIAL"
+      }
+    ],
+    "author_review_preference": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-09",
+    "preference_sha256": "1a374b21935d224e635328562bcaf41efc33a7c204fac2abab1b724ee97057ab",
+    "reason": "Ketone/ester model is materially different from ketone/acid parent. Mild NaBH4 preference for ketone over ordinary ester is textbook-selective, not universal. Keep pre-existing Intake.1 reused alternative after this separate author review. Correct D preserved but answer substance changed; recheck associated assessment and topic coverage.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001d_neet_aliphatic_basicity_02",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001d_neet_aliphatic_basicity_02",
+        "hash": "dc10bef031624e83bc22af421bdc18e09b0c4dd35a9c964804c28a378d98c634",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE2-CHEM-14",
+        "hash": "ff5c039bcde42e8d13ecf7352d733b10043e81b331d4b4aa35f90a52a0fd1c1a",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE2-CHEM-14",
+    "preference_sha256": "ff5c039bcde42e8d13ecf7352d733b10043e81b331d4b4aa35f90a52a0fd1c1a",
+    "reason": "Unambiguous ammonium notation.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001d_neet_ammonolysis_09",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001d_neet_ammonolysis_09",
+        "hash": "3300d112d06e93a62d4fd5058a990d6af50f9cbd14b25070a0b217389acda756",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE3-CALC-07",
+        "hash": "ac58bdfcbd6a3d2c6aee9c6f1a41b274d5f45bdb50a9033496f0a0c1469200b7",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE3-CALC-07",
+    "preference_sha256": "ac58bdfcbd6a3d2c6aee9c6f1a41b274d5f45bdb50a9033496f0a0c1469200b7",
+    "reason": "Clarity: bromopropane supplies propyl groups, not entire molecules incorporated.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001d_neet_aniline_substitution_06",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001d_neet_aniline_substitution_06",
+        "hash": "97f67f20d609a2fa102d4c8f1544f52b5881af40825989786089cbf9a51bfd6b",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE2-CHEM-15",
+        "hash": "731a647ac312401608edb052b665e127b4ca94613f7af72c6f22c55443694cf5",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE2-CHEM-15",
+    "preference_sha256": "731a647ac312401608edb052b665e127b4ca94613f7af72c6f22c55443694cf5",
+    "reason": "Names textbook context; exact Unit 9 p. 273 not recovered; keep source hold.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001d_neet_azo_coupling_07",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001d_neet_azo_coupling_07",
+        "hash": "16638b4eac8a831cdbbfd283d0cbba7c699d6c0be7a20b5cd33d9d420a141b41",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE4-CUE-06",
+        "hash": "bffa6c78d86851affad60b6985e15c2b0fd168c12ecb91d82676cd75657d1339",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE4-CUE-06",
+    "preference_sha256": "bffa6c78d86851affad60b6985e15c2b0fd168c12ecb91d82676cd75657d1339",
+    "reason": "Complete molecular electronic structure affects absorption; azo linkage alone does not determine exact colour. Key C; source-specific photophysics remains pending.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001d_neet_azo_coupling_2d3_02",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "ADDENDUM:MCQ:ace_001d_neet_azo_coupling_2d3_02",
+        "hash": "6b928501f285351e3dee762cbc17eb37aaf535d96b3d90e209072575ec6d96cc",
+        "origin": "HISTORICAL_ADDENDUM"
+      },
+      {
+        "review_id": "ACAD-INTAKE2-CHEM-16",
+        "hash": "f8527a136ea9a8d60f5691999f207ff05d343f93e9b3a5c3d22f7593a02935e9",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE2-CHEM-16",
+    "preference_sha256": "f8527a136ea9a8d60f5691999f207ff05d343f93e9b3a5c3d22f7593a02935e9",
+    "reason": "Removes dye-name answer cue.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001d_neet_diazonium_preparation_stability_10",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001d_neet_diazonium_preparation_stability_10",
+        "hash": "2215a345d1ff3218fc06fc877bfdc574abc9bec3b210326ce60fa4ce46148587",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE2-CHEM-17",
+        "hash": "ac63f4df3d52f4268e937c80496b552e904c1f35d163566900f70517ecbf85e8",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE2-CHEM-17",
+    "preference_sha256": "ac63f4df3d52f4268e937c80496b552e904c1f35d163566900f70517ecbf85e8",
+    "reason": "Removes conflicting natural-abundance premise; atom tracing only.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001d_neet_isomerism_04",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001d_neet_isomerism_04",
+        "hash": "bc5dcdd99645437a47b9054afac78eb1c77ec4eafc77753b4b915f921ef57d34",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE1-CHEM-08",
+        "hash": "14f0674d319a6927f042547ceafa15bd2a736b8e23600ac897e2af4b05c9803f",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE1-CHEM-08",
+    "preference_sha256": "14f0674d319a6927f042547ceafa15bd2a736b8e23600ac897e2af4b05c9803f",
+    "reason": "Three constitutional positions by symmetry; if stereoisomers counted there are five configurations/products. Explicit convention needed.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001d_neet_multistep_conversions_09",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001d_neet_multistep_conversions_09",
+        "hash": "dff8c49ddbfd0d2341077eb6085537d3435b15009b4daa6045c65aa4dece1f51",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE3-CALC-08",
+        "hash": "7959b2ae4dd84b9c78fe3030b414fdecaa6aaa54dbe0033f69f1401944e5de4a",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE3-CALC-08",
+    "preference_sha256": "7959b2ae4dd84b9c78fe3030b414fdecaa6aaa54dbe0033f69f1401944e5de4a",
+    "reason": "Ambiguous C5 alkyl nitrile could mean C5 alkyl fragment plus CN; specify total including nitrile carbon.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001d_neet_nitro_reduction_02",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001d_neet_nitro_reduction_02",
+        "hash": "e39f3be9855236957ae7cde6863063d5dcc15319d0b1572a1a6c6e8afbe27812",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE4-CUE-07",
+        "hash": "29fb9e20e71a21b371bcc2ddb63cd958daa33701fca694313acfde379b5c127e",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE4-CUE-07",
+    "preference_sha256": "29fb9e20e71a21b371bcc2ddb63cd958daa33701fca694313acfde379b5c127e",
+    "reason": "Iron in acidic medium is a textbook reducing system; other listed solutions are not equivalent reducing systems. Key D; solely reaction class recognition.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001d_neet_nitrous_acid_04",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001d_neet_nitrous_acid_04",
+        "hash": "eb574d90d30aafd85f78271cf542c12b40b9f9b21f72b13bd49cd171c5f7c2de",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE4-CUE-08",
+        "hash": "6a9a248a706b37446a5ec3c3004c796850d356ae6f7381298fdbe2d0ba57c22b",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE4-CUE-08",
+    "preference_sha256": "6a9a248a706b37446a5ec3c3004c796850d356ae6f7381298fdbe2d0ba57c22b",
+    "reason": "Benzylamine N attached to sp³ methylene; methylaniline N directly bonded to ring. A. Distinct formal amine classes.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001d_neet_nitrous_acid_10",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001d_neet_nitrous_acid_10",
+        "hash": "9ac29333f169a8d79d8cc63766ddcfe847acda7fc05780eec5eb6771239665d8",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-12",
+        "hash": "7764ac94c1f42b0c29120e4e3210c4b3a55f5beaeeb2a56af87c787c2059f2ac",
+        "origin": "HISTORICAL_EDITORIAL"
+      }
+    ],
+    "author_review_preference": "EDITORIAL:MCQ:ACE001-ACCEPT3.2-R1-12",
+    "preference_sha256": "7764ac94c1f42b0c29120e4e3210c4b3a55f5beaeeb2a56af87c787c2059f2ac",
+    "reason": "Correct sequence distinguishes primary aliphatic, primary aromatic and secondary aromatic amines; editorial limits question to initial textbook behaviour, not later products. Prior canonical VERIFY author-corroborated; prefer existing editorial.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001e_neet_t01_09",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001e_neet_t01_09",
+        "hash": "5bbaef5b143a603bd98b33878ec036c4c764c0ba89b967c3ce4ac56324c8f1fb",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE4-CUE-09",
+        "hash": "f26082ec0b0fdf67429e1a0a125a8a0d8642916c3d4a6da72831f54fce91ce9d",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE4-CUE-09",
+    "preference_sha256": "f26082ec0b0fdf67429e1a0a125a8a0d8642916c3d4a6da72831f54fce91ce9d",
+    "reason": "Rhamnose C6H12O5 violates Cn(H2O)n; acetic acid fits but is not carbohydrate. Key C.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001e_neet_t06_09",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001e_neet_t06_09",
+        "hash": "fb102f8c3510d06e28d6b96ef97f37414b3684dcbf4f76a859d9208c51e58017",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE2-CHEM-18",
+        "hash": "3bea706fa0bbb02a3c49df7bc433b467abf9405747672c9bed26b82f90e3069a",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE2-CHEM-18",
+    "preference_sha256": "3bea706fa0bbb02a3c49df7bc433b467abf9405747672c9bed26b82f90e3069a",
+    "reason": "Explicit pyranose and orientation.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "MCQ:ace_001e_neet_t22_06",
+    "kind": "MCQ",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:MCQ:ace_001e_neet_t22_06",
+        "hash": "6df3b8fcc624adadfa79cf00e3028e7929f9975a73bf6063bad90a8ea47b640a",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ACAD-INTAKE2-CHEM-19",
+        "hash": "d45c7cc42554395482242ba8cfac8c0f085dfb37f08870c9bb992a7f93fcd6bb",
+        "origin": "INTAKE_DRAFT"
+      }
+    ],
+    "author_review_preference": "ACAD-INTAKE2-CHEM-19",
+    "preference_sha256": "d45c7cc42554395482242ba8cfac8c0f085dfb37f08870c9bb992a7f93fcd6bb",
+    "reason": "Removes answer cue; textual structural representation.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "NOTE:ace_001a_neet_metals",
+    "kind": "NOTE",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:NOTE:ace_001a_neet_metals",
+        "hash": "4b3e2b00733d18949d67b8385494e408e7aacbde39d3f946512ec5126f037b68",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ADDENDUM:NOTE:ACE001-A-FITTIG-NOTE-R2",
+        "hash": "c7e2faea65e0164d08ee6ddd9f47e17f7a3b27c2175bf3c8f9725b60c7791f10",
+        "origin": "HISTORICAL_ADDENDUM"
+      }
+    ],
+    "author_review_preference": "",
+    "preference_sha256": "",
+    "reason": "Historical alternative group unresolved; no preference assigned. Retain source and academic holds.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "NOTE:ace_001b_neet_esterification",
+    "kind": "NOTE",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:NOTE:ace_001b_neet_esterification",
+        "hash": "62f4f1414ab17755e5945bef174be9850c632fed50217a5874c6308ad988a2ea",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ADDENDUM:NOTE:ACE001-B-ASPIRIN-NOTE-R1",
+        "hash": "b270973c197743d40320a0ee96d1a2cb474079ac35d7f54fd32d63f0ff5b545e",
+        "origin": "HISTORICAL_ADDENDUM"
+      }
+    ],
+    "author_review_preference": "ADDENDUM:NOTE:ACE001-B-ASPIRIN-NOTE-R1",
+    "preference_sha256": "b270973c197743d40320a0ee96d1a2cb474079ac35d7f54fd32d63f0ff5b545e",
+    "reason": "Exact parent plus appendix; aspirin retains COOH and adds net C2H2O to salicylic acid, giving C9H8O4. Prefer single combined presentation only after exact dependency approval. Prior citation amendment reused.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "NOTE:ace_001b_neet_phenol_eas",
+    "kind": "NOTE",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:NOTE:ace_001b_neet_phenol_eas",
+        "hash": "ef6b2bd35884d9006f6839b54636bfd338a6f48c4fe0eeb069d25c7d9fdf3c2e",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ADDENDUM:NOTE:ACE001-B-SULFONATION-NOTE-R2",
+        "hash": "1a079303e55f888e3f7230757abba1c7315df583c56c6c7eb140c2dba59ac956",
+        "origin": "HISTORICAL_ADDENDUM"
+      }
+    ],
+    "author_review_preference": "",
+    "preference_sha256": "",
+    "reason": "Historical alternative group unresolved; no preference assigned. Retain source and academic holds.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  },
+  {
+    "selection_group": "NOTE:ace_001d_neet_azo_coupling",
+    "kind": "NOTE",
+    "member_count": 2,
+    "members": [
+      {
+        "review_id": "CANONICAL:NOTE:ace_001d_neet_azo_coupling",
+        "hash": "6cc62c7cf3ecbd6b811507f802657787bd0740be17992fd0b1f5c55928c17ad7",
+        "origin": "HISTORICAL_CANONICAL"
+      },
+      {
+        "review_id": "ADDENDUM:NOTE:ACE001-D-ANILINE-YELLOW-NOTE-R1",
+        "hash": "0ff2e8920e0d6b7214f819ac81aa16c46907d59b0118604d29bf30a38490e7e2",
+        "origin": "HISTORICAL_ADDENDUM"
+      }
+    ],
+    "author_review_preference": "ADDENDUM:NOTE:ACE001-D-ANILINE-YELLOW-NOTE-R1",
+    "preference_sha256": "0ff2e8920e0d6b7214f819ac81aa16c46907d59b0118604d29bf30a38490e7e2",
+    "reason": "Exact parent plus appendix; PubChem corroborates name and para aminoazo connectivity (three N). JEE Main 2027 and NEET 2026 Unit 20 explicitly name dye. Keep theoretical only; do not display parent text twice.",
+    "selected_for_production": false,
+    "approval": "NOT_APPROVED",
+    "rule": "AT_MOST_ONE_REVISION_AFTER_AUTHORIZED_REVIEW"
+  }
+]

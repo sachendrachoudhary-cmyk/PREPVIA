@@ -1,0 +1,17 @@
+[
+  {
+    "path": "app/src/main/java/com/example/data/repository/SundayExamService.kt",
+    "sha256": "95ddc30f128ed921aac1ba29313160cae51ba88412cfe749fd6783260da00b29",
+    "role": "accepted candidate delta; local owner preimage verify before clone"
+  },
+  {
+    "path": "app/src/main/java/com/example/data/repository/AssessmentEngineService.kt",
+    "sha256": "5ddeff297d2fb83b89361650ebd01aecc680eba42e7709ca2c3b52cbddefe92d",
+    "role": "accepted candidate delta; local owner preimage verify before clone"
+  },
+  {
+    "path": "app/src/main/java/com/example/ui/screens/LearnerPortalScreen.kt",
+    "sha256": "a9f88b491a76675738e3be16a55257e16579a161a189edfbb2a1ff5282ff3870",
+    "role": "accepted candidate delta; local owner preimage verify before clone"
+  }
+]

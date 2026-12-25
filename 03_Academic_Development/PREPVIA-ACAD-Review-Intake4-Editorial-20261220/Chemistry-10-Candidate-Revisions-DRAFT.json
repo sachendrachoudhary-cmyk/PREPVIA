@@ -1,0 +1,382 @@
+[
+  {
+    "proposal_id": "ACAD-INTAKE4-CUE-01",
+    "review_id": "CANONICAL:MCQ:ace_001b_neet_hydration_10",
+    "parent_revision_sha256": "dda7b062850c9a4f01b6ffc4dd163d490304b8689eb8374f7ad114ca34a63c88",
+    "proposed_revision_sha256": "c76dc4739a6ddc7ed34ac864b35e79e9ca16b31cf79d539d7bcdfe37674a2252",
+    "selection_group": "MCQ:ace_001b_neet_hydration_10",
+    "original": {
+      "id": "ace_001b_neet_hydration_10",
+      "prompt": "Starting with achiral but-1-ene, what stereochemical mixture is expected for butan-2-ol in an achiral acid hydration medium?",
+      "options": [
+        "A meso compound",
+        "Only S",
+        "Equal amounts of R and S in the ideal achiral case",
+        "Only R"
+      ],
+      "correct": 2,
+      "explanation": "The planar intermediate can be attacked from either face with equal probability in an achiral environment."
+    },
+    "proposed": {
+      "id": "ace_001b_neet_hydration_10",
+      "prompt": "Starting with achiral but-1-ene, which butan-2-ol stereochemical composition is predicted in an ideal achiral acid-hydration model?",
+      "options": [
+        "R enantiomer alone",
+        "S enantiomer alone",
+        "Equal R/S amounts",
+        "Unequal R/S amounts"
+      ],
+      "correct": 2,
+      "explanation": "The planar intermediate can be attacked from either face with equal probability in an achiral environment."
+    },
+    "rationale": "In ideal achiral medium, equivalent enantiotopic attack faces yield equal R/S; options express parallel mixture descriptions. Key C.",
+    "source_evidence": "Retained NCERT Unit 7 reprint 2026–27 §7.4.1(1)(i); stereochemical inference.",
+    "approval": "NOT_APPROVED",
+    "selection": "NOT_SELECTED",
+    "production_eligible": false,
+    "exam_scope": "REVIEW_REQUIRED",
+    "rights": "PENDING"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE4-CUE-02",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_aldol_02",
+    "parent_revision_sha256": "14c9dcb5dab7ec01be4842f4714123dd830231ac578aabd187e238d91b7d3b38",
+    "proposed_revision_sha256": "6afbefdf69d56b253fbb26f9ba1fcd4f55f634ce0d3ff269bed227cbe1c15a58",
+    "selection_group": "MCQ:ace_001c_neet_aldol_02",
+    "original": {
+      "id": "ace_001c_neet_aldol_02",
+      "prompt": "What stabilises an enolate ion?",
+      "options": [
+        "Loss of all oxygen atoms",
+        "Formation of a metallic lattice",
+        "Protonation of every carbon",
+        "Delocalisation of negative charge involving oxygen and alpha carbon"
+      ],
+      "correct": 3,
+      "explanation": "Enolate resonance distributes electron density between carbon and oxygen."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_aldol_02",
+      "prompt": "What stabilises an enolate ion?",
+      "options": [
+        "Charge localised solely on alpha C",
+        "Charge localised solely on oxygen",
+        "Charge transferred to the beta carbon",
+        "Charge shared between alpha C and O"
+      ],
+      "correct": 3,
+      "explanation": "Enolate resonance distributes electron density between carbon and oxygen."
+    },
+    "rationale": "Resonance delocalises charge over alpha carbon and oxygen; only D describes delocalisation. Options comparable.",
+    "source_evidence": "https://openstax.org/books/organic-chemistry/pages/22-5-acidity-of-alpha-hydrogen-atoms-enolate-ion-formation",
+    "approval": "NOT_APPROVED",
+    "selection": "NOT_SELECTED",
+    "production_eligible": false,
+    "exam_scope": "REVIEW_REQUIRED",
+    "rights": "PENDING"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE4-CUE-03",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_aromatic_uses_06",
+    "parent_revision_sha256": "1bdf1c21b518eb417b4ef161154337cc7c8401faf8544361f1d6b6408b0d7f9e",
+    "proposed_revision_sha256": "1b298c2d42b8e7ca1ea5d20ce104c12c933448c76e71c1a8ee3d1f600a200442",
+    "selection_group": "MCQ:ace_001c_neet_aromatic_uses_06",
+    "original": {
+      "id": "ace_001c_neet_aromatic_uses_06",
+      "prompt": "Why is nucleophilic addition to benzaldehyde distinct from its ring nitration?",
+      "options": [
+        "Both replace the aldehydic hydrogen",
+        "The former attacks carbonyl carbon; the latter substitutes a ring hydrogen",
+        "Both require an enolate donor",
+        "Both cleave the ring"
+      ],
+      "correct": 1,
+      "explanation": "The two reaction classes operate at different electrophilic or nucleophilic sites."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_aromatic_uses_06",
+      "prompt": "For nucleophilic addition to benzaldehyde and ring nitration of benzaldehyde, respectively, which reaction-site description is correct?",
+      "options": [
+        "Substitution of aldehydic H; addition at ring carbon",
+        "Addition at carbonyl carbon; substitution of ring H",
+        "Addition at ring carbon; substitution of aldehydic H",
+        "Substitution of ring H; addition at carbonyl carbon"
+      ],
+      "correct": 1,
+      "explanation": "Nucleophilic addition occurs at the carbonyl carbon, whereas aromatic ring nitration replaces a ring hydrogen. The order matters."
+    },
+    "rationale": "Aldehyde nucleophilic addition at carbonyl; aromatic nitration substitutes ring H. B, ordered pair. Balanced choices.",
+    "source_evidence": "",
+    "approval": "NOT_APPROVED",
+    "selection": "NOT_SELECTED",
+    "production_eligible": false,
+    "exam_scope": "REVIEW_REQUIRED",
+    "rights": "PENDING"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE4-CUE-04",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_aromatic_uses_10",
+    "parent_revision_sha256": "164db0f9a6cfa3f6c795af53b4843f6b494f0a737e06631b6ee61c893162fdfc",
+    "proposed_revision_sha256": "cca5aa6fbb1abc051994f7fba1996c930e9bdfa7f00a01b0d507bd0c5f22cb47",
+    "selection_group": "MCQ:ace_001c_neet_aromatic_uses_10",
+    "original": {
+      "id": "ace_001c_neet_aromatic_uses_10",
+      "prompt": "Which statement about ring substitution in C6H5CH2CHO is justified from structure alone?",
+      "options": [
+        "It must nitrate exclusively meta",
+        "CHO is directly conjugated to the ring",
+        "The intervening carbon is sp2",
+        "The direct carbonyl resonance argument for benzaldehyde cannot be applied unchanged"
+      ],
+      "correct": 3,
+      "explanation": "The intervening sp3 carbon interrupts conjugation; a detailed directing prediction requires separate analysis."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_aromatic_uses_10",
+      "prompt": "Which statement about C₆H₅CH₂CHO and direct carbonyl–ring conjugation is justified from its structure?",
+      "options": [
+        "The CHO group guarantees meta-only substitution",
+        "The CHO group directly conjugates with the ring",
+        "The CH₂ carbon is sp² and supports conjugation",
+        "The CH₂ spacer interrupts direct conjugation"
+      ],
+      "correct": 3,
+      "explanation": "The sp³ CH₂ carbon interrupts continuous p-orbital overlap between the carbonyl and benzene ring. A separate analysis would be needed to predict substitution selectivity."
+    },
+    "rationale": "The saturated spacer interrupts direct conjugation; key D. No directing prediction beyond structure.",
+    "source_evidence": "",
+    "approval": "NOT_APPROVED",
+    "selection": "NOT_SELECTED",
+    "production_eligible": false,
+    "exam_scope": "REVIEW_REQUIRED",
+    "rights": "PENDING"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE4-CUE-05",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_cannizzaro_06",
+    "parent_revision_sha256": "17d35887cd77b5fed9b89f053de7fc2195aa62ad40d9474fa487d487ac90b07d",
+    "proposed_revision_sha256": "80bd1e8fe095372cf1e4699785cdab00f8d389ca2fb8bccbb5e9c0ae6612e7cd",
+    "selection_group": "MCQ:ace_001c_neet_cannizzaro_06",
+    "original": {
+      "id": "ace_001c_neet_cannizzaro_06",
+      "prompt": "Why is benzophenone not a usual Cannizzaro substrate despite lacking alpha hydrogens?",
+      "options": [
+        "It lacks a hydrogen attached to its carbonyl carbon",
+        "It is a primary alcohol",
+        "Its carbonyl is an ester",
+        "It contains an OH group"
+      ],
+      "correct": 0,
+      "explanation": "The ordinary aldehyde hydride-transfer step requires a carbonyl-bound hydrogen."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_cannizzaro_06",
+      "prompt": "Why is benzophenone not a usual Cannizzaro substrate despite lacking alpha hydrogens?",
+      "options": [
+        "Its carbonyl carbon lacks a bonded H",
+        "It has an alpha H available for enolate formation",
+        "Its carbonyl is part of an ester linkage",
+        "Its phenyl groups prevent all nucleophilic addition"
+      ],
+      "correct": 0,
+      "explanation": "The ordinary aldehyde hydride-transfer step requires a carbonyl-bound hydrogen."
+    },
+    "rationale": "Benzophenone is a ketone and lacks aldehydic hydrogen; ordinary Cannizzaro hydride-transfer model requires that hydrogen. Key A.",
+    "source_evidence": "https://assets.openstax.org/oscms-prodcms/media/documents/OrganicChemistry10e-StudyGuide_WIdXLUO.pdf#page=194",
+    "approval": "NOT_APPROVED",
+    "selection": "NOT_SELECTED",
+    "production_eligible": false,
+    "exam_scope": "REVIEW_REQUIRED",
+    "rights": "PENDING"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE4-CUE-06",
+    "review_id": "CANONICAL:MCQ:ace_001d_neet_azo_coupling_07",
+    "parent_revision_sha256": "16638b4eac8a831cdbbfd283d0cbba7c699d6c0be7a20b5cd33d9d420a141b41",
+    "proposed_revision_sha256": "bffa6c78d86851affad60b6985e15c2b0fd168c12ecb91d82676cd75657d1339",
+    "selection_group": "MCQ:ace_001d_neet_azo_coupling_07",
+    "original": {
+      "id": "ace_001d_neet_azo_coupling_07",
+      "prompt": "Which statement about color is scientifically justified?",
+      "options": [
+        "The counterion alone fixes all colors",
+        "All azo compounds are colorless",
+        "Conjugation and substituents influence absorption; exact color is not fixed by the azo group alone",
+        "Every azo compound is blue"
+      ],
+      "correct": 2,
+      "explanation": "Optical properties depend on the complete molecular structure."
+    },
+    "proposed": {
+      "id": "ace_001d_neet_azo_coupling_07",
+      "prompt": "Which general statement about the optical absorption of azo compounds is justified?",
+      "options": [
+        "Only the counterion determines visible absorption",
+        "All azo groups absorb at identical wavelengths",
+        "Conjugation and substituents affect absorption",
+        "Azo linkages always absorb in the blue region"
+      ],
+      "correct": 2,
+      "explanation": "The extended electronic structure and substituents influence absorption wavelengths, so an azo linkage alone does not establish the colour."
+    },
+    "rationale": "Complete molecular electronic structure affects absorption; azo linkage alone does not determine exact colour. Key C; source-specific photophysics remains pending.",
+    "source_evidence": "",
+    "approval": "NOT_APPROVED",
+    "selection": "NOT_SELECTED",
+    "production_eligible": false,
+    "exam_scope": "REVIEW_REQUIRED",
+    "rights": "PENDING"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE4-CUE-07",
+    "review_id": "CANONICAL:MCQ:ace_001d_neet_nitro_reduction_02",
+    "parent_revision_sha256": "e39f3be9855236957ae7cde6863063d5dcc15319d0b1572a1a6c6e8afbe27812",
+    "proposed_revision_sha256": "29fb9e20e71a21b371bcc2ddb63cd958daa33701fca694313acfde379b5c127e",
+    "selection_group": "MCQ:ace_001d_neet_nitro_reduction_02",
+    "original": {
+      "id": "ace_001d_neet_nitro_reduction_02",
+      "prompt": "Which reagent family can reduce nitrobenzene to aniline?",
+      "options": [
+        "Dilute acetic acid alone",
+        "Aqueous sodium carbonate alone",
+        "Sodium chloride in water",
+        "Iron with hydrochloric acid, followed by liberation of the free base"
+      ],
+      "correct": 3,
+      "explanation": "Metal and acid provide reducing conditions; basification releases the neutral amine."
+    },
+    "proposed": {
+      "id": "ace_001d_neet_nitro_reduction_02",
+      "prompt": "Which reagent family can reduce nitrobenzene to aniline?",
+      "options": [
+        "Dilute aqueous acetic acid",
+        "Aqueous sodium carbonate",
+        "Aqueous sodium chloride",
+        "Iron in acidic medium"
+      ],
+      "correct": 3,
+      "explanation": "The iron/acid system is a recognised reducing system for the nitro group. The question concerns the theoretical reagent family, not a preparation procedure."
+    },
+    "rationale": "Iron in acidic medium is a textbook reducing system; other listed solutions are not equivalent reducing systems. Key D; solely reaction class recognition.",
+    "source_evidence": "https://openstax.org/books/organic-chemistry/pages/24-6-synthesis-of-amines",
+    "approval": "NOT_APPROVED",
+    "selection": "NOT_SELECTED",
+    "production_eligible": false,
+    "exam_scope": "REVIEW_REQUIRED",
+    "rights": "PENDING"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE4-CUE-08",
+    "review_id": "CANONICAL:MCQ:ace_001d_neet_nitrous_acid_04",
+    "parent_revision_sha256": "eb574d90d30aafd85f78271cf542c12b40b9f9b21f72b13bd49cd171c5f7c2de",
+    "proposed_revision_sha256": "6a9a248a706b37446a5ec3c3004c796850d356ae6f7381298fdbe2d0ba57c22b",
+    "selection_group": "MCQ:ace_001d_neet_nitrous_acid_04",
+    "original": {
+      "id": "ace_001d_neet_nitrous_acid_04",
+      "prompt": "Why does 4-methylbenzylamine behave differently from 4-methylaniline toward nitrous acid?",
+      "options": [
+        "Its nitrogen is attached to a saturated carbon rather than directly to the ring",
+        "It is a tertiary amine",
+        "It contains no amino group",
+        "It has no aromatic ring"
+      ],
+      "correct": 0,
+      "explanation": "The methylene spacer prevents formation of an arenediazonium ion directly bonded to the ring."
+    },
+    "proposed": {
+      "id": "ace_001d_neet_nitrous_acid_04",
+      "prompt": "Why does 4-methylbenzylamine behave differently from 4-methylaniline toward nitrous acid?",
+      "options": [
+        "N attaches to a saturated, non-ring carbon",
+        "N attaches to two aliphatic carbon substituents",
+        "N attaches to an oxygen rather than carbon",
+        "N attaches directly to a ring carbon in both"
+      ],
+      "correct": 0,
+      "explanation": "The methylene spacer prevents formation of an arenediazonium ion directly bonded to the ring."
+    },
+    "rationale": "Benzylamine N attached to sp³ methylene; methylaniline N directly bonded to ring. A. Distinct formal amine classes.",
+    "source_evidence": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_%28Organic_Chemistry%29/Amines/Reactivity_of_Amines/Reaction_of_Amines_with_Nitrous_Acid",
+    "approval": "NOT_APPROVED",
+    "selection": "NOT_SELECTED",
+    "production_eligible": false,
+    "exam_scope": "REVIEW_REQUIRED",
+    "rights": "PENDING"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE4-CUE-09",
+    "review_id": "CANONICAL:MCQ:ace_001e_neet_t01_09",
+    "parent_revision_sha256": "5bbaef5b143a603bd98b33878ec036c4c764c0ba89b967c3ce4ac56324c8f1fb",
+    "proposed_revision_sha256": "f26082ec0b0fdf67429e1a0a125a8a0d8642916c3d4a6da72831f54fce91ce9d",
+    "selection_group": "MCQ:ace_001e_neet_t01_09",
+    "original": {
+      "id": "ace_001e_neet_t01_09",
+      "prompt": "Compound X is rhamnose, C₆H₁₂O₅; Y is acetic acid, C₂H₄O₂. Which conclusion follows?",
+      "options": [
+        "Neither can be a carbohydrate",
+        "Only Y is a carbohydrate",
+        "The hydrate formula is neither necessary nor sufficient for carbohydrate identity",
+        "Both must be carbohydrates"
+      ],
+      "correct": 2,
+      "explanation": "Rhamnose is a carbohydrate outside the formula pattern; acetic acid fits the pattern but is not one."
+    },
+    "proposed": {
+      "id": "ace_001e_neet_t01_09",
+      "prompt": "Rhamnose (C₆H₁₂O₅) is a carbohydrate; acetic acid (C₂H₄O₂) is not. What does this show about the empirical hydrate formula Cₙ(H₂O)ₙ?",
+      "options": [
+        "It is sufficient without being necessary",
+        "It is necessary without being sufficient",
+        "It is neither necessary nor sufficient",
+        "It is both necessary and sufficient"
+      ],
+      "correct": 2,
+      "explanation": "Rhamnose does not fit that formula while acetic acid does. Therefore the formula is neither a necessary nor a sufficient test for carbohydrate identity."
+    },
+    "rationale": "Rhamnose C6H12O5 violates Cn(H2O)n; acetic acid fits but is not carbohydrate. Key C.",
+    "source_evidence": "Retained NCERT Unit 10 §10.1; author formula comparison.",
+    "approval": "NOT_APPROVED",
+    "selection": "NOT_SELECTED",
+    "production_eligible": false,
+    "exam_scope": "REVIEW_REQUIRED",
+    "rights": "PENDING"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE4-PAIR-10",
+    "review_id": "CANONICAL:MCQ:ace_001b_neet_kolbe_schmitt_10",
+    "parent_revision_sha256": "441b99678c60a4b993df51f426ad4c8d58d16d24360e3a3dbe829793ad28973f",
+    "proposed_revision_sha256": "d54fbda44a2dff815eae7f994cc267d44504c50c2888e60ecd511416c33d5560",
+    "selection_group": "MCQ:ace_001b_neet_kolbe_schmitt_10",
+    "original": {
+      "id": "ace_001b_neet_kolbe_schmitt_10",
+      "prompt": "If CO2 enriched in carbon-13 is used with unlabeled phenoxide, where is the label incorporated in the ideal product?",
+      "options": [
+        "Carboxyl carbon",
+        "Hydroxyl hydrogen",
+        "Every aromatic carbon",
+        "Phenolic oxygen"
+      ],
+      "correct": 0,
+      "explanation": "The introduced COOH carbon comes from CO2."
+    },
+    "proposed": {
+      "id": "ace_001b_neet_kolbe_schmitt_10",
+      "prompt": "In two separate ideal textbook transformations, phenoxide carboxylation uses ¹³C-labelled CO₂ and phenol formylation uses ¹³C-labelled chloroform. Which newly introduced carbon is labelled in the respective products?",
+      "options": [
+        "Carboxyl carbon; formyl carbon",
+        "Aromatic carbon; formyl carbon",
+        "Carboxyl carbon; aromatic carbon",
+        "Aromatic carbon; aromatic carbon"
+      ],
+      "correct": 0,
+      "explanation": "CO₂ supplies the appended carboxyl carbon in the first transformation; chloroform supplies the appended aldehyde (formyl) carbon in the second. The original ring carbons are unchanged in this ideal atom-tracing model."
+    },
+    "rationale": "New comparative task integrates two formal carbon-source transformations. Key A retained. Cannot co-assemble with original Q06 or Reimer–Tiemann Q10 because the comparison reveals their answers. Existing challenge allocation untouched.",
+    "source_evidence": "Retained NCERT Unit 7 reprint 2026–27 §§7.4.4(c)(2–3), pp. 212–213; author atom-source inference.",
+    "approval": "NOT_APPROVED",
+    "selection": "NOT_SELECTED",
+    "production_eligible": false,
+    "exam_scope": "REVIEW_REQUIRED",
+    "rights": "PENDING"
+  }
+]

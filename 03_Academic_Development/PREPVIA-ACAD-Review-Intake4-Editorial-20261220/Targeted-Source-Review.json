@@ -1,0 +1,44 @@
+{
+  "review_date_IST": "2026-12-20",
+  "official_syllabuses": {
+    "JEE_Main_2027": {
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf#page=10",
+      "observed": "Unit 20 includes aniline yellow among organic practical chemistry compounds; topic basis only."
+    },
+    "NEET_2026_provisional_for_2027": {
+      "url": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/202601081066816297.pdf#page=13",
+      "observed": "Unit 20 names aniline yellow; no 2027 syllabus located in targeted NTA search, not proof of absence."
+    },
+    "JEE_Advanced_2027": {
+      "url": "https://jeeadv.ac.in/syllabus.html",
+      "observed": "Official page coming soon. Preserve 2026 provisional mapping."
+    }
+  },
+  "chemistry_evidence": [
+    {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compounds/2244",
+      "finding": "Aspirin identity and C9H8O4 formula corroborated."
+    },
+    {
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/6051",
+      "finding": "Aniline yellow synonym and C12H11N3 para aminoazo identity corroborated."
+    },
+    {
+      "url": "https://anucde.info/material/102CH24-Organic%20Chemistry%20%28Final%20File%2023.04.2025%29.pdf#page=103",
+      "finding": "University material supports unsymmetrical ketoxime geometric isomerism; scope not established."
+    },
+    {
+      "url": "https://openstax.org/books/organic-chemistry/pages/22-5-acidity-of-alpha-hydrogen-atoms-enolate-ion-formation",
+      "finding": "Enolate resonance corroborated."
+    },
+    {
+      "url": "https://openstax.org/books/organic-chemistry/pages/24-6-synthesis-of-amines",
+      "finding": "Iron/acid redox system corroborated as theoretical reagent class."
+    },
+    {
+      "url": "https://openstax.org/books/organic-chemistry/pages/17-4-alcohols-from-carbonyl-compounds-reduction",
+      "finding": "Ordinary ketone/ester selectivity premise corroborated, not universal."
+    }
+  ],
+  "rights": "Sources as factual pointers only; no permission to copy or commercial clearance; no raw official PDF bytes hashed."
+}

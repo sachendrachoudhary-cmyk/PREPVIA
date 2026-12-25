@@ -1,0 +1,480 @@
+[
+  {
+    "record_id": "cc_phys_ac_lcr_circuits",
+    "original_revision_sha256": "b3fee9646c63094622b2723806380da4119924639816fe6deb028cd32f65712c",
+    "proposed_review_payload_sha256": "225cd262a366cc9b855ff6ff97df4f3417f75cca6732ecb5c1d2b0e92430f39d",
+    "source_location": "PhysicsAlternatingCurrentChapterData.kt:100",
+    "source_file_preimage_sha256": "eef5bf13c14a3ccfe35bf1185946c4731d176b43e2fc8ef89d606156708ec242",
+    "reviewer_type": "AI advisory / author-side verification",
+    "disposition": "CONTENT_DRAFT",
+    "original_review_payload": {
+      "note": {
+        "id": "cc_phys_ac_lcr_circuits",
+        "conceptId": "c_phys_ac_lcr_circuits",
+        "version": 1,
+        "explanationSimple": "In AC circuits, inductors and capacitors offer frequency-dependent opposition called inductive reactance and capacitive reactance. In a series LCR circuit, total opposition to current is the vector combination called impedance.",
+        "explanationStandard": "1. Pure Inductive and Capacitive Circuits:\n• Pure Inductor (L):\n  - Current lags voltage by π/2 (90°): I(t) = I₀ sin(ω t - π/2).\n  - Inductive Reactance: X_L = ω L = 2π f L.\n    * SI Unit: Ohm (Ω). Dimensions: [M L² T⁻³ I⁻²].\n    * For DC (f = 0): X_L = 0 (inductor acts as zero-resistance short circuit).\n    * For high frequency AC: X_L -> ∞ (blocks high frequency).\n• Pure Capacitor (C):\n  - Current leads voltage by π/2 (90°): I(t) = I₀ sin(ω t + π/2).\n  - Capacitive Reactance: X_C = 1 / (ω C) = 1 / (2π f C).\n    * SI Unit: Ohm (Ω). Dimensions: [M L² T⁻³ I⁻²].\n    * For DC (f = 0): X_C -> ∞ (capacitor completely blocks steady DC).\n    * For high frequency AC: X_C -> 0 (easily conducts high frequency).\n\n2. Series LCR Circuit:\n• Driven by V = V₀ sin(ω t):\n• Phasor relation: V_net = √[ V_R² + (V_L - V_C)² ].\n• Total Impedance (Z):\n  Z = √[ R² + (X_L - X_C)² ] = √[ R² + (ω L - 1/(ω C))² ].\n  - SI Unit of Impedance: Ohm (Ω).\n• Peak and RMS current:\n  I₀ = V₀ / Z,  I_rms = V_rms / Z.\n• Phase Angle (φ):\n  tan φ = (X_L - X_C) / R = (V_L - V_C) / V_R.\n  - If X_L > X_C: φ > 0 (inductive circuit; voltage leads current).\n  - If X_L < X_C: φ < 0 (capacitive circuit; current leads voltage).\n  - If X_L = X_C: φ = 0 (purely resistive condition; voltage and current in phase).",
+        "explanationAdvanced": "Phasor Voltage Addition:\n• Note that arithmetic sum of voltages V_R + V_L + V_C generally exceeds supply voltage V!\n• Voltages must be added vectorially (phasorially): V = √[ V_R² + (V_L - V_C)² ].",
+        "analogy": "Reactance is like driving on sand (capacitance) vs driving into wind (inductance): resistance is friction from the road itself, and total impedance combines all three oppositions.",
+        "examples": [
+          "Inductive reactance: L = 0.2 H, f = 50 Hz => X_L = 2π × 50 × 0.2 = 62.8 Ω.",
+          "Capacitive reactance: C = 10 μF, f = 50 Hz => X_C = 1 / (2π × 50 × 10⁻⁵) = 318.3 Ω."
+        ],
+        "sourceNotes": "NCERT Physics Class XII Chapter 7 Sections 7.4-7.6 Pages 242-252",
+        "sourceTier": 1,
+        "_source": "PhysicsAlternatingCurrentChapterData.kt:100"
+      },
+      "pilot_lesson": null,
+      "historical_note_status": "published"
+    },
+    "proposed_review_payload": {
+      "note": {
+        "id": "cc_phys_ac_lcr_circuits",
+        "conceptId": "c_phys_ac_lcr_circuits",
+        "version": 1,
+        "explanationSimple": "In AC circuits, inductors and capacitors offer frequency-dependent opposition called inductive reactance and capacitive reactance. In a series LCR circuit, total opposition to current is the vector combination called impedance.",
+        "explanationStandard": "1. Pure Inductive and Capacitive Circuits:\n• Pure Inductor (L):\n  - Current lags voltage by π/2 (90°): I(t) = I₀ sin(ω t - π/2).\n  - Inductive Reactance: X_L = ω L = 2π f L.\n    * SI Unit: Ohm (Ω). Dimensions: [M L² T⁻³ I⁻²].\n    * For DC (f = 0): X_L = 0 (inductor acts as zero-resistance short circuit).\n    * For high frequency AC: X_L -> ∞ (blocks high frequency).\n• Pure Capacitor (C):\n  - Current leads voltage by π/2 (90°): I(t) = I₀ sin(ω t + π/2).\n  - Capacitive Reactance: X_C = 1 / (ω C) = 1 / (2π f C).\n    * SI Unit: Ohm (Ω). Dimensions: [M L² T⁻³ I⁻²].\n    * For DC (f = 0): X_C -> ∞ (capacitor completely blocks steady DC).\n    * For high frequency AC: X_C -> 0 (easily conducts high frequency).\n\n2. Series LCR Circuit:\n• Driven by V = V₀ sin(ω t):\n• Phasor relation: V_net = √[ V_R² + (V_L - V_C)² ].\n• Total Impedance (Z):\n  Z = √[ R² + (X_L - X_C)² ] = √[ R² + (ω L - 1/(ω C))² ].\n  - SI Unit of Impedance: Ohm (Ω).\n• Peak and RMS current:\n  I₀ = V₀ / Z,  I_rms = V_rms / Z.\n• Phase Angle (φ):\n  tan φ = (X_L - X_C) / R = (V_L - V_C) / V_R.\n  - If X_L > X_C: φ > 0 (inductive circuit; voltage leads current).\n  - If X_L < X_C: φ < 0 (capacitive circuit; current leads voltage).\n  - If X_L = X_C: φ = 0 (purely resistive condition; voltage and current in phase).",
+        "explanationAdvanced": "Phasor Voltage Addition:\n• Note that arithmetic sum of voltages V_R + V_L + V_C generally exceeds supply voltage V!\n• Voltages must be added vectorially (phasorially): V = √[ V_R² + (V_L - V_C)² ].",
+        "analogy": "Use a phasor picture: the voltage across resistance is in phase with current; inductive and capacitive voltage phasors are opposite along the perpendicular axis. The difference of their magnitudes combines with the resistive voltage by Pythagoras.",
+        "examples": [
+          "Inductive reactance: L = 0.2 H, f = 50 Hz => X_L = 2π × 50 × 0.2 = 62.8 Ω.",
+          "Capacitive reactance: C = 10 μF, f = 50 Hz => X_C = 1 / (2π × 50 × 10⁻⁵) = 318.3 Ω."
+        ],
+        "sourceNotes": "NCERT Physics Class XII Chapter 7 Sections 7.4-7.6 Pages 242-252",
+        "sourceTier": 1,
+        "_source": "PhysicsAlternatingCurrentChapterData.kt:100"
+      },
+      "pilot_lesson": null,
+      "historical_note_status": "published"
+    },
+    "rationale": "Replace misleading road analogy; circuit equations retained.",
+    "evidence": "https://openstax.org/books/university-physics-volume-2/pages/15-key-equations",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false
+  },
+  {
+    "record_id": "cc_phys_ac_resonance_transformer",
+    "original_revision_sha256": "d0bb00054d39edb46fdf6339263a57f14efecf25b92cb86cca362f7822cc5235",
+    "proposed_review_payload_sha256": "7dd6cd1234bd3a45801d6198bf80b47a93df7f6dcb070dd5a9bea68680ab9e91",
+    "source_location": "PhysicsAlternatingCurrentChapterData.kt:147",
+    "source_file_preimage_sha256": "eef5bf13c14a3ccfe35bf1185946c4731d176b43e2fc8ef89d606156708ec242",
+    "reviewer_type": "AI advisory / author-side verification",
+    "disposition": "CONTENT_DRAFT",
+    "original_review_payload": {
+      "note": {
+        "id": "cc_phys_ac_resonance_transformer",
+        "conceptId": "c_phys_ac_resonance_transformer",
+        "version": 1,
+        "explanationSimple": "Resonance in a series LCR circuit occurs when inductive and capacitive reactances cancel out, minimizing impedance to pure resistance R and maximizing current. Transformers transfer AC power between circuits via mutual induction.",
+        "explanationStandard": "1. Electrical Resonance in Series LCR:\n• Condition for Resonance:\n  X_L = X_C  =>  ω₀ L = 1 / (ω₀ C).\n• Resonant Angular Frequency (ω₀):\n  ω₀ = 1 / √(L C).\n• Resonant Linear Frequency (f₀):\n  f₀ = ω₀ / (2π) = 1 / [ 2π √(L C) ].\n• Key Characteristics at Resonance:\n  - Net reactance is zero: X_net = X_L - X_C = 0.\n  - Impedance is minimum: Z_min = R.\n  - Current amplitude is maximum: I₀_max = V₀ / R.\n  - Voltage and current are strictly IN PHASE: φ = 0, power factor cos φ = 1.\n• Quality Factor (Q-Factor / Sharpness of Resonance):\n  Q = (ω₀ L) / R = (1 / ω₀ C R) = (1 / R) √(L / C).\n  - Higher Q means sharper resonance curve, enabling precise radio/TV tuning.\n\n2. Power in AC Circuits & Power Factor:\n• Instantaneous Power: P(t) = V(t) I(t).\n• Average Power Dissipated:\n  P_avg = V_rms I_rms cos φ.\n  - cos φ = R / Z is the POWER FACTOR (0 <= cos φ <= 1).\n  - Pure R: φ = 0 => cos φ = 1 => P_avg = V_rms I_rms (Maximum power dissipation).\n  - Pure L or Pure C: φ = 90° => cos φ = 0 => P_avg = 0!\n    * Current in pure L or C is called WATTLESS CURRENT (dissipates zero average energy).\n\n3. Transformer:\n• Device based on Mutual Induction for stepping voltage up or down with constant frequency:\n• Transformation Ratio:\n  V_s / V_p = N_s / N_p = I_p / I_s = k.\n  - Step-up Transformer: N_s > N_p => V_s > V_p, but I_s < I_p.\n  - Step-down Transformer: N_s < N_p => V_s < V_p, but I_s > I_p.\n• Efficiency: η = (Output Power / Input Power) × 100% = (V_s I_s / V_p I_p) × 100%.\n• Energy Losses in Real Transformers:\n  - Copper loss (Joule heating in windings: I² R).\n  - Iron / Eddy current loss (minimized by laminated core).\n  - Hysteresis loss (minimized using soft iron core having narrow hysteresis loop).\n  - Flux leakage loss (minimized by winding primary and secondary coils coaxially).",
+        "explanationAdvanced": "Why High Voltage Transmission is Used:\n• Transmitting power P at high voltage V reduces transmission current (I = P / V).\n• Power lost as Joule heat in transmission cables is P_loss = I² R_cable = (P² R_cable) / V².\n• Stepping up voltage by factor N reduces transmission heat loss by factor N²!",
+        "analogy": "Electrical resonance is like pushing a child on a swing: when your push frequency matches the swing's natural frequency, even small pushes create massive oscillations because drag (reactance) cancels out.",
+        "examples": [
+          "Resonance frequency: L = 100 mH, C = 100 nF: f₀ = 1 / [2π √(0.1 × 10⁻⁷)] = 1591 Hz.",
+          "Ideal transformer: V_p = 2200 V, V_s = 220 V, N_p = 1000 => N_s = 100."
+        ],
+        "sourceNotes": "NCERT Physics Class XII Chapter 7 Sections 7.7-7.9 Pages 253-264",
+        "sourceTier": 1,
+        "_source": "PhysicsAlternatingCurrentChapterData.kt:147"
+      },
+      "pilot_lesson": null,
+      "historical_note_status": "published"
+    },
+    "proposed_review_payload": {
+      "note": {
+        "id": "cc_phys_ac_resonance_transformer",
+        "conceptId": "c_phys_ac_resonance_transformer",
+        "version": 1,
+        "explanationSimple": "Resonance in a series LCR circuit occurs when inductive and capacitive reactances cancel out, minimizing impedance to pure resistance R and maximizing current. Transformers transfer AC power between circuits via mutual induction.",
+        "explanationStandard": "1. Electrical Resonance in Series LCR:\n• Condition for Resonance:\n  X_L = X_C  =>  ω₀ L = 1 / (ω₀ C).\n• Resonant Angular Frequency (ω₀):\n  ω₀ = 1 / √(L C).\n• Resonant Linear Frequency (f₀):\n  f₀ = ω₀ / (2π) = 1 / [ 2π √(L C) ].\n• Key Characteristics at Resonance:\n  - Net reactance is zero: X_net = X_L - X_C = 0.\n  - Impedance is minimum: Z_min = R.\n  - Current amplitude is maximum: I₀_max = V₀ / R.\n  - Voltage and current are strictly IN PHASE: φ = 0, power factor cos φ = 1.\n• Quality Factor (Q-Factor / Sharpness of Resonance):\n  Q = (ω₀ L) / R = (1 / ω₀ C R) = (1 / R) √(L / C).\n  - Higher Q means sharper resonance curve, enabling precise radio/TV tuning.\n\n2. Power in AC Circuits & Power Factor:\n• Instantaneous Power: P(t) = V(t) I(t).\n• Average Power Dissipated:\n  P_avg = V_rms I_rms cos φ.\n  - cos φ = R / Z is the POWER FACTOR (0 <= cos φ <= 1).\n  - Pure R: φ = 0 => cos φ = 1 => P_avg = V_rms I_rms (Maximum power dissipation).\n  - Pure L or Pure C: φ = 90° => cos φ = 0 => P_avg = 0!\n    * Current in pure L or C is called WATTLESS CURRENT (dissipates zero average energy).\n\n3. Transformer:\n• Device based on Mutual Induction for stepping voltage up or down with constant frequency:\n• Transformation Ratio:\n  V_s / V_p = N_s / N_p = I_p / I_s = k.\n  - Step-up Transformer: N_s > N_p => V_s > V_p, but I_s < I_p.\n  - Step-down Transformer: N_s < N_p => V_s < V_p, but I_s > I_p.\n• Efficiency: η = (Output Power / Input Power) × 100% = (V_s I_s / V_p I_p) × 100%.\n• Energy Losses in Real Transformers:\n  - Copper loss (Joule heating in windings: I² R).\n  - Iron / Eddy current loss (minimized by laminated core).\n  - Hysteresis loss (minimized using soft iron core having narrow hysteresis loop).\n  - Flux leakage loss (minimized by winding primary and secondary coils coaxially).",
+        "explanationAdvanced": "Why High Voltage Transmission is Used:\n• Transmitting power P at high voltage V reduces transmission current (I = P / V).\n• Power lost as Joule heat in transmission cables is P_loss = I² R_cable = (P² R_cable) / V².\n• Stepping up voltage by factor N reduces transmission heat loss by factor N²!",
+        "analogy": "At series resonance, the inductive and capacitive reactances have equal magnitudes. Their effects cancel in the total impedance, leaving R as the current-limiting and energy-dissipating element.",
+        "examples": [
+          "Resonance frequency: L = 100 mH, C = 100 nF: f₀ = 1 / [2π √(0.1 × 10⁻⁷)] = 1591 Hz.",
+          "Ideal transformer: V_p = 2200 V, V_s = 220 V, N_p = 1000 => N_s = 100."
+        ],
+        "sourceNotes": "NCERT Physics Class XII Chapter 7 Sections 7.7-7.9 Pages 253-264",
+        "sourceTier": 1,
+        "_source": "PhysicsAlternatingCurrentChapterData.kt:147"
+      },
+      "pilot_lesson": null,
+      "historical_note_status": "published"
+    },
+    "rationale": "Reactance is not energy-dissipating drag; exact NCERT section/page separately held.",
+    "evidence": "https://openstax.org/books/university-physics-volume-2/pages/15-key-equations",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false
+  },
+  {
+    "record_id": "cc_phys_ac_rms_phasors",
+    "original_revision_sha256": "a64ca8a063b15b5b8c0cf3441a7f67869cf6e63364e554bbd677e9a60dcd144c",
+    "proposed_review_payload_sha256": "73a8dcd42dfe7a274693530b281517cb3c2964bba05ff7b751bf59f69554cc42",
+    "source_location": "PhysicsAlternatingCurrentChapterData.kt:56",
+    "source_file_preimage_sha256": "eef5bf13c14a3ccfe35bf1185946c4731d176b43e2fc8ef89d606156708ec242",
+    "reviewer_type": "AI advisory / author-side verification",
+    "disposition": "CONTENT_DRAFT",
+    "original_review_payload": {
+      "note": {
+        "id": "cc_phys_ac_rms_phasors",
+        "conceptId": "c_phys_ac_rms_phasors",
+        "version": 1,
+        "explanationSimple": "Alternating current reverses direction periodically with time. Because the average current over a complete cycle is zero, AC meters measure the root-mean-square (RMS) or virtual value based on Joule heating equivalence.",
+        "explanationStandard": "1. Alternating EMF and Current:\n• Instantaneous values:\n  V(t) = V₀ sin(ω t),  I(t) = I₀ sin(ω t + φ).\n  - V₀, I₀: Peak (maximum) amplitude.\n  - ω = 2π f: Angular frequency (rad/s), where f is linear frequency (Hz). In India, f = 50 Hz.\n• Average Value over a Complete Cycle:\n  - V_avg = (1 / T) ∫₀ᵀ V₀ sin(ω t) dt = 0.\n  - I_avg = 0.\n• Average Value over Half Cycle (0 to T/2):\n  - I_half = (2 / π) I₀ ≈ 0.637 I₀.\n  - V_half = (2 / π) V₀ ≈ 0.637 V₀.\n\n2. Root Mean Square (RMS) / Virtual / Effective Value:\n• Defined by Joule Heating: Heat produced by AC through resistor R in time T equals heat produced by steady DC of value I_rms:\n  I_rms² R T = ∫₀ᵀ I²(t) R dt.\n• Values for Sinusoidal AC:\n  I_rms = I₀ / √2 ≈ 0.707 I₀.\n  V_rms = V₀ / √2 ≈ 0.707 V₀.\n  - Standard domestic mains 220 V is an RMS value! Peak voltage is V₀ = 220 × √2 ≈ 311 V!\n  - AC ammeters and voltmeters operate on magnetic heating effects and measure RMS values.\n\n3. Pure Resistive Circuit:\n• V = V₀ sin(ω t) => I = (V₀ / R) sin(ω t) = I₀ sin(ω t).\n• Voltage and current are IN PHASE (phase angle φ = 0).",
+        "explanationAdvanced": "Phasor Diagram Representation:\n• A phasor is a rotating vector whose length represents peak value (V₀, I₀) rotating counter-clockwise at angular speed ω.\n• Projection of the phasor on the vertical axis gives the instantaneous value.",
+        "analogy": "RMS voltage is like comparing an alternating saw with a circular saw: even though the alternating saw switches back and forth, its effective cutting rate (heat generated) matches a steady blade running at 0.707 times maximum push speed.",
+        "examples": [
+          "Peak from 220 V mains: V₀ = 220 × 1.414 = 311 V.",
+          "Peak current for I_rms = 5 A: I₀ = 5 × √2 = 7.07 A."
+        ],
+        "sourceNotes": "NCERT Physics Class XII Chapter 7 Sections 7.1-7.3 Pages 233-241",
+        "sourceTier": 1,
+        "_source": "PhysicsAlternatingCurrentChapterData.kt:56"
+      },
+      "pilot_lesson": null,
+      "historical_note_status": "published"
+    },
+    "proposed_review_payload": {
+      "note": {
+        "id": "cc_phys_ac_rms_phasors",
+        "conceptId": "c_phys_ac_rms_phasors",
+        "version": 1,
+        "explanationSimple": "For sinusoidal alternating current, the average over a complete cycle is zero. RMS describes the equivalent steady current that produces the same average heating in a resistor.",
+        "explanationStandard": "1. Alternating EMF and Current:\n• Instantaneous values:\n  V(t) = V₀ sin(ω t),  I(t) = I₀ sin(ω t + φ).\n  - V₀, I₀: Peak (maximum) amplitude.\n  - ω = 2π f: Angular frequency (rad/s), where f is linear frequency (Hz). In India, f = 50 Hz.\n• Average Value over a Complete Cycle:\n  - V_avg = (1 / T) ∫₀ᵀ V₀ sin(ω t) dt = 0.\n  - I_avg = 0.\n• Average Value over Half Cycle (0 to T/2):\n  - I_half = (2 / π) I₀ ≈ 0.637 I₀.\n  - V_half = (2 / π) V₀ ≈ 0.637 V₀.\n\n2. Root Mean Square (RMS) / Virtual / Effective Value:\n• Defined by Joule Heating: Heat produced by AC through resistor R in time T equals heat produced by steady DC of value I_rms:\n  I_rms² R T = ∫₀ᵀ I²(t) R dt.\n• Values for Sinusoidal AC:\n  I_rms = I₀ / √2 ≈ 0.707 I₀.\n  V_rms = V₀ / √2 ≈ 0.707 V₀.\n  - For a sinusoidal supply of 220 V RMS, the peak voltage is V₀ = 220 × √2 ≈ 311 V.\n  - Meters intended for AC can report RMS; their sensing principles and accuracy depend on the instrument and waveform.\n\n3. Pure Resistive Circuit:\n• V = V₀ sin(ω t) => I = (V₀ / R) sin(ω t) = I₀ sin(ω t).\n• Voltage and current are IN PHASE (phase angle φ = 0).",
+        "explanationAdvanced": "Phasor Diagram Representation:\n• A phasor is a rotating vector whose length represents peak value (V₀, I₀) rotating counter-clockwise at angular speed ω.\n• Projection of the phasor on the vertical axis gives the instantaneous value.",
+        "analogy": "Compare currents through the same resistor: a steady current of I_rms deposits the same energy per cycle as the alternating current. RMS is based on the mean of I², not the mean of I.",
+        "examples": [
+          "Peak from 220 V mains: V₀ = 220 × 1.414 = 311 V.",
+          "Peak current for I_rms = 5 A: I₀ = 5 × √2 = 7.07 A."
+        ],
+        "sourceNotes": "NCERT Physics Class XII Chapter 7 Sections 7.1-7.3 Pages 233-241",
+        "sourceTier": 1,
+        "_source": "PhysicsAlternatingCurrentChapterData.kt:56"
+      },
+      "pilot_lesson": null,
+      "historical_note_status": "published"
+    },
+    "rationale": "Remove imprecise magnetic-heating wording, qualify zero mean and RMS by waveform; no national mains standard claim.",
+    "evidence": "https://openstax.org/books/university-physics-volume-2/pages/15-key-equations",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false
+  },
+  {
+    "record_id": "c_phys_ac_rms_phasors-supp-2",
+    "original_revision_sha256": "9b337ac1433df6c01e63ecd16783b462bc0df285d61cd419ef50426db9d78001",
+    "proposed_review_payload_sha256": "c6dc805f15d5294a68c04e6ea9ec1f22b5c765390c3023ab315d309b36367797",
+    "source_location": "PhysicsAlternatingCurrentChapterData.kt:330",
+    "source_file_preimage_sha256": "eef5bf13c14a3ccfe35bf1185946c4731d176b43e2fc8ef89d606156708ec242",
+    "reviewer_type": "AI advisory / author-side verification",
+    "disposition": "CONTENT_DRAFT",
+    "original_review_payload": {
+      "conceptId": "c_phys_ac_rms_phasors",
+      "cardType": "SUMMARY_30_SEC",
+      "title": "30s Rapid Recall: AC Voltages & RMS Values",
+      "coreContent": "• RMS: V_rms = V₀ / √2 ≈ 0.707 V₀; I_rms = I₀ / √2\n• Indian mains: 220 V RMS => Peak V₀ = 220 × √2 ≈ 311 V\n• Average value over full cycle is ZERO\n• Pure R: Voltage and current are IN PHASE (φ = 0)\n• AC meters read RMS values based on heating effects.",
+      "highYieldPoints": [
+        "Peak voltage of 220 V household mains is approximately 311 V.",
+        "Average AC voltage or current over a full cycle is always zero."
+      ],
+      "trapsToAvoid": [
+        "Do not confuse RMS with average over half-cycle (I_half = 2I₀/π = 0.637 I₀)."
+      ],
+      "ncertPageRef": "NCERT Physics Class XII Chapter 7 Pages 233-241",
+      "readTimeSeconds": 30,
+      "_source": "PhysicsAlternatingCurrentChapterData.kt:330"
+    },
+    "proposed_review_payload": {
+      "conceptId": "c_phys_ac_rms_phasors",
+      "cardType": "SUMMARY_30_SEC",
+      "title": "30s Rapid Recall: AC Voltages & RMS Values",
+      "coreContent": "• RMS: V_rms = V₀ / √2 ≈ 0.707 V₀; I_rms = I₀ / √2\n• For sinusoidal 220 V RMS: peak V₀ = 220 × √2 ≈ 311 V\n• Mean value of a sinusoid over a full cycle is zero\n• Pure R: Voltage and current are IN PHASE (φ = 0)\n• AC meter RMS readings depend on instrument design and waveform.",
+      "highYieldPoints": [
+        "For a sinusoidal 220 V RMS supply, peak voltage is about 311 V.",
+        "A sinusoid has zero mean over one complete cycle."
+      ],
+      "trapsToAvoid": [
+        "Do not confuse RMS with average over half-cycle (I_half = 2I₀/π = 0.637 I₀)."
+      ],
+      "ncertPageRef": "NCERT Physics Class XII Chapter 7 Pages 233-241",
+      "readTimeSeconds": 30,
+      "_source": "PhysicsAlternatingCurrentChapterData.kt:330"
+    },
+    "rationale": "Align revision card with lesson and distinguish waveform.",
+    "evidence": "https://openstax.org/books/university-physics-volume-2/pages/15-key-equations",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false
+  },
+  {
+    "record_id": "cc_phys_bohr_model_hydrogen",
+    "original_revision_sha256": "eeaccd550a5e46dcc14462e6e7569032f1528f0c042d7a896aece2f4b6a4b707",
+    "proposed_review_payload_sha256": "f20057e66b0559c5f8c45e176035eb0a7a3aacceab5910ff43cd5b3a80e21b4c",
+    "source_location": "PhysicsAtomsChapterData.kt:47",
+    "source_file_preimage_sha256": "89841925056bd55967db77ac51e7eaa2e40dcd6996c9c5f6a8f7d151161475ea",
+    "reviewer_type": "AI advisory / author-side verification",
+    "disposition": "CONTENT_DRAFT",
+    "original_review_payload": {
+      "note": {
+        "id": "cc_phys_bohr_model_hydrogen",
+        "conceptId": "c_phys_bohr_model_hydrogen",
+        "version": 1,
+        "explanationSimple": "Rutherford's alpha-scattering experiment established the tiny positive atomic nucleus. Bohr resolved classical electrodynamic instability by postulating stable stationary orbits where electron angular momentum is quantized in integer multiples of h/(2π).",
+        "explanationStandard": "1. Rutherford's Alpha-Particle Scattering Experiment:\n• Geiger-Marsden experiment: High-energy α-particles (7.7 MeV) directed at thin gold foil (~10⁻⁷ m).\n• Observations:\n  - 99.86% of α-particles pass straight through with deflection < 1°.\n  - About 1 in 8000 deflects by more than 90°.\n  - Extremely rare α-particles (~1 in 10⁴) rebound backward (θ ≈ 180°).\n• Distance of Closest Approach (r₀):\n  - At closest approach, kinetic energy converts completely to electrostatic potential energy:\n    K_α = (1 / 4π ε₀) (2 Z e²) / r₀  =>  r₀ = (2 Z e²) / (4π ε₀ K_α).\n  - Upper limit on nuclear radius: r₀ ~ 10⁻¹⁴ m to 10⁻¹⁵ m.\n• Impact Parameter (b):\n  b = [ Z e² cot(θ / 2) ] / [ 4π ε₀ K_α ].\n  - b = 0 => head-on collision, θ = 180°.\n\n2. Bohr's Postulates for Hydrogen-like Atoms (Atomic Number Z):\n• Postulate 1 (Stationary Orbits): Electrons revolve in non-radiating circular orbits where centripetal force is provided by electrostatic Coulomb attraction:\n  (m v_n²) / r_n = (1 / 4π ε₀) (Z e²) / r_n².\n• Postulate 2 (Bohr's Quantization Condition): Electron angular momentum is an integral multiple of ℏ = h / (2π):\n  L_n = m v_n r_n = n (h / 2π) = n ℏ  (where n = 1, 2, 3... is principal quantum number).\n  - de Broglie explanation: Stationary orbit corresponds to standing electron matter wave containing exactly n wavelengths: 2π r_n = n λ.\n• Postulate 3 (Photon Emission / Absorption):\n  ΔE = E_initial - E_final = h ν = (h c) / λ.\n\n3. Orbital Radii and Speeds:\n• Radius of n-th Orbit:\n  r_n = [ (ε₀ h²) / (π m e²) ] × (n² / Z) = a₀ (n² / Z).\n  - Bohr radius (a₀) for hydrogen ground state (n = 1, Z = 1):\n    a₀ = 0.529 Å = 0.0529 nm.\n  - Crucial Rule: Radius is proportional to n² and inversely to Z: r_n ∝ n² / Z.\n• Velocity in n-th Orbit:\n  v_n = [ e² / (2 ε₀ h) ] × (Z / n) = c α (Z / n) = (2.18 × 10⁶ m/s) (Z / n).\n  - α = e² / (2 ε₀ h c) ≈ 1/137 is the Fine Structure Constant.\n  - Crucial Rule: Velocity is inversely proportional to n: v_n ∝ Z / n.",
+        "explanationAdvanced": "Limitations of Bohr Model:\n• Applicable ONLY to single-electron species (H, He⁺, Li²⁺, Be³⁺).\n• Fails to predict spectral line intensities, fine structure splitting, and Zeeman/Stark effects (magnetic/electric field splitting).",
+        "analogy": "Bohr orbits are like designated highway lanes where cars can only drive at specific integer speeds: you can instantly teleport between lane 1 and lane 2 by absorbing or dumping exact fuel packets (photons), but you can never coast between the lanes.",
+        "examples": [
+          "Radius of 2nd Bohr orbit of H: r₂ = a₀ (2)² = 4 × 0.529 Å = 2.116 Å.",
+          "Speed in ground state of H: v₁ = 2.18 × 10⁶ m/s (c / 137)."
+        ],
+        "sourceNotes": "NCERT Physics Class XII Chapter 12 Sections 12.1-12.4 Pages 418-428",
+        "sourceTier": 1,
+        "_source": "PhysicsAtomsChapterData.kt:47"
+      },
+      "pilot_lesson": null,
+      "historical_note_status": "published"
+    },
+    "proposed_review_payload": {
+      "note": {
+        "id": "cc_phys_bohr_model_hydrogen",
+        "conceptId": "c_phys_bohr_model_hydrogen",
+        "version": 1,
+        "explanationSimple": "Rutherford's alpha-scattering experiment established the tiny positive atomic nucleus. Bohr resolved classical electrodynamic instability by postulating stable stationary orbits where electron angular momentum is quantized in integer multiples of h/(2π).",
+        "explanationStandard": "1. Rutherford's Alpha-Particle Scattering Experiment:\n• Geiger-Marsden experiment: High-energy α-particles (7.7 MeV) directed at thin gold foil (~10⁻⁷ m).\n• Observations:\n  - Most alpha particles travel through the foil with little or no deflection.\n  - A small fraction are scattered through large angles, including some backward scattering. These observations support a compact positively charged nucleus. Exact counts depend on experimental conditions.\n• Distance of Closest Approach (r₀):\n  - At closest approach, kinetic energy converts completely to electrostatic potential energy:\n    K_α = (1 / 4π ε₀) (2 Z e²) / r₀  =>  r₀ = (2 Z e²) / (4π ε₀ K_α).\n  - Upper limit on nuclear radius: r₀ ~ 10⁻¹⁴ m to 10⁻¹⁵ m.\n• Impact Parameter (b):\n  b = [ Z e² cot(θ / 2) ] / [ 4π ε₀ K_α ].\n  - b = 0 => head-on collision, θ = 180°.\n\n2. Bohr's Postulates for Hydrogen-like Atoms (Atomic Number Z):\n• Postulate 1 (Stationary Orbits): Electrons revolve in non-radiating circular orbits where centripetal force is provided by electrostatic Coulomb attraction:\n  (m v_n²) / r_n = (1 / 4π ε₀) (Z e²) / r_n².\n• Postulate 2 (Bohr's Quantization Condition): Electron angular momentum is an integral multiple of ℏ = h / (2π):\n  L_n = m v_n r_n = n (h / 2π) = n ℏ  (where n = 1, 2, 3... is principal quantum number).\n  - de Broglie explanation: Stationary orbit corresponds to standing electron matter wave containing exactly n wavelengths: 2π r_n = n λ.\n• Postulate 3 (Photon Emission / Absorption):\n  ΔE = E_initial - E_final = h ν = (h c) / λ.\n\n3. Orbital Radii and Speeds:\n• Radius of n-th Orbit:\n  r_n = [ (ε₀ h²) / (π m e²) ] × (n² / Z) = a₀ (n² / Z).\n  - Bohr radius (a₀) for hydrogen ground state (n = 1, Z = 1):\n    a₀ = 0.529 Å = 0.0529 nm.\n  - Crucial Rule: Radius is proportional to n² and inversely to Z: r_n ∝ n² / Z.\n• Velocity in n-th Orbit:\n  v_n = [ e² / (2 ε₀ h) ] × (Z / n) = c α (Z / n) = (2.18 × 10⁶ m/s) (Z / n).\n  - α = e² / (2 ε₀ h c) ≈ 1/137 is the Fine Structure Constant.\n  - Crucial Rule: Velocity is inversely proportional to n: v_n ∝ Z / n.",
+        "explanationAdvanced": "Limitations of Bohr Model:\n• Applicable ONLY to single-electron species (H, He⁺, Li²⁺, Be³⁺).\n• Fails to predict spectral line intensities, fine structure splitting, and Zeeman/Stark effects (magnetic/electric field splitting).",
+        "analogy": "For a hydrogen-like atom the model permits specified stationary states, labelled by n. A transition between states corresponds to absorption or emission of a photon with energy equal to the energy difference.",
+        "examples": [
+          "Radius of 2nd Bohr orbit of H: r₂ = a₀ (2)² = 4 × 0.529 Å = 2.116 Å.",
+          "Speed in ground state of H: v₁ = 2.18 × 10⁶ m/s (c / 137)."
+        ],
+        "sourceNotes": "NCERT Physics Class XII Chapter 12 Sections 12.1-12.4 Pages 418-428",
+        "sourceTier": 1,
+        "_source": "PhysicsAtomsChapterData.kt:47"
+      },
+      "pilot_lesson": null,
+      "historical_note_status": "published"
+    },
+    "rationale": "Unsupported precise scattering fractions removed pending original evidence; they are not a mathematical contradiction by themselves. Remove misleading teleport/integer speed analogy.",
+    "evidence": "https://openstax.org/books/chemistry/pages/2-2-evolution-of-atomic-theory",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false
+  },
+  {
+    "record_id": "cc_phys_hydrogen_energy_spectral_series",
+    "original_revision_sha256": "2b502c6d55fb0dc8241e9aec3166c88b2598b5719911e0da904c198cb9a86a54",
+    "proposed_review_payload_sha256": "0eb1059cd315f382916453b0c19072fa0dcc6cec04f9fcb6bbe807b80cdd0fa6",
+    "source_location": "PhysicsAtomsChapterData.kt:100",
+    "source_file_preimage_sha256": "89841925056bd55967db77ac51e7eaa2e40dcd6996c9c5f6a8f7d151161475ea",
+    "reviewer_type": "AI advisory / author-side verification",
+    "disposition": "CONTENT_DRAFT",
+    "original_review_payload": {
+      "note": {
+        "id": "cc_phys_hydrogen_energy_spectral_series",
+        "conceptId": "c_phys_hydrogen_energy_spectral_series",
+        "version": 1,
+        "explanationSimple": "The electron energy in hydrogen is quantized, negative, and proportional to -1/n². Transitions between discrete energy levels produce distinct spectral line series: Lyman (UV), Balmer (visible), and Paschen/Brackett/Pfund (IR).",
+        "explanationStandard": "1. Energy Levels of Hydrogen-like Atoms:\n• Kinetic Energy: K_n = (1/2) m v_n² = (1 / 8π ε₀) (Z e² / r_n) = + 13.6 (Z² / n²) eV.\n• Potential Energy: U_n = - (1 / 4π ε₀) (Z e² / r_n) = - 27.2 (Z² / n²) eV.\n• Total Energy:\n  E_n = K_n + U_n = - K_n = U_n / 2 = - 13.6 (Z² / n²) eV.\n• Virial Theorem Relationships:\n  K = - E,  U = 2 E,  U = - 2 K.\n• Energy States of Hydrogen (Z = 1):\n  - Ground State (n = 1): E₁ = -13.6 eV (Ionization energy = +13.6 eV).\n  - First Excited State (n = 2): E₂ = -13.6 / 4 = -3.4 eV (Excitation energy = 10.2 eV).\n  - Second Excited State (n = 3): E₃ = -13.6 / 9 = -1.51 eV.\n  - Third Excited State (n = 4): E₄ = -13.6 / 16 = -0.85 eV.\n  - Ionized State (n = ∞): E_∞ = 0 eV.\n\n2. Rydberg Formula for Spectral Lines:\n• 1 / λ = R Z² [ (1 / n₁²) - (1 / n₂²) ], where n₂ > n₁.\n  - Rydberg Constant: R = (m e⁴) / (8 ε₀² h³ c) ≈ 1.097 × 10⁷ m⁻¹ (1/R ≈ 912 Å).\n\n3. Spectral Series of Hydrogen Atom:\n• Lyman Series:\n  - Transition: n₂ = 2, 3, 4... to n₁ = 1.\n  - Spectral Region: ULTRAVIOLET (UV) region.\n  - First line (longest wavelength, n = 2 -> 1): 1/λ_max = R (1 - 1/4) = 3R/4 => λ_max = 4 / (3R) = 1216 Å.\n  - Series limit (shortest wavelength, n = ∞ -> 1): λ_min = 1 / R = 912 Å.\n• Balmer Series:\n  - Transition: n₂ = 3, 4, 5... to n₁ = 2.\n  - Spectral Region: VISIBLE region (only series in visible spectrum!).\n  - First line (H_α red line, n = 3 -> 2): 1/λ_max = R (1/4 - 1/9) = 5R/36 => λ_max = 36 / (5R) = 6563 Å.\n  - Series limit (n = ∞ -> 2): λ_min = 4 / R = 3646 Å.\n• Paschen Series: n₁ = 3, n₂ = 4, 5, 6... (Near INFRARED).\n• Brackett Series: n₁ = 4, n₂ = 5, 6, 7... (INFRARED).\n• Pfund Series: n₁ = 5, n₂ = 6, 7, 8... (Far INFRARED).\n\n4. Total Number of Spectral Lines:\n• From state n to ground state (n = 1): N = n (n - 1) / 2.\n• From state n₂ to state n₁: N = (n₂ - n₁) (n₂ - n₁ + 1) / 2.",
+        "explanationAdvanced": "Ionization and Binding Energy:\n• Binding energy is the energy required to remove the electron from the atom: E_binding = - E_n = +13.6 / n² eV.\n• For He⁺ (Z = 2), ground state energy is E₁ = -13.6 × 4 = -54.4 eV.",
+        "analogy": "Spectral series are like diving platforms at different heights: jumping down into the ground pool (n=1, Lyman) releases a huge splash of energetic UV light, whereas jumping to the 2nd balcony (n=2, Balmer) releases gentler visible colored light.",
+        "examples": [
+          "Series limit ratio Balmer to Lyman: (4/R) / (1/R) = 4 : 1.",
+          "Number of emission lines from n = 4: N = 4 × 3 / 2 = 6 lines."
+        ],
+        "sourceNotes": "NCERT Physics Class XII Chapter 12 Sections 12.5-12.6 Pages 429-436",
+        "sourceTier": 1,
+        "_source": "PhysicsAtomsChapterData.kt:100"
+      },
+      "pilot_lesson": null,
+      "historical_note_status": "published"
+    },
+    "proposed_review_payload": {
+      "note": {
+        "id": "cc_phys_hydrogen_energy_spectral_series",
+        "conceptId": "c_phys_hydrogen_energy_spectral_series",
+        "version": 1,
+        "explanationSimple": "The electron energy in hydrogen is quantized, negative, and proportional to -1/n². Transitions between discrete energy levels produce distinct spectral line series: Lyman (UV), Balmer (visible and near-ultraviolet), and Paschen/Brackett/Pfund (IR).",
+        "explanationStandard": "1. Energy Levels of Hydrogen-like Atoms:\n• Kinetic Energy: K_n = (1/2) m v_n² = (1 / 8π ε₀) (Z e² / r_n) = + 13.6 (Z² / n²) eV.\n• Potential Energy: U_n = - (1 / 4π ε₀) (Z e² / r_n) = - 27.2 (Z² / n²) eV.\n• Total Energy:\n  E_n = K_n + U_n = - K_n = U_n / 2 = - 13.6 (Z² / n²) eV.\n• Virial Theorem Relationships:\n  K = - E,  U = 2 E,  U = - 2 K.\n• Energy States of Hydrogen (Z = 1):\n  - Ground State (n = 1): E₁ = -13.6 eV (Ionization energy = +13.6 eV).\n  - First Excited State (n = 2): E₂ = -13.6 / 4 = -3.4 eV (Excitation energy = 10.2 eV).\n  - Second Excited State (n = 3): E₃ = -13.6 / 9 = -1.51 eV.\n  - Third Excited State (n = 4): E₄ = -13.6 / 16 = -0.85 eV.\n  - Ionized State (n = ∞): E_∞ = 0 eV.\n\n2. Rydberg Formula for Spectral Lines:\n• 1 / λ = R Z² [ (1 / n₁²) - (1 / n₂²) ], where n₂ > n₁.\n  - Rydberg Constant: R = (m e⁴) / (8 ε₀² h³ c) ≈ 1.097 × 10⁷ m⁻¹ (1/R ≈ 912 Å).\n\n3. Spectral Series of Hydrogen Atom:\n• Lyman Series:\n  - Transition: n₂ = 2, 3, 4... to n₁ = 1.\n  - Spectral Region: ULTRAVIOLET (UV) region.\n  - First line (longest wavelength, n = 2 -> 1): 1/λ_max = R (1 - 1/4) = 3R/4 => λ_max = 4 / (3R) = 1216 Å.\n  - Series limit (shortest wavelength, n = ∞ -> 1): λ_min = 1 / R = 912 Å.\n• Balmer Series:\n  - Transition: n₂ = 3, 4, 5... to n₁ = 2.\n  - Spectral Region: includes prominent visible lines and shorter-wavelength lines approaching the near-ultraviolet limit. The conventional four prominent visible lines correspond to n₂ = 3, 4, 5, 6.\n  - First line (H_α red line, n = 3 -> 2): 1/λ_max = R (1/4 - 1/9) = 5R/36 => λ_max = 36 / (5R) = 6563 Å.\n  - Series limit (n = ∞ -> 2): λ_min = 4 / R = 3646 Å.\n• Paschen Series: n₁ = 3, n₂ = 4, 5, 6... (Near INFRARED).\n• Brackett Series: n₁ = 4, n₂ = 5, 6, 7... (INFRARED).\n• Pfund Series: n₁ = 5, n₂ = 6, 7, 8... (Far INFRARED).\n\n4. Total Number of Spectral Lines:\n• From state n to ground state (n = 1): N = n (n - 1) / 2.\n• From state n₂ to state n₁: N = (n₂ - n₁) (n₂ - n₁ + 1) / 2.",
+        "explanationAdvanced": "Ionization and Binding Energy:\n• Binding energy is the energy required to remove the electron from the atom: For a hydrogen-like ion, E_binding = - E_n = +13.6 Z² / n² eV in the Bohr model.\n• For He⁺ (Z = 2), ground state energy is E₁ = -13.6 × 4 = -54.4 eV.",
+        "analogy": "The final level sets the spectral series; a larger energy gap gives a shorter photon wavelength. The Balmer transitions end at n = 2 and span visible and near-ultraviolet wavelengths.",
+        "examples": [
+          "Series limit ratio Balmer to Lyman: (4/R) / (1/R) = 4 : 1.",
+          "Number of emission lines from n = 4: N = 4 × 3 / 2 = 6 lines."
+        ],
+        "sourceNotes": "NCERT Physics Class XII Chapter 12 Sections 12.5-12.6 Pages 429-436",
+        "sourceTier": 1,
+        "_source": "PhysicsAtomsChapterData.kt:100"
+      },
+      "pilot_lesson": null,
+      "historical_note_status": "published"
+    },
+    "rationale": "Balmer region corrected without asserting hard human visibility cutoff; adjacent binding-energy formula corrected to include Z² for hydrogen-like ions.",
+    "evidence": "https://openstax.org/books/university-physics-volume-3/pages/6-4-bohrs-model-of-the-hydrogen-atom",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false
+  },
+  {
+    "record_id": "q_phys_ac_1",
+    "original_revision_sha256": "ef83031017ad19b7eee780ddf80ca01d26809ce4d9712095e188586476feafc9",
+    "proposed_review_payload_sha256": "0c49cb8cef1b3340422581ecdde30771c998597b59739c40e0ab1031507db9b0",
+    "source_location": "PhysicsAlternatingCurrentChapterData.kt:209",
+    "source_file_preimage_sha256": "eef5bf13c14a3ccfe35bf1185946c4731d176b43e2fc8ef89d606156708ec242",
+    "reviewer_type": "AI advisory / author-side verification",
+    "disposition": "PRECISION_IMPROVEMENT_DRAFT",
+    "original_review_payload": {
+      "id": "q_phys_ac_1",
+      "conceptId": "c_phys_ac_rms_phasors",
+      "difficulty": "Easy",
+      "prompt": "The instantaneous voltage supplied by an alternating current source is described by the equation V(t) = 282 sin(100π t) volts. What are the peak voltage V₀ and the root-mean-square (RMS) voltage V_rms of this AC source?",
+      "explanation": "Comparing with standard AC voltage equation V(t) = V₀ sin(ω t):\nPeak voltage V₀ = 282 V.\nThe RMS voltage is related to peak voltage by V_rms = V₀ / √2.\nV_rms = 282 / 1.414 = 200 V (approx).",
+      "_source": "PhysicsAlternatingCurrentChapterData.kt:209",
+      "questionType": "mcq",
+      "historical_practice_pool": "Candidate in historical pool (not independent approval)",
+      "options": [
+        {
+          "label": "A",
+          "text": "V₀ = 282 V, V_rms = 200 V",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "V₀ = 200 V, V_rms = 282 V",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "V₀ = 282 V, V_rms = 141 V",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "V₀ = 400 V, V_rms = 200 V",
+          "isCorrect": false
+        }
+      ],
+      "pyq_reference_claims": []
+    },
+    "proposed_review_payload": {
+      "id": "q_phys_ac_1",
+      "conceptId": "c_phys_ac_rms_phasors",
+      "difficulty": "Easy",
+      "prompt": "A sinusoidal AC voltage is V(t) = 200√2 sin(100π t) volts. What are the peak voltage V₀ and the RMS voltage V_rms?",
+      "explanation": "The sinusoid has amplitude 200√2 V. Dividing by √2 gives an RMS voltage of exactly 200 V.",
+      "_source": "PhysicsAlternatingCurrentChapterData.kt:209",
+      "questionType": "mcq",
+      "historical_practice_pool": "Candidate in historical pool (not independent approval)",
+      "options": [
+        {
+          "label": "A",
+          "text": "V₀ = 200√2 V, V_rms = 200 V",
+          "isCorrect": true
+        },
+        {
+          "label": "B",
+          "text": "V₀ = 200 V, V_rms = 200√2 V",
+          "isCorrect": false
+        },
+        {
+          "label": "C",
+          "text": "V₀ = 200√2 V, V_rms = 100√2 V",
+          "isCorrect": false
+        },
+        {
+          "label": "D",
+          "text": "V₀ = 400 V, V_rms = 200 V",
+          "isCorrect": false
+        }
+      ],
+      "pyq_reference_claims": []
+    },
+    "rationale": "Original 282/√2 ≈199.4; closest approximate answer is A, not an incorrect key. Improve precision using an exact amplitude and updated alternatives.",
+    "evidence": "https://openstax.org/books/university-physics-volume-2/pages/15-key-equations",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false
+  },
+  {
+    "record_id": "cc_phys_projectile_motion",
+    "original_revision_sha256": "fb8726abff55a9e2d2ae3ae6e77d2e282e6d7ae42505ce2b7a5d2e298d41c0cf",
+    "proposed_review_payload_sha256": "85c34a7f64ec79956d852afcee330ce6bdf71673289aa57d7b4c72dec48194b8",
+    "source_location": "PhysicsMotionPlaneChapterData.kt:140",
+    "source_file_preimage_sha256": "8182af3fac01ded5f1ca743fa1250e7982fbe80a382139e7fb3f6862219c64ab",
+    "reviewer_type": "AI advisory / author-side verification",
+    "disposition": "CONTENT_DRAFT",
+    "original_review_payload": {
+      "note": {
+        "id": "cc_phys_projectile_motion",
+        "conceptId": "c_phys_projectile_motion",
+        "version": 1,
+        "explanationSimple": "A projectile is an object launched into the air that moves under the sole influence of gravity. Its horizontal motion has zero acceleration (constant velocity), while its vertical motion experiences constant downward gravitational acceleration (g).",
+        "explanationStandard": "1. Superposition of Independent Perpendicular Motions:\nAssume uniform downward gravity and negligible air resistance. Take y = 0 at launch. Let u be the launch speed and θ the angle above the horizontal.\n• Initial horizontal velocity: u_x = u cos θ (constant throughout, a_x = 0).\n• Initial vertical velocity: u_y = u sin θ (subject to constant a_y = -g).\n\n2. Velocity at Any Time t:\n• v_x = u cos θ\n• v_y = u sin θ - g · t\n• Instantaneous speed: v = √(v_x² + v_y²)\n• Direction with horizontal: tan β = v_y / v_x.\n\n3. Path of Projectile (Trajectory):\n• Horizontal displacement: x = (u cos θ) · t => t = x / (u cos θ).\n• Vertical displacement: y = (u sin θ) · t - (1/2) g t².\n• Equation of Trajectory (Parabola):\n  y = x tan θ - [g / (2 u² cos² θ)] · x²\n  If the landing point is at launch height, write the path in terms of range R:\n  y = x tan θ · [1 - (x / R)].\n\n4. Projectile measurements:\nThe flight time and range formulas below assume landing at launch height. The maximum height is measured above the launch point.\n1. Time of Flight (T):\n   T = (2 u sin θ) / g\n2. Maximum Height (H_max):\n   H_max = (u² sin² θ) / (2g)\n3. Horizontal Range (R):\n   R = (u² sin 2θ) / g\n4. Range Equality for Complementary Angles:\n   Range for angle θ equals range for angle (90° - θ):\n   R(θ) = R(90° - θ).\n5. Maximum Horizontal Range (at θ = 45°):\n   R_max = u² / g (at this angle, H = R_max / 4).\n6. Relation between H and R:\n   R tan θ = 4 H  =>  tan θ = 4H / R.",
+        "explanationAdvanced": "Kinetic and Potential Energy at Apex:\n• At launch: Total Mechanical Energy E = (1/2) m u².\n• At apex (highest point):\n  Velocity is purely horizontal: v = u cos θ.\n  Kinetic Energy: K_top = (1/2) m (u cos θ)² = E · cos² θ.\n  Potential Energy: U_top = m g H_max = (1/2) m u² sin² θ = E · sin² θ.\n  For θ = 45°: K_top = E / 2 and U_top = E / 2.\nRadius of Curvature:\nAt highest point: r_c = v_x² / a_normal = (u cos θ)² / g.\nAt launch with 0° ≤ θ < 90°: r_c = u² / (g cos θ). A vertical launch follows a straight line.",
+        "analogy": "A projectile is like two actors performing simultaneously on the same stage: Actor X glides smoothly across the stage at constant speed, while Actor Y tosses a ball vertically up and down in synchronization.",
+        "examples": [
+          "Calculating Range and Height: A shell is fired at 98 m/s at θ = 30° (g = 9.8 m/s²). u sin 30° = 49 m/s, u cos 30° = 49√3 m/s. T = 2(49)/9.8 = 10 s. H = (49)² / (2 × 9.8) = 122.5 m. R = (98² × sin 60°) / 9.8 = 1000 × (√3/2) = 500√3 ≈ 866 m.",
+          "Energy at highest point: A particle of mass m is projected at θ = 60° with kinetic energy K. At the highest point, speed is u cos 60° = u / 2. Kinetic energy K' = (1/2) m (u/2)² = K / 4."
+        ],
+        "keyPoints": [
+          "Horizontal velocity u_x = u cos θ remains CONSTANT throughout flight (in absence of air drag).",
+          "At the highest point, velocity is NOT zero; it is purely horizontal (v = u cos θ).",
+          "For fixed launch speed and equal launch and landing heights, range is greatest at θ = 45°.",
+          "For equal launch and landing heights, R tan θ = 4 H.",
+          "At fixed launch speed and equal launch and landing heights, complementary angles give equal ranges."
+        ],
+        "commonMistakes": [
+          "Assuming velocity is zero at the highest point (velocity is u cos θ, not zero).",
+          "Forgetting that acceleration is ALWAYS g downwards, including at the apex where velocity is horizontal.",
+          "Using total speed u instead of vertical component u sin θ in the time of flight formula."
+        ],
+        "misconceptions": [
+          "Misconception: At the peak, acceleration is zero. Reality: Gravity acts constantly downwards with acceleration g at every instant of flight.",
+          "At fixed launch speed and equal launch and landing heights, complementary angles give equal ranges. Of two distinct complementary launch angles, the larger angle gives a longer flight time."
+        ],
+        "visualSpec": "{\"title\":\"Projectile Motion Trajectory\",\"components\":{\"u_x\":\"u cos θ (constant)\",\"u_y\":\"u sin θ - gt\"},\"apex\":{\"v_x\":\"u cos θ\",\"v_y\":\"0\",\"acceleration\":\"g downwards\"},\"formulas\":{\"H_max\":\"u^2 sin^2 θ / 2g\",\"T_flight\":\"2u sin θ / g\",\"Range\":\"u^2 sin 2θ / g\"}}",
+        "sourceNotes": "OpenStax University Physics Volume 1, §4.3 Projectile Motion",
+        "sourceTier": 1,
+        "_source": "PhysicsMotionPlaneChapterData.kt:140",
+        "_correction": "ReviewedCurriculum.kt:100"
+      },
+      "pilot_lesson": null,
+      "historical_note_status": "published"
+    },
+    "proposed_review_payload": {
+      "note": {
+        "id": "cc_phys_projectile_motion",
+        "conceptId": "c_phys_projectile_motion",
+        "version": 1,
+        "explanationSimple": "A projectile is an object launched into the air that moves under the sole influence of gravity. Its horizontal motion has zero acceleration (constant velocity), while its vertical motion experiences constant downward gravitational acceleration (g).",
+        "explanationStandard": "1. Superposition of Independent Perpendicular Motions:\nAssume uniform downward gravity and negligible air resistance. Take y = 0 at launch. Let u be the launch speed and θ the angle above the horizontal.\n• Initial horizontal velocity: u_x = u cos θ (constant throughout, a_x = 0).\n• Initial vertical velocity: u_y = u sin θ (subject to constant a_y = -g).\n\n2. Velocity at Any Time t:\n• v_x = u cos θ\n• v_y = u sin θ - g · t\n• Instantaneous speed: v = √(v_x² + v_y²)\n• Direction with horizontal: tan β = v_y / v_x.\n\n3. Path of Projectile (Trajectory):\n• Horizontal displacement: x = (u cos θ) · t => t = x / (u cos θ).\n• Vertical displacement: y = (u sin θ) · t - (1/2) g t².\n• Equation of Trajectory (Parabola):\n  y = x tan θ - [g / (2 u² cos² θ)] · x²\n  If the landing point is at launch height, write the path in terms of range R:\n  y = x tan θ · [1 - (x / R)].\n\n4. Projectile measurements:\nThe flight time and range formulas below assume landing at launch height. The maximum height is measured above the launch point.\n1. Time of Flight (T):\n   T = (2 u sin θ) / g\n2. Maximum Height (H_max):\n   H_max = (u² sin² θ) / (2g)\n3. Horizontal Range (R):\n   R = (u² sin 2θ) / g\n4. Range Equality for Complementary Angles:\n   Range for angle θ equals range for angle (90° - θ):\n   R(θ) = R(90° - θ).\n5. Maximum Horizontal Range (at θ = 45°):\n   R_max = u² / g (at this angle, H = R_max / 4).\n6. Relation between H and R:\n   R tan θ = 4 H  =>  tan θ = 4H / R.",
+        "explanationAdvanced": "Kinetic and Potential Energy at Apex:\n• At launch: Total Mechanical Energy E = (1/2) m u².\n• At apex (highest point):\n  Velocity is purely horizontal: v = u cos θ.\n  Kinetic Energy: K_top = (1/2) m (u cos θ)² = E · cos² θ.\n  Potential Energy: U_top = m g H_max = (1/2) m u² sin² θ = E · sin² θ.\n  For θ = 45°: K_top = E / 2 and U_top = E / 2.\nRadius of Curvature:\nAt highest point: r_c = v_x² / a_normal = (u cos θ)² / g.\nAt launch with 0° ≤ θ < 90°: r_c = u² / (g cos θ). A vertical launch follows a straight line.",
+        "analogy": "A projectile is like two actors performing simultaneously on the same stage: Actor X glides smoothly across the stage at constant speed, while Actor Y tosses a ball vertically up and down in synchronization.",
+        "examples": [
+          "A ball is launched at 98 m/s at 30° above horizontal and lands at its initial height; use g = 9.8 m/s² and ignore air resistance. Initial vertical and horizontal speeds are 49 m/s and 49√3 m/s. Flight time T = 2 × 49/9.8 = 10 s; peak height H = 49²/(2 × 9.8) = 122.5 m. Range R = (49√3) × 10 = 490√3 m ≈ 848.7 m.",
+          "Energy at highest point: A particle of mass m is projected at θ = 60° with kinetic energy K. At the highest point, speed is u cos 60° = u / 2. Kinetic energy K' = (1/2) m (u/2)² = K / 4."
+        ],
+        "keyPoints": [
+          "Horizontal velocity u_x = u cos θ remains CONSTANT throughout flight (in absence of air drag).",
+          "At the highest point, velocity is NOT zero; it is purely horizontal (v = u cos θ).",
+          "For fixed launch speed and equal launch and landing heights, range is greatest at θ = 45°.",
+          "For equal launch and landing heights, R tan θ = 4 H.",
+          "At fixed launch speed and equal launch and landing heights, complementary angles give equal ranges."
+        ],
+        "commonMistakes": [
+          "Assuming velocity is zero at the highest point (velocity is u cos θ, not zero).",
+          "Forgetting that acceleration is ALWAYS g downwards, including at the apex where velocity is horizontal.",
+          "Using total speed u instead of vertical component u sin θ in the time of flight formula."
+        ],
+        "misconceptions": [
+          "Misconception: At the peak, acceleration is zero. Reality: Gravity acts constantly downwards with acceleration g at every instant of flight.",
+          "At fixed launch speed and equal launch and landing heights, complementary angles give equal ranges. Of two distinct complementary launch angles, the larger angle gives a longer flight time."
+        ],
+        "visualSpec": "{\"title\":\"Projectile Motion Trajectory\",\"components\":{\"u_x\":\"u cos θ (constant)\",\"u_y\":\"u sin θ - gt\"},\"apex\":{\"v_x\":\"u cos θ\",\"v_y\":\"0\",\"acceleration\":\"g downwards\"},\"formulas\":{\"H_max\":\"u^2 sin^2 θ / 2g\",\"T_flight\":\"2u sin θ / g\",\"Range\":\"u^2 sin 2θ / g\"}}",
+        "sourceNotes": "OpenStax University Physics Volume 1, §4.3 Projectile Motion",
+        "sourceTier": 1,
+        "_source": "PhysicsMotionPlaneChapterData.kt:140",
+        "_correction": "ReviewedCurriculum.kt:100"
+      },
+      "pilot_lesson": null,
+      "historical_note_status": "published"
+    },
+    "rationale": "Claude PDF spot finding outside 25-row register: 98²/9.8 = 980, so 490√3 m, not 866 m.",
+    "evidence": "https://openstax.org/books/physics/pages/5-section-summary",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false
+  }
+]

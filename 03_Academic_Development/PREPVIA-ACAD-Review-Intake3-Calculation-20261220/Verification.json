@@ -1,0 +1,33 @@
+{
+  "input_inventory_verified_before_and_after": {
+    "accept3_3": 171,
+    "acad_review_intake_1": 15,
+    "acad_review_intake_2": 7,
+    "eng_1s_accepted": 67
+  },
+  "review_id_and_native_payload_hash_matches": 114,
+  "unique_CALC_items": 114,
+  "overlap_with_Intake2": 0,
+  "duplicate_draft_hashes_against_Intake1_Intake2": 0,
+  "calculation_or_structure_key_matches": 114,
+  "key_mismatches": 0,
+  "check_kinds": {
+    "numeric": 89,
+    "text": 10,
+    "formula": 15
+  },
+  "status_counts": {
+    "DRAFT_AMENDMENT_REQUIRED_OR_RECOMMENDED": 8,
+    "AUTHOR_CALCULATION_OR_STRUCTURE_MATCH": 106
+  },
+  "draft_count": 8,
+  "new_drafts": 8,
+  "reused_drafts": 0,
+  "targeted_reference_items": 3,
+  "preserved_answer_indices": 8,
+  "independent_approvals": 0,
+  "production_imports": 0,
+  "published": 0,
+  "new_engineering_regression_run": false,
+  "limitation": "Numeric/structure results tested using independently transcribed values and rule-based reasoning. Not automatic extraction or a new full source/syllabus/rights validation. No independent expert sign-off."
+}

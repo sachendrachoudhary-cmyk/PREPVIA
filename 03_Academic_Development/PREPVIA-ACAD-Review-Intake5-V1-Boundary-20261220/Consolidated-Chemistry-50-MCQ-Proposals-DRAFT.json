@@ -1,0 +1,2000 @@
+[
+  {
+    "proposal_id": "ACAD-INTAKE1-CHEM-01",
+    "review_id": "CANONICAL:MCQ:ace_001a_neet_sn2_07",
+    "parent_revision_sha256": "f8b879ecc8534d01269abe5c448b08ffce88bd8c1b95b755eaf859a41edfdf02",
+    "proposed_revision_sha256": "c0866d0f4c26cc4b460024cb90e0d514082230ba8ab331b1c6284d85f9d0bac2",
+    "selection_group": "MCQ:ace_001a_neet_sn2_07",
+    "disposition": "NEW_ISOLATED_DRAFT_REVIEW_PENDING",
+    "original": {
+      "id": "ace_001a_neet_sn2_07",
+      "prompt": "Which species is absent as an intermediate in a concerted SN2 displacement?",
+      "options": [
+        "Product containing the incoming group",
+        "Reactant alkyl halide",
+        "Free carbocation",
+        "Leaving-group anion as product"
+      ],
+      "correct": 2,
+      "explanation": "A free carbocation is not formed in a concerted substitution."
+    },
+    "proposed": {
+      "id": "ace_001a_neet_sn2_07",
+      "prompt": "Which intermediate occurs in the usual stepwise SN1 mechanism but is absent from a concerted SN2 displacement?",
+      "options": [
+        "Product containing the incoming group",
+        "Reactant alkyl halide",
+        "Free carbocation",
+        "Leaving-group anion as product"
+      ],
+      "correct": 2,
+      "explanation": "In the usual stepwise SN1 model, the leaving group departs to form a carbocation before nucleophile attack. A concerted SN2 reaction passes through one transition state without a carbocation intermediate. Neither an initial reactant nor a final product is an intermediate."
+    },
+    "rationale": "Ambiguous literal stem: reactants and products are also absent as intermediates. Prior proposal has inaccurate elementary SN1 wording.",
+    "evidence": "https://ncert.nic.in/textbook/pdf/lech201.pdf#page=16",
+    "source_and_rights_clearance": "PENDING",
+    "exam_scope": "REVIEW_REQUIRED",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "origin_file": "acad_review_intake_1/Chemistry-Priority-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "014880f3907253899b58ff955b478fe40f001fc9763e8758df816f337b49cedd"
+  },
+  {
+    "proposal_id": "ACE001-ACCEPT3.2-R1-01",
+    "review_id": "CANONICAL:MCQ:ace_001a_neet_polyhalogen_environment_09",
+    "parent_revision_sha256": "b52e44b4c576b143cf16ab40cbe2b461ac8e4acdfb20e87cc4e3d9718a6a3915",
+    "proposed_revision_sha256": "dab1baa59db6ae5a1ad31a98ed6fe18019c0fe9eea896108a28c517006b18b36",
+    "selection_group": "MCQ:ace_001a_neet_polyhalogen_environment_09",
+    "disposition": "EXISTING_DRAFT_REUSE_REVIEW_PENDING",
+    "original": {
+      "id": "ace_001a_neet_polyhalogen_environment_09",
+      "prompt": "Which pair contains compounds with the same total number of halogen atoms per molecule?",
+      "options": [
+        "CHCl3 and CCl2F2",
+        "CCl4 and CCl2F2",
+        "CH2Cl2 and CHCl3",
+        "CHI3 and CH3Cl"
+      ],
+      "correct": 1,
+      "explanation": "Each molecule in the first pair contains four halogen atoms."
+    },
+    "proposed": {
+      "id": "ace_001a_neet_polyhalogen_environment_09",
+      "prompt": "Which pair contains compounds with the same total number of halogen atoms per molecule?",
+      "options": [
+        "CHCl3 and CCl2F2",
+        "CCl4 and CCl2F2",
+        "CH2Cl2 and CHCl3",
+        "CHI3 and CH3Cl"
+      ],
+      "correct": 1,
+      "explanation": "CCl4 and CCl2F2 each have four halogen atoms per molecule. In the other pairs the respective counts are 3 and 4, 2 and 3, and 3 and 1."
+    },
+    "rationale": "Explanation refers to first pair; correct pair has 4 halogens in each molecule. Existing R1-01 solves issue.",
+    "evidence": "Atom count: CHCl3=3, CCl2F2=4, CCl4=4, CH2Cl2=2, CHI3=3, CH3Cl=1.",
+    "source_and_rights_clearance": "PENDING",
+    "exam_scope": "REVIEW_REQUIRED",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "origin_file": "acad_review_intake_1/Chemistry-Priority-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "014880f3907253899b58ff955b478fe40f001fc9763e8758df816f337b49cedd"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE1-CHEM-03",
+    "review_id": "CANONICAL:MCQ:ace_001b_neet_hydrogen_bonding_09",
+    "parent_revision_sha256": "5e6b0393621a4a08a40b9f301b746d7e4be30540a38356eaa5df64c4cd9c2392",
+    "proposed_revision_sha256": "68be04ee6432fff84304dc772a04dd86d2c4fa96a7c6b23af843463c891e18b2",
+    "selection_group": "MCQ:ace_001b_neet_hydrogen_bonding_09",
+    "disposition": "NEW_ISOLATED_DRAFT_REVIEW_PENDING",
+    "original": {
+      "id": "ace_001b_neet_hydrogen_bonding_09",
+      "prompt": "Which pair can both donate and accept conventional O–H hydrogen bonds in pure liquid form?",
+      "options": [
+        "Ethoxyethane and methoxyethane",
+        "Pentane and ethanol",
+        "Ethanol and propane-1,2-diol",
+        "Methoxybenzene and benzene"
+      ],
+      "correct": 2,
+      "explanation": "Both members of the first pair contain hydroxyl groups and oxygen lone pairs."
+    },
+    "proposed": {
+      "id": "ace_001b_neet_hydrogen_bonding_09",
+      "prompt": "Which pair can both donate and accept conventional O–H hydrogen bonds in pure liquid form?",
+      "options": [
+        "Ethoxyethane and methoxyethane",
+        "Pentane and ethanol",
+        "Ethanol and propane-1,2-diol",
+        "Methoxybenzene and benzene"
+      ],
+      "correct": 2,
+      "explanation": "Ethanol and propane-1,2-diol each have at least one O–H group that can donate a hydrogen bond and oxygen lone pairs that can accept one. The ethers lack an O–H donor, while the hydrocarbons lack the required oxygen."
+    },
+    "rationale": "Explanation names the wrong pair; both actual keyed molecules contain OH groups and available O lone pairs.",
+    "evidence": "Structural functional-group reasoning; textbook evidence still pending.",
+    "source_and_rights_clearance": "PENDING",
+    "exam_scope": "REVIEW_REQUIRED",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "origin_file": "acad_review_intake_1/Chemistry-Priority-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "014880f3907253899b58ff955b478fe40f001fc9763e8758df816f337b49cedd"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE1-CHEM-04",
+    "review_id": "CANONICAL:MCQ:ace_001b_neet_phenol_ether_class_10",
+    "parent_revision_sha256": "fa72c21b6ecd3ec2084ce8e8c7428795f17c51b98633f223a7af641d4ba30858",
+    "proposed_revision_sha256": "6d9ce00577d63df8acaf2b5546bcfc2391e7d09f8fbe9c90853a2c4d96dc085b",
+    "selection_group": "MCQ:ace_001b_neet_phenol_ether_class_10",
+    "disposition": "NEW_ISOLATED_DRAFT_REVIEW_PENDING",
+    "original": {
+      "id": "ace_001b_neet_phenol_ether_class_10",
+      "prompt": "Which pair consists of functional-group isomers with molecular formula C3H8O?",
+      "options": [
+        "Methoxyethane and ethoxyethane",
+        "Propan-1-ol and propan-2-ol",
+        "Propan-2-ol and methoxyethane",
+        "Propan-2-ol and propanone"
+      ],
+      "correct": 2,
+      "explanation": "The first pair shares C3H8O but contains alcohol and ether groups respectively."
+    },
+    "proposed": {
+      "id": "ace_001b_neet_phenol_ether_class_10",
+      "prompt": "Which pair consists of functional-group isomers with molecular formula C3H8O?",
+      "options": [
+        "Methoxyethane and ethoxyethane",
+        "Propan-1-ol and propan-2-ol",
+        "Propan-2-ol and methoxyethane",
+        "Propan-2-ol and propanone"
+      ],
+      "correct": 2,
+      "explanation": "Propan-2-ol and methoxyethane each have molecular formula C3H8O, but the first is an alcohol and the second is an ether. Ethoxyethane has four carbons; the two propanols are positional rather than functional-group isomers."
+    },
+    "rationale": "Explanation names first pair rather than keyed pair; formula and functional groups checked.",
+    "evidence": "Molecular formula and functional-group reasoning.",
+    "source_and_rights_clearance": "PENDING",
+    "exam_scope": "REVIEW_REQUIRED",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "origin_file": "acad_review_intake_1/Chemistry-Priority-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "014880f3907253899b58ff955b478fe40f001fc9763e8758df816f337b49cedd"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE1-CHEM-05",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_cross_aldol_04",
+    "parent_revision_sha256": "32890586736b896abaf748c20066b31836450d49247b02ecd841517c2cd5561b",
+    "proposed_revision_sha256": "92154c6eb706c7017a87304e5fc4d2f83fb705a19a9df93e2014feff2736bedc",
+    "selection_group": "MCQ:ace_001c_neet_cross_aldol_04",
+    "disposition": "NEW_ISOLATED_DRAFT_REVIEW_PENDING",
+    "original": {
+      "id": "ace_001c_neet_cross_aldol_04",
+      "prompt": "If the enolate of butan-2-one forms at its methyl end and attacks methanal, which initial product results?",
+      "options": [
+        "CH3COCH(CH3)CH2OH",
+        "CH3CH2CH2COOH",
+        "HOCH2CH2COCH2CH3",
+        "CH3CH(OH)CH2COCH3"
+      ],
+      "correct": 2,
+      "explanation": "The specified enolate adds one CH2OH unit to the methyl end without relocating the ketone."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_cross_aldol_04",
+      "prompt": "The enolate of butan-2-one forms at its methyl end and attacks methanal. Which neutral aldol addition product is obtained after protonation, before dehydration?",
+      "options": [
+        "CH3COCH(CH3)CH2OH",
+        "CH3CH2CH2COOH",
+        "HOCH2CH2COCH2CH3",
+        "CH3CH(OH)CH2COCH3"
+      ],
+      "correct": 2,
+      "explanation": "Carbon–carbon bond formation at the specified methyl end initially gives an alkoxide. Protonation gives HOCH2CH2COCH2CH3, with the ketone retained. No dehydration is included."
+    },
+    "rationale": "Question says initial product, but C is neutral after protonation, not the initially formed alkoxide.",
+    "evidence": "https://openstax.org/books/organic-chemistry/pages/23-1-carbonyl-condensations-the-aldol-reaction",
+    "source_and_rights_clearance": "PENDING",
+    "exam_scope": "REVIEW_REQUIRED",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "origin_file": "acad_review_intake_1/Chemistry-Priority-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "014880f3907253899b58ff955b478fe40f001fc9763e8758df816f337b49cedd"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE1-CHEM-06",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_cross_aldol_06",
+    "parent_revision_sha256": "8a75b8f85241ccb5dfff80de869b89b5e9015eadf81ab38142e433c5fb465f5d",
+    "proposed_revision_sha256": "b789ea1d622e49f1b00b1bb39048cd423679d662384dc1105d49bc4133b02651",
+    "selection_group": "MCQ:ace_001c_neet_cross_aldol_06",
+    "disposition": "NEW_ISOLATED_DRAFT_REVIEW_PENDING",
+    "original": {
+      "id": "ace_001c_neet_cross_aldol_06",
+      "prompt": "The enolate of propanone adds to 4-fluorobenzaldehyde. What is the formula of the initial addition product?",
+      "options": [
+        "C10H9FO",
+        "C9H9FO2",
+        "C10H11FO2",
+        "C10H13FO2"
+      ],
+      "correct": 2,
+      "explanation": "C3H6O and C7H5FO combine without atom loss in the addition stage."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_cross_aldol_06",
+      "prompt": "The enolate of propanone adds to 4-fluorobenzaldehyde. What is the molecular formula of the neutral aldol addition product after protonation and before dehydration?",
+      "options": [
+        "C10H9FO",
+        "C9H9FO2",
+        "C10H11FO2",
+        "C10H13FO2"
+      ],
+      "correct": 2,
+      "explanation": "For the overall neutral addition, combine C3H6O and C7H5FO without loss of atoms. The neutral formula is C10H11FO2; an alkoxide before protonation has one less hydrogen."
+    },
+    "rationale": "Immediate anion has one fewer H than neutral product; specify protonation and no dehydration.",
+    "evidence": "https://openstax.org/books/organic-chemistry/pages/23-1-carbonyl-condensations-the-aldol-reaction",
+    "source_and_rights_clearance": "PENDING",
+    "exam_scope": "REVIEW_REQUIRED",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "origin_file": "acad_review_intake_1/Chemistry-Priority-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "014880f3907253899b58ff955b478fe40f001fc9763e8758df816f337b49cedd"
+  },
+  {
+    "proposal_id": "ACE001-ACCEPT3.2-R1-09",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_reduction_09",
+    "parent_revision_sha256": "b971bceefe9a8eeb1171b6bbcf1828c5fb78fb77a676aacc8dee81de2d0d42ee",
+    "proposed_revision_sha256": "1a374b21935d224e635328562bcaf41efc33a7c204fac2abab1b724ee97057ab",
+    "selection_group": "MCQ:ace_001c_neet_reduction_09",
+    "disposition": "EXISTING_DRAFT_REUSE_REVIEW_PENDING",
+    "original": {
+      "id": "ace_001c_neet_reduction_09",
+      "prompt": "A molecule contains a ketone and a carboxylic acid. Assuming suitable standard selective conditions, which transformation is characteristic of NaBH4 rather than LiAlH4?",
+      "options": [
+        "Both groups to aldehydes",
+        "Both groups to hydrocarbons",
+        "Acid to primary alcohol while retaining ketone",
+        "Ketone to secondary alcohol while retaining the acid group after workup"
+      ],
+      "correct": 3,
+      "explanation": "NaBH4 typically reduces ketones but not carboxylic acids; acid can consume reagent, so suitable conditions matter."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_reduction_09",
+      "prompt": "A molecule contains an ordinary ketone group and a neutral ester group. Under conventional mild NaBH4 reduction conditions, which selective transformation is expected?",
+      "options": [
+        "Both carbonyl groups become aldehydes",
+        "Both carbonyl groups become hydrocarbons",
+        "The ester is reduced to alcohol products while the ketone is retained",
+        "The ketone becomes a secondary alcohol while the ester is retained"
+      ],
+      "correct": 3,
+      "explanation": "Under the stated mild conditions, the ketone carbonyl is much more readily reduced by NaBH4 than an ordinary ester. The ketone yields a secondary alcohol, while the ester is expected to remain intact. LiAlH4 is a stronger reducing agent that can also reduce esters. This is a textbook comparison, not a universal selectivity claim."
+    },
+    "rationale": "Underspecified conditions with free acid consuming reagent; use already drafted distinct neutral-ester example, no substitution without selection.",
+    "evidence": "https://openstax.org/books/organic-chemistry/pages/17-4-alcohols-from-carbonyl-compounds-reduction",
+    "source_and_rights_clearance": "PENDING",
+    "exam_scope": "REVIEW_REQUIRED",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "origin_file": "acad_review_intake_1/Chemistry-Priority-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "014880f3907253899b58ff955b478fe40f001fc9763e8758df816f337b49cedd"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE1-CHEM-08",
+    "review_id": "CANONICAL:MCQ:ace_001d_neet_isomerism_04",
+    "parent_revision_sha256": "bc5dcdd99645437a47b9054afac78eb1c77ec4eafc77753b4b915f921ef57d34",
+    "proposed_revision_sha256": "14f0674d319a6927f042547ceafa15bd2a736b8e23600ac897e2af4b05c9803f",
+    "selection_group": "MCQ:ace_001d_neet_isomerism_04",
+    "disposition": "NEW_ISOLATED_DRAFT_REVIEW_PENDING",
+    "original": {
+      "id": "ace_001d_neet_isomerism_04",
+      "prompt": "How many distinct primary amines can be obtained by replacing one carbon-bound H of straight-chain hexane with NH2?",
+      "options": [
+        "6",
+        "3",
+        "4",
+        "2"
+      ],
+      "correct": 1,
+      "explanation": "Symmetry equates positions 1 and 6, 2 and 5, and 3 and 4."
+    },
+    "proposed": {
+      "id": "ace_001d_neet_isomerism_04",
+      "prompt": "How many distinct constitutional primary amines are obtained by replacing one carbon-bound H of straight-chain hexane with NH2? Ignore stereoisomers.",
+      "options": [
+        "6",
+        "3",
+        "4",
+        "2"
+      ],
+      "correct": 1,
+      "explanation": "The six positions form three equivalent pairs under chain reversal: 1/6, 2/5, 3/4. Thus there are three constitutional amines when stereochemistry is not counted."
+    },
+    "rationale": "Three constitutional positions by symmetry; if stereoisomers counted there are five configurations/products. Explicit convention needed.",
+    "evidence": "Symmetry: hexan-1-amine, hexan-2-amine, hexan-3-amine.",
+    "source_and_rights_clearance": "PENDING",
+    "exam_scope": "REVIEW_REQUIRED",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "origin_file": "acad_review_intake_1/Chemistry-Priority-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "014880f3907253899b58ff955b478fe40f001fc9763e8758df816f337b49cedd"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE2-CHEM-01",
+    "review_id": "CANONICAL:MCQ:ace_001a_neet_physical_properties_09",
+    "parent_revision_sha256": "79220be5cdf9f565b17537e2147bb3e334e6ca302a36314da82521964fd7bda6",
+    "proposed_revision_sha256": "4cda56408ddd97c0d363681f2bbc2cb76791b9b951eb888a595194816de6f15a",
+    "selection_group": "MCQ:ace_001a_neet_physical_properties_09",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "matching_review_ids": [],
+    "original": {
+      "id": "ace_001a_neet_physical_properties_09",
+      "prompt": "Two immiscible liquids A and B have densities 1.32 and 0.92 g/mL respectively. What is the combined mass of 10 mL of each?",
+      "options": [
+        "13.2 g",
+        "11.2 g",
+        "22.4 g",
+        "9.2 g"
+      ],
+      "correct": 2,
+      "explanation": "The masses are 13.2 and 9.2 g, summing to 22.4 g."
+    },
+    "proposed": {
+      "id": "ace_001a_neet_physical_properties_09",
+      "prompt": "Two immiscible liquids A and B have densities 1.32 and 0.920 g/mL, respectively. What is the combined mass of 10.0 mL of each?",
+      "options": [
+        "13.2 g",
+        "11.2 g",
+        "22.4 g",
+        "9.2 g"
+      ],
+      "correct": 2,
+      "explanation": "The masses are 13.2 g and 9.20 g. Adding and rounding to the tenths place gives 22.4 g."
+    },
+    "rationale": "Correct precision of both density and volume; answer C retained.",
+    "evidence": "Author reasoning; exact source premise remains to be independently checked.",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "acad_review_intake_2/Chemistry-19-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "4539d1e0fd75ed08bdb58b77ffa8ee4bb2962888ce5d5280f6c72799afa225a0"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE2-CHEM-02",
+    "review_id": "CANONICAL:MCQ:ace_001a_neet_stereochemistry_01",
+    "parent_revision_sha256": "45b0b3d0efa32c2799814ac8ead577d77364674965efc43ba74ce1bf482cb8cf",
+    "proposed_revision_sha256": "1cc0e3cb5c143416c03567490e91ebe7760f09743bbe0149f27a2935bdff3c60",
+    "selection_group": "MCQ:ace_001a_neet_stereochemistry_01",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "matching_review_ids": [],
+    "original": {
+      "id": "ace_001a_neet_stereochemistry_01",
+      "prompt": "Which pair consists of enantiomers?",
+      "options": [
+        "Constitutional isomers",
+        "Two unrelated molecular formulas",
+        "Nonsuperimposable mirror images",
+        "Identical conformations"
+      ],
+      "correct": 2,
+      "explanation": "Enantiomers have the same connectivity and are nonsuperimposable mirror images."
+    },
+    "proposed": {
+      "id": "ace_001a_neet_stereochemistry_01",
+      "prompt": "Which description defines a pair of enantiomers?",
+      "options": [
+        "Same formula but different connectivity",
+        "Same connectivity, non-mirror-image stereoisomers",
+        "Nonsuperimposable mirror images",
+        "Different conformations of the same molecule"
+      ],
+      "correct": 2,
+      "explanation": "Enantiomers share connectivity and are mirror images that cannot be superposed."
+    },
+    "rationale": "descriptions rather than actual pairs",
+    "evidence": "Author reasoning; exact source premise remains to be independently checked.",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "acad_review_intake_2/Chemistry-19-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "4539d1e0fd75ed08bdb58b77ffa8ee4bb2962888ce5d5280f6c72799afa225a0"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE2-CHEM-03",
+    "review_id": "CANONICAL:MCQ:ace_001b_neet_co_cleavage_02",
+    "parent_revision_sha256": "d8bdefe24cb3c5eba4059d2f3fea4de9276c89e531128da4026d01cce7482eeb",
+    "proposed_revision_sha256": "6acba8bcb00facd42a61c953de0e3a021df5c4300e35531341381f92d4a032ac",
+    "selection_group": "MCQ:ace_001b_neet_co_cleavage_02",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "matching_review_ids": [],
+    "original": {
+      "id": "ace_001b_neet_co_cleavage_02",
+      "prompt": "Which reagent contains zinc chloride and concentrated hydrochloric acid?",
+      "options": [
+        "Tollens reagent",
+        "Fehling solution",
+        "Benedict solution",
+        "Lucas reagent"
+      ],
+      "correct": 3,
+      "explanation": "Lucas reagent promotes conversion of alcohols into chlorides."
+    },
+    "proposed": {
+      "id": "ace_001b_neet_co_cleavage_02",
+      "prompt": "Which named reagent consists of zinc chloride and concentrated hydrochloric acid?",
+      "options": [
+        "Tollens reagent",
+        "Fehling solution",
+        "Benedict solution",
+        "Lucas reagent"
+      ],
+      "correct": 3,
+      "explanation": "This composition identifies Lucas reagent. Test observations depend on the alcohol structure; this item asks only for reagent identity."
+    },
+    "rationale": "Clarifies identity versus substrate-dependent observation.",
+    "evidence": "Retained NCERT Unit 7 PDF (2026–27) §7.4.4(b)(1); p. 208; prior citation amendment retained.",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "acad_review_intake_2/Chemistry-19-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "4539d1e0fd75ed08bdb58b77ffa8ee4bb2962888ce5d5280f6c72799afa225a0"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE2-CHEM-04",
+    "review_id": "CANONICAL:MCQ:ace_001b_neet_ether_dehydration_07",
+    "parent_revision_sha256": "6677807fa9e9459a70a1b530644993a990446b3f728a7bfc500bd0c8c10fab96",
+    "proposed_revision_sha256": "deb6fc95ca09663093200a85890f9e1056b34ff7188eb5e7d0e968c378dac668",
+    "selection_group": "MCQ:ace_001b_neet_ether_dehydration_07",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "matching_review_ids": [],
+    "original": {
+      "id": "ace_001b_neet_ether_dehydration_07",
+      "prompt": "Why is selective preparation of methoxypropane by mixed alcohol dehydration unreliable?",
+      "options": [
+        "Propyl groups cannot bond to oxygen",
+        "Competing symmetrical ethers can form",
+        "Methanol lacks oxygen",
+        "Water cannot depart from protonated alcohol"
+      ],
+      "correct": 1,
+      "explanation": "Both alcohols can act as nucleophile or substrate."
+    },
+    "proposed": {
+      "id": "ace_001b_neet_ether_dehydration_07",
+      "prompt": "Why is formation of only 1-methoxypropane not guaranteed in the ideal mixed condensation of methanol and propan-1-ol?",
+      "options": [
+        "Propyl groups cannot bond to oxygen",
+        "Competing symmetrical ethers can form",
+        "Methanol lacks oxygen",
+        "Water cannot depart from protonated alcohol"
+      ],
+      "correct": 1,
+      "explanation": "Self-condensation and mixed condensation are possible; the two symmetrical ethers compete with the mixed ether."
+    },
+    "rationale": "Specified constitution and competing products.",
+    "evidence": "Retained NCERT Unit 7 PDF (2026–27) §7.6.1; theoretical product inference.",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "acad_review_intake_2/Chemistry-19-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "4539d1e0fd75ed08bdb58b77ffa8ee4bb2962888ce5d5280f6c72799afa225a0"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE2-CHEM-05",
+    "review_id": "CANONICAL:MCQ:ace_001b_neet_ether_dehydration_10",
+    "parent_revision_sha256": "083a7e116a0b8b2a381d4c1e8e57cbd3f87e387268719b8fb542e14313328a8e",
+    "proposed_revision_sha256": "42ea21892aa5d09488ec01631b9976c32491ac6d3b8fb3efad96e71d1dd9e057",
+    "selection_group": "MCQ:ace_001b_neet_ether_dehydration_10",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "matching_review_ids": [],
+    "original": {
+      "id": "ace_001b_neet_ether_dehydration_10",
+      "prompt": "Ignoring elimination, how many distinct constitutional ethers can be formed from a mixture of three distinct primary alcohols by pairwise condensation?",
+      "options": [
+        "6",
+        "3",
+        "12",
+        "9"
+      ],
+      "correct": 0,
+      "explanation": "Three symmetrical and three unordered mixed pairs are possible."
+    },
+    "proposed": {
+      "id": "ace_001b_neet_ether_dehydration_10",
+      "prompt": "In an ideal pairwise condensation model, how many distinct constitutional ethers can be formed from three constitutionally distinct monofunctional primary alcohols, ignoring elimination and other side reactions?",
+      "options": [
+        "6",
+        "3",
+        "12",
+        "9"
+      ],
+      "correct": 0,
+      "explanation": "Count three self-pairs and three unordered mixed pairs: 3 + 3 = 6."
+    },
+    "rationale": "Defined distinct monofunctional inputs and ideal counting.",
+    "evidence": "Retained NCERT Unit 7 PDF (2026–27) §7.6.1; combinatorial derivation.",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "acad_review_intake_2/Chemistry-19-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "4539d1e0fd75ed08bdb58b77ffa8ee4bb2962888ce5d5280f6c72799afa225a0"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE2-CHEM-06",
+    "review_id": "CANONICAL:MCQ:ace_001b_neet_ether_reactions_07",
+    "parent_revision_sha256": "68c3785cda3cf53f28f48557ca5a493798c0da67c093509f33f53d636da9aee7",
+    "proposed_revision_sha256": "36599e13329b0d21d4d1b5f1fcd28c2740d5d4f5c03497c6aba9eaecbe5148b0",
+    "selection_group": "MCQ:ace_001b_neet_ether_reactions_07",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "matching_review_ids": [],
+    "original": {
+      "id": "ace_001b_neet_ether_reactions_07",
+      "prompt": "Protonated tert-butyl methyl ether undergoes cleavage under strongly acidic conditions. Which pathway accounts for formation of 2-methylpropene?",
+      "options": [
+        "SN2 attack at tertiary carbon followed by hydrogenation",
+        "Direct removal of a proton from unprotonated methoxy oxygen",
+        "Formation of a methyl carbocation followed by rearrangement",
+        "Ionization at the tertiary carbon followed by loss of a proton"
+      ],
+      "correct": 3,
+      "explanation": "Tertiary C–O cleavage can give a tertiary carbocation that loses a beta proton; halide capture can compete when halide is present."
+    },
+    "proposed": {
+      "id": "ace_001b_neet_ether_reactions_07",
+      "prompt": "If 2-methylpropene is among the products of acid-promoted cleavage of protonated tert-butyl methyl ether, which mechanistic pathway explains that alkene?",
+      "options": [
+        "SN2 attack at tertiary carbon followed by hydrogenation",
+        "Direct removal of a proton from unprotonated methoxy oxygen",
+        "Formation of a methyl carbocation followed by rearrangement",
+        "Ionization at the tertiary carbon followed by loss of a proton"
+      ],
+      "correct": 3,
+      "explanation": "Cleavage at the tertiary carbon can generate a tertiary carbocation, followed by loss of a beta proton. Nucleophilic capture competes; the question does not assert the alkene is the major product."
+    },
+    "rationale": "Conditional pathway, not major-product claim.",
+    "evidence": "Retained NCERT Unit 7 PDF (2026–27) §7.6.3; mechanistic inference requiring targeted review.",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "acad_review_intake_2/Chemistry-19-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "4539d1e0fd75ed08bdb58b77ffa8ee4bb2962888ce5d5280f6c72799afa225a0"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE2-CHEM-07",
+    "review_id": "CANONICAL:MCQ:ace_001b_neet_hydrogen_bonding_04",
+    "parent_revision_sha256": "828c240b81124a02404e1861a258a3f9f00a475cee206a4f101a485bac4b03e5",
+    "proposed_revision_sha256": "38bebe71888084a7db5e2f69cba6c4b840faafdb5253869af25fa900bdb1689e",
+    "selection_group": "MCQ:ace_001b_neet_hydrogen_bonding_04",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "matching_review_ids": [],
+    "original": {
+      "id": "ace_001b_neet_hydrogen_bonding_04",
+      "prompt": "Which has the higher normal boiling point, propan-1-ol or methoxyethane?",
+      "options": [
+        "Propan-1-ol",
+        "Methoxyethane",
+        "Both necessarily equal",
+        "Neither can boil at atmospheric pressure"
+      ],
+      "correct": 0,
+      "explanation": "The alcohol can form intermolecular O–H hydrogen bonds; the isomeric ether cannot donate them."
+    },
+    "proposed": {
+      "id": "ace_001b_neet_hydrogen_bonding_04",
+      "prompt": "Which comparison correctly predicts the normal boiling points of propan-1-ol and methoxyethane and explains the difference?",
+      "options": [
+        "Propan-1-ol is higher because it forms intermolecular O–H hydrogen bonds",
+        "Methoxyethane is higher because its oxygen has an O–H donor",
+        "Both are equal because isomers have identical intermolecular forces",
+        "Methoxyethane is higher because alcohols cannot hydrogen-bond"
+      ],
+      "correct": 0,
+      "explanation": "Propan-1-ol molecules can donate and accept hydrogen bonds; methoxyethane does not have an O–H donor. Their equal molecular formula does not imply identical intermolecular attractions."
+    },
+    "rationale": "Paired reasons improve diagnostic distractors.",
+    "evidence": "Retained NCERT Unit 7 PDF (2026–27) §§7.4.3, 7.6.2",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "acad_review_intake_2/Chemistry-19-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "4539d1e0fd75ed08bdb58b77ffa8ee4bb2962888ce5d5280f6c72799afa225a0"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE2-CHEM-08",
+    "review_id": "CANONICAL:MCQ:ace_001b_neet_oh_acidity_06",
+    "parent_revision_sha256": "54feb2272f5d030147f2f49b95adebb27d914a086b87e8b43bdf7305cd589eca",
+    "proposed_revision_sha256": "3cef213a36277297eab0f316ef165fa777b2dc7a9a08a0affc558ef92e92f980",
+    "selection_group": "MCQ:ace_001b_neet_oh_acidity_06",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "matching_review_ids": [],
+    "original": {
+      "id": "ace_001b_neet_oh_acidity_06",
+      "prompt": "Which is generally more acidic in water, phenol or cyclohexanol?",
+      "options": [
+        "Neither can donate a proton",
+        "Phenol",
+        "Cyclohexanol",
+        "Both equally acidic"
+      ],
+      "correct": 1,
+      "explanation": "Phenoxide is resonance stabilized, unlike cyclohexoxide."
+    },
+    "proposed": {
+      "id": "ace_001b_neet_oh_acidity_06",
+      "prompt": "Which prediction and reason correctly compare the acidity of phenol and cyclohexanol in water?",
+      "options": [
+        "Cyclohexanol is more acidic because cyclohexoxide has aromatic resonance",
+        "Phenol is more acidic because phenoxide is resonance stabilised",
+        "Cyclohexanol is more acidic because phenol cannot lose a proton",
+        "They are equally acidic because both contain one OH group"
+      ],
+      "correct": 1,
+      "explanation": "Phenoxide distributes negative charge through resonance with the aromatic ring; cyclohexoxide lacks that resonance stabilisation."
+    },
+    "rationale": "Paired acidity and conjugate-base reasoning.",
+    "evidence": "Retained NCERT Unit 7 PDF (2026–27) §7.4.4(a)(1); prior citation amendment retained.",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "acad_review_intake_2/Chemistry-19-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "4539d1e0fd75ed08bdb58b77ffa8ee4bb2962888ce5d5280f6c72799afa225a0"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE2-CHEM-09",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_acid_decarb_supp_07",
+    "parent_revision_sha256": "79a2980c229f26315827edb8edf31d797efe446683186561a856b4458527d1a7",
+    "proposed_revision_sha256": "3db8cd1badf18d623c4863610ebcfdb2dd8060d306c68ffcb0fc0f509db4aa32",
+    "selection_group": "MCQ:ace_001c_neet_acid_decarb_supp_07",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "matching_review_ids": [],
+    "original": {
+      "id": "ace_001c_neet_acid_decarb_supp_07",
+      "prompt": "A pure straight-chain acid salt gives an alkane of molar mass 114 g/mol by ideal Kolbe coupling (C=12, H=1). What is the parent acid?",
+      "options": [
+        "Octanoic acid",
+        "Butanoic acid",
+        "Pentanoic acid",
+        "Hexanoic acid"
+      ],
+      "correct": 2,
+      "explanation": "114 corresponds to C8H18; each radical has four carbons, so the acid has five."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_acid_decarb_supp_07",
+      "prompt": "A pure straight-chain acid salt gives a single alkane of molar mass 114 g/mol in an ideal Kolbe radical-coupling model (C=12, H=1). What is the parent acid?",
+      "options": [
+        "Octanoic acid",
+        "Butanoic acid",
+        "Pentanoic acid",
+        "Hexanoic acid"
+      ],
+      "correct": 2,
+      "explanation": "For CₙH₂ₙ₊₂, 14n + 2 = 114, so n = 8. Coupling two identical four-carbon radicals gives that alkane. Restoring the carboxyl carbon makes a five-carbon acid, pentanoic acid."
+    },
+    "rationale": "Explicit chain-length derivation; source supplement remains pending.",
+    "evidence": "Author reasoning; exact source premise remains to be independently checked.",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "acad_review_intake_2/Chemistry-19-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "4539d1e0fd75ed08bdb58b77ffa8ee4bb2962888ce5d5280f6c72799afa225a0"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE2-CHEM-10",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_aromatic_aldehydes_10",
+    "parent_revision_sha256": "f26eef257fcfc07e4f5902240a5fdf5fee17932cfb3522d91d00e3d58f639f56",
+    "proposed_revision_sha256": "ee0026d27ae9e6b9db9e466b121c63850c013b1968446def7fbcb4152021bef1",
+    "selection_group": "MCQ:ace_001c_neet_aromatic_aldehydes_10",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "matching_review_ids": [],
+    "original": {
+      "id": "ace_001c_neet_aromatic_aldehydes_10",
+      "prompt": "Two samples of benzaldehyde are prepared: one from methyl-labelled toluene by Etard oxidation and one from unlabelled benzene by Gattermann–Koch formylation using unlabelled CO. If 0.30 mol of the first and 0.70 mol of the second are mixed, what fraction of formyl carbon atoms is labelled, assuming complete labelling in the first precursor and ignoring natural abundance?",
+      "options": [
+        "70%",
+        "30%",
+        "100%",
+        "0%"
+      ],
+      "correct": 1,
+      "explanation": "Only the Etard sample carries the label, and each molecule contributes one formyl carbon, giving 0.30/(0.30+0.70)."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_aromatic_aldehydes_10",
+      "prompt": "One benzaldehyde sample is obtained from toluene whose methyl carbon is completely isotope labelled by Etard oxidation; another comes from unlabelled benzene and unlabelled CO by Gattermann–Koch formylation. When 0.30 mol of the first and 0.70 mol of the second are mixed, what percentage of formyl carbon atoms is labelled in an ideal model with no isotope exchange or natural-abundance label?",
+      "options": [
+        "70%",
+        "30%",
+        "100%",
+        "0%"
+      ],
+      "correct": 1,
+      "explanation": "The labelled methyl carbon becomes the formyl carbon in the first route; CO supplies the unlabelled formyl carbon in the second. Each molecule has one such carbon, so 100 × 0.30/(0.30 + 0.70) = 30%."
+    },
+    "rationale": "Explicit atom source and exchange assumption.",
+    "evidence": "Author reasoning; exact source premise remains to be independently checked.",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "acad_review_intake_2/Chemistry-19-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "4539d1e0fd75ed08bdb58b77ffa8ee4bb2962888ce5d5280f6c72799afa225a0"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE2-CHEM-11",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_cannizzaro_08",
+    "parent_revision_sha256": "49f7bf2a6a337c081d94b03ff41f366fc1e379bb8582c506ca0bf86a07944c87",
+    "proposed_revision_sha256": "39af2d76727f9920f7e61131bfc08ea2c2d017afe5a14dec32781754e447d6ed",
+    "selection_group": "MCQ:ace_001c_neet_cannizzaro_08",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "matching_review_ids": [],
+    "original": {
+      "id": "ace_001c_neet_cannizzaro_08",
+      "prompt": "Which species is preferentially oxidized in the usual crossed Cannizzaro model involving methanal and 4-bromobenzaldehyde?",
+      "options": [
+        "Bromide ion",
+        "4-Bromobenzyl alcohol",
+        "Water",
+        "Methanal"
+      ],
+      "correct": 3,
+      "explanation": "Methanal commonly acts as the sacrificial hydride donor and becomes methanoate."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_cannizzaro_08",
+      "prompt": "In the usual idealised crossed Cannizzaro model for methanal and 4-bromobenzaldehyde, which aldehyde is preferentially oxidised?",
+      "options": [
+        "4-Bromobenzaldehyde",
+        "Neither aldehyde",
+        "Both necessarily in equal amounts",
+        "Methanal"
+      ],
+      "correct": 3,
+      "explanation": "Methanal is the usual sacrificial hydride donor, forming methanoate, while the other aldehyde is reduced. The model does not guarantee exclusive experimental products."
+    },
+    "rationale": "Adds competing aldehyde; targeted crossed-reaction source pending.",
+    "evidence": "Author reasoning; exact source premise remains to be independently checked.",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "acad_review_intake_2/Chemistry-19-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "4539d1e0fd75ed08bdb58b77ffa8ee4bb2962888ce5d5280f6c72799afa225a0"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE2-CHEM-12",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_cyanohydrin_09",
+    "parent_revision_sha256": "9c871513470ca22f7d0121871050aa199297ae6e535e31350a5ba2e10619b3a2",
+    "proposed_revision_sha256": "191bf76cbe338079b121f83319964a4a3a5acf2458df456dfa006cc850caa7cc",
+    "selection_group": "MCQ:ace_001c_neet_cyanohydrin_09",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "matching_review_ids": [],
+    "original": {
+      "id": "ace_001c_neet_cyanohydrin_09",
+      "prompt": "How many stereocentres are created when achiral hexan-3-one forms its cyanohydrin?",
+      "options": [
+        "Two",
+        "One",
+        "Three",
+        "Zero"
+      ],
+      "correct": 1,
+      "explanation": "The former carbonyl carbon has OH, CN, ethyl and propyl substituents."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_cyanohydrin_09",
+      "prompt": "How many newly stereogenic carbon atoms are present in the product when achiral hexan-3-one forms a cyanohydrin?",
+      "options": [
+        "Two",
+        "One",
+        "Three",
+        "Zero"
+      ],
+      "correct": 1,
+      "explanation": "The former carbonyl carbon has four different groups: OH, CN, ethyl and propyl. There is one newly stereogenic carbon; this is not the number of possible stereoisomers."
+    },
+    "rationale": "Distinguishes stereogenic atoms from stereoisomer count.",
+    "evidence": "Author reasoning; exact source premise remains to be independently checked.",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "acad_review_intake_2/Chemistry-19-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "4539d1e0fd75ed08bdb58b77ffa8ee4bb2962888ce5d5280f6c72799afa225a0"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE2-CHEM-13",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_hydrocarbon_routes_09",
+    "parent_revision_sha256": "565b302c2c4a8db0ecba6d60ee3c2e9c4b3a282dfebe28f8f6e95819a6b4c62c",
+    "proposed_revision_sha256": "3f8f1b2108d2e80c306f686a7dfde3ce4221c02c1b2180cd9537d9d1b9fdb8a4",
+    "selection_group": "MCQ:ace_001c_neet_hydrocarbon_routes_09",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "matching_review_ids": [],
+    "original": {
+      "id": "ace_001c_neet_hydrocarbon_routes_09",
+      "prompt": "Complete reductive ozonolysis of 0.25 mol of an acyclic diene with two separated terminal double bonds gives how much methanal?",
+      "options": [
+        "0.75 mol",
+        "1.00 mol",
+        "0.25 mol",
+        "0.50 mol"
+      ],
+      "correct": 3,
+      "explanation": "Each molecule has two terminal CH2 sites; each supplies one methanal molecule."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_hydrocarbon_routes_09",
+      "prompt": "Complete reductive ozonolysis of 0.25 mol of an acyclic diene with two separated terminal =CH₂ groups yields how much methanal in the ideal cleavage model?",
+      "options": [
+        "0.75 mol",
+        "1.00 mol",
+        "0.25 mol",
+        "0.50 mol"
+      ],
+      "correct": 3,
+      "explanation": "Each of the two terminal =CH₂ groups gives one molecule of methanal, so 0.25 × 2 = 0.50 mol."
+    },
+    "rationale": "Explicit terminal groups and stoichiometry.",
+    "evidence": "Author reasoning; exact source premise remains to be independently checked.",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "acad_review_intake_2/Chemistry-19-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "4539d1e0fd75ed08bdb58b77ffa8ee4bb2962888ce5d5280f6c72799afa225a0"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE2-CHEM-14",
+    "review_id": "CANONICAL:MCQ:ace_001d_neet_aliphatic_basicity_02",
+    "parent_revision_sha256": "dc10bef031624e83bc22af421bdc18e09b0c4dd35a9c964804c28a378d98c634",
+    "proposed_revision_sha256": "ff5c039bcde42e8d13ecf7352d733b10043e81b331d4b4aa35f90a52a0fd1c1a",
+    "selection_group": "MCQ:ace_001d_neet_aliphatic_basicity_02",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "matching_review_ids": [],
+    "original": {
+      "id": "ace_001d_neet_aliphatic_basicity_02",
+      "prompt": "What is the conjugate acid of N-methylethanamine?",
+      "options": [
+        "CH3CH2N−CH3",
+        "CH3CH2OH",
+        "CH3CH2NHCH3 without charge",
+        "CH3CH2NH2+CH3"
+      ],
+      "correct": 3,
+      "explanation": "Protonation adds H+ to the lone pair, giving a positively charged nitrogen with two alkyl groups and two hydrogens."
+    },
+    "proposed": {
+      "id": "ace_001d_neet_aliphatic_basicity_02",
+      "prompt": "What is the conjugate acid of N-methylethanamine?",
+      "options": [
+        "CH₃CH₂N⁻CH₃",
+        "CH₃CH₂OH",
+        "CH₃CH₂NHCH₃ (neutral)",
+        "[CH₃CH₂NH₂CH₃]⁺"
+      ],
+      "correct": 3,
+      "explanation": "Adding a proton to the nitrogen lone pair gives [CH₃CH₂NH₂CH₃]⁺, with the positive charge on nitrogen."
+    },
+    "rationale": "Unambiguous ammonium notation.",
+    "evidence": "Author reasoning; exact source premise remains to be independently checked.",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "acad_review_intake_2/Chemistry-19-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "4539d1e0fd75ed08bdb58b77ffa8ee4bb2962888ce5d5280f6c72799afa225a0"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE2-CHEM-15",
+    "review_id": "CANONICAL:MCQ:ace_001d_neet_aniline_substitution_06",
+    "parent_revision_sha256": "97f67f20d609a2fa102d4c8f1544f52b5881af40825989786089cbf9a51bfd6b",
+    "proposed_revision_sha256": "731a647ac312401608edb052b665e127b4ca94613f7af72c6f22c55443694cf5",
+    "selection_group": "MCQ:ace_001d_neet_aniline_substitution_06",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "matching_review_ids": [],
+    "original": {
+      "id": "ace_001d_neet_aniline_substitution_06",
+      "prompt": "What is the major textbook sulphonation product of aniline under the specified heated acidic conditions?",
+      "options": [
+        "Phenyl sulphide",
+        "4-Nitroaniline",
+        "Benzenesulphonamide",
+        "4-Aminobenzenesulphonic acid"
+      ],
+      "correct": 3,
+      "explanation": "Sulphanilic acid contains para amino and sulphonic acid substituents."
+    },
+    "proposed": {
+      "id": "ace_001d_neet_aniline_substitution_06",
+      "prompt": "In the textbook model of aniline sulfonation under heated acidic conditions, which para-substituted product is expected?",
+      "options": [
+        "Phenyl sulphide",
+        "4-Nitroaniline",
+        "Benzenesulphonamide",
+        "4-Aminobenzenesulphonic acid"
+      ],
+      "correct": 3,
+      "explanation": "The textbook product is sulphanilic acid (4-aminobenzenesulphonic acid). Its amino and sulphonic acid groups occupy para positions; the question concerns identity rather than laboratory procedure."
+    },
+    "rationale": "Names textbook context; exact Unit 9 p. 273 not recovered; keep source hold.",
+    "evidence": "Author reasoning; exact source premise remains to be independently checked.",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "acad_review_intake_2/Chemistry-19-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "4539d1e0fd75ed08bdb58b77ffa8ee4bb2962888ce5d5280f6c72799afa225a0"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE2-CHEM-16",
+    "review_id": "ADDENDUM:MCQ:ace_001d_neet_azo_coupling_2d3_02",
+    "parent_revision_sha256": "6b928501f285351e3dee762cbc17eb37aaf535d96b3d90e209072575ec6d96cc",
+    "proposed_revision_sha256": "f8527a136ea9a8d60f5691999f207ff05d343f93e9b3a5c3d22f7593a02935e9",
+    "selection_group": "MCQ:ace_001d_neet_azo_coupling_2d3_02",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "matching_review_ids": [],
+    "original": {
+      "id": "ace_001d_neet_azo_coupling_2d3_02",
+      "prompt": "In a theoretical comparison of benzenediazonium coupling products, the para-hydroxyazo product contains –OH at the activated ring. Which alternative coupling partner corresponds instead to aniline yellow?",
+      "options": [
+        "Anisole",
+        "Phenol",
+        "Aniline",
+        "Acetanilide"
+      ],
+      "correct": 2,
+      "explanation": "Aniline supplies the aromatic ring with a retained amino substituent. The named para-aminoazo product is aniline yellow. Phenol corresponds to the para-hydroxyazo comparison, anisole to a methoxy substituent, and acetanilide to an acetamido substituent in an idealized ring substitution model."
+    },
+    "proposed": {
+      "id": "ace_001d_neet_azo_coupling_2d3_02",
+      "prompt": "In an idealised benzenediazonium coupling comparison, the product has structure C₆H₅–N=N–C₆H₄–NH₂, with NH₂ para to the azo linkage. Which aromatic coupling partner supplies the NH₂-bearing ring?",
+      "options": [
+        "Anisole",
+        "Phenol",
+        "Aniline",
+        "Acetanilide"
+      ],
+      "correct": 2,
+      "explanation": "Aniline supplies the ring bearing the retained amino group. Phenol, anisole and acetanilide have different substituents."
+    },
+    "rationale": "Removes dye-name answer cue.",
+    "evidence": "https://pubchem.ncbi.nlm.nih.gov/compound/6051 (identity only); coupling mechanism still requires review.",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "acad_review_intake_2/Chemistry-19-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "4539d1e0fd75ed08bdb58b77ffa8ee4bb2962888ce5d5280f6c72799afa225a0"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE2-CHEM-17",
+    "review_id": "CANONICAL:MCQ:ace_001d_neet_diazonium_preparation_stability_10",
+    "parent_revision_sha256": "2215a345d1ff3218fc06fc877bfdc574abc9bec3b210326ce60fa4ce46148587",
+    "proposed_revision_sha256": "ac63f4df3d52f4268e937c80496b552e904c1f35d163566900f70517ecbf85e8",
+    "selection_group": "MCQ:ace_001d_neet_diazonium_preparation_stability_10",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "matching_review_ids": [],
+    "original": {
+      "id": "ace_001d_neet_diazonium_preparation_stability_10",
+      "prompt": "A monoarylamine with natural-abundance nitrogen is diazotised using exclusively ¹⁵N-labelled nitrite. In the ideal atom-tracing model neglecting natural isotope abundance and exchange, how many labelled nitrogen atoms occur in each diazonium group?",
+      "options": [
+        "One",
+        "Two",
+        "Zero",
+        "Three"
+      ],
+      "correct": 0,
+      "explanation": "The amino nitrogen supplies one atom and the labelled nitrite supplies the other."
+    },
+    "proposed": {
+      "id": "ace_001d_neet_diazonium_preparation_stability_10",
+      "prompt": "In an ideal atom-tracing model, a monoarylamine contains exclusively ¹⁴N at its amino group and the nitrite nitrogen is exclusively ¹⁵N. Neglecting isotope exchange, how many ¹⁵N atoms are in each resulting diazonium group?",
+      "options": [
+        "One",
+        "Two",
+        "Zero",
+        "Three"
+      ],
+      "correct": 0,
+      "explanation": "The original amino nitrogen supplies one nitrogen and the labelled nitrite supplies the other. Thus one ¹⁵N atom is present."
+    },
+    "rationale": "Removes conflicting natural-abundance premise; atom tracing only.",
+    "evidence": "Author reasoning; exact source premise remains to be independently checked.",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "acad_review_intake_2/Chemistry-19-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "4539d1e0fd75ed08bdb58b77ffa8ee4bb2962888ce5d5280f6c72799afa225a0"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE2-CHEM-18",
+    "review_id": "CANONICAL:MCQ:ace_001e_neet_t06_09",
+    "parent_revision_sha256": "fb102f8c3510d06e28d6b96ef97f37414b3684dcbf4f76a859d9208c51e58017",
+    "proposed_revision_sha256": "3bea706fa0bbb02a3c49df7bc433b467abf9405747672c9bed26b82f90e3069a",
+    "selection_group": "MCQ:ace_001e_neet_t06_09",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "matching_review_ids": [],
+    "original": {
+      "id": "ace_001e_neet_t06_09",
+      "prompt": "If a glucose Haworth structure has the C5 CH2OH above the ring and C1 OH above the ring, which form is shown?",
+      "options": [
+        "Alpha-D-glucopyranose",
+        "Alpha-L-glucopyranose",
+        "Open-chain D-glucose",
+        "Beta-D-glucopyranose"
+      ],
+      "correct": 3,
+      "explanation": "The groups are cis in the D series, identifying the beta anomer."
+    },
+    "proposed": {
+      "id": "ace_001e_neet_t06_09",
+      "prompt": "In the standard Haworth orientation of a six-membered D-glucopyranose ring (ring oxygen at the upper right and C1 at the right), the C5 CH₂OH substituent and the C1 OH are both above the ring. Which anomer is shown?",
+      "options": [
+        "Alpha-D-glucopyranose",
+        "Alpha-L-glucopyranose",
+        "Open-chain D-glucose",
+        "Beta-D-glucopyranose"
+      ],
+      "correct": 3,
+      "explanation": "The C1 hydroxyl group is on the same side as the reference CH₂OH substituent, identifying beta-D-glucopyranose."
+    },
+    "rationale": "Explicit pyranose and orientation.",
+    "evidence": "Retained NCERT Unit 10 PDF (2026–27) §10.1.2.1; https://openstax.org/books/organic-chemistry/pages/25-5-cyclic-structures-of-monosaccharides-anomers",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "acad_review_intake_2/Chemistry-19-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "4539d1e0fd75ed08bdb58b77ffa8ee4bb2962888ce5d5280f6c72799afa225a0"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE2-CHEM-19",
+    "review_id": "CANONICAL:MCQ:ace_001e_neet_t22_06",
+    "parent_revision_sha256": "6df3b8fcc624adadfa79cf00e3028e7929f9975a73bf6063bad90a8ea47b640a",
+    "proposed_revision_sha256": "d45c7cc42554395482242ba8cfac8c0f085dfb37f08870c9bb992a7f93fcd6bb",
+    "selection_group": "MCQ:ace_001e_neet_t22_06",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "matching_review_ids": [],
+    "original": {
+      "id": "ace_001e_neet_t22_06",
+      "prompt": "What remains when the phosphate is removed from a nucleoside monophosphate without breaking its base-sugar bond?",
+      "options": [
+        "A free base with no attached sugar",
+        "A free pentose with no attached base",
+        "A sugar phosphate with no attached base",
+        "Nucleoside"
+      ],
+      "correct": 3,
+      "explanation": "Removal of the phosphate leaves the base-sugar unit."
+    },
+    "proposed": {
+      "id": "ace_001e_neet_t22_06",
+      "prompt": "Consider the structural sequence BASE–PENTOSE–PHOSPHATE. What is the base–sugar unit called when only the phosphate group is removed and the base–sugar bond stays intact?",
+      "options": [
+        "A free base with no attached sugar",
+        "A free pentose with no attached base",
+        "A sugar phosphate with no attached base",
+        "Nucleoside"
+      ],
+      "correct": 3,
+      "explanation": "The retained base and pentose form a nucleoside. A nucleotide also contains phosphate."
+    },
+    "rationale": "Removes answer cue; textual structural representation.",
+    "evidence": "Retained NCERT Unit 10 PDF (2026–27) §10.5.2",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "acad_review_intake_2/Chemistry-19-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "4539d1e0fd75ed08bdb58b77ffa8ee4bb2962888ce5d5280f6c72799afa225a0"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE3-CALC-01",
+    "review_id": "CANONICAL:MCQ:ace_001a_neet_sn2_09",
+    "parent_revision_sha256": "36cec992af40b8f130dd33cefa8ed88513e6a336ca1062fcb686bbdff56c997a",
+    "proposed_revision_sha256": "860399090ee1c65ba18f9e55183e929f12b50aa2ad240aa40c5693f630e551b5",
+    "selection_group": "MCQ:ace_001a_neet_sn2_09",
+    "original": {
+      "id": "ace_001a_neet_sn2_09",
+      "prompt": "An elementary SN2 reaction has k = 0.40 L mol−1 s−1, [RX] = 0.20 M and [Nu] = 0.10 M. What is its initial rate?",
+      "options": [
+        "0.020 M s−1",
+        "0.008 M s−1",
+        "0.080 M s−1",
+        "0.040 M s−1"
+      ],
+      "correct": 1,
+      "explanation": "Multiplying 0.40 × 0.20 × 0.10 gives 0.008 M s−1."
+    },
+    "proposed": {
+      "id": "ace_001a_neet_sn2_09",
+      "prompt": "An elementary SN2 reaction has k = 0.40 L mol−1 s−1, [RX] = 0.20 M and [Nu] = 0.10 M. What is its initial rate?",
+      "options": [
+        "0.020 M s−1",
+        "0.0080 M s−1",
+        "0.080 M s−1",
+        "0.040 M s−1"
+      ],
+      "correct": 1,
+      "explanation": "The rate is k[RX][Nu] = 0.40 × 0.20 × 0.10 = 0.0080 M s−1, using two significant figures."
+    },
+    "rationale": "OPTIONAL significant-figure precision; 0.0080 communicates two significant figures.",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "existing_matching_review_ids": [],
+    "source_premise": "ASSUMED_TEXTBOOK_MODEL_NOT_FRESH_SOURCE_VERIFIED",
+    "supplementary_evidence": "",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "rights_and_exam_scope": "PENDING",
+    "origin_file": "acad_review_intake_3/Chemistry-8-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "8e8c7d0f88920e07b841565c59f4dc9341c3efb1fb57d219482707e77dc62ee4"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE3-CALC-02",
+    "review_id": "CANONICAL:MCQ:ace_001b_neet_reduction_09",
+    "parent_revision_sha256": "eb770534672845e1ca5ec430dca047d554e783619789ab21f07d12cabd9cafa9",
+    "proposed_revision_sha256": "870243e6c7a5e8eed8dafc10e267ce7bcbdfbe3a806dd86bfc39cc005d78d773",
+    "selection_group": "MCQ:ace_001b_neet_reduction_09",
+    "original": {
+      "id": "ace_001b_neet_reduction_09",
+      "prompt": "How many moles of H2 are theoretically consumed in reducing both aldehyde groups of one mole of OHCCH2CH2CHO to a diol, with no other reactions?",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "1"
+      ],
+      "correct": 0,
+      "explanation": "Each C=O requires one mole of H2 for conversion to CHOH."
+    },
+    "proposed": {
+      "id": "ace_001b_neet_reduction_09",
+      "prompt": "How many moles of H2 are theoretically consumed in reducing both aldehyde groups of one mole of OHCCH2CH2CHO to a diol, with no other reactions?",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "1"
+      ],
+      "correct": 0,
+      "explanation": "Each terminal aldehyde group –CHO consumes one H₂ in the ideal reduction to –CH₂OH. The two aldehyde groups require 2 mol H₂ per mol of the dialdehyde."
+    },
+    "rationale": "Explanation CHOH should specify terminal CH2OH.",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "existing_matching_review_ids": [],
+    "source_premise": "TARGETED_CORROBORATION_ONLY",
+    "supplementary_evidence": "https://openstax.org/books/organic-chemistry/pages/17-4-alcohols-from-carbonyl-compounds-reduction",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "rights_and_exam_scope": "PENDING",
+    "origin_file": "acad_review_intake_3/Chemistry-8-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "8e8c7d0f88920e07b841565c59f4dc9341c3efb1fb57d219482707e77dc62ee4"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE3-CALC-03",
+    "review_id": "CANONICAL:MCQ:ace_001b_neet_williamson_09",
+    "parent_revision_sha256": "2eea8c33ee52ea6722b2e61d8335b1539d8e65a17f8aec0d7c86aa220c730947",
+    "proposed_revision_sha256": "5afe74951542edaca2e0644ffd30442c20ee69f4cecf2e11bd0ce9b8605f8cab",
+    "selection_group": "MCQ:ace_001b_neet_williamson_09",
+    "original": {
+      "id": "ace_001b_neet_williamson_09",
+      "prompt": "If 0.12 mol sodium methoxide reacts with 0.08 mol ethyl bromide and substitution yield is 90% of the limiting reagent, what amount of ether is obtained?",
+      "options": [
+        "0.080 mol",
+        "0.108 mol",
+        "0.180 mol",
+        "0.072 mol"
+      ],
+      "correct": 3,
+      "explanation": "Ethyl bromide limits the 1:1 reaction; 0.08 × 0.90 = 0.072."
+    },
+    "proposed": {
+      "id": "ace_001b_neet_williamson_09",
+      "prompt": "If 0.12 mol sodium methoxide reacts with 0.080 mol ethyl bromide in a 1:1 substitution model and the ether yield is 90.0% of the theoretical amount from the limiting reagent, what amount of ether is obtained?",
+      "options": [
+        "0.080 mol",
+        "0.108 mol",
+        "0.180 mol",
+        "0.072 mol"
+      ],
+      "correct": 3,
+      "explanation": "Ethyl bromide limits the 1:1 reaction. The ether amount is 0.080 × 0.900 = 0.072 mol."
+    },
+    "rationale": "OPTIONAL specify 0.080 mol and 90.0% if retaining 0.072 mol.",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "existing_matching_review_ids": [],
+    "source_premise": "ASSUMED_TEXTBOOK_MODEL_NOT_FRESH_SOURCE_VERIFIED",
+    "supplementary_evidence": "",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "rights_and_exam_scope": "PENDING",
+    "origin_file": "acad_review_intake_3/Chemistry-8-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "8e8c7d0f88920e07b841565c59f4dc9341c3efb1fb57d219482707e77dc62ee4"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE3-CALC-04",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_acid_hvz_supp_07",
+    "parent_revision_sha256": "94274ffb44f66a224e67a14cbb393a945af0b2df5049d94e6b1cb979b72775dc",
+    "proposed_revision_sha256": "00579f032c6881825bafcee1f5ffaff29dee8b7c1331063841cf85a077a82ead",
+    "selection_group": "MCQ:ace_001c_neet_acid_hvz_supp_07",
+    "original": {
+      "id": "ace_001c_neet_acid_hvz_supp_07",
+      "prompt": "What is the formula after one HVZ bromination of a saturated acyclic acid C6H12O2?",
+      "options": [
+        "C6H12BrO2",
+        "C6H11BrO",
+        "C6H11BrO2",
+        "C5H11BrO2"
+      ],
+      "correct": 2,
+      "explanation": "One alpha H is replaced with Br without changing carbon or oxygen count."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_acid_hvz_supp_07",
+      "prompt": "A saturated acyclic monocarboxylic acid with molecular formula C6H12O2 has at least one alpha hydrogen. What is the formula of the acid after one ideal alpha bromination by the HVZ transformation?",
+      "options": [
+        "C6H12BrO2",
+        "C6H11BrO",
+        "C6H11BrO2",
+        "C5H11BrO2"
+      ],
+      "correct": 2,
+      "explanation": "Replacement of one alpha H by Br retains the carbon and oxygen counts, giving C6H11BrO2. The availability of an alpha hydrogen is required for the substitution."
+    },
+    "rationale": "Explicit alpha-H availability needed; formula alone does not guarantee reaction.",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "existing_matching_review_ids": [],
+    "source_premise": "TARGETED_CORROBORATION_ONLY",
+    "supplementary_evidence": "https://openstax.org/books/organic-chemistry/pages/22-4-alpha-bromination-of-carboxylic-acids",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "rights_and_exam_scope": "PENDING",
+    "origin_file": "acad_review_intake_3/Chemistry-8-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "8e8c7d0f88920e07b841565c59f4dc9341c3efb1fb57d219482707e77dc62ee4"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE3-CALC-05",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_haloform_09",
+    "parent_revision_sha256": "0fa99f4b3608537e4dd49e3bf8a198c96e73add2574f55fd1bb8ce1943428bcc",
+    "proposed_revision_sha256": "821dfc8419bc35cd44940dc7499d9cad30fe95a56369d9445229e02756171941",
+    "selection_group": "MCQ:ace_001c_neet_haloform_09",
+    "original": {
+      "id": "ace_001c_neet_haloform_09",
+      "prompt": "Assuming complete reaction, what maximum mass of CHI3 arises from 0.15 mol of hexan-2-one? Use C=12, H=1, I=127.",
+      "options": [
+        "59.1 g",
+        "39.4 g",
+        "118.2 g",
+        "19.7 g"
+      ],
+      "correct": 0,
+      "explanation": "One mole gives one mole of CHI3, whose molar mass is 394 g/mol."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_haloform_09",
+      "prompt": "Assuming complete ideal reaction, what maximum mass of CHI3 arises from 0.150 mol of hexan-2-one? Use atomic masses C = 12, H = 1, I = 127 as exact supplied values.",
+      "options": [
+        "59.1 g",
+        "39.4 g",
+        "118.2 g",
+        "19.7 g"
+      ],
+      "correct": 0,
+      "explanation": "One mole of ketone gives one mole of CHI3. Its supplied molar mass is 12 + 1 + 3 × 127 = 394 g/mol, so the mass is 0.150 × 394 = 59.1 g."
+    },
+    "rationale": "OPTIONAL significant figures: use 0.150 mol if retaining 59.1 g.",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "existing_matching_review_ids": [],
+    "source_premise": "ASSUMED_TEXTBOOK_MODEL_NOT_FRESH_SOURCE_VERIFIED",
+    "supplementary_evidence": "",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "rights_and_exam_scope": "PENDING",
+    "origin_file": "acad_review_intake_3/Chemistry-8-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "8e8c7d0f88920e07b841565c59f4dc9341c3efb1fb57d219482707e77dc62ee4"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE3-CALC-06",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_oxidation_09",
+    "parent_revision_sha256": "b49a8add8db93b6c1c9be70e506c80f193da5e475878a7108aeddca13e2e7787",
+    "proposed_revision_sha256": "d7e3e5a0f1d0ad69761107005356ba9a4150b69709442d26080ae163c2f83bb3",
+    "selection_group": "MCQ:ace_001c_neet_oxidation_09",
+    "original": {
+      "id": "ace_001c_neet_oxidation_09",
+      "prompt": "A dialdehyde with two independently oxidisable –CHO groups is completely oxidised by excess Tollens reagent. What mass of Ag is theoretically obtained from 0.10 mol, taking Ag = 108 g/mol?",
+      "options": [
+        "10.8 g",
+        "43.2 g",
+        "21.6 g",
+        "86.4 g"
+      ],
+      "correct": 1,
+      "explanation": "Each molecule reduces four Ag(I); 0.40 mol Ag weighs 43.2 g."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_oxidation_09",
+      "prompt": "A dialdehyde with two independently oxidisable –CHO groups is completely oxidised by excess Tollens reagent. What mass of Ag is theoretically obtained from 0.100 mol of dialdehyde, taking Ag = 108 g/mol?",
+      "options": [
+        "10.8 g",
+        "43.2 g",
+        "21.6 g",
+        "86.4 g"
+      ],
+      "correct": 1,
+      "explanation": "Each of two aldehyde groups reduces two Ag(I) ions, giving 0.100 × 4 = 0.400 mol Ag. With the supplied molar mass the theoretical mass is 43.2 g."
+    },
+    "rationale": "OPTIONAL significant figures: use 0.100 mol if retaining 43.2 g.",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "existing_matching_review_ids": [],
+    "source_premise": "ASSUMED_TEXTBOOK_MODEL_NOT_FRESH_SOURCE_VERIFIED",
+    "supplementary_evidence": "",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "rights_and_exam_scope": "PENDING",
+    "origin_file": "acad_review_intake_3/Chemistry-8-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "8e8c7d0f88920e07b841565c59f4dc9341c3efb1fb57d219482707e77dc62ee4"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE3-CALC-07",
+    "review_id": "CANONICAL:MCQ:ace_001d_neet_ammonolysis_09",
+    "parent_revision_sha256": "3300d112d06e93a62d4fd5058a990d6af50f9cbd14b25070a0b217389acda756",
+    "proposed_revision_sha256": "ac58bdfcbd6a3d2c6aee9c6f1a41b274d5f45bdb50a9033496f0a0c1469200b7",
+    "selection_group": "MCQ:ace_001d_neet_ammonolysis_09",
+    "original": {
+      "id": "ace_001d_neet_ammonolysis_09",
+      "prompt": "In an idealised product mixture, 0.10 mol of propylamine, 0.20 mol of dipropylamine and 0.05 mol of tripropylamine are formed from ammonia and 1-bromopropane. How much bromopropane is incorporated into these three products?",
+      "options": [
+        "0.45 mol",
+        "0.35 mol",
+        "0.75 mol",
+        "0.65 mol"
+      ],
+      "correct": 3,
+      "explanation": "Count propyl groups: 0.10 + 2(0.20) + 3(0.05) = 0.65 mol. Other possible products are excluded by the question."
+    },
+    "proposed": {
+      "id": "ace_001d_neet_ammonolysis_09",
+      "prompt": "In an idealised product mixture, 0.10 mol of propylamine, 0.20 mol of dipropylamine and 0.05 mol of tripropylamine are formed from ammonia and 1-bromopropane. How many moles of 1-bromopropane supply the propyl groups incorporated into these three products?",
+      "options": [
+        "0.45 mol",
+        "0.35 mol",
+        "0.75 mol",
+        "0.65 mol"
+      ],
+      "correct": 3,
+      "explanation": "The listed products contain 0.10 + 2 × 0.20 + 3 × 0.05 = 0.65 mol of propyl groups, each derived from one 1-bromopropane molecule. Other products are excluded."
+    },
+    "rationale": "Clarity: bromopropane supplies propyl groups, not entire molecules incorporated.",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "existing_matching_review_ids": [],
+    "source_premise": "ASSUMED_TEXTBOOK_MODEL_NOT_FRESH_SOURCE_VERIFIED",
+    "supplementary_evidence": "",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "rights_and_exam_scope": "PENDING",
+    "origin_file": "acad_review_intake_3/Chemistry-8-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "8e8c7d0f88920e07b841565c59f4dc9341c3efb1fb57d219482707e77dc62ee4"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE3-CALC-08",
+    "review_id": "CANONICAL:MCQ:ace_001d_neet_multistep_conversions_09",
+    "parent_revision_sha256": "dff8c49ddbfd0d2341077eb6085537d3435b15009b4daa6045c65aa4dece1f51",
+    "proposed_revision_sha256": "7959b2ae4dd84b9c78fe3030b414fdecaa6aaa54dbe0033f69f1401944e5de4a",
+    "selection_group": "MCQ:ace_001d_neet_multistep_conversions_09",
+    "original": {
+      "id": "ace_001d_neet_multistep_conversions_09",
+      "prompt": "A hypothetical C₅ alkyl nitrile is partially hydrolysed to a primary amide and then undergoes complete Hofmann degradation. What carbon count and amine class result?",
+      "options": [
+        "Four carbons, tertiary amine",
+        "Five carbons, primary amine",
+        "Four carbons, primary amine",
+        "Six carbons, secondary amine"
+      ],
+      "correct": 2,
+      "explanation": "Partial hydrolysis preserves all five carbons; Hofmann degradation loses the carbonyl carbon and yields a primary amine."
+    },
+    "proposed": {
+      "id": "ace_001d_neet_multistep_conversions_09",
+      "prompt": "A hypothetical saturated alkyl nitrile contains five carbon atoms in total, including its nitrile carbon. It is partially hydrolysed to a primary amide, which then undergoes complete Hofmann degradation in the ideal textbook model. What carbon count and amine class result?",
+      "options": [
+        "Four carbons, tertiary amine",
+        "Five carbons, primary amine",
+        "Four carbons, primary amine",
+        "Six carbons, secondary amine"
+      ],
+      "correct": 2,
+      "explanation": "Partial hydrolysis retains the five carbons, including the original nitrile carbon now in the amide carbonyl. Hofmann degradation removes that carbon to give a four-carbon primary amine."
+    },
+    "rationale": "Ambiguous C5 alkyl nitrile could mean C5 alkyl fragment plus CN; specify total including nitrile carbon.",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "existing_matching_review_ids": [],
+    "source_premise": "TARGETED_CORROBORATION_ONLY",
+    "supplementary_evidence": "https://openstax.org/books/organic-chemistry/pages/24-6-synthesis-of-amines",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "rights_and_exam_scope": "PENDING",
+    "origin_file": "acad_review_intake_3/Chemistry-8-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "8e8c7d0f88920e07b841565c59f4dc9341c3efb1fb57d219482707e77dc62ee4"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE4-CUE-01",
+    "review_id": "CANONICAL:MCQ:ace_001b_neet_hydration_10",
+    "parent_revision_sha256": "dda7b062850c9a4f01b6ffc4dd163d490304b8689eb8374f7ad114ca34a63c88",
+    "proposed_revision_sha256": "c76dc4739a6ddc7ed34ac864b35e79e9ca16b31cf79d539d7bcdfe37674a2252",
+    "selection_group": "MCQ:ace_001b_neet_hydration_10",
+    "original": {
+      "id": "ace_001b_neet_hydration_10",
+      "prompt": "Starting with achiral but-1-ene, what stereochemical mixture is expected for butan-2-ol in an achiral acid hydration medium?",
+      "options": [
+        "A meso compound",
+        "Only S",
+        "Equal amounts of R and S in the ideal achiral case",
+        "Only R"
+      ],
+      "correct": 2,
+      "explanation": "The planar intermediate can be attacked from either face with equal probability in an achiral environment."
+    },
+    "proposed": {
+      "id": "ace_001b_neet_hydration_10",
+      "prompt": "Starting with achiral but-1-ene, which butan-2-ol stereochemical composition is predicted in an ideal achiral acid-hydration model?",
+      "options": [
+        "R enantiomer alone",
+        "S enantiomer alone",
+        "Equal R/S amounts",
+        "Unequal R/S amounts"
+      ],
+      "correct": 2,
+      "explanation": "The planar intermediate can be attacked from either face with equal probability in an achiral environment."
+    },
+    "rationale": "In ideal achiral medium, equivalent enantiotopic attack faces yield equal R/S; options express parallel mixture descriptions. Key C.",
+    "source_evidence": "Retained NCERT Unit 7 reprint 2026–27 §7.4.1(1)(i); stereochemical inference.",
+    "approval": "NOT_APPROVED",
+    "selection": "NOT_SELECTED",
+    "production_eligible": false,
+    "exam_scope": "REVIEW_REQUIRED",
+    "rights": "PENDING",
+    "origin_file": "acad_review_intake_4/Chemistry-10-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "2c8da786ccf0d2dc20eefba81be8370e67f7569f470ca1ce58fcb4b703f2c86f"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE4-CUE-02",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_aldol_02",
+    "parent_revision_sha256": "14c9dcb5dab7ec01be4842f4714123dd830231ac578aabd187e238d91b7d3b38",
+    "proposed_revision_sha256": "6afbefdf69d56b253fbb26f9ba1fcd4f55f634ce0d3ff269bed227cbe1c15a58",
+    "selection_group": "MCQ:ace_001c_neet_aldol_02",
+    "original": {
+      "id": "ace_001c_neet_aldol_02",
+      "prompt": "What stabilises an enolate ion?",
+      "options": [
+        "Loss of all oxygen atoms",
+        "Formation of a metallic lattice",
+        "Protonation of every carbon",
+        "Delocalisation of negative charge involving oxygen and alpha carbon"
+      ],
+      "correct": 3,
+      "explanation": "Enolate resonance distributes electron density between carbon and oxygen."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_aldol_02",
+      "prompt": "What stabilises an enolate ion?",
+      "options": [
+        "Charge localised solely on alpha C",
+        "Charge localised solely on oxygen",
+        "Charge transferred to the beta carbon",
+        "Charge shared between alpha C and O"
+      ],
+      "correct": 3,
+      "explanation": "Enolate resonance distributes electron density between carbon and oxygen."
+    },
+    "rationale": "Resonance delocalises charge over alpha carbon and oxygen; only D describes delocalisation. Options comparable.",
+    "source_evidence": "https://openstax.org/books/organic-chemistry/pages/22-5-acidity-of-alpha-hydrogen-atoms-enolate-ion-formation",
+    "approval": "NOT_APPROVED",
+    "selection": "NOT_SELECTED",
+    "production_eligible": false,
+    "exam_scope": "REVIEW_REQUIRED",
+    "rights": "PENDING",
+    "origin_file": "acad_review_intake_4/Chemistry-10-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "2c8da786ccf0d2dc20eefba81be8370e67f7569f470ca1ce58fcb4b703f2c86f"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE4-CUE-03",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_aromatic_uses_06",
+    "parent_revision_sha256": "1bdf1c21b518eb417b4ef161154337cc7c8401faf8544361f1d6b6408b0d7f9e",
+    "proposed_revision_sha256": "1b298c2d42b8e7ca1ea5d20ce104c12c933448c76e71c1a8ee3d1f600a200442",
+    "selection_group": "MCQ:ace_001c_neet_aromatic_uses_06",
+    "original": {
+      "id": "ace_001c_neet_aromatic_uses_06",
+      "prompt": "Why is nucleophilic addition to benzaldehyde distinct from its ring nitration?",
+      "options": [
+        "Both replace the aldehydic hydrogen",
+        "The former attacks carbonyl carbon; the latter substitutes a ring hydrogen",
+        "Both require an enolate donor",
+        "Both cleave the ring"
+      ],
+      "correct": 1,
+      "explanation": "The two reaction classes operate at different electrophilic or nucleophilic sites."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_aromatic_uses_06",
+      "prompt": "For nucleophilic addition to benzaldehyde and ring nitration of benzaldehyde, respectively, which reaction-site description is correct?",
+      "options": [
+        "Substitution of aldehydic H; addition at ring carbon",
+        "Addition at carbonyl carbon; substitution of ring H",
+        "Addition at ring carbon; substitution of aldehydic H",
+        "Substitution of ring H; addition at carbonyl carbon"
+      ],
+      "correct": 1,
+      "explanation": "Nucleophilic addition occurs at the carbonyl carbon, whereas aromatic ring nitration replaces a ring hydrogen. The order matters."
+    },
+    "rationale": "Aldehyde nucleophilic addition at carbonyl; aromatic nitration substitutes ring H. B, ordered pair. Balanced choices.",
+    "source_evidence": "",
+    "approval": "NOT_APPROVED",
+    "selection": "NOT_SELECTED",
+    "production_eligible": false,
+    "exam_scope": "REVIEW_REQUIRED",
+    "rights": "PENDING",
+    "origin_file": "acad_review_intake_4/Chemistry-10-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "2c8da786ccf0d2dc20eefba81be8370e67f7569f470ca1ce58fcb4b703f2c86f"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE4-CUE-04",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_aromatic_uses_10",
+    "parent_revision_sha256": "164db0f9a6cfa3f6c795af53b4843f6b494f0a737e06631b6ee61c893162fdfc",
+    "proposed_revision_sha256": "cca5aa6fbb1abc051994f7fba1996c930e9bdfa7f00a01b0d507bd0c5f22cb47",
+    "selection_group": "MCQ:ace_001c_neet_aromatic_uses_10",
+    "original": {
+      "id": "ace_001c_neet_aromatic_uses_10",
+      "prompt": "Which statement about ring substitution in C6H5CH2CHO is justified from structure alone?",
+      "options": [
+        "It must nitrate exclusively meta",
+        "CHO is directly conjugated to the ring",
+        "The intervening carbon is sp2",
+        "The direct carbonyl resonance argument for benzaldehyde cannot be applied unchanged"
+      ],
+      "correct": 3,
+      "explanation": "The intervening sp3 carbon interrupts conjugation; a detailed directing prediction requires separate analysis."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_aromatic_uses_10",
+      "prompt": "Which statement about C₆H₅CH₂CHO and direct carbonyl–ring conjugation is justified from its structure?",
+      "options": [
+        "The CHO group guarantees meta-only substitution",
+        "The CHO group directly conjugates with the ring",
+        "The CH₂ carbon is sp² and supports conjugation",
+        "The CH₂ spacer interrupts direct conjugation"
+      ],
+      "correct": 3,
+      "explanation": "The sp³ CH₂ carbon interrupts continuous p-orbital overlap between the carbonyl and benzene ring. A separate analysis would be needed to predict substitution selectivity."
+    },
+    "rationale": "The saturated spacer interrupts direct conjugation; key D. No directing prediction beyond structure.",
+    "source_evidence": "",
+    "approval": "NOT_APPROVED",
+    "selection": "NOT_SELECTED",
+    "production_eligible": false,
+    "exam_scope": "REVIEW_REQUIRED",
+    "rights": "PENDING",
+    "origin_file": "acad_review_intake_4/Chemistry-10-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "2c8da786ccf0d2dc20eefba81be8370e67f7569f470ca1ce58fcb4b703f2c86f"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE4-CUE-05",
+    "review_id": "CANONICAL:MCQ:ace_001c_neet_cannizzaro_06",
+    "parent_revision_sha256": "17d35887cd77b5fed9b89f053de7fc2195aa62ad40d9474fa487d487ac90b07d",
+    "proposed_revision_sha256": "80bd1e8fe095372cf1e4699785cdab00f8d389ca2fb8bccbb5e9c0ae6612e7cd",
+    "selection_group": "MCQ:ace_001c_neet_cannizzaro_06",
+    "original": {
+      "id": "ace_001c_neet_cannizzaro_06",
+      "prompt": "Why is benzophenone not a usual Cannizzaro substrate despite lacking alpha hydrogens?",
+      "options": [
+        "It lacks a hydrogen attached to its carbonyl carbon",
+        "It is a primary alcohol",
+        "Its carbonyl is an ester",
+        "It contains an OH group"
+      ],
+      "correct": 0,
+      "explanation": "The ordinary aldehyde hydride-transfer step requires a carbonyl-bound hydrogen."
+    },
+    "proposed": {
+      "id": "ace_001c_neet_cannizzaro_06",
+      "prompt": "Why is benzophenone not a usual Cannizzaro substrate despite lacking alpha hydrogens?",
+      "options": [
+        "Its carbonyl carbon lacks a bonded H",
+        "It has an alpha H available for enolate formation",
+        "Its carbonyl is part of an ester linkage",
+        "Its phenyl groups prevent all nucleophilic addition"
+      ],
+      "correct": 0,
+      "explanation": "The ordinary aldehyde hydride-transfer step requires a carbonyl-bound hydrogen."
+    },
+    "rationale": "Benzophenone is a ketone and lacks aldehydic hydrogen; ordinary Cannizzaro hydride-transfer model requires that hydrogen. Key A.",
+    "source_evidence": "https://assets.openstax.org/oscms-prodcms/media/documents/OrganicChemistry10e-StudyGuide_WIdXLUO.pdf#page=194",
+    "approval": "NOT_APPROVED",
+    "selection": "NOT_SELECTED",
+    "production_eligible": false,
+    "exam_scope": "REVIEW_REQUIRED",
+    "rights": "PENDING",
+    "origin_file": "acad_review_intake_4/Chemistry-10-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "2c8da786ccf0d2dc20eefba81be8370e67f7569f470ca1ce58fcb4b703f2c86f"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE4-CUE-06",
+    "review_id": "CANONICAL:MCQ:ace_001d_neet_azo_coupling_07",
+    "parent_revision_sha256": "16638b4eac8a831cdbbfd283d0cbba7c699d6c0be7a20b5cd33d9d420a141b41",
+    "proposed_revision_sha256": "bffa6c78d86851affad60b6985e15c2b0fd168c12ecb91d82676cd75657d1339",
+    "selection_group": "MCQ:ace_001d_neet_azo_coupling_07",
+    "original": {
+      "id": "ace_001d_neet_azo_coupling_07",
+      "prompt": "Which statement about color is scientifically justified?",
+      "options": [
+        "The counterion alone fixes all colors",
+        "All azo compounds are colorless",
+        "Conjugation and substituents influence absorption; exact color is not fixed by the azo group alone",
+        "Every azo compound is blue"
+      ],
+      "correct": 2,
+      "explanation": "Optical properties depend on the complete molecular structure."
+    },
+    "proposed": {
+      "id": "ace_001d_neet_azo_coupling_07",
+      "prompt": "Which general statement about the optical absorption of azo compounds is justified?",
+      "options": [
+        "Only the counterion determines visible absorption",
+        "All azo groups absorb at identical wavelengths",
+        "Conjugation and substituents affect absorption",
+        "Azo linkages always absorb in the blue region"
+      ],
+      "correct": 2,
+      "explanation": "The extended electronic structure and substituents influence absorption wavelengths, so an azo linkage alone does not establish the colour."
+    },
+    "rationale": "Complete molecular electronic structure affects absorption; azo linkage alone does not determine exact colour. Key C; source-specific photophysics remains pending.",
+    "source_evidence": "",
+    "approval": "NOT_APPROVED",
+    "selection": "NOT_SELECTED",
+    "production_eligible": false,
+    "exam_scope": "REVIEW_REQUIRED",
+    "rights": "PENDING",
+    "origin_file": "acad_review_intake_4/Chemistry-10-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "2c8da786ccf0d2dc20eefba81be8370e67f7569f470ca1ce58fcb4b703f2c86f"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE4-CUE-07",
+    "review_id": "CANONICAL:MCQ:ace_001d_neet_nitro_reduction_02",
+    "parent_revision_sha256": "e39f3be9855236957ae7cde6863063d5dcc15319d0b1572a1a6c6e8afbe27812",
+    "proposed_revision_sha256": "29fb9e20e71a21b371bcc2ddb63cd958daa33701fca694313acfde379b5c127e",
+    "selection_group": "MCQ:ace_001d_neet_nitro_reduction_02",
+    "original": {
+      "id": "ace_001d_neet_nitro_reduction_02",
+      "prompt": "Which reagent family can reduce nitrobenzene to aniline?",
+      "options": [
+        "Dilute acetic acid alone",
+        "Aqueous sodium carbonate alone",
+        "Sodium chloride in water",
+        "Iron with hydrochloric acid, followed by liberation of the free base"
+      ],
+      "correct": 3,
+      "explanation": "Metal and acid provide reducing conditions; basification releases the neutral amine."
+    },
+    "proposed": {
+      "id": "ace_001d_neet_nitro_reduction_02",
+      "prompt": "Which reagent family can reduce nitrobenzene to aniline?",
+      "options": [
+        "Dilute aqueous acetic acid",
+        "Aqueous sodium carbonate",
+        "Aqueous sodium chloride",
+        "Iron in acidic medium"
+      ],
+      "correct": 3,
+      "explanation": "The iron/acid system is a recognised reducing system for the nitro group. The question concerns the theoretical reagent family, not a preparation procedure."
+    },
+    "rationale": "Iron in acidic medium is a textbook reducing system; other listed solutions are not equivalent reducing systems. Key D; solely reaction class recognition.",
+    "source_evidence": "https://openstax.org/books/organic-chemistry/pages/24-6-synthesis-of-amines",
+    "approval": "NOT_APPROVED",
+    "selection": "NOT_SELECTED",
+    "production_eligible": false,
+    "exam_scope": "REVIEW_REQUIRED",
+    "rights": "PENDING",
+    "origin_file": "acad_review_intake_4/Chemistry-10-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "2c8da786ccf0d2dc20eefba81be8370e67f7569f470ca1ce58fcb4b703f2c86f"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE4-CUE-08",
+    "review_id": "CANONICAL:MCQ:ace_001d_neet_nitrous_acid_04",
+    "parent_revision_sha256": "eb574d90d30aafd85f78271cf542c12b40b9f9b21f72b13bd49cd171c5f7c2de",
+    "proposed_revision_sha256": "6a9a248a706b37446a5ec3c3004c796850d356ae6f7381298fdbe2d0ba57c22b",
+    "selection_group": "MCQ:ace_001d_neet_nitrous_acid_04",
+    "original": {
+      "id": "ace_001d_neet_nitrous_acid_04",
+      "prompt": "Why does 4-methylbenzylamine behave differently from 4-methylaniline toward nitrous acid?",
+      "options": [
+        "Its nitrogen is attached to a saturated carbon rather than directly to the ring",
+        "It is a tertiary amine",
+        "It contains no amino group",
+        "It has no aromatic ring"
+      ],
+      "correct": 0,
+      "explanation": "The methylene spacer prevents formation of an arenediazonium ion directly bonded to the ring."
+    },
+    "proposed": {
+      "id": "ace_001d_neet_nitrous_acid_04",
+      "prompt": "Why does 4-methylbenzylamine behave differently from 4-methylaniline toward nitrous acid?",
+      "options": [
+        "N attaches to a saturated, non-ring carbon",
+        "N attaches to two aliphatic carbon substituents",
+        "N attaches to an oxygen rather than carbon",
+        "N attaches directly to a ring carbon in both"
+      ],
+      "correct": 0,
+      "explanation": "The methylene spacer prevents formation of an arenediazonium ion directly bonded to the ring."
+    },
+    "rationale": "Benzylamine N attached to sp³ methylene; methylaniline N directly bonded to ring. A. Distinct formal amine classes.",
+    "source_evidence": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Supplemental_Modules_%28Organic_Chemistry%29/Amines/Reactivity_of_Amines/Reaction_of_Amines_with_Nitrous_Acid",
+    "approval": "NOT_APPROVED",
+    "selection": "NOT_SELECTED",
+    "production_eligible": false,
+    "exam_scope": "REVIEW_REQUIRED",
+    "rights": "PENDING",
+    "origin_file": "acad_review_intake_4/Chemistry-10-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "2c8da786ccf0d2dc20eefba81be8370e67f7569f470ca1ce58fcb4b703f2c86f"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE4-CUE-09",
+    "review_id": "CANONICAL:MCQ:ace_001e_neet_t01_09",
+    "parent_revision_sha256": "5bbaef5b143a603bd98b33878ec036c4c764c0ba89b967c3ce4ac56324c8f1fb",
+    "proposed_revision_sha256": "f26082ec0b0fdf67429e1a0a125a8a0d8642916c3d4a6da72831f54fce91ce9d",
+    "selection_group": "MCQ:ace_001e_neet_t01_09",
+    "original": {
+      "id": "ace_001e_neet_t01_09",
+      "prompt": "Compound X is rhamnose, C₆H₁₂O₅; Y is acetic acid, C₂H₄O₂. Which conclusion follows?",
+      "options": [
+        "Neither can be a carbohydrate",
+        "Only Y is a carbohydrate",
+        "The hydrate formula is neither necessary nor sufficient for carbohydrate identity",
+        "Both must be carbohydrates"
+      ],
+      "correct": 2,
+      "explanation": "Rhamnose is a carbohydrate outside the formula pattern; acetic acid fits the pattern but is not one."
+    },
+    "proposed": {
+      "id": "ace_001e_neet_t01_09",
+      "prompt": "Rhamnose (C₆H₁₂O₅) is a carbohydrate; acetic acid (C₂H₄O₂) is not. What does this show about the empirical hydrate formula Cₙ(H₂O)ₙ?",
+      "options": [
+        "It is sufficient without being necessary",
+        "It is necessary without being sufficient",
+        "It is neither necessary nor sufficient",
+        "It is both necessary and sufficient"
+      ],
+      "correct": 2,
+      "explanation": "Rhamnose does not fit that formula while acetic acid does. Therefore the formula is neither a necessary nor a sufficient test for carbohydrate identity."
+    },
+    "rationale": "Rhamnose C6H12O5 violates Cn(H2O)n; acetic acid fits but is not carbohydrate. Key C.",
+    "source_evidence": "Retained NCERT Unit 10 §10.1; author formula comparison.",
+    "approval": "NOT_APPROVED",
+    "selection": "NOT_SELECTED",
+    "production_eligible": false,
+    "exam_scope": "REVIEW_REQUIRED",
+    "rights": "PENDING",
+    "origin_file": "acad_review_intake_4/Chemistry-10-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "2c8da786ccf0d2dc20eefba81be8370e67f7569f470ca1ce58fcb4b703f2c86f"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE4-PAIR-10",
+    "review_id": "CANONICAL:MCQ:ace_001b_neet_kolbe_schmitt_10",
+    "parent_revision_sha256": "441b99678c60a4b993df51f426ad4c8d58d16d24360e3a3dbe829793ad28973f",
+    "proposed_revision_sha256": "d54fbda44a2dff815eae7f994cc267d44504c50c2888e60ecd511416c33d5560",
+    "selection_group": "MCQ:ace_001b_neet_kolbe_schmitt_10",
+    "original": {
+      "id": "ace_001b_neet_kolbe_schmitt_10",
+      "prompt": "If CO2 enriched in carbon-13 is used with unlabeled phenoxide, where is the label incorporated in the ideal product?",
+      "options": [
+        "Carboxyl carbon",
+        "Hydroxyl hydrogen",
+        "Every aromatic carbon",
+        "Phenolic oxygen"
+      ],
+      "correct": 0,
+      "explanation": "The introduced COOH carbon comes from CO2."
+    },
+    "proposed": {
+      "id": "ace_001b_neet_kolbe_schmitt_10",
+      "prompt": "In two separate ideal textbook transformations, phenoxide carboxylation uses ¹³C-labelled CO₂ and phenol formylation uses ¹³C-labelled chloroform. Which newly introduced carbon is labelled in the respective products?",
+      "options": [
+        "Carboxyl carbon; formyl carbon",
+        "Aromatic carbon; formyl carbon",
+        "Carboxyl carbon; aromatic carbon",
+        "Aromatic carbon; aromatic carbon"
+      ],
+      "correct": 0,
+      "explanation": "CO₂ supplies the appended carboxyl carbon in the first transformation; chloroform supplies the appended aldehyde (formyl) carbon in the second. The original ring carbons are unchanged in this ideal atom-tracing model."
+    },
+    "rationale": "New comparative task integrates two formal carbon-source transformations. Key A retained. Cannot co-assemble with original Q06 or Reimer–Tiemann Q10 because the comparison reveals their answers. Existing challenge allocation untouched.",
+    "source_evidence": "Retained NCERT Unit 7 reprint 2026–27 §§7.4.4(c)(2–3), pp. 212–213; author atom-source inference.",
+    "approval": "NOT_APPROVED",
+    "selection": "NOT_SELECTED",
+    "production_eligible": false,
+    "exam_scope": "REVIEW_REQUIRED",
+    "rights": "PENDING",
+    "origin_file": "acad_review_intake_4/Chemistry-10-Candidate-Revisions-DRAFT.json",
+    "origin_file_sha256": "2c8da786ccf0d2dc20eefba81be8370e67f7569f470ca1ce58fcb4b703f2c86f"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE5-PRIOR-01",
+    "review_id": "CANONICAL:MCQ:ace_001a_neet_alkenes_07",
+    "parent_revision_sha256": "c8093aa246653cb71f6429120fb8258a108357b4180b599b20e07b87f50e3c83",
+    "proposed_revision_sha256": "da096bbc42fdc495409daff8c536fd45b38ee9ba632fdfcb0437d38f5786e972",
+    "selection_group": "MCQ:ace_001a_neet_alkenes_07",
+    "original": {
+      "id": "ace_001a_neet_alkenes_07",
+      "prompt": "What is the connectivity of the product of cyclohexene plus Br2?",
+      "options": [
+        "Bromocyclohexane",
+        "1,2-Dibromocyclohexane",
+        "1,1-Dibromocyclohexane",
+        "1,4-Dibromocyclohexane"
+      ],
+      "correct": 1,
+      "explanation": "The two former alkene carbons become adjacent bromine-bearing sites."
+    },
+    "proposed": {
+      "id": "ace_001a_neet_alkenes_07",
+      "prompt": "In the ideal bromine-addition model for cyclohexene in an inert, non-nucleophilic medium, which product connectivity is expected, ignoring stereochemistry?",
+      "options": [
+        "Bromocyclohexane",
+        "1,2-Dibromocyclohexane",
+        "1,1-Dibromocyclohexane",
+        "1,4-Dibromocyclohexane"
+      ],
+      "correct": 1,
+      "explanation": "The former double-bond carbons become adjacent bromine-bearing sites, giving the 1,2-dibromocyclohexane connectivity in the stated model."
+    },
+    "rationale": "Original medium not specified; aqueous bromine can yield a different product. Restrict to ideal non-nucleophilic addition model and connectivity only.",
+    "evidence": "https://openstax.org/books/organic-chemistry/pages/8-2-halogenation-of-alkenes-addition-of-x2; https://openstax.org/books/organic-chemistry/pages/8-3-halohydrins-from-alkenes-addition-of-ho-x",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "ACAD-REVIEW-INTAKE.5"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE5-PRIOR-02",
+    "review_id": "CANONICAL:MCQ:ace_001a_neet_bond_09",
+    "parent_revision_sha256": "11569a12013be628e946287f23b4be645fc4c7c89bbbb887ef2dabc45dd3c148",
+    "proposed_revision_sha256": "7340dc0411bba9deb442959d795822a4b7368e8a39e754f7b6097b59628a2496",
+    "selection_group": "MCQ:ace_001a_neet_bond_09",
+    "original": {
+      "id": "ace_001a_neet_bond_09",
+      "prompt": "Which ordering gives decreasing C–X bond strength in methyl halides?",
+      "options": [
+        "Br > Cl > F > I",
+        "Cl > F > I > Br",
+        "I > Br > Cl > F",
+        "F > Cl > Br > I"
+      ],
+      "correct": 3,
+      "explanation": "Bond strength generally falls from C–F to C–I in this homologous set."
+    },
+    "proposed": {
+      "id": "ace_001a_neet_bond_09",
+      "prompt": "Which ordering gives decreasing C–X bond strength in methyl halides?",
+      "options": [
+        "Br > Cl > F > I",
+        "Cl > F > I > Br",
+        "I > Br > Cl > F",
+        "F > Cl > Br > I"
+      ],
+      "correct": 3,
+      "explanation": "For methyl halides, the C–X bond enthalpy decreases in the order C–F, C–Cl, C–Br, C–I. This is a comparison of the four methyl halides, not a homologous series."
+    },
+    "rationale": "Methyl halides differ by halogen, not a homologous-series CH2 increment. Retained textbook table supports D ordering.",
+    "evidence": "Retained NCERT Unit 6 reprint 2026–27, Table 6.2 p. 164; SHA-256 faca920f61f7ac668957201f3a8093d204f6364949f4e1ad733af6b01cc4cb17",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "ACAD-REVIEW-INTAKE.5"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE5-PRIOR-03",
+    "review_id": "CANONICAL:MCQ:ace_001a_neet_competition_04",
+    "parent_revision_sha256": "0c144093b293cdafa19da8ea693394b477c7a89ee8cdc9efe768f31c32bec705",
+    "proposed_revision_sha256": "5795b31eab8b2a37d47cc31eead77d2636ad93602d7dd0446107921dcf6daf60",
+    "selection_group": "MCQ:ace_001a_neet_competition_04",
+    "original": {
+      "id": "ace_001a_neet_competition_04",
+      "prompt": "Which pathway is usually favoured for methyl iodide with an available thiolate nucleophile?",
+      "options": [
+        "SN1",
+        "SN2",
+        "E1",
+        "E2"
+      ],
+      "correct": 1,
+      "explanation": "Methyl carbon is accessible, lacks beta H and forms an unstable methyl cation."
+    },
+    "proposed": {
+      "id": "ace_001a_neet_competition_04",
+      "prompt": "Which pathway is usually favoured for methyl iodide with an available thiolate nucleophile?",
+      "options": [
+        "SN1",
+        "SN2",
+        "E1",
+        "E2"
+      ],
+      "correct": 1,
+      "explanation": "The methyl carbon is unhindered and favours concerted SN2 substitution. Free methyl carbocation formation is unfavourable, and there is no beta carbon for conventional beta elimination."
+    },
+    "rationale": "Original explanation incorrectly suggests methyl substrate forms unstable cation during favoured reaction. SN2 avoids free methyl cation and methyl has no beta carbon.",
+    "evidence": "https://openstax.org/books/organic-chemistry/pages/11-12-a-summary-of-reactivity-sn1-sn2-e1-e1cb-and-e2; https://openstax.org/books/organic-chemistry/pages/7-10-the-hammond-postulate",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "ACAD-REVIEW-INTAKE.5"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE5-PRIOR-04",
+    "review_id": "CANONICAL:MCQ:ace_001a_neet_diazonium_04",
+    "parent_revision_sha256": "f9f885139da0738b01f416473621c2e549553286162655e654381ec36da1e8ea",
+    "proposed_revision_sha256": "247a2a3dc1e578ff5db6ee0442df2e1851350265478b1daa35511ffbf0aef23b",
+    "selection_group": "MCQ:ace_001a_neet_diazonium_04",
+    "original": {
+      "id": "ace_001a_neet_diazonium_04",
+      "prompt": "What product is formed when benzenediazonium ion undergoes successful chloride replacement?",
+      "options": [
+        "Chlorobenzene",
+        "Chloroethane",
+        "Benzyl chloride",
+        "Phenyl chloride with an extra NH2 group"
+      ],
+      "correct": 0,
+      "explanation": "The diazonium group is replaced directly by chlorine on the ring."
+    },
+    "proposed": {
+      "id": "ace_001a_neet_diazonium_04",
+      "prompt": "What product is formed when benzenediazonium ion undergoes successful chloride replacement?",
+      "options": [
+        "Chlorobenzene",
+        "Chloroethane",
+        "Benzyl chloride",
+        "4-Chloroaniline"
+      ],
+      "correct": 0,
+      "explanation": "The diazonium group is replaced directly by chlorine on the ring."
+    },
+    "rationale": "The vague extra NH2 alternative is replaced by unambiguous 4-chloroaniline. Chlorobenzene remains the sole keyed theoretical product.",
+    "evidence": "Author structural comparison; exact Unit 6/9 premise requires review.",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "ACAD-REVIEW-INTAKE.5"
+  },
+  {
+    "proposal_id": "ACAD-INTAKE5-PRIOR-05",
+    "review_id": "CANONICAL:MCQ:ace_001a_neet_elimination_07",
+    "parent_revision_sha256": "6adb74e3118ee33a4ecdcaabd90899fa2cc3ea1aaa4490b6a6f9599fadd5caed",
+    "proposed_revision_sha256": "0735fdfd4680c0dff1f676c9cc02bc2dad1f1164f41aad7bd4da2a25d0eb9ecc",
+    "selection_group": "MCQ:ace_001a_neet_elimination_07",
+    "original": {
+      "id": "ace_001a_neet_elimination_07",
+      "prompt": "What distinguishes E1 from E2 in the usual elementary mechanisms?",
+      "options": [
+        "E2 always forms a free carbocation",
+        "E1 requires simultaneous base attack and halide loss",
+        "E1 forms a carbocation before proton loss",
+        "E2 is a radical chain mechanism"
+      ],
+      "correct": 2,
+      "explanation": "E1 separates ionization and deprotonation, while E2 is concerted."
+    },
+    "proposed": {
+      "id": "ace_001a_neet_elimination_07",
+      "prompt": "What distinguishes the conventional E1 and E2 elimination mechanisms?",
+      "options": [
+        "E2 always forms a free carbocation",
+        "E1 requires simultaneous base attack and halide loss",
+        "E1 forms a carbocation before proton loss",
+        "E2 is a radical chain mechanism"
+      ],
+      "correct": 2,
+      "explanation": "In the usual E1 model, ionisation forms a carbocation before deprotonation. E2 proceeds in one concerted step, without that carbocation intermediate."
+    },
+    "rationale": "E1 has separate ionisation and deprotonation steps. Remove misclassification of whole E1 pathway as elementary.",
+    "evidence": "https://openstax.org/books/organic-chemistry/pages/11-10-the-e1-and-e1cb-reactions",
+    "disposition": "NEW_ISOLATED_DRAFT",
+    "approval": "NOT_APPROVED",
+    "production_eligible": false,
+    "scope_and_rights": "PENDING",
+    "origin_file": "ACAD-REVIEW-INTAKE.5"
+  }
+]

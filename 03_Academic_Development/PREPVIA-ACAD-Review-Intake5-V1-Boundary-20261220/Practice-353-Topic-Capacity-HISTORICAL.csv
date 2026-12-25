@@ -1,0 +1,354 @@
+﻿topic_id,subject_id,chapter_id,topic,stored_questions,historical_eligible_mcq_count,ten_sets_at_one_question_capacity,ten_sets_at_five_questions_capacity,ten_sets_at_ten_questions_capacity,gap_to_10x5_historical_upper_bound,gap_to_10x10_historical_upper_bound,live_eligible_pool_verified,release_gate
+c_abiotic_factors_adaptations,subj_bio,chap_organisms_pop,Organism Responses to Abiotic Factors & Physiological Adaptations,0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_action_potential,subj_bio,chap_human_phys,Action Potential & Synaptic Conduction,3,3,3,0,0,47,97,NO,POOL_CAPACITY_UNESTABLISHED
+c_aestivation_placentation,subj_bio,chap_morphology,"Floral Whorls: Aestivation Types (Valvate, Twisted, Imbricate, Vexillary) & Placentation Patterns",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_aids_hiv_lifecycle,subj_bio,chap_human_health,AIDS & HIV Replication Cycle: Retrovirus Biology and Diagnosis,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_algae_classes_pigments,subj_bio,chap_plant_king,"Algae: Chlorophyceae, Phaeophyceae & Rhodophyceae Classification",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_amino_acids_protein_structure,subj_bio,chap_biomolecules,"Amino Acids, Zwitterion & Levels of Protein Structure",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_anatomy_dicot_monocot_root,subj_bio,chap_anatomy,Anatomy of Dicot and Monocot Roots: Casparian Strips & Stele Architecture,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_anatomy_stem_leaf_bulliform,subj_bio,chap_anatomy,Anatomy of Stems & Leaves: Ring vs Scattered Bundles & Bulliform Cells,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_animal_classification_basis,subj_bio,chap_animal_king,"Basis of Animal Classification: Symmetry, Germ Layers, Coelom & Segmentation",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_antibody_structure_types,subj_bio,chap_human_health,"Antibody Structure (H2L2), Immunoglobulin Classes & Immune Responses",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_apomixis_polyembryony,subj_bio,chap_sexual_repro_plants,"Apomixis, Polyembryony & Agricultural Significance of Hybrid Seeds",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_binomial_nomenclature_rules,subj_bio,chap_living_world,"Binomial Nomenclature: Linnaean Rules, Latinised Names, ICBN/ICZN & Author Citation",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_biocontrol_biofertilizers,subj_bio,chap_microbes,"Microbes as Biocontrol Agents & Biofertilizers: Bt, NPV, Mycorrhiza & Cyanobacteria",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_biodiversity_systematics,subj_bio,chap_living_world,"Biodiversity, Taxonomy & Systematics: Identification, Nomenclature & Evolutionary Relationships",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_biogas_production_methanogens,subj_bio,chap_microbes,"Biogas Production: Methanobacterium, Anaerobic Digestion & IARI/KVIC",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_bioreactors_downstream,subj_bio,chap_biotech_principles,Bioreactors & Downstream Processing,5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_bryophytes_mosses_liverworts,subj_bio,chap_plant_king,"Bryophytes: Liverworts, Mosses & Dominant Gametophyte",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_bt_crops_cry_proteins,subj_bio,chap_biotech_applications,"Bt Crops, Cry Protein Toxins & Insect Resistance Mechanism",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_c4_hatch_slack_pathway,subj_bio,chap_photosynthesis,C4 Hatch-Slack Pathway & Kranz Leaf Anatomy,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_calvin_c3_cycle,subj_bio,chap_photosynthesis,Calvin C3 Cycle & Rubisco Carboxylation Kinetics,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_cancer_mechanisms_treatment,subj_bio,chap_human_health,"Cancer Biology: Oncogenesis, Metastasis, Diagnosis & Multi-Modality Therapy",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_carbohydrates_polysaccharides,subj_bio,chap_biomolecules,"Carbohydrates: Monosaccharides, Glycosidic Bonds & Polysaccharides",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_carbon_dioxide_transport,subj_bio,chap_breathing,"Carbon Dioxide Transport, Bicarbonate Buffer & Carbonic Anhydrase",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_cardiac_cycle,subj_bio,chap_human_phys,Human Cardiac Cycle & Double Circulation,3,3,3,0,0,47,97,NO,POOL_CAPACITY_UNESTABLISHED
+c_cell_cycle_checkpoints_regulation,subj_bio,chap_cell_cycle,"Centrosome Dynamics, Checkpoints & Aberrations (Polyploidy & Syncytium)",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_cell_division,subj_bio,chap_genetics,Mitosis vs Meiosis & Crossing Over,3,3,3,0,0,47,97,NO,POOL_CAPACITY_UNESTABLISHED
+c_cellular_respiration,subj_bio,chap_plant_phys,Cellular Respiration & Krebs Cycle,3,3,3,0,0,47,97,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_acid_base_ph_ostwald,subj_chem,chap_chem_equilibrium,"Ionic Equilibrium: Acids, Bases, pH & Ostwald Dilution",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_actinoids_comparison,subj_chem,chap_chem_df_block,Actinoids & Comparative Chemistry with Lanthanoids,0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_alkanes_conformations_reactions,subj_chem,chap_chem_hydrocarbons,"Alkanes: Wurtz, Decarboxylation & Ethane/Butane Conformations",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_alkenes_markovnikov_anti_ozonolysis,subj_chem,chap_chem_hydrocarbons,"Alkenes: Markovnikov, Anti-Markovnikov & Ozonolysis",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_alkynes_acidity_polymerization,subj_chem,chap_chem_hydrocarbons,"Alkynes: Terminal Acidity, Hydration (Kucherov) & Cyclic Polymerization",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_aromaticity_huckel_rule,subj_chem,chap_chem_hydrocarbons,"Aromaticity: Hückel's (4n+2)π Rule, Non-Aromatic & Anti-Aromatic",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_arrhenius_activation_energy,subj_chem,chap_chem_chemical_kinetics,"Arrhenius Equation, Activation Energy & Catalysis",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_balancing_redox_reactions,subj_chem,chap_chem_redox_reactions,Balancing Redox: Ion-Electron & Oxidation State Methods,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_benzene_electrophilic_substitution,subj_chem,chap_chem_hydrocarbons,"Arenes: Electrophilic Aromatic Substitution (Nitration, Friedel-Crafts)",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_bohr_model_hydrogen,subj_chem,chap_chem_atomic_structure,Bohr's Model of Hydrogen Atom & Line Spectra,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_buffer_solutions_henderson,subj_chem,chap_chem_equilibrium,Buffer Solutions & Henderson-Hasselbalch Equation,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_colligative_properties,subj_chem,chap_chem_solutions,Colligative Properties & Molar Mass Determination,0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_concentration_terms,subj_chem,chap_chem_basic_concepts,"Concentration Terms: Molarity, Molality & Mole Fraction",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_conductance_kohlrausch,subj_chem,chap_chem_electrochemistry,"Conductance, Molar Conductivity & Kohlrausch's Law",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_coordination_isomerism,subj_chem,chap_chem_coordination_compounds,Isomerism: Structural & Stereoisomerism (Geometrical/Optical),1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_coordination_stability_biology,subj_chem,chap_chem_coordination_compounds,"Complex Stability, Chelation & Biological Applications",0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_d_block_characteristic_properties,subj_chem,chap_chem_df_block,"Magnetic Properties, Coloured Ions, Catalysis & Interstitials",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_d_block_trends_properties,subj_chem,chap_chem_df_block,d-Block Elements: Electronic Configurations & Periodic Trends,0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_daltons_law_partial_pressures,subj_chem,chap_chem_states_of_matter,Dalton's Law of Partial Pressures & Graham's Law,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_electrochemical_series_electrode_potential,subj_chem,chap_chem_redox_reactions,Electrochemical Series & Standard Electrode Potentials (E°),1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_electron_gain_electronegativity,subj_chem,chap_chem_periodic_table,Electron Gain Enthalpy Anomalies & Electronegativity Scales,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_electronic_configuration,subj_chem,chap_chem_atomic_structure,Electronic Configuration Principles & Stability of Orbitals,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_electronic_displacement_effects,subj_chem,chap_chem_organic_basic_principles,"Electronic Effects: Inductive, Resonance, Hyperconjugation & Electromeric",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_empirical_formula,subj_chem,chap_chem_basic_concepts,Empirical & Molecular Formula Determination,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_enthalpy_thermochemistry,subj_chem,chap_chem_thermodynamics,"Enthalpy (ΔH vs ΔU), Heat Capacity & Hess's Law",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_entropy_second_law,subj_chem,chap_chem_thermodynamics,"Second Law of Thermodynamics, Entropy (ΔS) & Spontaneity",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_equivalent_weight_n_factor_titrations,subj_chem,chap_chem_redox_reactions,"n-Factor (Valency Factor), Equivalent Weight & Redox Titrations",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_faradays_laws_electrolysis,subj_chem,chap_chem_electrochemistry,"Electrolysis, Faraday's Laws & Batteries",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_galvanic_cells_emf,subj_chem,chap_chem_electrochemistry,"Galvanic Cells, Salt Bridge & Standard EMF",0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_gas_laws_ideal_equation,subj_chem,chap_chem_states_of_matter,Gas Laws & Ideal Gas Equation (PV = nRT),1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_gibbs_energy_equilibrium,subj_chem,chap_chem_thermodynamics,Gibbs Free Energy (ΔG = ΔH - TΔS) & Equilibrium Constant,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_henrys_law,subj_chem,chap_chem_solutions,Solubility of Gases in Liquids & Henry's Law,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_hybridisation_dipole,subj_chem,chap_chem_chemical_bonding,"Hybridisation (sp, sp2, sp3, sp3d, sp3d2) & Dipole Moments",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_integrated_rate_laws,subj_chem,chap_chem_chemical_kinetics,Integrated Rate Equations & Half-Life (0th & 1st Order),2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_ionization_enthalpy,subj_chem,chap_chem_periodic_table,Ionization Enthalpy Trends & Subshell Stability Exceptions,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_isomerism_structural_stereoisomerism,subj_chem,chap_chem_organic_basic_principles,"Isomerism: Structural & Stereoisomerism (Geometrical, Optical)",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_iupac_nomenclature_rules,subj_chem,chap_chem_organic_basic_principles,IUPAC Nomenclature & Functional Group Seniority,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_kinetic_molecular_theory_speeds,subj_chem,chap_chem_states_of_matter,Kinetic Molecular Theory & Molecular Speeds,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_kmno4_k2cr2o7,subj_chem,chap_chem_df_block,Potassium Permanganate (KMnO4) & Potassium Dichromate (K2Cr2O7),1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_lanthanoids_contraction,subj_chem,chap_chem_df_block,Lanthanoids & The Lanthanoid Contraction,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_law_mass_action_kp_kc,subj_chem,chap_chem_equilibrium,Law of Chemical Equilibrium & Kp-Kc Relation,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_le_chatelier_principle,subj_chem,chap_chem_equilibrium,Le Chatelier's Principle & Reaction Quotient (Q),1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_lewis_formal_charge,subj_chem,chap_chem_chemical_bonding,"Lewis Structures, Octet Rule & Formal Charge Calculation",0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_liquefaction_critical_state,subj_chem,chap_chem_states_of_matter,"Liquefaction, Critical Constants & Liquid Properties",0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_mole_concept,subj_chem,chap_chem_basic_concepts,Mole Concept & Molar Masses,2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_mot_hydrogen_bonding,subj_chem,chap_chem_chemical_bonding,"Molecular Orbital Theory (MOT), Bond Order & Hydrogen Bonding",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_nernst_equation,subj_chem,chap_chem_electrochemistry,Nernst Equation & Gibbs Free Energy (ΔG),1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_oxidation_number_rules,subj_chem,chap_chem_redox_reactions,"Oxidation Number: Rules, Calculations & Paradoxes",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_periodic_trends_radii,subj_chem,chap_chem_periodic_table,"Modern Periodic Law, Atomic & Ionic Radii Trends",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_pseudo_first_order,subj_chem,chap_chem_chemical_kinetics,Pseudo First Order Reactions & Radioactive Decay,0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_purification_qualitative_quantitative_analysis,subj_chem,chap_chem_organic_basic_principles,"Purification & Quantitative Estimation (Dumas, Kjeldahl, Carius)",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_quantum_dual_nature,subj_chem,chap_chem_atomic_structure,Dual Nature of Matter & Heisenberg Uncertainty Principle,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_quantum_numbers_orbitals,subj_chem,chap_chem_atomic_structure,"Quantum Numbers, Orbitals & Radial/Angular Nodes",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_raoults_law_ideal,subj_chem,chap_chem_solutions,"Vapour Pressure, Raoult's Law & Azeotropes",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_reaction_intermediates_stability,subj_chem,chap_chem_organic_basic_principles,"Reaction Intermediates: Carbocations, Carbanions & Free Radicals",0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_reaction_rate_order,subj_chem,chap_chem_chemical_kinetics,"Reaction Rate, Rate Law & Order vs Molecularity",0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_real_gases_van_der_waals,subj_chem,chap_chem_states_of_matter,"Real Gases, van der Waals Equation & Z Factor",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_solubility_product_ksp_salt_hydrolysis,subj_chem,chap_chem_equilibrium,Solubility Product (Ksp) & Salt Hydrolysis,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_solutions_concentration,subj_chem,chap_chem_solutions,Types of Solutions & Concentration Units,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_stoichiometry_limiting,subj_chem,chap_chem_basic_concepts,Stoichiometry & Limiting Reagent,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_thermo_first_law_work,subj_chem,chap_chem_thermodynamics,First Law of Thermodynamics & PV Work Calculations,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_types_of_redox_reactions,subj_chem,chap_chem_redox_reactions,Types of Redox Reactions & Disproportionation,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_vanthoff_factor,subj_chem,chap_chem_solutions,Abnormal Molar Masses & van 't Hoff Factor (i),1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_vbt_cft_bonding,subj_chem,chap_chem_coordination_compounds,Valence Bond Theory (VBT) & Crystal Field Theory (CFT),1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_vsepr_geometry,subj_chem,chap_chem_chemical_bonding,"VSEPR Theory, Lone Pair Repulsion & Molecular Geometries",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chem_werners_theory_ligands,subj_chem,chap_chem_coordination_compounds,"Werner's Theory, Ligands & IUPAC Nomenclature",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chemiosmotic_atp_synthesis,subj_bio,chap_photosynthesis,Chemiosmotic Hypothesis & Thylakoid Proton Gradient,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chordata_protochordates_cyclostomes,subj_bio,chap_animal_king,"Phylum Chordata: Diagnostic Hallmarks, Protochordates & Jawless Cyclostomes",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_chromosomal_theory_linkage,subj_bio,chap_genetics,Chromosomal Theory of Inheritance & Morgan's Linkage in Drosophila,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_cilia_flagella_centrosome,subj_bio,chap_cell_unit,"Cilia, Flagella (9+2) & Centrosome (9+0) Structure",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_cloning_vectors,subj_bio,chap_biotech_principles,Cloning Vectors & pBR322 Plasmid Architecture,5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_cockroach_morphology_anatomy,subj_bio,chap_struct_org_animals,"Cockroach (Periplaneta americana): External Morphology, Tegmina, Mouthparts & Internal Systems",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_competent_hosts,subj_bio,chap_biotech_principles,Competent Host Transformation & Gene Transfer,5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_connective_tissues_types,subj_bio,chap_struct_org_animals,"Animal Tissues II: Connective Tissues (Areolar, Adipose, Tendons, Ligaments, Cartilage, Bone & Blood)",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_contraceptive_methods_devices,subj_bio,chap_repro_health,"Contraceptive Methods: Natural, Barriers, IUDs, Saheli & Sterilisation",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_countercurrent_multiplier,subj_bio,chap_excretion,Concentration of Filtrate: Countercurrent Mechanism & Medullary Gradient,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_differentiation_plasticity,subj_bio,chap_plant_growth,"Differentiation, Dedifferentiation, Redifferentiation & Plasticity (Heterophylly)",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_dihybrid_independent_assortment,subj_bio,chap_genetics,Dihybrid Cross & Law of Independent Assortment,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_dna_packaging_nucleosome,subj_bio,chap_molecular,Packaging of DNA Helix: Nucleosome Structure & Chromatin,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_dna_replication,subj_bio,chap_molecular,DNA Replication & Semi-Conservative Model,3,3,3,0,0,47,97,NO,POOL_CAPACITY_UNESTABLISHED
+c_ecological_pyramids,subj_bio,chap_ecology,Ecological Pyramids & Trophic 10% Rule,3,3,3,0,0,47,97,NO,POOL_CAPACITY_UNESTABLISHED
+c_embryonic_development_parturition,subj_bio,chap_human_repro,"Placental Endocrinology, Pregnancy & Parturition",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_endocrine_disorders,subj_bio,chap_chemical_coord,"Endocrine Pathologies: Dwarfism, Acromegaly, Diabetes Insipidus, Goitre, Cretinism, Graves', Addison's & Diabetes Mellitus",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_endocrine_glands_hypothalamus_pituitary,subj_bio,chap_chemical_coord,"Hypothalamus & Pituitary Axis: Releasing/Inhibiting Factors, Adenohypophysis & Neurohypophysis",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_endomembrane_system,subj_bio,chap_cell_unit,Endomembrane System & Protein Trafficking,2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_enzyme_kinetics,subj_bio,chap_plant_phys,Enzyme Kinetics & Activation Energy,3,3,3,0,0,47,97,NO,POOL_CAPACITY_UNESTABLISHED
+c_enzyme_mechanism_inhibition,subj_bio,chap_biomolecules,"Enzymes: Activation Energy, Catalytic Cycle & Competitive Inhibition",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_epithelial_tissues_junctions,subj_bio,chap_struct_org_animals,"Animal Tissues I: Epithelial Tissue Types (Squamous, Cuboidal, Columnar, Ciliated) & Cell Junctions",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_fertilization_cortical_reaction,subj_bio,chap_human_repro,"Fertilization, Acrosomal Reaction & Cleavage",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_five_kingdom_classification_basis,subj_bio,chap_bio_class,Classification Systems: Two-Kingdom to Whittaker's Five-Kingdom System & 3 Domains,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_five_kingdom_whittaker,subj_bio,chap_bio_class,Five Kingdom Classification Criteria (R.H. Whittaker),1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_floral_families_solanaceae_fabaceae_liliaceae,subj_bio,chap_morphology,"Angiosperm Families: Diagnostic Floral Formulas & Economic Importance of Solanaceae, Fabaceae & Liliaceae",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_fluid_mosaic_model,subj_bio,chap_cell_unit,Fluid Mosaic Model & Membrane Dynamics,2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_frog_earthworm_comparative,subj_bio,chap_struct_org_animals,Comparative Animal Systems: Frog (Rana tigrina) & Earthworm (Pheretima posthuma) Essentials,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_fruit_seed_structure,subj_bio,chap_morphology,"Fruit & Seed: Drupe Anatomy, True vs False Fruits, Dicot vs Monocot Embryo & Scutellum",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_fungal_classes_reproduction,subj_bio,chap_bio_class,Kingdom Fungi: 4 Classes & Dikaryon Phase,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_gas_exchange_alveoli_tissues,subj_bio,chap_breathing,Exchange of Gases: Partial Pressures & Alveolar Diffusion Membrane,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_genetic_code_translation,subj_bio,chap_molecular,"Genetic Code Properties, tRNA Adaptor & Translation Mechanism",0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_genetic_disorders_pedigree,subj_bio,chap_genetics,"Pedigree Analysis, Mendelian & Chromosomal Disorders",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_genetically_engineered_insulin_ada,subj_bio,chap_biotech_applications,Recombinant Human Insulin (Humulin) & Gene Therapy for ADA Deficiency,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_gymnosperms_conifers_cycas,subj_bio,chap_plant_king,"Gymnosperms: Naked Seeds, Pinus, Cycas & Cones",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_hardy_weinberg_equilibrium,subj_bio,chap_evolution,"Hardy-Weinberg Principle, Allele Frequencies & Evolutionary Forces",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_homology_analogy_adaptive_radiation,subj_bio,chap_evolution,"Evidences for Evolution: Homology, Analogy & Adaptive Radiation",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_human_evolution_stages,subj_bio,chap_evolution,Stages of Human Evolution: Dryopithecus to Homo sapiens,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_human_skeletal_system,subj_bio,chap_locomotion,Human Skeletal Framework: Axial Skeleton (80 Bones) & Appendicular Skeleton (126 Bones),1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_incomplete_dominance_codominance,subj_bio,chap_genetics,"Incomplete Dominance, Codominance & Multiple Allelism (ABO Blood Grouping)",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_infertility_art_ivf_icsi,subj_bio,chap_repro_health,"Infertility & Assisted Reproductive Technologies (IVF, ZIFT, GIFT, ICSI, IUI)",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_inflorescence_flower_symmetry,subj_bio,chap_morphology,"Inflorescence (Racemose vs Cymose) & Floral Symmetry (Actinomorphic, Zygomorphic, Asymmetric)",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_innate_acquired_immunity,subj_bio,chap_human_health,"Innate and Acquired Immunity: Barriers, Cells & Memory",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_interphase_cell_cycle_phases,subj_bio,chap_cell_cycle,"Cell Cycle & Interphase: G1, S Phase (DNA & Centriole Duplication), G2 & G0 Stages",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_chem_aromatic_substitution,subj_jee_chem,chap_jee_chem_hydrocarbons_aromatic,Huckel Aromaticity & Electrophilic Aromatic Substitution (EAS),5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_chem_carbonyl_named_reactions,subj_jee_chem,chap_jee_chem_oxygen_nitrogen,"Aldol Condensation, Cannizzaro Reaction & Grignard Reagents",5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_chem_coordination_cft_isomerism,subj_jee_chem,chap_jee_chem_coordination_compounds,"Crystal Field Theory (CFT), CFSE & Coordination Isomerism",5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_chem_d_f_block_trends,subj_jee_chem,chap_jee_chem_d_f_block,"Lanthanoid Contraction, Magnetic Moments & Redox Trends",5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_chem_electrochemistry_nernst,subj_jee_chem,chap_jee_chem_electrochemistry,"Galvanic Cells, Nernst Equation & Kohlrausch Law",5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_chem_goc_carbocations_acidity,subj_jee_chem,chap_jee_chem_goc_intermediates,"Inductive, Resonance & Hyperconjugation in Intermediate Stability",5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_chem_ionic_equilibrium_buffers,subj_jee_chem,chap_jee_chem_equilibrium,"pH, Buffer Solutions & Solubility Product (Ksp)",4,4,4,0,0,46,96,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_chem_kinetics_rate_laws,subj_jee_chem,chap_jee_chem_chemical_kinetics,Integrated Rate Laws & Arrhenius Activation Energy,5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_chem_mole_real_gases,subj_jee_chem,chap_jee_chem_stoichiometry_gases,Stoichiometry & Van der Waals Real Gas Law,5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_chem_mot_hybridization,subj_jee_chem,chap_jee_chem_bonding_periodicity,"Molecular Orbital Theory, Bond Order & Magnetic Properties",5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_chem_reaction_mechanisms_sn_e,subj_jee_chem,chap_jee_chem_organic_mechanisms,"SN1, SN2, E1, E2 Mechanisms & Walden Inversion",5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_chem_solutions_colligative,subj_jee_chem,chap_jee_chem_solutions,Raoult's Law & Van 't Hoff Colligative Properties,5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_chem_thermodynamics_spontaneity,subj_jee_chem,chap_jee_chem_thermodynamics,"Enthalpy, Entropy & Gibbs Free Energy Spontaneity",5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_phys_capacitors_dielectrics,subj_jee_phys,chap_jee_phys_electrostatics,"Capacitance, Dielectric Insertion & Stored Energy",5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_phys_emi_alternating_current,subj_jee_phys,chap_jee_phys_magnetism_emi,"Faraday-Lenz Law, Mutual Inductance & LCR Resonance",5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_phys_friction_circular_banking,subj_jee_phys,chap_jee_phys_laws_motion,Friction Dynamics & Curved Banked Road Mechanics,5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_phys_gravitation_satellites,subj_jee_phys,chap_jee_phys_gravitation,"Kepler Laws, Gravitational Potential & Satellites",5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_phys_kirchhoff_circuits,subj_jee_phys,chap_jee_phys_current_electricity,"Kirchhoff Laws, Wheatstone Bridge & Measuring Instruments",5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_phys_magnetic_force_cyclotron,subj_jee_phys,chap_jee_phys_magnetism_emi,"Biot-Savart Law, Ampere Circuital Law & Cyclotron Motion",5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_phys_modern_physics_quantum,subj_jee_phys,chap_jee_phys_modern_physics,"Einstein Photoelectric Equation, Bohr Atom & Radioactive Decay",5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_phys_projectile_motion,subj_jee_phys,chap_jee_phys_kinematics,2D Projectile Motion & Trajectory Equation,5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_phys_ray_wave_optics,subj_jee_phys,chap_jee_phys_optics,"Lens Maker Formula, Prisms & Young's Double Slit Interference",5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_phys_rigid_body_rolling,subj_jee_phys,chap_jee_phys_rotational_motion,Moment of Inertia & Pure Rolling Dynamics,5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_phys_thermodynamics_engines,subj_jee_phys,chap_jee_phys_thermodynamics,"First Law, Adiabatic Processes & Carnot Heat Engines",5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_phys_waves_doppler,subj_jee_phys,chap_jee_phys_oscillations_waves,"Simple Harmonic Motion, Wave Equations & Doppler Shift",5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_jee_phys_work_energy_power,subj_jee_phys,chap_jee_phys_work_energy,Work-Energy Theorem & Vertical Circular Motion,5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_joints_types_mechanics,subj_bio,chap_locomotion,"Types of Joints: Fibrous (Synarthroses), Cartilaginous (Amphiarthroses) & Synovial Joint Mechanics",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_kidney_regulation_raas_adh,subj_bio,chap_excretion,"Regulation of Kidney Function: JGA, RAAS, ADH & ANF Antagonism",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_kingdom_fungi_divisions,subj_bio,chap_bio_class,"Kingdom Fungi: Phycomycetes, Ascomycetes, Basidiomycetes, Deuteromycetes & Lichens",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_kingdom_monera_bacteria,subj_bio,chap_bio_class,"Kingdom Monera: Archaebacteria, Eubacteria, Cyanobacteria & Wall-less Mycoplasma",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_kingdom_protista_groups,subj_bio,chap_bio_class,"Kingdom Protista: Chrysophytes (Diatoms), Dinoflagellates, Euglenoids, Slime Moulds & Protozoa",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_lac_operon_regulation,subj_bio,chap_molecular,Regulation of Gene Expression: The Lac Operon Mechanism,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_leaf_venation_phyllotaxy,subj_bio,chap_morphology,"Leaf Morphology: Reticulate vs Parallel Venation, Pinnate/Palmate & Phyllotaxy Patterns",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_lipids_fatty_acids,subj_bio,chap_biomolecules,"Lipids: Fatty Acids, Glycerides & Phospholipids (Lecithin)",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_living_world_defining_features,subj_bio,chap_living_world,"What is Living: Defining Features (Metabolism, Consciousness, Cellularity) vs Growth & Reproduction",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_male_reproductive_histology,subj_bio,chap_human_repro,Male Reproductive System & Testicular Histology,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_3d_lines_skew_distance,subj_math,chap_math_vectors_3d,"Three-Dimensional Lines: Direction Cosines, Skew Lines & Shortest Distance",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_3d_planes_intersections,subj_math,chap_math_vectors_3d,"Planes in 3D: Intersections, Line-Plane Systems & Distances",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_area_bounded_curves,subj_math,chap_math_integral_calculus,Area Bounded by Curves (Quadrature) & Definite Limit of Sum,2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_binomial_series_calculus,subj_math,chap_math_binomial_sequences,"Binomial Coefficients Identities, Calculus & Double Sums",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_binomial_theorem,subj_math,chap_math_binomial_sequences,"Binomial Theorem: General & Middle Terms, Numerically Greatest Term",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_circles_tangents,subj_math,chap_math_coordinate_geometry,"Circles: General Form, Tangents, Chord of Contact & Director Circle",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_combinations_grouping,subj_math,chap_math_permutations_combinations,"Combinations (nCr), Group Division & Distribution (Stars & Bars)",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_complex_algebra_argand,subj_math,chap_math_complex_quadratic,"Complex Numbers: Modulus, Argument & Argand Geometry",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_composite_inverse_functions,subj_math,chap_math_sets_relations_functions,"Composite Functions, Invertibility & Functional Equations",3,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_conic_sections_parabola_ellipse_hyperbola,subj_math,chap_math_coordinate_geometry,"Conic Sections: Parabola, Ellipse, Hyperbola & Tangents/Normals",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_continuity_ivt,subj_math,chap_math_limits_continuity,"Continuity at a Point & Interval, Discontinuities & Intermediate Value Theorem",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_counting_permutations,subj_math,chap_math_permutations_combinations,"Fundamental Counting Principles, nPr, Circular & Restricted Permutations",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_cube_roots_demoivre,subj_math,chap_math_complex_quadratic,"Cube Roots of Unity, De Moivre's Theorem & nth Roots",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_definite_integrals_properties,subj_math,chap_math_integral_calculus,"Definite Integrals: Properties, King's Rule & Leibniz Differentiation",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_derangements_inclusion_exclusion,subj_math,chap_math_permutations_combinations,"Derangements, Multinomial Theorem & Inclusion-Exclusion",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_determinants_adjoint_inverse,subj_math,chap_math_matrices_determinants,"Determinants: Properties, Adjoint & Inverse Theorems",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_differentiability,subj_math,chap_math_limits_continuity,"Differentiability: Left/Right Derivatives, Sharp Corners & Smoothness",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_functions_domain_range,subj_math,chap_math_sets_relations_functions,"Functions: Domain, Range & Classification (Injective, Surjective, Bijective)",3,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_indefinite_integration,subj_math,chap_math_integral_calculus,"Indefinite Integration: Standard Forms, Substitution & By Parts",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_itf_principal_branches_identities,subj_math,chap_math_trigonometry,Inverse Trigonometric Functions: Principal Values & Algebraic Identities,2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_limits_evaluation,subj_math,chap_math_limits_continuity,"Limits: Indeterminate Forms (0/0, 1^∞), L'Hôpital & Taylor Expansions",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_linear_bernoulli_exact_de,subj_math,chap_math_differential_equations,"Linear Differential Equations (IF), Bernoulli's & Exact Differentials",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_matrices_types_operations,subj_math,chap_math_matrices_determinants,"Matrices: Types, Multiplication, Transpose & Symmetric Matrices",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_maxima_minima,subj_math,chap_math_applications_derivatives,"Maxima, Minima, Concavity & Global Optimization",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_monotonicity_theorems,subj_math,chap_math_applications_derivatives,"Monotonicity, Rolle's Theorem & Lagrange's Mean Value Theorem",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_order_degree_formation,subj_math,chap_math_differential_equations,"Differential Equations: Order, Degree & Formation of DE",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_probability_bayes_independent,subj_math,chap_math_probability_statistics,"Probability: Conditional Probability, Independent Events & Bayes' Theorem",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_quadratic_equations,subj_math,chap_math_complex_quadratic,"Quadratic Equations, Vieta's Relations & Location of Roots",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_random_variables_binomial_dist,subj_math,chap_math_probability_statistics,"Random Variables, Probability Distributions & Binomial Distribution",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_separable_homogeneous_de,subj_math,chap_math_differential_equations,First Order DE: Variable Separable & Homogeneous Equations,2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_sequences_progressions,subj_math,chap_math_binomial_sequences,"AP, GP, AGP, Special Sums & AM-GM-HM Inequalities",3,3,3,0,0,47,97,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_sets_relations,subj_math,chap_math_sets_relations_functions,"Sets, Types of Relations & Equivalence Classes",3,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_statistics_mean_variance_dispersion,subj_math,chap_math_probability_statistics,"Statistics: Mean, Variance, Standard Deviation & Transformation Scaling",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_straight_lines_pair,subj_math,chap_math_coordinate_geometry,"Straight Lines: Slopes, Perpendicular Distance & Family of Lines",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_system_linear_equations,subj_math,chap_math_matrices_determinants,"System of Linear Equations: Cramer's Rule, Rank & Consistency",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_tangents_normals,subj_math,chap_math_applications_derivatives,"Tangents, Normals & Orthogonality of Curves",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_trig_equations_general_solutions,subj_math,chap_math_trigonometry,"Trigonometric Equations, General Solutions & Range of a cos θ + b sin θ",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_trig_identities_transformations,subj_math,chap_math_trigonometry,"Trigonometric Identities, Compound Angles & Multiple Angles",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_math_vector_products_stp_vtp,subj_math,chap_math_vectors_3d,"Vector Products: Dot, Cross, Scalar Triple & Vector Triple Products",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_mechanism_of_hormone_action,subj_bio,chap_chemical_coord,"Mechanism of Hormone Action: Membrane Receptors (cAMP, IP3, Ca2+) vs Nuclear Steroid Receptors",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_megasporogenesis_embryosac,subj_bio,chap_sexual_repro_plants,"Megasporogenesis, Ovule Anatomy & 7-Celled 8-Nucleate Embryo Sac",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_meiosis_1_prophase_substages,subj_bio,chap_cell_cycle,"Meiosis I: Prophase I Sub-stages (Leptotene, Zygotene, Pachytene, Diplotene, Diakinesis)",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_meiosis_stages_significance,subj_bio,chap_cell_cycle,"Meiosis Progression, Anaphase I Reduction vs Anaphase II & Genetic Significance",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_mendelian_genetics,subj_bio,chap_genetics,Mendelian Genetics & Law of Segregation,3,3,3,0,0,47,97,NO,POOL_CAPACITY_UNESTABLISHED
+c_menstrual_cycle_hormones,subj_bio,chap_human_repro,Menstrual Cycle Phases & Gonadotropin Feedback Loops,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_meselson_stahl_replication,subj_bio,chap_molecular,Semi-Conservative Replication: Meselson & Stahl Experiment,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_microbes_household_products,subj_bio,chap_microbes,"Microbes in Household Products: LAB, Fermentation & Dairy",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_microbes_industrial_bioactive,subj_bio,chap_microbes,"Microbes in Industrial Products: Antibiotics, Enzymes & Bioactive Molecules",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_microsporogenesis_pollen,subj_bio,chap_sexual_repro_plants,"Microsporogenesis, Anther Structure & Pollen Morphology",3,3,3,0,0,47,97,NO,POOL_CAPACITY_UNESTABLISHED
+c_mitosis_karyokinesis_cytokinesis,subj_bio,chap_cell_cycle,Mitosis: Karyokinesis (Prophase to Telophase) & Cytokinesis (Cell Plate vs Furrow),1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_monera_archaebacteria_eubacteria,subj_bio,chap_bio_class,Monera: Archaebacteria & Eubacteria (Cyanobacteria),1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_mtp_amniocentesis_legal,subj_bio,chap_repro_health,Amniocentesis & Medical Termination of Pregnancy (MTP Act),1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_muscle_types_structure,subj_bio,chap_locomotion,"Muscle Tissues & Sarcomere Ultrastructure: A-Band, I-Band, H-Zone, Z-Line & M-Line",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_muscular_neural_tissues,subj_bio,chap_struct_org_animals,"Animal Tissues III: Muscular (Skeletal, Smooth, Cardiac) & Neural Tissue (Neurons & Neuroglia)",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_muscular_skeletal_disorders,subj_bio,chap_locomotion,"Musculoskeletal Pathologies: Myasthenia Gravis, Tetany, Muscular Dystrophy, Arthritis, Osteoporosis & Gout",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_nephron_structure_types,subj_bio,chap_excretion,Human Excretory System: Cortical & Juxtamedullary Nephrons,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_nitrogenous_waste_ammonotelism,subj_bio,chap_excretion,"Modes of Excretion: Ammonotelism, Ureotelism & Uricotelism",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_non_chordates_higher,subj_bio,chap_animal_king,"Higher Non-Chordates: Annelida, Arthropoda, Mollusca, Echinodermata & Hemichordata",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_non_chordates_lower,subj_bio,chap_animal_king,"Lower Non-Chordates: Porifera, Coelenterata, Ctenophora, Platyhelminthes & Aschelminthes",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_nucleic_acids_structure,subj_bio,chap_biomolecules,"Nucleic Acids: Nucleotides, Phosphodiester Bonds & B-DNA Double Helix",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_origin_of_life_miller_urey,subj_bio,chap_evolution,"Origin of Life, Chemical Evolution & Miller-Urey Experiment",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_oxygen_transport_dissociation_curve,subj_bio,chap_breathing,Oxygen Transport & Oxygen-Hemoglobin Dissociation Curve,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_pancreas_gonads_other_tissues,subj_bio,chap_chemical_coord,"Endocrine Pancreas, Gonads & Non-Endocrine Tissues (ANF, Erythropoietin, Gastrin, Secretin, CCK, GIP)",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_pathogens_human_diseases,subj_bio,chap_human_health,Pathogens & Common Infectious Diseases in Humans,2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_pcr_amplification,subj_bio,chap_biotech_principles,Polymerase Chain Reaction (PCR) & Taq Polymerase,5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_pgr_inhibitors_ethylene_aba,subj_bio,chap_plant_growth,"Plant Growth Regulators II (Inhibitors): Ethylene (Ripening, Ethephon) & Abscisic Acid (Stress Hormone)",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_pgr_promoters_auxin_ga_cytokinin,subj_bio,chap_plant_growth,"Plant Growth Regulators I (Promoters): Auxin (Apical Dominance, 2,4-D), GA (Bolting, Malting) & Cytokinin",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_photoperiodism_critical_day_length,subj_bio,chap_plant_growth,"Photoperiodism, Critical Day Length & Flowering Hormones",0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_photoperiodism_vernalisation,subj_bio,chap_plant_growth,"Developmental Controls: Photoperiodism (LDP, SDP, DNP, Florigen), Vernalisation & Seed Dormancy",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_photosynthesis_light,subj_bio,chap_plant_phys,Light Reactions of Photosynthesis,3,3,3,0,0,47,97,NO,POOL_CAPACITY_UNESTABLISHED
+c_photosynthetic_pigments_spectra,subj_bio,chap_photosynthesis,Photosynthetic Pigments & Action vs Absorption Spectra,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_ac_lcr_circuits,subj_phys,chap_phys_alternating_current,"LCR Series Circuits, Reactance & Total Impedance",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_ac_resonance_transformer,subj_phys,chap_phys_alternating_current,"Electrical Resonance, Power Factor & Ideal Transformers",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_ac_rms_phasors,subj_phys,chap_phys_alternating_current,"AC Voltage, RMS Current & Phasor Representations",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_biot_savart_lorentz,subj_phys,chap_phys_magnetic_effects_magnetism,"Biot-Savart Law, Ampere's Circuital Law & Magnetic Fields",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_bohr_model_hydrogen,subj_phys,chap_phys_atoms,Rutherford Scattering & Bohr's Quantized Hydrogen Model,2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_capacitance_dielectrics,subj_phys,chap_phys_electrostatics,"Capacitance, Dielectric Polarization & Electrostatic Energy Storage",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_cells_emf_internal_resistance,subj_phys,chap_phys_current_electricity,"Electric Cells, Electromotive Force (EMF) & Internal Resistance",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_center_of_mass,subj_phys,chap_phys_rotational_motion,Centre of Mass & Motion of System of Particles,0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_circular_dynamics,subj_phys,chap_phys_laws_of_motion,Dynamics of Circular Motion & Banking of Roads,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_circular_motion,subj_phys,chap_phys_kinematics,Uniform Circular Motion & Centripetal Acceleration,0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_coulomb_law_field,subj_phys,chap_phys_electrostatics,"Coulomb's Law, Electric Field & Gauss's Law",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_diffraction_polarization,subj_phys,chap_phys_optics,"Single Slit Diffraction, Resolving Power & Light Polarization",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_dimensional_analysis,subj_phys,chap_phys_units_measurements,Dimensional Analysis & Applications,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_displacement_current_em_properties,subj_phys,chap_phys_electromagnetic_waves,Displacement Current & Electromagnetic Wave Propagation,3,3,3,0,0,47,97,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_elasticity_hooke,subj_phys,chap_phys_properties_of_bulk_matter,"Elasticity, Stress-Strain Relationship & Moduli of Elasticity",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_electric_potential_equipotential,subj_phys,chap_phys_electrostatics,"Electrostatic Potential, Potential Energy & Equipotential Surfaces",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_em_spectrum,subj_phys,chap_phys_electromagnetic_waves,"Electromagnetic Spectrum: Frequencies, Wavelengths & Applications",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_energy_bands_semiconductors,subj_phys,chap_phys_semiconductors,"Energy Bands, Intrinsic & Extrinsic Semiconductors",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_errors_significant_figures,subj_phys,chap_phys_units_measurements,Errors in Measurement & Significant Figures,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_faraday_lenz_emi,subj_phys,chap_phys_electromagnetic_induction,Faraday's Laws of Induction & Lenz's Law of Conservation,2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_fbd_equilibrium,subj_phys,chap_phys_laws_of_motion,"Free Body Diagrams, Normal Reaction & Tension",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_fluid_pressure_pascal_archimedes,subj_phys,chap_phys_properties_of_bulk_matter,"Fluid Statics: Hydrostatic Pressure, Pascal's Law & Archimedes' Principle",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_free_fall_gravity,subj_phys,chap_phys_kinematics,Free Fall & Vertical Motion Under Gravity,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_friction,subj_phys,chap_phys_laws_of_motion,"Static, Limiting & Kinetic Friction",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_geometric_wave_optics,subj_phys,chap_phys_optics,"Refraction, Total Internal Reflection & Spherical Mirrors",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_gravitation_newton,subj_phys,chap_phys_gravitation,Universal Law of Gravitation & Acceleration due to Gravity (g),1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_gravitational_potential,subj_phys,chap_phys_gravitation,Gravitational Potential Energy & Escape Velocity,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_hydrogen_energy_spectral_series,subj_phys,chap_phys_atoms,"Hydrogen Energy Levels, Rydberg Formula & Spectral Series",3,3,3,0,0,47,97,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_kepler_satellites,subj_phys,chap_phys_gravitation,"Kepler's Laws, Satellite Orbits & Total Energy",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_kinematic_graphs,subj_phys,chap_phys_kinematics,"Kinematic Graphs: x-t, v-t, and a-t Analysis",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_kirchhoff_wheatstone,subj_phys,chap_phys_current_electricity,Kirchhoff's Circuit Rules & Wheatstone Bridge Principle,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_ktg_degrees_equipartition_mean_free_path,subj_phys,chap_phys_kinetic_theory,"Degrees of Freedom, Law of Equipartition of Energy, Specific Heats & Mean Free Path",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_ktg_microscopic_pressure,subj_phys,chap_phys_kinetic_theory,"Microscopic Postulates, Ideal Gas Equation & Pressure of an Ideal Gas",0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_ktg_rms_avg_molecular_energy,subj_phys,chap_phys_kinetic_theory,"Molecular Speeds (v_rms, v_avg, v_mp) & Kinetic Energy Temperature Relation",3,3,3,0,0,47,97,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_lenses_optical_instruments,subj_phys,chap_phys_optics,"Thin Lenses, Lens Maker's Formula & Optical Instruments",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_lorentz_force_cyclotron,subj_phys,chap_phys_magnetic_effects_magnetism,Lorentz Magnetic Force & Motion of Charged Particles,2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_magnetic_dipole_materials,subj_phys,chap_phys_magnetic_effects_magnetism,"Magnetic Dipole Moment, Earth's Magnetism & Magnetic Materials",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_matter_waves_debroglie,subj_phys,chap_phys_dual_nature,"de Broglie Wavelength, Davisson-Germer Experiment & Matter Waves",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_measuring_instruments,subj_phys,chap_phys_units_measurements,Vernier Calipers & Screw Gauge (Least Count & Zero Error),1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_moment_of_inertia,subj_phys,chap_phys_rotational_motion,"Moment of Inertia, Radius of Gyration & Theorems",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_motion_1d,subj_phys,chap_phys_kinematics,Rectilinear Motion & Kinematic Equations,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_motional_emf_eddy,subj_phys,chap_phys_electromagnetic_induction,Motional Electromotive Force & Eddy Currents,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_newton_laws,subj_phys,chap_phys_laws_of_motion,Newton's Laws of Motion & Momentum,0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_nuclear_binding_energy,subj_phys,chap_phys_nuclei,"Nuclear Size, Mass Defect & Binding Energy per Nucleon",3,3,3,0,0,47,97,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_nuclear_fission_fusion,subj_phys,chap_phys_nuclei,"Nuclear Fission, Nuclear Fusion & Stellar Nucleosynthesis",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_ohm_kirchhoff,subj_phys,chap_phys_current_electricity,"Ohm's Law, Drift Velocity & Resistivity",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_osc_shm_energy,subj_phys,chap_phys_oscillations,"Energy in SHM: Kinetic, Potential, Total Energy & Energy Oscillation Frequency",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_osc_shm_kinematics,subj_phys,chap_phys_oscillations,"Kinematics of Simple Harmonic Motion (SHM): Displacement, Velocity, Acceleration & Phase",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_osc_spring_pendulum,subj_phys,chap_phys_oscillations,Oscillating Systems: Spring-Mass Combinations & Simple Pendulum,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_photoelectric_effect,subj_phys,chap_phys_dual_nature,"Photoelectric Effect, Einstein's Equation & Stopping Potential",3,3,3,0,0,47,97,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_pn_junction_diode_rectifiers,subj_phys,chap_phys_semiconductors,"p-n Junction Diode, Biasing Characteristics & Rectifiers",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_potential_energy_spring,subj_phys,chap_phys_work_energy_power,"Conservative Forces, Potential Energy & Springs",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_power_collisions,subj_phys,chap_phys_work_energy_power,Power & Collisions (Elastic & Inelastic in 1D/2D),1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_projectile_motion,subj_phys,chap_phys_kinematics,"Projectile Motion: Trajectory, Range & Height",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_radioactivity_decay,subj_phys,chap_phys_nuclei,"Law of Radioactive Decay, Half-Life & Mean Life",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_relative_velocity_1d,subj_phys,chap_phys_kinematics,Relative Velocity in One Dimension,0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_relative_velocity_2d,subj_phys,chap_phys_kinematics,Relative Velocity in 2D (River-Boat & Rain Problems),0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_rolling_motion,subj_phys,chap_phys_rotational_motion,Rolling Motion & Energetics on Inclined Planes,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_rotational_motion_torque,subj_phys,chap_phys_rotational_motion,"Torque, Angular Momentum & Conservation",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_self_mutual_inductance,subj_phys,chap_phys_electromagnetic_induction,"Self-Inductance, Mutual Inductance & Inductor Energy Storage",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_si_units,subj_phys,chap_phys_units_measurements,SI Base Units & Derived Quantities,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_special_diodes_logic,subj_phys,chap_phys_semiconductors,"Zener Diode, Optoelectronic Devices & Digital Logic Gates",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_thermo_processes_pv,subj_phys,chap_phys_thermodynamics,"Thermodynamic Processes (Isothermal, Adiabatic, Isobaric, Isochoric) & P-V Work",3,3,3,0,0,47,97,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_thermo_second_law_carnot,subj_phys,chap_phys_thermodynamics,"Second Law of Thermodynamics, Heat Engines & Carnot Cycle Efficiency",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_thermo_zeroth_first_law,subj_phys,chap_phys_thermodynamics,"Thermal Equilibrium, Zeroth Law, Heat, Work & First Law of Thermodynamics",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_vectors,subj_phys,chap_phys_kinematics,"Vectors: Operations, Resolution & Products",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_viscosity_bernoulli_surface_tension,subj_phys,chap_phys_properties_of_bulk_matter,"Fluid Dynamics & Surface Tension: Viscosity, Bernoulli's Equation & Capillarity",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_wave_optics_huygens_ydse,subj_phys,chap_phys_optics,"Wavefronts, Huygens' Principle & Young's Double Slit Interference",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_waves_beats_sound_intensity,subj_phys,chap_phys_waves,"Beats Phenomenon, Tuning Fork Frequency Adjustments & Acoustics",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_waves_fundamentals_speed,subj_phys,chap_phys_waves,"Wave Motion, Progressive Wave Equation, Transverse & Longitudinal Speeds",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_waves_superposition_standing_pipes,subj_phys,chap_phys_waves,"Superposition Principle, Standing Waves & Harmonics in Organ Pipes",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_work_constant_variable,subj_phys,chap_phys_work_energy_power,Work Done by Constant and Variable Forces,0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_phys_work_energy_theorem,subj_phys,chap_phys_work_energy_power,Work-Energy Theorem & Kinetic Energy,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_pisces_chondrichthyes_osteichthyes,subj_bio,chap_animal_king,Superclass Pisces: Chondrichthyes (Cartilaginous) vs Osteichthyes (Bony Fishes),1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_plant_growth_kinetics_phases,subj_bio,chap_plant_growth,"Plant Growth Characteristics, Phases & Kinetics: Arithmetic vs Geometric Growth & Sigmoid Curve",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_plant_growth_regulators,subj_bio,chap_plant_growth,"Plant Growth Regulators: Auxins, Gibberellins, Cytokinins, ABA & Ethylene",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_plant_life_cycles_alternation,subj_bio,chap_plant_king,"Plant Life Cycles: Haplontic, Diplontic & Haplodiplontic Patterns",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_plant_tissues_meristem_complex,subj_bio,chap_anatomy,Plant Tissues: Meristematic vs Permanent (Simple & Complex Xylem/Phloem),1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_pollen_pistil_double_fert,subj_bio,chap_sexual_repro_plants,Pollen-Pistil Interaction & Double Fertilization (Syngamy & Triple Fusion),1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_pollination_outbreeding,subj_bio,chap_sexual_repro_plants,Pollination Mechanisms (Abiotic/Biotic) & Outbreeding Devices,2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_population_explosion_measures,subj_bio,chap_repro_health,"Population Growth, Demographics & RCH Programmes",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_population_growth_models,subj_bio,chap_organisms_pop,Population Attributes & Growth Models (Exponential vs Logistic),1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_population_interactions,subj_bio,chap_organisms_pop,"Population Interactions: Mutualism, Competition, Predation & Parasitism",0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_post_fert_embryo_seed,subj_bio,chap_sexual_repro_plants,"Post-Fertilization: Endosperm Types, Embryogeny, Perisperm & Fruits",2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_protein_synthesis,subj_bio,chap_molecular,Protein Synthesis: Transcription & Translation,3,3,3,0,0,47,97,NO,POOL_CAPACITY_UNESTABLISHED
+c_protista_groups,subj_bio,chap_bio_class,"Protista Diversity: Chrysophytes, Dinoflagellates & Euglenoids",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_pteridophytes_heterospory,subj_bio,chap_plant_king,"Pteridophytes: Vascular Cryptogams, Heterospory & Seed Habit",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_respiratory_regulation_disorders,subj_bio,chap_breathing,Neural Regulation of Respiration & Respiratory Disorders,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_respiratory_volumes_capacities,subj_bio,chap_breathing,"Respiratory Volumes, Capacities & Spirometry Analysis",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_restriction_enzymes,subj_bio,chap_biotech_principles,Restriction Endonucleases & Molecular Scissors,5,5,5,1,0,45,95,NO,POOL_CAPACITY_UNESTABLISHED
+c_ribosomes_inclusion_bodies,subj_bio,chap_cell_unit,Ribosomes (70S vs 80S) & Bacterial Inclusion Bodies,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_rna_interference_rnai,subj_bio,chap_biotech_applications,RNA Interference (RNAi) & Nematode Resistance in Tobacco,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_root_stem_modifications,subj_bio,chap_morphology,"Root & Stem Anatomy: Regions, Tap/Fibrous/Adventitious & High-Yield Modifications",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_secondary_growth_wood_periderm,subj_bio,chap_anatomy,"Secondary Growth: Vascular & Cork Cambium, Heartwood, Sapwood & Annual Rings",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_sewage_treatment_bod,subj_bio,chap_microbes,Sewage Treatment Plants: Primary vs Secondary Biological Treatment & BOD,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_sliding_filament_theory,subj_bio,chap_locomotion,"Sliding Filament Theory & Cross-Bridge Cycle: Calcium, Troponin, Tropomyosin & ATP Hydrolysis",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_spermatogenesis_vs_oogenesis,subj_bio,chap_human_repro,Gametogenesis: Spermatogenesis vs Oogenesis,2,2,2,0,0,48,98,NO,POOL_CAPACITY_UNESTABLISHED
+c_sti_transmission_prevention,subj_bio,chap_repro_health,"Sexually Transmitted Infections (STIs), Transmission & Incurable Infections",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_taxonomic_hierarchy_categories,subj_bio,chap_living_world,Taxonomic Hierarchy: Obligate Categories (Species to Kingdom) & NCERT Reference Taxa,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_taxonomical_aids_herbarium_keys,subj_bio,chap_living_world,"Taxonomical Aids & Tools: Herbarium, Botanical Gardens, Museums, Zoological Parks, Keys & Flora",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_tetrapoda_amphibia_reptilia_aves_mammalia,subj_bio,chap_animal_king,"Superclass Tetrapoda: Diagnostic Features of Amphibia, Reptilia, Aves & Mammalia",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_thyroid_parathyroid_adrenal_glands,subj_bio,chap_chemical_coord,"Thyroid, Parathyroid & Adrenal Glands: T3/T4, Calcitonin, PTH, Corticoids & Catecholamines",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_tissue_systems_epidermal_vascular,subj_bio,chap_anatomy,"Tissue Systems: Epidermal, Ground & Vascular (Radial vs Conjoint Open/Closed)",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_transcription_prokaryote_eukaryote,subj_bio,chap_molecular,"Transcription Unit, RNA Polymerases, Splicing & Capping",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_urine_formation_gfr,subj_bio,chap_excretion,"Mechanism of Urine Formation: GFR, Reabsorption & Tubular Secretion",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_vernalization_seed_dormancy,subj_bio,chap_plant_growth,"Vernalization, Seed Dormancy & Stratification",0,0,0,0,0,50,100,NO,POOL_CAPACITY_UNESTABLISHED
+c_viruses_viroids_prions,subj_bio,chap_bio_class,"Acellular Agents: Viruses (Ivanowsky, Beijerinck, Stanley), Viroids (Diener) & Prions (PrPSc)",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_viruses_viroids_prions_lichens,subj_bio,chap_bio_class,"Acellular Entities: Viruses, Viroids, Prions & Lichens",1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED
+c_z_scheme_photophosphorylation,subj_bio,chap_photosynthesis,Z-Scheme & Non-Cyclic Photophosphorylation,1,1,1,0,0,49,99,NO,POOL_CAPACITY_UNESTABLISHED

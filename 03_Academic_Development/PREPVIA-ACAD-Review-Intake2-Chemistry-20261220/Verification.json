@@ -1,0 +1,25 @@
+{
+  "input_inventory_verified_before_and_after": {
+    "accept3_3": 171,
+    "acad_review_intake_1": 15,
+    "eng_1s_accepted": 67
+  },
+  "exact_review_revision_joins": 45,
+  "native_mcq_hash_matches": 41,
+  "note_revision_index_matches": 4,
+  "preserved_MCQs_answer_index": 19,
+  "unique_decisions": 45,
+  "historical_exact_alternative_reuse": 0,
+  "reference_amendment_overlap_rows": 6,
+  "statuses": {
+    "NEW_ISOLATED_DRAFT": 19,
+    "REFERENCE_DRAFT_ONLY": 1,
+    "AUTHOR_CORROBORATED": 15,
+    "PARTIAL_SOURCE_OR_EDITORIAL_HOLD": 5,
+    "TARGETED_SOURCE_OR_SCOPE_HOLD": 5
+  },
+  "new_independent_approvals": 0,
+  "new_publications": 0,
+  "production_source_changes": 0,
+  "new_engineering_regression_run": false
+}

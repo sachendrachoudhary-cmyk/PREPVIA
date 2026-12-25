@@ -1,0 +1,95 @@
+{
+  "input_inventories_verified_before_and_after": {
+    "accept3_3": 171,
+    "acad_review_intake_1": 15,
+    "acad_review_intake_2": 7,
+    "acad_review_intake_3": 7,
+    "acad_review_intake_4": 11,
+    "eng_1s_accepted": 67,
+    "academic_snapshot": 144,
+    "academic_review_delivery": 11
+  },
+  "exact_historical_review_revision_joins": 1363,
+  "native_mcq_rehashes": 1237,
+  "note_index_hash_matches": 126,
+  "historic_MCQs": 1220,
+  "historic_notes": 122,
+  "addendum_mcqs": 8,
+  "addendum_note_alternatives": 4,
+  "historic_editorial_mcq_alternatives": 9,
+  "total_correction_proposal_payloads": 50,
+  "existing_editorial_proposal_reuses": 2,
+  "unique_additional_candidate_revisions": 48,
+  "distinct_review_revision_catalogue": 1411,
+  "revision_families_with_multiple_members": 57,
+  "author_preferences": 55,
+  "unresolved_families": 2,
+  "newly_targeted_prior_checks": 8,
+  "newly_prepared_mcq_drafts": 5,
+  "remaining_PRIOR": 110,
+  "distinct_author_tranche_records": 196,
+  "reference_proposals": 106,
+  "historic_allocations": 749,
+  "allocations_with_author_preference_rebind_if_selected": 38,
+  "historical_blueprints": 25,
+  "held_existing_definitions": 31,
+  "legacy_review_records": 1842,
+  "legacy_advisory_review_records": 25,
+  "legacy_payloads": 8,
+  "legacy_payload_hash_checks": 16,
+  "legacy_extra_pdf_spot": 1,
+  "legacy_records_without_CLAUDE_item_review": 1817,
+  "historical_topic_count": 353,
+  "historical_eligible_mcqs": 565,
+  "historical_empty_topics": 22,
+  "historical_max_pool": 5,
+  "historical_topics_with_10_nonoverlapping_single_question_sets": 0,
+  "scenario_gap_10x5": 17085,
+  "scenario_gap_10x10": 34735,
+  "capacity_input_reconciled_json_sha256": "20131495ea7585685c7bd41c63a2e447696b4d299649af35a44183839ff52dac",
+  "capacity_limitation": "Historical derived export corroborated with hashed review inventory and aggregate summary; not live device or independent academic eligibility.",
+  "subject_capacity": {
+    "subj_bio": {
+      "topic_count": 149,
+      "stored_question_count": 195,
+      "historical_eligible_count": 195,
+      "empty_topics": 5
+    },
+    "subj_chem": {
+      "topic_count": 66,
+      "stored_question_count": 61,
+      "historical_eligible_count": 61,
+      "empty_topics": 10
+    },
+    "subj_jee_chem": {
+      "topic_count": 13,
+      "stored_question_count": 64,
+      "historical_eligible_count": 64,
+      "empty_topics": 0
+    },
+    "subj_jee_phys": {
+      "topic_count": 13,
+      "stored_question_count": 65,
+      "historical_eligible_count": 65,
+      "empty_topics": 0
+    },
+    "subj_math": {
+      "topic_count": 39,
+      "stored_question_count": 81,
+      "historical_eligible_count": 78,
+      "empty_topics": 0
+    },
+    "subj_phys": {
+      "topic_count": 73,
+      "stored_question_count": 102,
+      "historical_eligible_count": 102,
+      "empty_topics": 7
+    }
+  },
+  "created_new_independent_approvals": 0,
+  "production_imports": 0,
+  "production_selection": 0,
+  "published": 0,
+  "assessment_activation": 0,
+  "new_engineering_run": false
+}
